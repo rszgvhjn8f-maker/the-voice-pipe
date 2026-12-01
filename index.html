@@ -191,6 +191,12 @@ body{background:var(--canvas)}
 
 
 .section.did-you-know .did-you-know-link:hover,
+
+/* Monthly Dispatch: center the embedded form, including its response. */
+#monthly-dispatch .dispatch-form{display:flex;flex-direction:column;align-items:center;width:100%;min-width:0;margin:0 auto 8px;}
+#monthly-dispatch .dispatch-form > :not(script):not(style){margin-inline:auto!important;max-width:100%!important;}
+#monthly-dispatch .dispatch-form iframe{display:block;margin-inline:auto!important;max-width:100%!important;}
+#monthly-dispatch .short-note{margin-top:8px;}
 </style><style>
 /* Card heading consistency — November 23 editorial refinements */
 .section.about h2, .section.disclaimer h2 {
@@ -221,7 +227,9 @@ body{background:var(--canvas)}
 <div class="eyebrow">Stay connected</div>
 <h2 id="dispatch-title">The Voice Pipe — Monthly Dispatch</h2>
 <p class="section-intro">Receive one email each month highlighting new issues, Historical Special Editions and additions to our historical archive.</p>
+<div class="dispatch-form">
 <script async src="https://eocampaign1.com/form/eebac50e-edce-11f1-968f-eb8753ccf32d.js" data-form="eebac50e-edce-11f1-968f-eb8753ccf32d"></script>
+</div>
 <noscript><p>Please enable JavaScript to use the subscription form.</p></noscript>
 <p class="short-note">Free subscription. No account required. Unsubscribe at any time. Your email address is processed by EmailOctopus to manage your subscription and deliver the Monthly Dispatch. See our <a href="/privacy.html">Privacy information</a> and <a href="https://emailoctopus.com/legal/privacy">EmailOctopus privacy policy</a>.</p>
 <p class="short-note">This form is protected by reCAPTCHA and the Google <a href="https://policies.google.com/privacy">Privacy Policy</a> and <a href="https://policies.google.com/terms">Terms of Service</a> apply.</p>
