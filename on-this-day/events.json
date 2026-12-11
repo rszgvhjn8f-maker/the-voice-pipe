@@ -1,5 +1,5 @@
 {
-  "version": "1.4.7",
+  "version": "1.4.8",
   "publication_status": "approved for publication; historical source review closed",
   "days": {
     "01-01": [
@@ -1322,6 +1322,9 @@
       "VP-0727",
       "VP-0503",
       "VP-0725"
+    ],
+    "12-11": [
+      "VP-0900"
     ],
     "12-12": [
       "VP-0731",
@@ -22420,8 +22423,37 @@
       "date_precision": "day",
       "end_date": "1974-12-31",
       "display_note": "On This Date"
+    },
+    {
+      "id": "VP-0900",
+      "date": "2026-12-11",
+      "month_day": "12-11",
+      "year": "2026",
+      "title": "Voice Pipe On This Day historical calendar goes live",
+      "fact": "On 11 December 2026, the Voice Pipe On This Day historical calendar became live and functional on the Voice Pipe website. Launched with 766 historical records, the automatically updating feature connects visitors with the history of HMCS Tecumseh, its people, the Naval Reserve, the Royal Canadian Navy and the wider maritime world.",
+      "category": "institutional history",
+      "priority": "1",
+      "collections": [
+        "Tecumseh"
+      ],
+      "memorial_ids": [],
+      "links": [
+        "/on-this-day/"
+      ],
+      "sources": [
+        {
+          "url": "https://voicepipe.ca/on-this-day/",
+          "description": "Voice Pipe On This Day live deployment, 11 December 2026"
+        }
+      ],
+      "review_status": "editorially approved",
+      "research_notes": "Project launch and successful desktop/mobile live testing confirmed 11 December 2026.",
+      "source_status": "project record",
+      "date_precision": "day",
+      "end_date": "2026-12-11",
+      "display_note": "On This Date"
     }
   ],
-  "editorial_revision": "v1.4.7: standardized remaining 28 singular pays-off event headlines and associated narratives",
-  "editorial_note": "Historical dates and information reflect the best information available at publication; corrections welcomed."
+  "editorial_revision": "v1.4.8: added 11 December 2026 Voice Pipe On This Day live launch event (VP-0900)",
+  "editorial_note": "Historical source review closed; project launch record added 11 December 2026."
 }
