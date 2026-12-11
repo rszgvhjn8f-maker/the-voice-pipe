@@ -1,15 +1,15 @@
-<!-- On This Day teaser: place in the main page or Book of Remembrance index. -->
+<!-- On This Day teaser: install on the Voice Pipe main landing page only. -->
 <section class="vp-otd-teaser" aria-label="On This Day in naval history" style="border:1px solid #b7b5a9;border-radius:12px;padding:1.15rem;margin:1rem 0;max-width:560px;background:#faf8f1;color:#263a3c;font-family:Georgia,serif">
   <div style="font:600 .78rem system-ui,sans-serif;letter-spacing:.11em;text-transform:uppercase;color:#586b69">On This Day · Naval History</div>
   <div class="vp-otd-date" style="margin-top:.4rem;font-size:.95rem"></div>
-  <h3 class="vp-otd-title" style="margin:.5rem 0;font-size:1.2rem">Loading today's history…</h3>
+  <div style="display:flex;gap:14px;align-items:flex-start;margin-top:.55rem"><img class="vp-otd-graphic" src="/on-this-day/graphics/ships-naval-service.webp" alt="Naval history silhouette" width="76" height="76" style="width:76px;height:76px;object-fit:contain;flex:none;border-radius:9px"><div style="min-width:0;flex:1"><h3 class="vp-otd-title" style="margin:.5rem 0;font-size:1.2rem">Loading today's history…</h3>
   <p class="vp-otd-fact" style="font-size:.95rem;line-height:1.45"></p>
-  <a class="vp-otd-link" href="/on-this-day/" style="color:#24546c;font:600 .9rem system-ui,sans-serif">Explore On This Day →</a>
+  <a class="vp-otd-link" href="/on-this-day/" style="color:#24546c;font:600 .9rem system-ui,sans-serif">Explore On This Day →</a></div></div>
 </section>
 <script>
 (async()=>{
  const root=document.currentScript.previousElementSibling;
- const dateEl=root.querySelector('.vp-otd-date'),titleEl=root.querySelector('.vp-otd-title'),factEl=root.querySelector('.vp-otd-fact');
+ const dateEl=root.querySelector('.vp-otd-date'),titleEl=root.querySelector('.vp-otd-title'),factEl=root.querySelector('.vp-otd-fact'),graphicEl=root.querySelector('.vp-otd-graphic');
  const zone='America/Edmonton';
  const parts=new Intl.DateTimeFormat('en-CA',{timeZone:zone,month:'2-digit',day:'2-digit',year:'numeric'}).formatToParts(new Date());
  const part=k=>parts.find(x=>x.type===k).value;
@@ -20,7 +20,7 @@
   if(!response.ok)throw Error('HTTP '+response.status);
   const db=await response.json();const byId=new Map(db.records.map(r=>[r.id,r]));
   const events=(db.days[key]||[]).map(id=>byId.get(id)).filter(Boolean).sort((a,b)=>Number(a.priority||99)-Number(b.priority||99)||Number(a.year)-Number(b.year));
-  if(events.length){titleEl.textContent=events[0].title;factEl.textContent=events[0].fact;}
+  if(events.length){titleEl.textContent=events[0].title;factEl.textContent=events[0].fact;const g=events[0].graphic||'ships-naval-service';const allowed=['tecumseh','personnel-remembrance','ships-naval-service','naval-operations','maritime-heritage'];graphicEl.src='/on-this-day/graphics/'+(allowed.includes(g)?g:'ships-naval-service')+'.webp';graphicEl.alt=({tecumseh:'HMCS Tecumseh crest','personnel-remembrance':'Sailor silhouette','ships-naval-service':'Warship silhouette','naval-operations':'Warship and helicopter silhouettes','maritime-heritage':'Age-of-sail ship silhouette'})[g]||'Naval history illustration';}
   else{titleEl.textContent='Explore our naval history';factEl.textContent='No entry is recorded for today. Discover events from other dates in the historical calendar.';}
  } catch(e) {titleEl.textContent='Explore our naval history';factEl.textContent='Visit the historical calendar to explore stories of service and remembrance.';}
 })();
