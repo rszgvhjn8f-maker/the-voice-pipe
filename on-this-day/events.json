@@ -1,5 +1,5 @@
 {
-  "version": "1.4.19",
+  "version": "1.4.20",
   "publication_status": "approved for publication; historical source review closed",
   "days": {
     "01-01": [
@@ -93,7 +93,8 @@
     ],
     "01-28": [
       "VP-0006",
-      "VP-0348"
+      "VP-0348",
+      "VP-BOR-001"
     ],
     "01-29": [
       "VP-0263",
@@ -195,6 +196,9 @@
       "VP-0302",
       "VP-0303",
       "VP-0713"
+    ],
+    "02-26": [
+      "VP-BOR-002"
     ],
     "02-27": [
       "VP-0304",
@@ -322,7 +326,8 @@
       "VP-U1-002"
     ],
     "04-03": [
-      "VP-0352"
+      "VP-0352",
+      "VP-BOR-010"
     ],
     "04-04": [
       "VP-0163"
@@ -455,7 +460,8 @@
       "VP-0402",
       "VP-0405",
       "VP-0403",
-      "VP-0406"
+      "VP-0406",
+      "VP-BOR-009"
     ],
     "05-08": [
       "VP-0407",
@@ -511,7 +517,8 @@
       "VP-0434"
     ],
     "05-23": [
-      "VP-0665"
+      "VP-0665",
+      "VP-BOR-008"
     ],
     "05-24": [
       "VP-0437",
@@ -604,6 +611,9 @@
       "VP-0175",
       "VP-0423",
       "VP-0435"
+    ],
+    "06-25": [
+      "VP-BOR-003"
     ],
     "06-26": [
       "VP-0034"
@@ -791,7 +801,8 @@
       "VP-0530",
       "VP-0850",
       "VP-0528",
-      "VP-0603"
+      "VP-0603",
+      "VP-BOR-004"
     ],
     "08-09": [
       "VP-0049",
@@ -980,7 +991,8 @@
       "VP-0055-050",
       "VP-0055-051",
       "VP-0130",
-      "VP-0131"
+      "VP-0131",
+      "VP-BOR-007"
     ],
     "09-21": [
       "VP-0132"
@@ -1150,7 +1162,8 @@
     ],
     "10-29": [
       "VP-0630",
-      "VP-0631"
+      "VP-0631",
+      "VP-BOR-005"
     ],
     "10-30": [
       "VP-0632",
@@ -1394,7 +1407,8 @@
       "VP-0165",
       "VP-0744",
       "VP-0587",
-      "VP-U1-001"
+      "VP-U1-001",
+      "VP-BOR-006"
     ],
     "12-20": [
       "VP-0082",
@@ -2671,7 +2685,7 @@
       "month_day": "01-28",
       "year": "1944",
       "title": "Remembering Cyril Duron",
-      "fact": "Cook (S) Cyril Duron died aged 32 while serving with HMCS Mahone (VAC division). His parents lived in Czechoslovakia. Buried in Fox Valley, Saskatchewan; the circumstances of his death remain undocumented in our profile.",
+      "fact": "Cook (S) Cyril Duron died aged 32 from injuries sustained when SS Fort Townshend collided with HMCS Mahone off Nova Scotia. He is buried in Fox Valley, Saskatchewan. The recorded death date is retained pending reconciliation with the ship history’s collision date.",
       "category": "remembrance",
       "priority": "1",
       "collections": [
@@ -2688,8 +2702,8 @@
           "profile": "/book-of-remembrance/profiles/011.html"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
+      "review_status": "editorially revised against supplied remembrance intake",
+      "research_notes": "2026-12-12: Book of Remembrance intake 1; Collision date discrepancy retained in research notes; avoid asserting collision date in narrative.",
       "source_status": "profile-derived; editorial review required",
       "date_precision": "day",
       "end_date": "1944-01-28",
@@ -3251,16 +3265,22 @@
       "collections": [
         "RCN"
       ],
-      "memorial_ids": [],
-      "links": [],
+      "memorial_ids": [
+        "015",
+        "039"
+      ],
+      "links": [
+        "/book-of-remembrance/profiles/015.html",
+        "/book-of-remembrance/profiles/039.html"
+      ],
       "sources": [
         {
           "file": "02-Feb-RCN-Historical-Events.pdf",
           "page": 1
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
+      "review_status": "editorially revised against supplied remembrance intake",
+      "research_notes": "2026-12-12: Book of Remembrance intake 1; Cross-links added; disputed casualty totals NOT changed.",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1943-02-06",
@@ -3443,23 +3463,27 @@
       "date": "1942-02-10",
       "month_day": "02-10",
       "year": "1942",
-      "title": "HMCS Spikenard",
-      "fact": "The Flower class corvette HMCS Spikenard (K198), senior ship of the escort for convoy SC.67, is torpedoed and sunk by the submarine U-136 south of Iceland, with a loss of 77 of her crew.",
+      "title": "HMCS Spikenard (K198) is torpedoed and sunk",
+      "fact": "The Flower-class corvette HMCS Spikenard (K198), senior escort for convoy SC 67, is torpedoed and sunk by U-136 south of Iceland. Fifty-seven crew members are lost and eight survive.",
       "category": "naval history",
       "priority": "4",
       "collections": [
         "RCN"
       ],
-      "memorial_ids": [],
-      "links": [],
+      "memorial_ids": [
+        "001"
+      ],
+      "links": [
+        "/book-of-remembrance/profiles/001.html"
+      ],
       "sources": [
         {
           "file": "02-Feb-RCN-Historical-Events.pdf",
           "page": 2
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
+      "review_status": "editorially revised against supplied remembrance intake",
+      "research_notes": "2026-12-12: Book of Remembrance intake 1; Corrected casualty figure 57 lost, eight survivors per intake.",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1942-02-10",
@@ -3900,25 +3924,27 @@
       "month_day": "02-22",
       "year": "1943",
       "title": "Remembering William Henry Shelley",
-      "fact": "Able Seaman William Henry Shelley died aged 19 while serving with HMCS Weyburn. Son of John and Ellen Shelley of Calgary. Lost when Weyburn reportedly struck a mine in the Strait of Gibraltar.",
+      "fact": "Able Seaman William Henry Shelley, aged 19, was lost when HMCS Weyburn struck a mine near Gibraltar. His brother Ralph Thomas Shelley had been swept overboard from HMCS Vison in 1940. William’s Able Seaman rating was recorded posthumously.",
       "category": "remembrance",
       "priority": "1",
       "collections": [
         "Tecumseh"
       ],
       "memorial_ids": [
-        "046"
+        "046",
+        "045"
       ],
       "links": [
-        "/book-of-remembrance/profiles/046.html"
+        "/book-of-remembrance/profiles/046.html",
+        "/book-of-remembrance/profiles/045.html"
       ],
       "sources": [
         {
           "profile": "/book-of-remembrance/profiles/046.html"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
+      "review_status": "editorially revised against supplied remembrance intake",
+      "research_notes": "2026-12-12: Book of Remembrance intake 1; Shelley brothers; posthumous rating per CSVC.",
       "source_status": "profile-derived; editorial review required",
       "date_precision": "day",
       "end_date": "1943-02-22",
@@ -3937,16 +3963,20 @@
       "collections": [
         "RCN"
       ],
-      "memorial_ids": [],
-      "links": [],
+      "memorial_ids": [
+        "046"
+      ],
+      "links": [
+        "/book-of-remembrance/profiles/046.html"
+      ],
       "sources": [
         {
           "file": "02-Feb-RCN-Historical-Events.pdf",
           "page": 3
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
+      "review_status": "editorially revised against supplied remembrance intake",
+      "research_notes": "2026-12-12: Book of Remembrance intake 1; Book of Remembrance profile cross-links added.",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1943-02-22",
@@ -4952,16 +4982,24 @@
       "collections": [
         "RCN"
       ],
-      "memorial_ids": [],
-      "links": [],
+      "memorial_ids": [
+        "004",
+        "006",
+        "037"
+      ],
+      "links": [
+        "/book-of-remembrance/profiles/004.html",
+        "/book-of-remembrance/profiles/006.html",
+        "/book-of-remembrance/profiles/037.html"
+      ],
       "sources": [
         {
           "file": "03-Mar-Historical-Events.pdf",
           "page": 3
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
+      "review_status": "editorially revised against supplied remembrance intake",
+      "research_notes": "2026-12-12: Book of Remembrance intake 1; Cross-links added; conflicting 17/18 March date, submarine attribution and casualties NOT changed.",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1945-03-17",
@@ -6380,7 +6418,7 @@
       "month_day": "04-14",
       "year": "1942",
       "title": "Remembering Frank Llewellyn Evans",
-      "fact": "Able Seaman Frank Llewellyn Evans died aged 24 while serving with SS Empire Amethyst (Middlesbrough, England). His parents and wife were associated with Calgary. The circumstances of his death aboard or while assigned to Empire Amethyst require further research.",
+      "fact": "Able Seaman Frank Llewellyn Evans, a naval gunner aboard the defensively equipped merchant tanker SS Empire Amethyst, was lost with all hands when the tanker was torpedoed in the Caribbean. He was 24 and had family connections to Calgary.",
       "category": "remembrance",
       "priority": "1",
       "collections": [
@@ -6397,8 +6435,8 @@
           "profile": "/book-of-remembrance/profiles/013.html"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
+      "review_status": "editorially revised against supplied remembrance intake",
+      "research_notes": "2026-12-12: Book of Remembrance intake 1; VAC death date 14 April retained; ship-loss source dates attack 13 April.",
       "source_status": "profile-derived; editorial review required",
       "date_precision": "day",
       "end_date": "1942-04-14",
@@ -6645,7 +6683,7 @@
       "month_day": "04-16",
       "year": "1945",
       "title": "Remembering Ronald Clyde Miller",
-      "fact": "Radio Artificer 3rd Class Ronald Clyde Miller died aged 24 while serving with HMCS Stadacona. Attended Hillhurst and Western Canada High schools in Calgary. Transferred from the RCNVR to the regular Navy and died from electric shock on duty.",
+      "fact": "Radio Artificer 3rd Class Ronald Clyde Miller of Calgary died aged 24 from an electric shock while troubleshooting a transmitter at Newport Corners Naval Radio Station. His death ashore was separate from the loss of HMCS Esquimalt on the same date.",
       "category": "remembrance",
       "priority": "1",
       "collections": [
@@ -6662,8 +6700,8 @@
           "profile": "/book-of-remembrance/profiles/035.html"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
+      "review_status": "editorially revised against supplied remembrance intake",
+      "research_notes": "2026-12-12: Book of Remembrance intake 1; Distinct from Esquimalt casualties.",
       "source_status": "profile-derived; editorial review required",
       "date_precision": "day",
       "end_date": "1945-04-16",
@@ -6682,16 +6720,22 @@
       "collections": [
         "RCN"
       ],
-      "memorial_ids": [],
-      "links": [],
+      "memorial_ids": [
+        "010",
+        "020"
+      ],
+      "links": [
+        "/book-of-remembrance/profiles/010.html",
+        "/book-of-remembrance/profiles/020.html"
+      ],
       "sources": [
         {
           "file": "04-apr-Historical-Events.pdf",
           "page": 2
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
+      "review_status": "editorially revised against supplied remembrance intake",
+      "research_notes": "2026-12-12: Book of Remembrance intake 1; Cross-links added; disputed casualty totals NOT changed.",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1945-04-16",
@@ -7358,16 +7402,22 @@
       "collections": [
         "RCN"
       ],
-      "memorial_ids": [],
-      "links": [],
+      "memorial_ids": [
+        "002",
+        "029"
+      ],
+      "links": [
+        "/book-of-remembrance/profiles/002.html",
+        "/book-of-remembrance/profiles/029.html"
+      ],
       "sources": [
         {
           "file": "04-apr-Historical-Events.pdf",
           "page": 4
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
+      "review_status": "editorially revised against supplied remembrance intake",
+      "research_notes": "2026-12-12: Book of Remembrance intake 1; Book of Remembrance profile cross-links added.",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1944-04-29",
@@ -7613,7 +7663,7 @@
       "month_day": "05-03",
       "year": "1942",
       "title": "Remembering George Richmond Hamilton",
-      "fact": "Ordinary Signalman George Richmond Hamilton died aged 22 while serving with HMCS Captor II. Son of Clarence and Mary Alice Hamilton of Beynon. His grave inscription recalls the enduring memory of those we lose.",
+      "fact": "Ordinary Signalman George Richmond Hamilton was a professional musician with Sonny Fry’s orchestra before joining the Navy. He trained as a visual signalman, served at HMCS Captor II and died aged 22 following illness in hospital.",
       "category": "remembrance",
       "priority": "1",
       "collections": [
@@ -7630,8 +7680,8 @@
           "profile": "/book-of-remembrance/profiles/018.html"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
+      "review_status": "editorially revised against supplied remembrance intake",
+      "research_notes": "2026-12-12: Book of Remembrance intake 1; Musician and signalman details from profile 018.",
       "source_status": "profile-derived; editorial review required",
       "date_precision": "day",
       "end_date": "1942-05-03",
@@ -7982,23 +8032,27 @@
       "date": "1944-05-07",
       "month_day": "05-07",
       "year": "1944",
-      "title": "HMCS Valleyfield",
-      "fact": "The corvette HMCS Valleyfield (K329) is an example of the fact that the U-boat still proves to be a force to be reckoned with. At about 2330 on the 6th of May, she is approaching Newfoundland when there is the sudden warning of the presence of a submarine. As ‘action stations’ are sounded, a torpedo rips into the port side.",
+      "title": "HMCS Valleyfield (K329) is torpedoed and sunk",
+      "fact": "The River-class frigate HMCS Valleyfield (K329) is torpedoed and sunk by a German submarine off Newfoundland while returning from convoy escort duty. The loss includes Tecumseh sailor Rudd.",
       "category": "naval history",
       "priority": "4",
       "collections": [
         "RCN"
       ],
-      "memorial_ids": [],
-      "links": [],
+      "memorial_ids": [
+        "044"
+      ],
+      "links": [
+        "/book-of-remembrance/profiles/044.html"
+      ],
       "sources": [
         {
           "file": "05-May-RCN-Historical-Events.pdf",
           "page": 2
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
+      "review_status": "editorially revised against supplied remembrance intake",
+      "research_notes": "2026-12-12: Book of Remembrance intake 1; Ship type corrected; survivor count omitted pending reconciliation.",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1944-05-07",
@@ -8719,8 +8773,8 @@
       "date": "1942-05-22",
       "month_day": "05-22",
       "year": "1942",
-      "title": "Remembering Alan Rudolph Johnson",
-      "fact": "Sub-Lieutenant Alan Rudolph Johnson died aged 24 while serving with HMS Heron. A Calgary pilot serving with the Royal Navy’s Fleet Air Arm. Reported killed during overseas air operations; precise circumstances remain unknown.",
+      "title": "Remembering Alan Rudolf Johnson",
+      "fact": "Sub-Lieutenant Alan Rudolf Johnson, a Calgary pilot serving in the Royal Navy’s Fleet Air Arm, died aged 24 in a flying training accident near Porton, Wiltshire. The precise cause of the accident remains uncertain.",
       "category": "remembrance",
       "priority": "1",
       "collections": [
@@ -8737,8 +8791,8 @@
           "profile": "/book-of-remembrance/profiles/024.html"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
+      "review_status": "editorially revised against supplied remembrance intake",
+      "research_notes": "2026-12-12: Book of Remembrance intake 1; Corrected middle name per intake (Rudolf).",
       "source_status": "profile-derived; editorial review required",
       "date_precision": "day",
       "end_date": "1942-05-22",
@@ -9377,18 +9431,28 @@
         "Tecumseh"
       ],
       "memorial_ids": [
-        "007"
+        "007",
+        "030",
+        "004",
+        "006",
+        "037",
+        "053"
       ],
       "links": [
-        "/book-of-remembrance/profiles/007.html"
+        "/book-of-remembrance/profiles/007.html",
+        "/book-of-remembrance/profiles/030.html",
+        "/book-of-remembrance/profiles/004.html",
+        "/book-of-remembrance/profiles/006.html",
+        "/book-of-remembrance/profiles/037.html",
+        "/book-of-remembrance/profiles/053.html"
       ],
       "sources": [
         {
           "profile": "/book-of-remembrance/profiles/007.html"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
+      "review_status": "editorially revised against supplied remembrance intake",
+      "research_notes": "2026-12-12: Book of Remembrance intake 1; Links to Calgary sailors at Normandy; Regina convoy arrival early 7 June not assigned to 6 June.",
       "source_status": "profile-derived",
       "date_precision": "day",
       "end_date": "1944-06-06",
@@ -9407,15 +9471,27 @@
       "collections": [
         "Canadian military history"
       ],
-      "memorial_ids": [],
-      "links": [],
+      "memorial_ids": [
+        "030",
+        "004",
+        "006",
+        "037",
+        "053"
+      ],
+      "links": [
+        "/book-of-remembrance/profiles/030.html",
+        "/book-of-remembrance/profiles/004.html",
+        "/book-of-remembrance/profiles/006.html",
+        "/book-of-remembrance/profiles/037.html",
+        "/book-of-remembrance/profiles/053.html"
+      ],
       "sources": [
         {
           "url": "https://www.canada.ca/en/services/defence/caf/militaryhistory/military-history-heritage/timelines-military-history.html"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
+      "review_status": "editorially revised against supplied remembrance intake",
+      "research_notes": "2026-12-12: Book of Remembrance intake 1; Links to Calgary sailors at Normandy; Regina convoy arrival early 7 June not assigned to 6 June.",
       "source_status": "editorial addition; source review required",
       "date_precision": "day",
       "end_date": "1944-06-06",
@@ -12343,8 +12419,8 @@
           "profile": "/book-of-remembrance/profiles/019.html"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
+      "review_status": "editorially revised against supplied remembrance intake",
+      "research_notes": "2026-12-12: Book of Remembrance intake 1; Book of Remembrance profile cross-links added.",
       "source_status": "profile-derived",
       "date_precision": "day",
       "end_date": "2006-08-02",
@@ -12899,23 +12975,27 @@
       "date": "1944-08-08",
       "month_day": "08-08",
       "year": "1944",
-      "title": "HMCS Regina",
-      "fact": "The corvette HMCS Regina (K234) is torpedoed and sunk off coast of Cornwall by the submarine U-667 with a loss of 30 of the crew.",
+      "title": "HMCS Regina (K234) is torpedoed and sunk",
+      "fact": "The corvette HMCS Regina (K234) is torpedoed and sunk by U-667 off Cornwall after stopping to assist a torpedoed merchant vessel. Engine Room Artificer Joseph Frank Helis, who enlisted through the Calgary Division, is among those lost.",
       "category": "naval history",
       "priority": "4",
       "collections": [
         "RCN"
       ],
-      "memorial_ids": [],
-      "links": [],
+      "memorial_ids": [
+        "053"
+      ],
+      "links": [
+        "/book-of-remembrance/profiles/053.html"
+      ],
       "sources": [
         {
           "file": "08-Aug-RCN-Historical-Events.pdf",
           "page": 3
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
+      "review_status": "editorially revised against supplied remembrance intake",
+      "research_notes": "2026-12-12: Book of Remembrance intake 1; Use RCN pennant K234; conflicting K324 in Helis CSVC not adopted.",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1944-08-08",
@@ -13558,16 +13638,20 @@
       "collections": [
         "RCN"
       ],
-      "memorial_ids": [],
-      "links": [],
+      "memorial_ids": [
+        "042"
+      ],
+      "links": [
+        "/book-of-remembrance/profiles/042.html"
+      ],
       "sources": [
         {
           "file": "08-Aug-RCN-Historical-Events.pdf",
           "page": 4
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
+      "review_status": "editorially revised against supplied remembrance intake",
+      "research_notes": "2026-12-12: Book of Remembrance intake 1; Book of Remembrance profile cross-links added.",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1944-08-21",
@@ -15758,7 +15842,7 @@
       "month_day": "09-20",
       "year": "1943",
       "title": "Remembering Norris Benjamin Bailey",
-      "fact": "Able Seaman Norris Benjamin Bailey died aged 25 while serving with HMCS St. Croix. Known as Bud, he grew up in southern Alberta and joined the Navy alongside his half-brother in May 1942. Lost on Atlantic convoy duty.",
+      "fact": "Able Seaman Norris Benjamin Bailey, known as Bud, grew up in southern Alberta and enlisted at HMCS Tecumseh on 20 March 1942. He was lost aged 25 aboard HMCS St. Croix during Atlantic convoy duty.",
       "category": "remembrance",
       "priority": "1",
       "collections": [
@@ -15775,8 +15859,8 @@
           "profile": "/book-of-remembrance/profiles/003.html"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
+      "review_status": "editorially revised against supplied remembrance intake",
+      "research_notes": "2026-12-12: Book of Remembrance intake 1; Corrected enlistment date; birthplace deliberately omitted pending source conflict.",
       "source_status": "profile-derived; editorial review required",
       "date_precision": "day",
       "end_date": "1943-09-20",
@@ -18009,23 +18093,27 @@
       "date": "1940-10-22",
       "month_day": "10-22",
       "year": "1940",
-      "title": "Severe squall strikes during naval operations",
-      "fact": "At about 0100 on the 22nd of October a blinding rain squall blows up, and it continues for twenty-five minutes. As the fog lifts, one of the convoy ships, the Port Fairy, discovers the destroyer HMCS Margaree (H49) just ahead of her and dangerously close on her starboard bow. Just as Port Fairy goes full astern, Margaree turns to port, and the merchantman’s bow crashes into Margaree abeam the bridge, slicing her in two.",
+      "title": "HMCS Margaree (H49) is lost in collision",
+      "fact": "The destroyer HMCS Margaree (H49) collides with the merchant ship Port Fairy during a squall while on convoy duty in the North Atlantic. The destroyer breaks in two and 142 are lost, including Tecumseh sailor Laak.",
       "category": "naval history",
       "priority": "4",
       "collections": [
         "RCN"
       ],
-      "memorial_ids": [],
-      "links": [],
+      "memorial_ids": [
+        "026"
+      ],
+      "links": [
+        "/book-of-remembrance/profiles/026.html"
+      ],
       "sources": [
         {
           "file": "10-Oct-RCN-Historical-Activities.pdf",
           "page": 4
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
+      "review_status": "editorially revised against supplied remembrance intake",
+      "research_notes": "2026-12-12: Book of Remembrance intake 1; Replaces misleading squall headline with ship-loss event.",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1940-10-22",
@@ -18150,7 +18238,7 @@
       "month_day": "10-25",
       "year": "1944",
       "title": "Remembering Ralph Gardiner Hancock",
-      "fact": "Leading Signalman Ralph Gardiner Hancock died aged 25 while serving with HMCS Skeena. Raised in Calgary, he excelled in baseball and boxing. Drowned when Skeena was lost off Iceland; a newspaper reported his attempt to take a lifeline ashore.",
+      "fact": "Leading Signalman Ralph Gardiner Hancock, raised in Calgary, drowned aged 25 while attempting to take a lifeline ashore after HMCS Skeena grounded at Viðey, Iceland.",
       "category": "remembrance",
       "priority": "1",
       "collections": [
@@ -18167,8 +18255,8 @@
           "profile": "/book-of-remembrance/profiles/019.html"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
+      "review_status": "editorially revised against supplied remembrance intake",
+      "research_notes": "2026-12-12: Book of Remembrance intake 1; Cross-linked ship grounding and memorial; source profile 019.",
       "source_status": "profile-derived; editorial review required",
       "date_precision": "day",
       "end_date": "1944-10-25",
@@ -18187,16 +18275,20 @@
       "collections": [
         "RCN"
       ],
-      "memorial_ids": [],
-      "links": [],
+      "memorial_ids": [
+        "019"
+      ],
+      "links": [
+        "/book-of-remembrance/profiles/019.html"
+      ],
       "sources": [
         {
           "file": "10-Oct-RCN-Historical-Activities.pdf",
           "page": 5
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
+      "review_status": "editorially revised against supplied remembrance intake",
+      "research_notes": "2026-12-12: Book of Remembrance intake 1; Book of Remembrance profile cross-links added.",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1944-10-25",
@@ -19044,7 +19136,7 @@
       "month_day": "11-06",
       "year": "1944",
       "title": "Remembering Glen Eric Reid Miller",
-      "fact": "Able Seaman Glen Eric Reid Miller died aged 23 while serving with HMCS Chatham. His mother lived in Calgary. A contemporary casualty report records an accidental death; further details remain unknown.",
+      "fact": "Able Seaman Glen Eric Reid Miller died aged 23 in an accident aboard Boom Defence Vessel 2 at Prince Rupert when a derrick failed and a falling boom buoy struck him. His mother lived in Calgary.",
       "category": "remembrance",
       "priority": "1",
       "collections": [
@@ -19061,8 +19153,8 @@
           "profile": "/book-of-remembrance/profiles/034.html"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
+      "review_status": "editorially revised against supplied remembrance intake",
+      "research_notes": "2026-12-12: Book of Remembrance intake 1; Specific accident from updated profile 034.",
       "source_status": "profile-derived; editorial review required",
       "date_precision": "day",
       "end_date": "1944-11-06",
@@ -20617,16 +20709,28 @@
       "collections": [
         "RCN"
       ],
-      "memorial_ids": [],
-      "links": [],
+      "memorial_ids": [
+        "005",
+        "012",
+        "036",
+        "043",
+        "048"
+      ],
+      "links": [
+        "/book-of-remembrance/profiles/005.html",
+        "/book-of-remembrance/profiles/012.html",
+        "/book-of-remembrance/profiles/036.html",
+        "/book-of-remembrance/profiles/043.html",
+        "/book-of-remembrance/profiles/048.html"
+      ],
       "sources": [
         {
           "file": "11-Nov-RCN-Historical-Events.pdf",
           "page": 4
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
+      "review_status": "editorially revised against supplied remembrance intake",
+      "research_notes": "2026-12-12: Book of Remembrance intake 1; Book of Remembrance profile cross-links added.",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1944-11-24",
@@ -20891,7 +20995,7 @@
       "month_day": "11-27",
       "year": "1951",
       "title": "Remembering Robin Jensen Skavberg",
-      "fact": "Able Seaman Robin Jensen Skavberg died aged 20 while serving with HMCS Athabaskan (second ship). Born and enlisted in Calgary. Reported missing at sea during Korean War operations; precise circumstances remain unknown.",
+      "fact": "Able Seaman Robin Jensen Skavberg of Calgary died aged 20 while serving aboard HMCS Athabaskan during the Korean War. He was swept overboard at night during a snow squall off Korea.",
       "category": "remembrance",
       "priority": "1",
       "collections": [
@@ -20908,8 +21012,8 @@
           "profile": "/book-of-remembrance/profiles/047.html"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
+      "review_status": "editorially revised against supplied remembrance intake",
+      "research_notes": "2026-12-12: Book of Remembrance intake 1; Circumstances from VAC Korean War naval memorial.",
       "source_status": "profile-derived; editorial review required",
       "date_precision": "day",
       "end_date": "1951-11-27",
@@ -21350,7 +21454,7 @@
       "month_day": "12-01",
       "year": "1944",
       "title": "Remembering Allan Robert McCaig",
-      "fact": "Stoker 1st Class Allan Robert McCaig died aged 26 while serving with HMCS New Liskeard. Educated in High River, he worked in the oilfields before enlisting in 1942. Reported missing; the circumstances of his death remain unresolved.",
+      "fact": "Stoker 1st Class Allan Robert McCaig, formerly of High River, went missing while returning to HMCS New Liskeard during a blizzard. His body was recovered from the canal the following April. The precise circumstances of his fall are unknown.",
       "category": "remembrance",
       "priority": "1",
       "collections": [
@@ -21367,8 +21471,8 @@
           "profile": "/book-of-remembrance/profiles/031.html"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
+      "review_status": "editorially revised against supplied remembrance intake",
+      "research_notes": "2026-12-12: Book of Remembrance intake 1; Do not infer how he entered the water.",
       "source_status": "profile-derived; editorial review required",
       "date_precision": "day",
       "end_date": "1944-12-01",
@@ -22683,25 +22787,27 @@
       "month_day": "12-20",
       "year": "1945",
       "title": "Remembering Charles Nicholas Frankin",
-      "fact": "Air Mechanic (E) 2nd Class Charles Nicholas Frankin died aged 20 while serving with HMCS Niobe. Son of William and Annie Frankin of Calgary. Buried in Scotland; his brother Walter also died while serving after the war.",
+      "fact": "Air Mechanic (E) 2nd Class Charles Nicholas Frankin of Calgary died aged 20 in a naval vehicle accident in Scotland. His younger brother Walter also died from illness attributable to naval service the following year.",
       "category": "remembrance",
       "priority": "1",
       "collections": [
         "Tecumseh"
       ],
       "memorial_ids": [
-        "014"
+        "014",
+        "052"
       ],
       "links": [
-        "/book-of-remembrance/profiles/014.html"
+        "/book-of-remembrance/profiles/014.html",
+        "/book-of-remembrance/profiles/052.html"
       ],
       "sources": [
         {
           "profile": "/book-of-remembrance/profiles/014.html"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
+      "review_status": "editorially revised against supplied remembrance intake",
+      "research_notes": "2026-12-12: Book of Remembrance intake 1; Link companion profile 052.",
       "source_status": "profile-derived; editorial review required",
       "date_precision": "day",
       "end_date": "1945-12-20",
@@ -22742,25 +22848,27 @@
       "month_day": "12-21",
       "year": "1940",
       "title": "Remembering Ralph Thomas Shelley",
-      "fact": "Able Seaman Ralph Thomas Shelley died aged 21 while serving with HMCS Vison. His parents and wife lived in Calgary. His family records strongly support a brotherly connection to William Shelley, also on the Roll of Honour.",
+      "fact": "Able Seaman Ralph Thomas Shelley of Calgary was swept overboard from HMCS Vison on 21 December 1940, aged 21. His brother William Henry Shelley was later lost aboard HMCS Weyburn in 1943.",
       "category": "remembrance",
       "priority": "1",
       "collections": [
         "Tecumseh"
       ],
       "memorial_ids": [
-        "045"
+        "045",
+        "046"
       ],
       "links": [
-        "/book-of-remembrance/profiles/045.html"
+        "/book-of-remembrance/profiles/045.html",
+        "/book-of-remembrance/profiles/046.html"
       ],
       "sources": [
         {
           "profile": "/book-of-remembrance/profiles/045.html"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
+      "review_status": "editorially revised against supplied remembrance intake",
+      "research_notes": "2026-12-12: Book of Remembrance intake 1; Shelley brothers confirmed in updated remembrance profiles.",
       "source_status": "profile-derived; editorial review required",
       "date_precision": "day",
       "end_date": "1940-12-21",
@@ -23963,9 +24071,359 @@
       "end_date": "1998-12-18",
       "display_note": "On This Date",
       "graphic": "ships-naval-service"
+    },
+    {
+      "id": "VP-BOR-001",
+      "date": "1943-01-28",
+      "month_day": "01-28",
+      "year": "1943",
+      "title": "Remembering Patrick Joseph Walsh",
+      "fact": "Leading Cook (S) Patrick Joseph Walsh of Calgary enlisted through the Edmonton Division and served aboard HMCS Prince Robert. He died in an accident while on leave, aged 29, and is buried in Calgary’s Burnsland Cemetery.",
+      "category": "remembrance",
+      "priority": "1",
+      "collections": [
+        "Tecumseh"
+      ],
+      "memorial_ids": [
+        "056"
+      ],
+      "links": [
+        "/book-of-remembrance/profiles/056.html"
+      ],
+      "sources": [
+        {
+          "profile": "/book-of-remembrance/profiles/056.html"
+        },
+        {
+          "url": "https://www.veterans.gc.ca/en/remembrance/memorials/canadian-virtual-war-memorial/677249"
+        }
+      ],
+      "review_status": "editorially prepared from supplied Book of Remembrance intake",
+      "research_notes": "Companion remembrance profile; not a plaque name.",
+      "source_status": "profile-derived; source reconciliation where noted",
+      "date_precision": "day",
+      "end_date": "1943-01-28",
+      "display_note": "On This Date",
+      "graphic": "personnel-remembrance"
+    },
+    {
+      "id": "VP-BOR-002",
+      "date": "1943-02-26",
+      "month_day": "02-26",
+      "year": "1943",
+      "title": "Remembering Robert Oliver",
+      "fact": "Engine Room Artificer 3rd Class Robert Oliver, a Calgary machinist before enlisting, died after going overboard from HMCS Saskatoon. His shipmates recovered him and attempted to revive him. He was 42 and is commemorated on the Halifax Memorial.",
+      "category": "remembrance",
+      "priority": "1",
+      "collections": [
+        "Tecumseh"
+      ],
+      "memorial_ids": [
+        "054"
+      ],
+      "links": [
+        "/book-of-remembrance/profiles/054.html"
+      ],
+      "sources": [
+        {
+          "profile": "/book-of-remembrance/profiles/054.html"
+        },
+        {
+          "url": "https://www.veterans.gc.ca/en/remembrance/memorials/canadian-virtual-war-memorial/658179"
+        }
+      ],
+      "review_status": "editorially prepared from supplied Book of Remembrance intake",
+      "research_notes": "Companion remembrance profile; not a plaque name.",
+      "source_status": "profile-derived; source reconciliation where noted",
+      "date_precision": "day",
+      "end_date": "1943-02-26",
+      "display_note": "On This Date",
+      "graphic": "personnel-remembrance"
+    },
+    {
+      "id": "VP-BOR-003",
+      "date": "1946-06-25",
+      "month_day": "06-25",
+      "year": "1946",
+      "title": "Remembering Joseph Sydney Wheatley",
+      "fact": "Petty Officer Patrolman Joseph Sydney Wheatley served in the naval shore patrol. After medical discharge, he returned to the Calgary Police Department and became a patrol sergeant. He died aged 41 of complications from illness attributable to naval service.",
+      "category": "remembrance",
+      "priority": "1",
+      "collections": [
+        "Tecumseh"
+      ],
+      "memorial_ids": [
+        "057"
+      ],
+      "links": [
+        "/book-of-remembrance/profiles/057.html"
+      ],
+      "sources": [
+        {
+          "profile": "/book-of-remembrance/profiles/057.html"
+        }
+      ],
+      "review_status": "editorially prepared from supplied Book of Remembrance intake",
+      "research_notes": "Companion remembrance profile; not a plaque name.",
+      "source_status": "profile-derived; source reconciliation where noted",
+      "date_precision": "day",
+      "end_date": "1946-06-25",
+      "display_note": "On This Date",
+      "graphic": "personnel-remembrance"
+    },
+    {
+      "id": "VP-BOR-004",
+      "date": "1944-08-08",
+      "month_day": "08-08",
+      "year": "1944",
+      "title": "Remembering Joseph Frank Helis",
+      "fact": "Engine Room Artificer 4th Class Joseph Frank Helis, a machinist from Canmore who enlisted through the Calgary Division, was lost when HMCS Regina was torpedoed off Cornwall. He was 24.",
+      "category": "remembrance",
+      "priority": "1",
+      "collections": [
+        "Tecumseh"
+      ],
+      "memorial_ids": [
+        "053"
+      ],
+      "links": [
+        "/book-of-remembrance/profiles/053.html"
+      ],
+      "sources": [
+        {
+          "profile": "/book-of-remembrance/profiles/053.html"
+        },
+        {
+          "url": "https://www.veterans.gc.ca/en/remembrance/memorials/canadian-virtual-war-memorial/650576"
+        }
+      ],
+      "review_status": "editorially prepared from supplied Book of Remembrance intake",
+      "research_notes": "Companion remembrance profile; not a plaque name.",
+      "source_status": "profile-derived; source reconciliation where noted",
+      "date_precision": "day",
+      "end_date": "1944-08-08",
+      "display_note": "On This Date",
+      "graphic": "personnel-remembrance"
+    },
+    {
+      "id": "VP-BOR-005",
+      "date": "1943-10-29",
+      "month_day": "10-29",
+      "year": "1943",
+      "title": "Remembering Hugh John Gunn Sutherland",
+      "fact": "Lieutenant (E) Hugh John Gunn Sutherland joined the Calgary Half-Company in 1923 and later served in the permanent Navy. He became seriously ill while serving as engineering officer aboard HMCS Skeena and died after being taken ashore at St. John’s. Veterans Affairs Canada records HMCS Avalon as his division.",
+      "category": "remembrance",
+      "priority": "1",
+      "collections": [
+        "Tecumseh"
+      ],
+      "memorial_ids": [
+        "055"
+      ],
+      "links": [
+        "/book-of-remembrance/profiles/055.html"
+      ],
+      "sources": [
+        {
+          "profile": "/book-of-remembrance/profiles/055.html"
+        },
+        {
+          "url": "https://veterans.gc.ca/en/remembrance/memorials/canadian-virtual-war-memorial/679739"
+        }
+      ],
+      "review_status": "editorially prepared from supplied Book of Remembrance intake",
+      "research_notes": "Companion remembrance profile; not a plaque name.",
+      "source_status": "profile-derived; source reconciliation where noted",
+      "date_precision": "day",
+      "end_date": "1943-10-29",
+      "display_note": "On This Date",
+      "graphic": "personnel-remembrance"
+    },
+    {
+      "id": "VP-BOR-006",
+      "date": "1946-12-19",
+      "month_day": "12-19",
+      "year": "1946",
+      "title": "Remembering Walter Frankin",
+      "fact": "Leading Stoker Walter Frankin of Calgary served aboard HMCS Courtenay, Ungava, Orkney and Carlplace. He died aged 23 of illness attributable to naval service, one day short of a year after his brother Charles died in Scotland.",
+      "category": "remembrance",
+      "priority": "1",
+      "collections": [
+        "Tecumseh"
+      ],
+      "memorial_ids": [
+        "052",
+        "014"
+      ],
+      "links": [
+        "/book-of-remembrance/profiles/052.html",
+        "/book-of-remembrance/profiles/014.html"
+      ],
+      "sources": [
+        {
+          "profile": "/book-of-remembrance/profiles/052.html"
+        },
+        {
+          "profile": "/book-of-remembrance/profiles/014.html"
+        }
+      ],
+      "review_status": "editorially prepared from supplied Book of Remembrance intake",
+      "research_notes": "Companion remembrance profile; brother Charles is plaque profile 014.",
+      "source_status": "profile-derived; source reconciliation where noted",
+      "date_precision": "day",
+      "end_date": "1946-12-19",
+      "display_note": "On This Date",
+      "graphic": "personnel-remembrance"
+    },
+    {
+      "id": "VP-BOR-007",
+      "date": "1943-09-20",
+      "month_day": "09-20",
+      "year": "1943",
+      "title": "HMCS St. Croix is torpedoed and sunk",
+      "fact": "The destroyer HMCS St. Croix is torpedoed and sunk in the North Atlantic. Survivors are initially rescued by HMS Itchen, which is itself sunk days later. Four sailors commemorated in Tecumseh’s Book of Remembrance were lost in the disaster: Norris Bailey, Hodgson, White and Wyckoff.",
+      "category": "naval history",
+      "priority": "3",
+      "collections": [
+        "RCN",
+        "Tecumseh"
+      ],
+      "memorial_ids": [
+        "003",
+        "022",
+        "050",
+        "051"
+      ],
+      "links": [
+        "/book-of-remembrance/profiles/003.html",
+        "/book-of-remembrance/profiles/022.html",
+        "/book-of-remembrance/profiles/050.html",
+        "/book-of-remembrance/profiles/051.html"
+      ],
+      "sources": [
+        {
+          "profile": "/book-of-remembrance/profiles/003.html"
+        },
+        {
+          "profile": "/book-of-remembrance/profiles/022.html"
+        },
+        {
+          "profile": "/book-of-remembrance/profiles/050.html"
+        },
+        {
+          "profile": "/book-of-remembrance/profiles/051.html"
+        },
+        {
+          "url": "https://naval-museum.mb.ca/battle-of-the-atlantic/hmcs-st-croix/"
+        }
+      ],
+      "review_status": "editorially prepared from supplied Book of Remembrance intake",
+      "research_notes": "Ship-loss event distinct from four existing individual remembrance entries.",
+      "source_status": "profile-derived; source reconciliation where noted",
+      "date_precision": "day",
+      "end_date": "1943-09-20",
+      "display_note": "On This Date",
+      "graphic": "naval-operations"
+    },
+    {
+      "id": "VP-BOR-008",
+      "date": "1923-05-23",
+      "month_day": "05-23",
+      "year": "1923",
+      "title": "Hugh Sutherland joins Calgary Naval Reserve",
+      "fact": "Hugh John Gunn Sutherland joins the Calgary RCNVR Half-Company in its first year. He later serves in the permanent Navy and dies while serving as engineering officer aboard HMCS Skeena in 1943.",
+      "category": "institutional history",
+      "priority": "3",
+      "collections": [
+        "Tecumseh"
+      ],
+      "memorial_ids": [
+        "055"
+      ],
+      "links": [
+        "/book-of-remembrance/profiles/055.html"
+      ],
+      "sources": [
+        {
+          "profile": "/book-of-remembrance/profiles/055.html"
+        }
+      ],
+      "review_status": "editorially prepared from supplied Book of Remembrance intake",
+      "research_notes": "Dated service milestone from profile 055; distinct from unit formation.",
+      "source_status": "profile-derived; source reconciliation where noted",
+      "date_precision": "day",
+      "end_date": "1923-05-23",
+      "display_note": "On This Date",
+      "graphic": "tecumseh"
+    },
+    {
+      "id": "VP-BOR-009",
+      "date": "1941-05-07",
+      "month_day": "05-07",
+      "year": "1941",
+      "title": "Frank Evans survives attack on SS Ixion",
+      "fact": "Calgary sailor Frank Llewellyn Evans is serving as a naval gunner aboard the defensively equipped merchant ship SS Ixion when it is torpedoed. Everyone aboard survives. Evans is later lost aboard SS Empire Amethyst in 1942. While on leave in Calgary on 18 June 1941, he married Lila Fenton.",
+      "category": "naval history",
+      "priority": "3",
+      "collections": [
+        "Tecumseh",
+        "RCN"
+      ],
+      "memorial_ids": [
+        "013"
+      ],
+      "links": [
+        "/book-of-remembrance/profiles/013.html"
+      ],
+      "sources": [
+        {
+          "profile": "/book-of-remembrance/profiles/013.html"
+        },
+        {
+          "url": "https://uboat.net/allies/merchants/ship/908.html"
+        }
+      ],
+      "review_status": "editorially prepared from supplied Book of Remembrance intake",
+      "research_notes": "Dated attack on Ixion; family marriage milestone not separately calendared. Marriage detail included as narrative context rather than standalone calendar event.",
+      "source_status": "profile-derived; source reconciliation where noted",
+      "date_precision": "day",
+      "end_date": "1941-05-07",
+      "display_note": "On This Date",
+      "graphic": "naval-operations"
+    },
+    {
+      "id": "VP-BOR-010",
+      "date": "1941-04-03",
+      "month_day": "04-03",
+      "year": "1941",
+      "title": "Cyril Duron enlists in Calgary",
+      "fact": "Cyril Duron enlists in the Naval Volunteer Reserve in Calgary as a cook after emigrating to Canada as a teenager and working near Fox Valley, Saskatchewan. His active service begins the following day.",
+      "category": "service",
+      "priority": "3",
+      "collections": [
+        "Tecumseh"
+      ],
+      "memorial_ids": [
+        "011"
+      ],
+      "links": [
+        "/book-of-remembrance/profiles/011.html"
+      ],
+      "sources": [
+        {
+          "profile": "/book-of-remembrance/profiles/011.html"
+        }
+      ],
+      "review_status": "editorially prepared from supplied Book of Remembrance intake",
+      "research_notes": "Enlistment 3 April, active service 4 April per intake.",
+      "source_status": "profile-derived; source reconciliation where noted",
+      "date_precision": "day",
+      "end_date": "1941-04-03",
+      "display_note": "On This Date",
+      "graphic": "personnel-remembrance"
     }
   ],
-  "editorial_revision": "1.4.19 — Tecumseh and Naval Reserve headline refinement",
-  "editorial_note": "Focused final pass on Naval Reserve unit formation headlines. No changes to dates, facts, classifications, graphics or sources. Windsor narrative remains incomplete pending source review.",
+  "editorial_revision": "1.4.20 — Book of Remembrance broad integration",
+  "editorial_note": "Six companion remembrance profiles, one St. Croix ship-loss event, three dated service milestones, twelve biographical corrections and ship event cross-links. Conflicted ship dates/casualty figures left unchanged; Mountain Bay naming deferred for source verification. Additional marriage milestone included only as biographical context, not separate event.",
   "graphic_revision": "v1.4.11: apply approved chronological cutoff (pre-1900 = maritime heritage), institutional Naval Reserve precursor precedence after 1900, and operations versus ship facts. Robert Hampton Gray VC graphic remains a future optional addition; no facts or dates modified. v1.4.12 classification correction: five Mill Cove and Aldergrove records assigned Ships & Naval Service (naval history / ships-naval-service); historical content unchanged."
 }
