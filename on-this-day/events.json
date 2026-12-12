@@ -1,5 +1,5 @@
 {
-  "version": "1.4.21",
+  "version": "1.4.22",
   "publication_status": "approved for publication; historical source review closed",
   "days": {
     "01-01": [
@@ -1480,6 +1480,36 @@
     ],
     "02-19": [
       "VP-U21-013"
+    ],
+    "02-09": [
+      "VP-U22-001"
+    ],
+    "02-13": [
+      "VP-U22-002"
+    ],
+    "02-29": [
+      "VP-U22-003"
+    ],
+    "03-02": [
+      "VP-U22-004"
+    ],
+    "03-05": [
+      "VP-U22-005"
+    ],
+    "03-09": [
+      "VP-U22-006"
+    ],
+    "03-11": [
+      "VP-U22-007"
+    ],
+    "03-16": [
+      "VP-U22-008",
+      "VP-U22-009",
+      "VP-U22-010",
+      "VP-U22-011"
+    ],
+    "04-02": [
+      "VP-U22-012"
     ]
   },
   "records": [
@@ -24806,9 +24836,311 @@
       "end_date": "1959-02-20",
       "display_note": "On This Date",
       "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-U22-001",
+      "date": "1945-02-09",
+      "month_day": "02-09",
+      "year": "1945",
+      "title": "Canadian troops advance through the Reichswald",
+      "fact": "During Operation VERITABLE, Canadian units advance through German defences near the Reichswald. The Regina Rifle Regiment occupies Mehr, while the Canadian Scottish Regiment captures the northern end of the Quer Dam and Niel. The actions form part of First Canadian Army’s Rhineland offensive.",
+      "category": "operations",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [
+        {
+          "url": "https://project44.ca/storymaps/clearing-the-reichswald/"
+        }
+      ],
+      "review_status": "editorially verified for v1.4.22",
+      "research_notes": "Conservative integration review, 2026-12-12; date qualifications preserved in narrative where necessary.",
+      "source_status": "verified against cited source",
+      "date_precision": "day",
+      "end_date": "1945-02-09",
+      "display_note": "On This Date",
+      "graphic": "naval-operations"
+    },
+    {
+      "id": "VP-U22-002",
+      "date": "2022-02-13",
+      "month_day": "02-13",
+      "year": "2022",
+      "title": "Canadian military trainers relocate from Ukraine",
+      "fact": "National Defence announces that elements of Joint Task Force–Ukraine are being temporarily relocated to other European locations as Russia threatens a wider invasion. The move protects Canadian personnel serving under Operation UNIFIER while the mission continues in modified form.",
+      "category": "operations",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/news/2022/02/canadian-armed-forces-temporarily-relocates-some-joint-task-force--ukraine-personnel-to-elsewhere-in-europe.html"
+        }
+      ],
+      "review_status": "editorially verified for v1.4.22",
+      "research_notes": "Conservative integration review, 2026-12-12; date qualifications preserved in narrative where necessary.",
+      "source_status": "verified against cited source",
+      "date_precision": "day",
+      "end_date": "2022-02-13",
+      "display_note": "On This Date",
+      "graphic": "naval-operations"
+    },
+    {
+      "id": "VP-U22-003",
+      "date": "2004-02-29",
+      "month_day": "02-29",
+      "year": "2004",
+      "title": "Canadian Forces evacuate civilians from Haiti",
+      "fact": "Two Canadian Forces CC-130 Hercules aircraft evacuate 46 Canadians and 17 foreign nationals from Port-au-Prince during Haiti’s political crisis. Under Operation PRINCIPAL, Canadian aircraft carry out 11 evacuation flights between 28 February and 3 March, transporting about 340 people in total.",
+      "category": "operations",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/past-operations/caribbean/principal.html"
+        }
+      ],
+      "review_status": "editorially verified for v1.4.22",
+      "research_notes": "Conservative integration review, 2026-12-12; date qualifications preserved in narrative where necessary.",
+      "source_status": "verified against cited source",
+      "date_precision": "day",
+      "end_date": "2004-02-29",
+      "display_note": "On This Date",
+      "graphic": "naval-operations"
+    },
+    {
+      "id": "VP-U22-004",
+      "date": "1945-03-02",
+      "month_day": "03-02",
+      "year": "1945",
+      "title": "Canadians fight through the Hochwald Gap",
+      "fact": "During Operation BLOCKBUSTER, the 4th Canadian Armoured Division attempts an early-morning breakout through the Hochwald Gap. Heavy German artillery and determined resistance frustrate the attack as Canadian infantry and armour continue the costly Rhineland fighting.",
+      "category": "operations",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [
+        {
+          "url": "https://project44.ca/storymaps/the-hochwald-gap/"
+        }
+      ],
+      "review_status": "editorially verified for v1.4.22",
+      "research_notes": "Conservative integration review, 2026-12-12; date qualifications preserved in narrative where necessary.",
+      "source_status": "verified against cited source",
+      "date_precision": "day",
+      "end_date": "1945-03-02",
+      "display_note": "On This Date",
+      "graphic": "naval-operations"
+    },
+    {
+      "id": "VP-U22-005",
+      "date": "1919-03-05",
+      "month_day": "03-05",
+      "year": "1919",
+      "title": "Canadian soldiers riot at Kinmel Park",
+      "fact": "Rioting continues at Kinmel Park camp in North Wales as Canadian soldiers awaiting repatriation protest long delays and poor conditions after the First World War. The disturbances of 4–5 March leave five men dead and 23 wounded, exposing serious strains in the demobilization process.",
+      "category": "military history",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [
+        {
+          "url": "https://cbww1.ca/eng/stories/john-roderick-mcdougall.php"
+        }
+      ],
+      "review_status": "editorially verified for v1.4.22",
+      "research_notes": "Conservative integration review, 2026-12-12; date qualifications preserved in narrative where necessary.",
+      "source_status": "verified against cited source",
+      "date_precision": "day",
+      "end_date": "1919-03-05",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-U22-006",
+      "date": "1945-03-09",
+      "month_day": "03-09",
+      "year": "1945",
+      "title": "HMCS Uganda approaches Sydney to join the British Pacific Fleet",
+      "fact": "On 9–10 March 1945, HMCS Uganda completes the final stage of her passage to Sydney, Australia, entering Sydney Harbour on 10 March. The cruiser joins the British Pacific Fleet and later takes part in operations against Japanese forces. The harbour arrival is documented on 10 March; this calendar entry retains the requested 9 March placement for the two-day passage.",
+      "category": "naval history",
+      "priority": "2",
+      "collections": [
+        "RCN",
+        "Canadian military history"
+      ],
+      "sources": [
+        {
+          "url": "https://publications.gc.ca/collections/Collection/D12-7-9-10.pdf"
+        }
+      ],
+      "review_status": "editorially verified for v1.4.22",
+      "research_notes": "Conservative integration review, 2026-12-12; date qualifications preserved in narrative where necessary.",
+      "source_status": "verified against cited source",
+      "date_precision": "day",
+      "end_date": "1945-03-09",
+      "display_note": "On This Date",
+      "graphic": "ships-naval-service"
+    },
+    {
+      "id": "VP-U22-007",
+      "date": "1975-03-11",
+      "month_day": "03-11",
+      "year": "1975",
+      "title": "Coroner reports on Valcartier cadet grenade tragedy",
+      "fact": "A Quebec coroner’s report attributes the deaths of six Army Cadets in a July 1974 grenade explosion at CFB Valcartier to negligence by the military instructor conducting the demonstration. The instructor is later acquitted of criminal negligence. The tragedy and its aftermath raise enduring questions about safety and accountability.",
+      "category": "military history",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/ombudsman-national-defence-forces/reports-news-statistics/investigative-reports/valcartier-grenade-investigation/report.html"
+        }
+      ],
+      "review_status": "editorially verified for v1.4.22",
+      "research_notes": "Conservative integration review, 2026-12-12; date qualifications preserved in narrative where necessary.",
+      "source_status": "verified against cited source",
+      "date_precision": "day",
+      "end_date": "1975-03-11",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-U22-008",
+      "date": "1900-03-16",
+      "month_day": "03-16",
+      "year": "1900",
+      "title": "Strathcona’s Horse embarks for the South African War",
+      "fact": "Under Lieutenant-Colonel Sam Steele, Strathcona’s Horse embarks aboard the SS Monterey at Halifax for service in the South African War. Raised through Lord Strathcona’s financial support, the mounted contingent includes experienced western Canadian horsemen. Sources differ on whether the transport sailed on 16 or 17 March; the embarkation is documented on 16 March.",
+      "category": "military history",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [
+        {
+          "url": "https://publications.gc.ca/collections/collection_2024/mdn-dnd/d12/D12-11-16-2-eng.pdf"
+        }
+      ],
+      "review_status": "editorially verified for v1.4.22",
+      "research_notes": "Conservative integration review, 2026-12-12; date qualifications preserved in narrative where necessary.",
+      "source_status": "verified against cited source",
+      "date_precision": "day",
+      "end_date": "1900-03-16",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-U22-009",
+      "date": "1909-03-16",
+      "month_day": "03-16",
+      "year": "1909",
+      "title": "British naval estimates intensify Canada’s naval debate",
+      "fact": "Reginald McKenna, Britain’s First Lord of the Admiralty, introduces naval estimates warning of accelerated German battleship construction. The naval crisis sharpens debate in Canada over support for the Royal Navy and the creation of a Canadian naval service, established the following year.",
+      "category": "naval history",
+      "priority": "2",
+      "collections": [
+        "RCN",
+        "Canadian military history"
+      ],
+      "sources": [
+        {
+          "url": "https://paperspast.natlib.govt.nz/newspapers/AS19090419.2.43"
+        }
+      ],
+      "review_status": "editorially verified for v1.4.22",
+      "research_notes": "Conservative integration review, 2026-12-12; date qualifications preserved in narrative where necessary.",
+      "source_status": "verified against cited source",
+      "date_precision": "day",
+      "end_date": "1909-03-16",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-U22-010",
+      "date": "1945-03-16",
+      "month_day": "03-16",
+      "year": "1945",
+      "title": "Canadian engineers begin mine clearance near Cleve",
+      "fact": "The 11th Field Company, Royal Canadian Engineers, begins checking ground near Cleve, Germany, for enemy mines to make the area safe for the Queen’s Own Cameron Highlanders of Canada. Two days later, nine engineers are killed when a collected mine dump explodes during disposal.",
+      "category": "operations",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [
+        {
+          "url": "https://cmea-agmc.ca/historical-battle/mine-dump-explosion-18-march-1945-kills-nine-sappers"
+        }
+      ],
+      "review_status": "editorially verified for v1.4.22",
+      "research_notes": "Conservative integration review, 2026-12-12; date qualifications preserved in narrative where necessary.",
+      "source_status": "verified against cited source",
+      "date_precision": "day",
+      "end_date": "1945-03-16",
+      "display_note": "On This Date",
+      "graphic": "naval-operations"
+    },
+    {
+      "id": "VP-U22-011",
+      "date": "1993-03-16",
+      "month_day": "03-16",
+      "year": "1993",
+      "title": "Somali teenager Shidane Arone killed by Canadian soldiers",
+      "fact": "Sixteen-year-old Somali civilian Shidane Arone is tortured and killed while detained by members of the Canadian Airborne Regiment during Canada’s deployment to Somalia. The killing leads to criminal proceedings, public scrutiny of military leadership and discipline, and a national inquiry; the regiment is disbanded in 1995.",
+      "category": "military history",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/news/archive/2008/09/charges-against-ex-master-corporal-cayton-matchee-withdrawn.html"
+        }
+      ],
+      "review_status": "editorially verified for v1.4.22",
+      "research_notes": "Conservative integration review, 2026-12-12; date qualifications preserved in narrative where necessary.",
+      "source_status": "verified against cited source",
+      "date_precision": "day",
+      "end_date": "1993-03-16",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-U22-012",
+      "date": "1942-04-02",
+      "month_day": "04-02",
+      "year": "1942",
+      "title": "Leonard Birchall arrives in Ceylon",
+      "fact": "RCAF Squadron Leader Leonard Birchall arrives at Lake Koggala in Ceylon (now Sri Lanka) aboard a Catalina flying boat. On 4 April, during his first patrol from the island, he spots an approaching Japanese naval force and sends a warning before his aircraft is shot down. He survives the war as a prisoner of Japan.",
+      "category": "military history",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [
+        {
+          "url": "https://cahf.ca/leonard-joseph-birchall/"
+        }
+      ],
+      "review_status": "editorially verified for v1.4.22",
+      "research_notes": "Conservative integration review, 2026-12-12; date qualifications preserved in narrative where necessary.",
+      "source_status": "verified against cited source",
+      "date_precision": "day",
+      "end_date": "1942-04-02",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
     }
   ],
-  "editorial_revision": "1.4.21 — December, January and Avro Arrow anniversaries",
-  "editorial_note": "14 new calendar records: four December, six January and four Avro Arrow anniversaries. Existing Naval Service Bill entry on 12 January retained. Candidate dates and details marked for further source audit where applicable.",
+  "editorial_revision": "1.4.22 — conservative orphan-date integration",
+  "editorial_note": "12 selected entries added after final review. Weak, disputed, non-specific and misdated candidates excluded. February 2 remains unfilled because official Canadian military history dates the first North African group to January 3, not February 2. HMCS Uganda is retained on March 9 at editorial request, with Sydney Harbour arrival explicitly dated March 10.",
   "graphic_revision": "v1.4.11: apply approved chronological cutoff (pre-1900 = maritime heritage), institutional Naval Reserve precursor precedence after 1900, and operations versus ship facts. Robert Hampton Gray VC graphic remains a future optional addition; no facts or dates modified. v1.4.12 classification correction: five Mill Cove and Aldergrove records assigned Ships & Naval Service (naval history / ships-naval-service); historical content unchanged."
 }
