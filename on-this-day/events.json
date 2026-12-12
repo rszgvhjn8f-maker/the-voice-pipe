@@ -1,5 +1,5 @@
 {
-  "version": "1.4.13",
+  "version": "1.4.14",
   "publication_status": "approved for publication; historical source review closed",
   "days": {
     "01-01": [
@@ -1715,7 +1715,7 @@
       "month_day": "01-05",
       "year": "1948",
       "title": "National Defence College at Kingston, Ontario, opens",
-      "fact": "National Defence College at Kingston, Ontario, opens.",
+      "fact": "",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -2223,7 +2223,7 @@
       "month_day": "01-19",
       "year": "1911",
       "title": "The Royal Naval College of Canada opens in Halifax, Nova Scotia",
-      "fact": "The Royal Naval College of Canada opens in Halifax, Nova Scotia.",
+      "fact": "",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -2447,7 +2447,7 @@
       "month_day": "01-23",
       "year": "1946",
       "title": "HMCS Dunver is paid off",
-      "fact": "HMCS Dunver is paid off.",
+      "fact": "",
       "category": "ship history",
       "priority": "4",
       "collections": [
@@ -2614,7 +2614,7 @@
       "month_day": "01-26",
       "year": "1955",
       "title": "Cabinet approves Wrens entering regular force",
-      "fact": "Cabinet approves Wrens entering regular force.",
+      "fact": "",
       "category": "institutional history",
       "priority": "3",
       "collections": [
@@ -2901,7 +2901,7 @@
       "month_day": "01-31",
       "year": "1923",
       "title": "Canadian Naval Volunteer Reserve officially established",
-      "fact": "Canadian Naval Volunteer Reserve officially established.",
+      "fact": "",
       "category": "institutional history",
       "priority": "3",
       "collections": [
@@ -2959,7 +2959,7 @@
       "month_day": "01-31",
       "year": "1917",
       "title": "Germany initiates unrestricted submarine warfare",
-      "fact": "Germany initiates unrestricted submarine warfare.",
+      "fact": "",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -3015,7 +3015,7 @@
       "month_day": "02-01",
       "year": "1911",
       "title": "The first recruiting posters for the Royal Canadian Naval Service issued to Post Offices across Canada",
-      "fact": "The first recruiting posters for the Royal Canadian Naval Service issued to Post Offices across Canada.",
+      "fact": "",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -3646,7 +3646,7 @@
       "month_day": "02-16",
       "year": "1945",
       "title": "The River class frigate HMCS Saint John (K456) sinks the submarine U- 309 northeast of Scotland",
-      "fact": "The River class frigate HMCS Saint John (K456) sinks the submarine U- 309 northeast of Scotland.",
+      "fact": "",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -4381,7 +4381,7 @@
       "month_day": "03-01",
       "year": "1974",
       "title": "The supply vessel HMCS Preserver (510) transports needed supplies to underprivileged areas of Haiti",
-      "fact": "The supply vessel HMCS Preserver (510) transports needed supplies to underprivileged areas of Haiti.",
+      "fact": "",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -4636,7 +4636,7 @@
       "month_day": "03-08",
       "year": "1866",
       "title": "Four Naval Companies called to active service during Fenian threat",
-      "fact": "Four Naval Companies called to active service during Fenian threat.",
+      "fact": "",
       "category": "institutional history",
       "priority": "3",
       "collections": [
@@ -5095,7 +5095,7 @@
       "month_day": "03-18",
       "year": "1964",
       "title": "The aircraft-carrier HMCS Bonaventure (22) sails on re-supply mission to Canadian Contingent, Cyprus",
-      "fact": "The aircraft-carrier HMCS Bonaventure (22) sails on re-supply mission to Canadian Contingent, Cyprus.",
+      "fact": "",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -5438,7 +5438,7 @@
       "month_day": "03-26",
       "year": "1866",
       "title": "Naval Companies relieved from active duty",
-      "fact": "Naval Companies relieved from active duty.",
+      "fact": "",
       "category": "institutional history",
       "priority": "3",
       "collections": [
@@ -5726,7 +5726,7 @@
       "month_day": "03-31",
       "year": "1964",
       "title": "HMCS Micmac is paid off",
-      "fact": "HMCS Micmac is paid off.",
+      "fact": "",
       "category": "ship history",
       "priority": "4",
       "collections": [
@@ -5933,7 +5933,7 @@
       "month_day": "04-01",
       "year": "1941",
       "title": "The armed merchant cruiser HMCS Prince Henry intercepts the German freighters Hermonthes and Muenchen",
-      "fact": "The armed merchant cruiser HMCS Prince Henry intercepts the German freighters Hermonthes and Muenchen.",
+      "fact": "",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -5961,7 +5961,7 @@
       "month_day": "04-01",
       "year": "1970",
       "title": "HMCS Crescent is paid off",
-      "fact": "HMCS Crescent is paid off.",
+      "fact": "",
       "category": "ship history",
       "priority": "4",
       "collections": [
@@ -6073,7 +6073,7 @@
       "month_day": "04-04",
       "year": "1992",
       "title": "HMCS Qu’Appelle (264) is paid off",
-      "fact": "HMCS Qu’Appelle (264) is paid off.",
+      "fact": "",
       "category": "ship history",
       "priority": "4",
       "collections": [
@@ -6732,7 +6732,7 @@
       "month_day": "04-17",
       "year": "1998",
       "title": "The Kingston class minesweeper HMCS Whitehorse (705) commissions into the Canadian Navy",
-      "fact": "The Kingston class minesweeper HMCS Whitehorse (705) was commissioned into the Canadian Navy.",
+      "fact": "",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -6788,7 +6788,7 @@
       "month_day": "04-18",
       "year": "1998",
       "title": "The Kingston class minesweeper HMCS Yellowknife (706) commissions into the Canadian Navy",
-      "fact": "The Kingston class minesweeper HMCS Yellowknife (706) was commissioned into the Canadian Navy.",
+      "fact": "",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -6981,7 +6981,7 @@
       "month_day": "04-23",
       "year": "1947",
       "title": "HMCS Malahat commissions as the Naval Reserve Division for Victoria, British Columbia",
-      "fact": "HMCS Malahat commissions as the Naval Reserve Division for Victoria, British Columbia.",
+      "fact": "",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -7066,7 +7066,7 @@
       "month_day": "04-25",
       "year": "1967",
       "title": "Parliament passes the Canadian Forces Reorganization Bill",
-      "fact": "Parliament passes the Canadian Forces Reorganization Bill.",
+      "fact": "",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -7673,7 +7673,7 @@
       "month_day": "05-04",
       "year": "1910",
       "title": "Naval Service Act establishes Canadian navy",
-      "fact": "Naval Service Act establishes Canadian navy.",
+      "fact": "",
       "category": "institutional history",
       "priority": "3",
       "collections": [
@@ -7731,7 +7731,7 @@
       "month_day": "05-04",
       "year": "1911",
       "title": "His Majesty’s Dockyard Esquimalt, British Columbia, transfers to Canadian control",
-      "fact": "His Majesty’s Dockyard Esquimalt, British Columbia, transfers to Canadian control.",
+      "fact": "",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -7759,7 +7759,7 @@
       "month_day": "05-04",
       "year": "1945",
       "title": "U-boats are ordered to cease hostilities",
-      "fact": "U-boats are ordered to cease hostilities.",
+      "fact": "",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -8206,7 +8206,7 @@
       "month_day": "05-10",
       "year": "1997",
       "title": "The Kingston class minesweeper HMCS Nanaimo (702) commissions into the Canadian Navy",
-      "fact": "The Kingston class minesweeper HMCS Nanaimo (702) was commissioned into the Canadian Navy.",
+      "fact": "",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -8324,7 +8324,7 @@
       "month_day": "05-12",
       "year": "1943",
       "title": "The Flower class corvette HMCS Chambly (K116) participates in sinking the submarine U-89",
-      "fact": "The Flower class corvette HMCS Chambly (K116) participates in sinking the submarine U-89.",
+      "fact": "",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -8380,7 +8380,7 @@
       "month_day": "05-12",
       "year": "1995",
       "title": "The Halifax class frigate HMCS Calgary (335) commissions into the Canadian Navy",
-      "fact": "The Halifax class frigate HMCS Calgary (335) was commissioned into the Canadian Navy.",
+      "fact": "",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -8579,7 +8579,7 @@
       "month_day": "05-18",
       "year": "1914",
       "title": "The Royal Naval Canadian Volunteer Reserve (RNCVR) is established",
-      "fact": "The Royal Naval Canadian Volunteer Reserve (RNCVR) is established.",
+      "fact": "",
       "category": "institutional history",
       "priority": "3",
       "collections": [
@@ -8692,7 +8692,7 @@
       "month_day": "05-21",
       "year": "1998",
       "title": "HMCS Ojibwa is paid off",
-      "fact": "HMCS Ojibwa is paid off.",
+      "fact": "",
       "category": "ship history",
       "priority": "4",
       "collections": [
@@ -9203,7 +9203,7 @@
       "month_day": "05-31",
       "year": "1920",
       "title": "HMCS Niobe is paid off",
-      "fact": "HMCS Niobe is paid off.",
+      "fact": "",
       "category": "ship history",
       "priority": "4",
       "collections": [
@@ -9342,7 +9342,7 @@
       "month_day": "06-04",
       "year": "1945",
       "title": "HMCS Annapolis is paid off",
-      "fact": "HMCS Annapolis is paid off.",
+      "fact": "",
       "category": "ship history",
       "priority": "4",
       "collections": [
@@ -9428,7 +9428,7 @@
       "month_day": "06-07",
       "year": "1965",
       "title": "HMCS Outremont is paid off",
-      "fact": "HMCS Outremont is paid off.",
+      "fact": "",
       "category": "ship history",
       "priority": "4",
       "collections": [
@@ -9515,7 +9515,7 @@
       "month_day": "06-11",
       "year": "1945",
       "title": "HMCS St Francis is paid off",
-      "fact": "HMCS St Francis is paid off.",
+      "fact": "",
       "category": "ship history",
       "priority": "4",
       "collections": [
@@ -9627,7 +9627,7 @@
       "month_day": "06-12",
       "year": "1945",
       "title": "HMCS Columbia is paid off",
-      "fact": "HMCS Columbia is paid off.",
+      "fact": "",
       "category": "ship history",
       "priority": "4",
       "collections": [
@@ -9739,7 +9739,7 @@
       "month_day": "06-15",
       "year": "1920",
       "title": "RNCVR disbanded",
-      "fact": "RNCVR disbanded.",
+      "fact": "",
       "category": "institutional history",
       "priority": "3",
       "collections": [
@@ -9907,7 +9907,7 @@
       "month_day": "06-24",
       "year": "1998",
       "title": "HMCS Provider is paid off",
-      "fact": "HMCS Provider is paid off.",
+      "fact": "",
       "category": "ship history",
       "priority": "4",
       "collections": [
@@ -10165,7 +10165,7 @@
       "month_day": "07-01",
       "year": "1922",
       "title": "The cruiser HMCS Aurora is paid off; she is sold for scrap in 1928",
-      "fact": "The cruiser HMCS Aurora is paid off; she is sold for scrap in 1928.",
+      "fact": "",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -10333,7 +10333,7 @@
       "month_day": "07-02",
       "year": "1944",
       "title": "MTB-460 is lost to mines while patrolling the English Channel",
-      "fact": "MTB-460 is lost to mines while patrolling the English Channel.",
+      "fact": "",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -10445,7 +10445,7 @@
       "month_day": "07-04",
       "year": "1955",
       "title": "HS-50 formed as an anti-submarine warfare helicopter squadron utilizing six Sikorsky H04SC Horse helicopters",
-      "fact": "HS-50 formed as an anti-submarine warfare helicopter squadron utilizing six Sikorsky H04SC Horse helicopters.",
+      "fact": "",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -10529,7 +10529,7 @@
       "month_day": "07-05",
       "year": "1945",
       "title": "HMCS Drumheller is paid off",
-      "fact": "HMCS Drumheller is paid off.",
+      "fact": "",
       "category": "ship history",
       "priority": "4",
       "collections": [
@@ -10727,7 +10727,7 @@
       "month_day": "07-06",
       "year": "1945",
       "title": "HMCS Dunvegan is paid off",
-      "fact": "HMCS Dunvegan is paid off.",
+      "fact": "",
       "category": "ship history",
       "priority": "4",
       "collections": [
@@ -10839,7 +10839,7 @@
       "month_day": "07-08",
       "year": "1944",
       "title": "MTB-463 is lost to mines while patrolling the English Channel",
-      "fact": "MTB-463 is lost to mines while patrolling the English Channel.",
+      "fact": "",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -10954,7 +10954,7 @@
       "month_day": "07-10",
       "year": "1943",
       "title": "Flottillas of Canadian landing craft land in Sicily during operation- HUSKY",
-      "fact": "Flottillas of Canadian landing craft land in Sicily during operation- HUSKY.",
+      "fact": "",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -11037,7 +11037,7 @@
       "month_day": "07-11",
       "year": "1930",
       "title": "The destroyer HMCS Saguenay (D59 later I79) launches in Portsmouth",
-      "fact": "The destroyer HMCS Saguenay (D59 later I79) launches in Portsmouth.",
+      "fact": "",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -11236,7 +11236,7 @@
       "month_day": "07-14",
       "year": "1994",
       "title": "The Halifax class frigate HMCS Ville de Québec (332) commissions in Québec City, Québec",
-      "fact": "The Halifax class frigate HMCS Ville de Québec (332) commissions in Québec City, Québec.",
+      "fact": "",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -11589,7 +11589,7 @@
       "month_day": "07-21",
       "year": "1994",
       "title": "The Halifax class frigate HMCS Montréal (336) commissions in Montréal, Québec",
-      "fact": "The Halifax class frigate HMCS Montréal (336) commissions in Montréal, Québec.",
+      "fact": "",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -11840,7 +11840,7 @@
       "month_day": "07-27",
       "year": "1945",
       "title": "HMCS Fundy (J88) is paid off",
-      "fact": "HMCS Fundy (J88) is paid off.",
+      "fact": "",
       "category": "ship history",
       "priority": "4",
       "collections": [
@@ -11868,7 +11868,7 @@
       "month_day": "07-27",
       "year": "1953",
       "title": "Cease fire is declared in Korean conflict",
-      "fact": "Cease fire is declared in Korean conflict.",
+      "fact": "",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -12008,7 +12008,7 @@
       "month_day": "07-29",
       "year": "1993",
       "title": "The Halifax class frigate HMCS Toronto (333) commissions in Toronto, Ontario",
-      "fact": "The Halifax class frigate HMCS Toronto (333) commissions in Toronto, Ontario.",
+      "fact": "",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -12813,7 +12813,7 @@
       "month_day": "08-07",
       "year": "1931",
       "title": "The destroyer HMCS Skeena (D59 later I59) arrives in Esquimalt, British Columbia",
-      "fact": "The destroyer HMCS Skeena (D59 later I59) arrives in Esquimalt, British Columbia.",
+      "fact": "",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -13187,7 +13187,7 @@
       "month_day": "08-14",
       "year": "1945",
       "title": "Japan surrenders unconditionally to the Allied Powers",
-      "fact": "Japan surrenders unconditionally to the Allied Powers.",
+      "fact": "",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -13243,7 +13243,7 @@
       "month_day": "08-15",
       "year": "1945",
       "title": "Victory over Japan (VJ) Day declared",
-      "fact": "Victory over Japan (VJ) Day declared.",
+      "fact": "",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -13636,7 +13636,7 @@
       "month_day": "08-22",
       "year": "1957",
       "title": "The first CS2F Tracker anti-submarine warfare aircraft joins the fleet",
-      "fact": "The first CS2F Tracker anti-submarine warfare aircraft joins the fleet.",
+      "fact": "",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -13692,7 +13692,7 @@
       "month_day": "08-23",
       "year": "1944",
       "title": "HMCS St Clair is paid off",
-      "fact": "HMCS St Clair is paid off.",
+      "fact": "",
       "category": "ship history",
       "priority": "4",
       "collections": [
@@ -14343,7 +14343,7 @@
       "month_day": "09-01",
       "year": "1939",
       "title": "RCN, RCNR and RCNVR placed on active service",
-      "fact": "RCN, RCNR and RCNVR placed on active service.",
+      "fact": "",
       "category": "historical event",
       "priority": "3",
       "collections": [
@@ -14376,7 +14376,7 @@
       "month_day": "09-01",
       "year": "1914",
       "title": "HMCS Niobe reports ready for wartime duty",
-      "fact": "HMCS Niobe reports ready for wartime duty.",
+      "fact": "",
       "category": "historical event",
       "priority": "4",
       "collections": [
@@ -14404,7 +14404,7 @@
       "month_day": "09-01",
       "year": "1938",
       "title": "HMCS Fundy (J88) commissions",
-      "fact": "HMCS Fundy (J88) commissions.",
+      "fact": "",
       "category": "ship history",
       "priority": "4",
       "collections": [
@@ -14432,7 +14432,7 @@
       "month_day": "09-01",
       "year": "1942",
       "title": "HMCS Morden credited with sinking U-756",
-      "fact": "HMCS Morden credited with sinking U-756.",
+      "fact": "",
       "category": "historical event",
       "priority": "4",
       "collections": [
@@ -14460,7 +14460,7 @@
       "month_day": "09-01",
       "year": "1944",
       "title": "HMCS Saint John and Swansea sink U-247",
-      "fact": "HMCS Saint John and Swansea sink U-247.",
+      "fact": "",
       "category": "historical event",
       "priority": "4",
       "collections": [
@@ -14515,7 +14515,7 @@
       "month_day": "09-02",
       "year": "1940",
       "title": "HMCS Skeena rescues crew of SS Thornlea",
-      "fact": "HMCS Skeena rescues crew of SS Thornlea.",
+      "fact": "",
       "category": "historical event",
       "priority": "4",
       "collections": [
@@ -14543,7 +14543,7 @@
       "month_day": "09-02",
       "year": "1944",
       "title": "HMCS Glace Bay commissions",
-      "fact": "HMCS Glace Bay commissions.",
+      "fact": "",
       "category": "ship history",
       "priority": "4",
       "collections": [
@@ -14571,7 +14571,7 @@
       "month_day": "09-02",
       "year": "1955",
       "title": "HMCS Outremont recommissions as a Prestonian-class escort",
-      "fact": "HMCS Outremont recommissions as a Prestonian-class escort.",
+      "fact": "",
       "category": "ship history",
       "priority": "4",
       "collections": [
@@ -14599,7 +14599,7 @@
       "month_day": "09-03",
       "year": "1939",
       "title": "Britain and France declare war; SS Athenia is torpedoed",
-      "fact": "Britain and France declare war; SS Athenia is torpedoed.",
+      "fact": "",
       "category": "historical event",
       "priority": "4",
       "collections": [
@@ -14627,7 +14627,7 @@
       "month_day": "09-04",
       "year": "1943",
       "title": "First draft of Wrens departs for Britain",
-      "fact": "First draft of Wrens departs for Britain.",
+      "fact": "",
       "category": "historical event",
       "priority": "4",
       "collections": [
@@ -14655,7 +14655,7 @@
       "month_day": "09-05",
       "year": "1918",
       "title": "Government authorizes recruitment for the Air Service",
-      "fact": "Government authorizes recruitment for the Air Service.",
+      "fact": "",
       "category": "historical event",
       "priority": "4",
       "collections": [
@@ -14710,7 +14710,7 @@
       "month_day": "09-06",
       "year": "1917",
       "title": "HMCS Niobe is paid off for disposal; later becomes a depot ship",
-      "fact": "HMCS Niobe is paid off for disposal; later becomes a depot ship.",
+      "fact": "",
       "category": "ship history",
       "priority": "4",
       "collections": [
@@ -14738,7 +14738,7 @@
       "month_day": "09-06",
       "year": "1940",
       "title": "HMCS Margaree commissions",
-      "fact": "HMCS Margaree commissions.",
+      "fact": "",
       "category": "ship history",
       "priority": "4",
       "collections": [
@@ -14797,7 +14797,7 @@
       "month_day": "09-07",
       "year": "1939",
       "title": "Admiralty advises RCN of planned convoy departures",
-      "fact": "Admiralty advises RCN of planned convoy departures.",
+      "fact": "",
       "category": "historical event",
       "priority": "4",
       "collections": [
@@ -14825,7 +14825,7 @@
       "month_day": "09-07",
       "year": "1943",
       "title": "HMS Nabob commissions with predominantly Canadian crew",
-      "fact": "HMS Nabob commissions with predominantly Canadian crew.",
+      "fact": "",
       "category": "ship history",
       "priority": "4",
       "collections": [
@@ -14853,7 +14853,7 @@
       "month_day": "09-08",
       "year": "1914",
       "title": "HMCS Shearwater commissions as submarine tender",
-      "fact": "HMCS Shearwater commissions as submarine tender.",
+      "fact": "",
       "category": "ship history",
       "priority": "4",
       "collections": [
@@ -14881,7 +14881,7 @@
       "month_day": "09-09",
       "year": "1941",
       "title": "HMCS Dunvegan commissions",
-      "fact": "HMCS Dunvegan commissions.",
+      "fact": "",
       "category": "ship history",
       "priority": "4",
       "collections": [
@@ -14909,7 +14909,7 @@
       "month_day": "09-09",
       "year": "1944",
       "title": "HMCS Dunver and Hespeler credited with sinking U-484",
-      "fact": "HMCS Dunver and Hespeler credited with sinking U-484.",
+      "fact": "",
       "category": "historical event",
       "priority": "4",
       "collections": [
@@ -14937,7 +14937,7 @@
       "month_day": "09-09",
       "year": "1995",
       "title": "HMCS Charlottetown (339) commissions",
-      "fact": "HMCS Charlottetown (339) commissions.",
+      "fact": "",
       "category": "ship history",
       "priority": "4",
       "collections": [
@@ -14994,7 +14994,7 @@
       "month_day": "09-10",
       "year": "1939",
       "title": "Canada declares war on Germany",
-      "fact": "Canada declares war on Germany.",
+      "fact": "",
       "category": "historical event",
       "priority": "4",
       "collections": [
@@ -15026,7 +15026,7 @@
       "month_day": "09-10",
       "year": "1941",
       "title": "HMCS Moose Jaw and Chambly sink U-501",
-      "fact": "HMCS Moose Jaw and Chambly sink U-501.",
+      "fact": "",
       "category": "historical event",
       "priority": "4",
       "collections": [
@@ -15054,7 +15054,7 @@
       "month_day": "09-10",
       "year": "1941",
       "title": "HMCS Kenogami damages U-85",
-      "fact": "HMCS Kenogami damages U-85.",
+      "fact": "",
       "category": "historical event",
       "priority": "4",
       "collections": [
@@ -15082,7 +15082,7 @@
       "month_day": "09-10",
       "year": "1945",
       "title": "HMCS Crescent commissions",
-      "fact": "HMCS Crescent commissions.",
+      "fact": "",
       "category": "ship history",
       "priority": "4",
       "collections": [
@@ -15110,7 +15110,7 @@
       "month_day": "09-10",
       "year": "1994",
       "title": "HMCS Fredericton commissions",
-      "fact": "HMCS Fredericton commissions.",
+      "fact": "",
       "category": "ship history",
       "priority": "4",
       "collections": [
@@ -15165,7 +15165,7 @@
       "month_day": "09-11",
       "year": "1942",
       "title": "HMCS Charlottetown (K244) torpedoed in St Lawrence",
-      "fact": "HMCS Charlottetown (K244) torpedoed in St Lawrence.",
+      "fact": "",
       "category": "historical event",
       "priority": "4",
       "collections": [
@@ -15193,7 +15193,7 @@
       "month_day": "09-11",
       "year": "1943",
       "title": "HMCS Dunver commissions",
-      "fact": "HMCS Dunver commissions.",
+      "fact": "",
       "category": "ship history",
       "priority": "4",
       "collections": [
@@ -15221,7 +15221,7 @@
       "month_day": "09-12",
       "year": "1945",
       "title": "HMCS Micmac, first Canadian-built Tribal-class destroyer, commissions",
-      "fact": "HMCS Micmac, first Canadian-built Tribal-class destroyer, commissions.",
+      "fact": "",
       "category": "ship history",
       "priority": "4",
       "collections": [
@@ -15280,7 +15280,7 @@
       "month_day": "09-13",
       "year": "1941",
       "title": "HMCS Drumheller commissions",
-      "fact": "HMCS Drumheller commissions.",
+      "fact": "",
       "category": "ship history",
       "priority": "4",
       "collections": [
@@ -15308,7 +15308,7 @@
       "month_day": "09-13",
       "year": "1944",
       "title": "HMCS Prestonian commissions",
-      "fact": "HMCS Prestonian commissions.",
+      "fact": "",
       "category": "ship history",
       "priority": "4",
       "collections": [
@@ -15336,7 +15336,7 @@
       "month_day": "09-14",
       "year": "1939",
       "title": "HMS Foxhound, later HMCS Qu’Appelle, participates in sinking U-39",
-      "fact": "HMS Foxhound, later HMCS Qu’Appelle, participates in sinking U-39.",
+      "fact": "",
       "category": "historical event",
       "priority": "4",
       "collections": [
@@ -15364,7 +15364,7 @@
       "month_day": "09-14",
       "year": "1963",
       "title": "HMCS Qu’Appelle (264) commissions",
-      "fact": "HMCS Qu’Appelle (264) commissions.",
+      "fact": "",
       "category": "ship history",
       "priority": "4",
       "collections": [
@@ -15392,7 +15392,7 @@
       "month_day": "09-15",
       "year": "1939",
       "title": "HMCS St Laurent and Fraser arrive in Halifax from Esquimalt",
-      "fact": "HMCS St Laurent and Fraser arrive in Halifax from Esquimalt.",
+      "fact": "",
       "category": "historical event",
       "priority": "4",
       "collections": [
@@ -15420,7 +15420,7 @@
       "month_day": "09-15",
       "year": "1945",
       "title": "HMCS Niagara is paid off",
-      "fact": "HMCS Niagara is paid off.",
+      "fact": "",
       "category": "ship history",
       "priority": "4",
       "collections": [
@@ -15503,7 +15503,7 @@
       "month_day": "09-16",
       "year": "1910",
       "title": "HMCS Niobe commissions at Devonport",
-      "fact": "HMCS Niobe commissions at Devonport.",
+      "fact": "",
       "category": "ship history",
       "priority": "4",
       "collections": [
@@ -15531,7 +15531,7 @@
       "month_day": "09-16",
       "year": "1939",
       "title": "Convoy HX-1 departs Halifax",
-      "fact": "Convoy HX-1 departs Halifax.",
+      "fact": "",
       "category": "historical event",
       "priority": "4",
       "collections": [
@@ -15559,7 +15559,7 @@
       "month_day": "09-17",
       "year": "1994",
       "title": "HMCS Queen Charlotte recommissions",
-      "fact": "HMCS Queen Charlotte recommissions.",
+      "fact": "",
       "category": "ship history",
       "priority": "3",
       "collections": [
@@ -15588,7 +15588,7 @@
       "month_day": "09-17",
       "year": "1944",
       "title": "HMCS Poundmaker commissions",
-      "fact": "HMCS Poundmaker commissions.",
+      "fact": "",
       "category": "ship history",
       "priority": "4",
       "collections": [
@@ -15616,7 +15616,7 @@
       "month_day": "09-18",
       "year": "1939",
       "title": "Kingston RCNVR Division raised, later HMCS Cataraqui",
-      "fact": "Kingston RCNVR Division raised, later HMCS Cataraqui.",
+      "fact": "",
       "category": "historical event",
       "priority": "3",
       "collections": [
@@ -15645,7 +15645,7 @@
       "month_day": "09-19",
       "year": "1952",
       "title": "HMCS Porte Québec commissions",
-      "fact": "HMCS Porte Québec commissions.",
+      "fact": "",
       "category": "ship history",
       "priority": "3",
       "collections": [
@@ -15674,7 +15674,7 @@
       "month_day": "09-19",
       "year": "1939",
       "title": "Canada approves first wartime shipbuilding plan",
-      "fact": "Canada approves first wartime shipbuilding plan.",
+      "fact": "",
       "category": "historical event",
       "priority": "4",
       "collections": [
@@ -15702,7 +15702,7 @@
       "month_day": "09-19",
       "year": "1941",
       "title": "Loss of HMCS Levis, first Canadian corvette lost",
-      "fact": "Loss of HMCS Levis, first Canadian corvette lost.",
+      "fact": "",
       "category": "historical event",
       "priority": "4",
       "collections": [
@@ -15882,7 +15882,7 @@
       "month_day": "09-20",
       "year": "1949",
       "title": "HMCS Cabot commissions",
-      "fact": "HMCS Cabot commissions.",
+      "fact": "",
       "category": "ship history",
       "priority": "3",
       "collections": [
@@ -15911,7 +15911,7 @@
       "month_day": "09-20",
       "year": "1954",
       "title": "HMCS Jonquiere recommissions",
-      "fact": "HMCS Jonquiere recommissions.",
+      "fact": "",
       "category": "ship history",
       "priority": "4",
       "collections": [
@@ -15939,7 +15939,7 @@
       "month_day": "09-21",
       "year": "1996",
       "title": "HMCS Kingston, first of its class, commissions",
-      "fact": "HMCS Kingston, first of its class, commissions.",
+      "fact": "",
       "category": "ship history",
       "priority": "3",
       "collections": [
@@ -15968,7 +15968,7 @@
       "month_day": "09-23",
       "year": "1940",
       "title": "RCNVR officer training program begins in Halifax",
-      "fact": "RCNVR officer training program begins in Halifax.",
+      "fact": "",
       "category": "historical event",
       "priority": "3",
       "collections": [
@@ -15997,7 +15997,7 @@
       "month_day": "09-23",
       "year": "1965",
       "title": "HMCS Ojibwa commissions",
-      "fact": "HMCS Ojibwa commissions.",
+      "fact": "",
       "category": "ship history",
       "priority": "4",
       "collections": [
@@ -16025,7 +16025,7 @@
       "month_day": "09-23",
       "year": "1966",
       "title": "HMCS Jonquiere is paid off",
-      "fact": "HMCS Jonquiere is paid off.",
+      "fact": "",
       "category": "ship history",
       "priority": "4",
       "collections": [
@@ -16081,7 +16081,7 @@
       "month_day": "09-24",
       "year": "1940",
       "title": "HMCS St Croix commissions",
-      "fact": "HMCS St Croix commissions.",
+      "fact": "",
       "category": "ship history",
       "priority": "4",
       "collections": [
@@ -16109,7 +16109,7 @@
       "month_day": "09-24",
       "year": "1955",
       "title": "HMCS Sioux returns from Korean service",
-      "fact": "HMCS Sioux returns from Korean service.",
+      "fact": "",
       "category": "historical event",
       "priority": "4",
       "collections": [
@@ -16137,7 +16137,7 @@
       "month_day": "09-25",
       "year": "1940",
       "title": "HMCS Prince Robert captures German merchant ship Weser",
-      "fact": "HMCS Prince Robert captures German merchant ship Weser.",
+      "fact": "",
       "category": "historical event",
       "priority": "4",
       "collections": [
@@ -16165,7 +16165,7 @@
       "month_day": "09-25",
       "year": "1959",
       "title": "HMCS Victoriaville recommissions",
-      "fact": "HMCS Victoriaville recommissions.",
+      "fact": "",
       "category": "ship history",
       "priority": "4",
       "collections": [
@@ -16221,7 +16221,7 @@
       "month_day": "09-26",
       "year": "1944",
       "title": "HMCS Sea Cliff commissions",
-      "fact": "HMCS Sea Cliff commissions.",
+      "fact": "",
       "category": "ship history",
       "priority": "4",
       "collections": [
@@ -16281,7 +16281,7 @@
       "month_day": "09-27",
       "year": "1952",
       "title": "HMCS Haida departs for first Korean tour",
-      "fact": "HMCS Haida departs for first Korean tour.",
+      "fact": "",
       "category": "historical event",
       "priority": "4",
       "collections": [
@@ -16309,7 +16309,7 @@
       "month_day": "09-27",
       "year": "1953",
       "title": "HMCS Labrador reportedly completes Northwest Passage voyage at Esquimalt",
-      "fact": "HMCS Labrador reportedly completes Northwest Passage voyage at Esquimalt.",
+      "fact": "",
       "category": "historical event",
       "priority": "4",
       "collections": [
@@ -16421,7 +16421,7 @@
       "month_day": "09-28",
       "year": "1963",
       "title": "HMCS Provider commissions",
-      "fact": "HMCS Provider commissions.",
+      "fact": "",
       "category": "ship history",
       "priority": "4",
       "collections": [
@@ -16449,7 +16449,7 @@
       "month_day": "09-28",
       "year": "1996",
       "title": "HMCS Ottawa (341) commissions",
-      "fact": "HMCS Ottawa (341) commissions.",
+      "fact": "",
       "category": "ship history",
       "priority": "4",
       "collections": [
@@ -16477,7 +16477,7 @@
       "month_day": "09-29",
       "year": "1990",
       "title": "HMCS Prevost recommissions",
-      "fact": "HMCS Prevost recommissions.",
+      "fact": "",
       "category": "ship history",
       "priority": "3",
       "collections": [
@@ -16506,7 +16506,7 @@
       "month_day": "09-29",
       "year": "1944",
       "title": "HMCS Strathadam commissions",
-      "fact": "HMCS Strathadam commissions.",
+      "fact": "",
       "category": "ship history",
       "priority": "4",
       "collections": [
@@ -16534,7 +16534,7 @@
       "month_day": "09-30",
       "year": "1939",
       "title": "September shipping losses in approaches to British Isles",
-      "fact": "September shipping losses in approaches to British Isles.",
+      "fact": "",
       "category": "historical event",
       "priority": "4",
       "collections": [
@@ -16562,7 +16562,7 @@
       "month_day": "09-30",
       "year": "1944",
       "title": "HMCS Cap de la Madeleine commissions",
-      "fact": "HMCS Cap de la Madeleine commissions.",
+      "fact": "",
       "category": "ship history",
       "priority": "4",
       "collections": [
@@ -16590,7 +16590,7 @@
       "month_day": "09-30",
       "year": "1962",
       "title": "Shearwater Banshee squadron disbands",
-      "fact": "Shearwater Banshee squadron disbands.",
+      "fact": "",
       "category": "historical event",
       "priority": "4",
       "collections": [
@@ -16618,7 +16618,7 @@
       "month_day": "09-30",
       "year": "1972",
       "title": "HMCS Athabaskan (282) commissions",
-      "fact": "HMCS Athabaskan (282) commissions.",
+      "fact": "",
       "category": "ship history",
       "priority": "4",
       "collections": [
@@ -16646,7 +16646,7 @@
       "month_day": "09-30",
       "year": "1994",
       "title": "HMCS Regina commissions",
-      "fact": "HMCS Regina commissions.",
+      "fact": "",
       "category": "ship history",
       "priority": "4",
       "collections": [
@@ -16674,7 +16674,7 @@
       "month_day": "10-01",
       "year": "1868",
       "title": "Dominion Militia and Defence Act takes effect",
-      "fact": "Dominion Militia and Defence Act takes effect.",
+      "fact": "",
       "category": "institutional history",
       "priority": "3",
       "collections": [
@@ -17019,7 +17019,7 @@
       "month_day": "10-07",
       "year": "1987",
       "title": "HMCS Radisson commissions as a Naval Reserve Division at Trois-Rivières, Québec",
-      "fact": "HMCS Radisson commissions as a Naval Reserve Division at Trois-Rivières, Québec.",
+      "fact": "",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -17048,7 +17048,7 @@
       "month_day": "10-07",
       "year": "1989",
       "title": "HMCS Jolliet commissions as a Naval Reserve Division at Sept-Îles, Québec",
-      "fact": "HMCS Jolliet commissions as a Naval Reserve Division at Sept-Îles, Québec.",
+      "fact": "",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -17162,7 +17162,7 @@
       "month_day": "10-10",
       "year": "1944",
       "title": "HMS Nabob is paid off",
-      "fact": "HMS Nabob is paid off.",
+      "fact": "",
       "category": "ship history",
       "priority": "4",
       "collections": [
@@ -17190,7 +17190,7 @@
       "month_day": "10-10",
       "year": "1930",
       "title": "The destroyer HMCS Skeena (D59 later I59) is launched in Portsmouth, Great Britain",
-      "fact": "The destroyer HMCS Skeena (D59 later I59) is launched in Portsmouth, Great Britain.",
+      "fact": "",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -17556,7 +17556,7 @@
       "month_day": "10-16",
       "year": "1944",
       "title": "The frigate HMCS Annan (K404) sinks the German submarine U-1006 South of the Faeroe Islands",
-      "fact": "The frigate HMCS Annan (K404) sinks the German submarine U-1006 South of the Faeroe Islands.",
+      "fact": "",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -17584,7 +17584,7 @@
       "month_day": "10-17",
       "year": "1944",
       "title": "The infantry landing ships HMCS Prince Henry and HMCS Prince David land liberation forces in Greece",
-      "fact": "The infantry landing ships HMCS Prince Henry and HMCS Prince David land liberation forces in Greece.",
+      "fact": "",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -17612,7 +17612,7 @@
       "month_day": "10-18",
       "year": "1940",
       "title": "The destroyer HMCS Skeena (D59 later I59) rescues 6 survivors from the torpedoed SS Bruse",
-      "fact": "The destroyer HMCS Skeena (D59 later I59) rescues 6 survivors from the torpedoed SS Bruse.",
+      "fact": "",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -17982,7 +17982,7 @@
       "month_day": "10-22",
       "year": "1914",
       "title": "The cruiser HMCS Niobe departs on her first operational cruise",
-      "fact": "The cruiser HMCS Niobe departs on her first operational cruise.",
+      "fact": "",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -19155,7 +19155,7 @@
       "month_day": "11-07",
       "year": "1910",
       "title": "The Apollo Class cruiser HMCS Rainbow arrives at home port of Esquimalt, British Columbia",
-      "fact": "The Apollo Class cruiser HMCS Rainbow arrives at home port of Esquimalt, British Columbia.",
+      "fact": "",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -19183,7 +19183,7 @@
       "month_day": "11-07",
       "year": "1945",
       "title": "HMCS Strathadam is paid off",
-      "fact": "HMCS Strathadam is paid off.",
+      "fact": "",
       "category": "ship history",
       "priority": "4",
       "collections": [
@@ -19439,7 +19439,7 @@
       "month_day": "11-09",
       "year": "1910",
       "title": "The naval base at Esquimalt, British Columbia, passes from British to Canadian hands",
-      "fact": "The naval base at Esquimalt, British Columbia, passes from British to Canadian hands.",
+      "fact": "",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -19467,7 +19467,7 @@
       "month_day": "11-09",
       "year": "1945",
       "title": "HMCS Prestonian is paid off",
-      "fact": "HMCS Prestonian is paid off.",
+      "fact": "",
       "category": "ship history",
       "priority": "4",
       "collections": [
@@ -19690,7 +19690,7 @@
       "month_day": "11-11",
       "year": "1918",
       "title": "The Armistice is signed and the First World War ends",
-      "fact": "The Armistice is signed and the First World War ends.",
+      "fact": "",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -19857,7 +19857,7 @@
       "month_day": "11-14",
       "year": "1964",
       "title": "The support vessel HMCS Cape Scott (101) sails for a scientific expedition to Easter Island",
-      "fact": "The support vessel HMCS Cape Scott (101) sails for a scientific expedition to Easter Island.",
+      "fact": "",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -19941,7 +19941,7 @@
       "month_day": "11-14",
       "year": "1987",
       "title": "HMCS D’Iberville commissions as a Naval Reserve Division at Rimouski, Quebec",
-      "fact": "HMCS D’Iberville commissions as a Naval Reserve Division at Rimouski, Quebec.",
+      "fact": "",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -20141,7 +20141,7 @@
       "month_day": "11-17",
       "year": "1945",
       "title": "HMCS Glace Bay is paid off",
-      "fact": "HMCS Glace Bay is paid off.",
+      "fact": "",
       "category": "ship history",
       "priority": "4",
       "collections": [
@@ -20639,7 +20639,7 @@
       "month_day": "11-25",
       "year": "1936",
       "title": "The “S” Class destroyers HMCS Champlain and Vancouver pay off and are sold for scrap",
-      "fact": "The “S” Class destroyers HMCS Champlain and Vancouver pay off and are sold for scrap.",
+      "fact": "",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -20667,7 +20667,7 @@
       "month_day": "11-25",
       "year": "1945",
       "title": "HMCS Poundmaker is paid off",
-      "fact": "HMCS Poundmaker is paid off.",
+      "fact": "",
       "category": "ship history",
       "priority": "4",
       "collections": [
@@ -20695,7 +20695,7 @@
       "month_day": "11-25",
       "year": "1945",
       "title": "HMCS Cap de la Madeleine is paid off",
-      "fact": "HMCS Cap de la Madeleine is paid off.",
+      "fact": "",
       "category": "ship history",
       "priority": "4",
       "collections": [
@@ -21006,7 +21006,7 @@
       "month_day": "11-28",
       "year": "1945",
       "title": "HMCS Sea Cliff is paid off",
-      "fact": "HMCS Sea Cliff is paid off.",
+      "fact": "",
       "category": "ship history",
       "priority": "4",
       "collections": [
@@ -21034,7 +21034,7 @@
       "month_day": "11-28",
       "year": "1954",
       "title": "Forty-eight Royal Canadian Navy volunteers commence submarine training in Great Britain",
-      "fact": "Forty-eight Royal Canadian Navy volunteers commence submarine training in Great Britain.",
+      "fact": "",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -21777,7 +21777,7 @@
       "month_day": "12-06",
       "year": "1939",
       "title": "First Canadian Troop Convoy sails from Halifax, Nova Scotia",
-      "fact": "First Canadian Troop Convoy sails from Halifax, Nova Scotia.",
+      "fact": "",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -21889,7 +21889,7 @@
       "month_day": "12-07",
       "year": "1941",
       "title": "Canada declares war against Japan",
-      "fact": "Canada declares war against Japan.",
+      "fact": "",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -22032,7 +22032,7 @@
       "month_day": "12-09",
       "year": "1870",
       "title": "Halifax Naval Brigade becomes garrison artillery brigade",
-      "fact": "Halifax Naval Brigade becomes garrison artillery brigade.",
+      "fact": "",
       "category": "institutional history",
       "priority": "3",
       "collections": [
@@ -22175,7 +22175,7 @@
       "month_day": "12-12",
       "year": "1955",
       "title": "McDonnell F2H-3 Banshee fighter aircraft commence operations in the Royal Canadian Navy",
-      "fact": "McDonnell F2H-3 Banshee fighter aircraft commence operations in the Royal Canadian Navy.",
+      "fact": "",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -22203,7 +22203,7 @@
       "month_day": "12-12",
       "year": "1918",
       "title": "The submarines CC-1 and CC-2 are paid off to reserve",
-      "fact": "The submarines CC-1 and CC-2 are paid off to reserve.",
+      "fact": "",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -22599,7 +22599,7 @@
       "month_day": "12-19",
       "year": "1996",
       "title": "HMCS Porte Québec is paid off",
-      "fact": "HMCS Porte Québec is paid off.",
+      "fact": "",
       "category": "ship history",
       "priority": "4",
       "collections": [
@@ -23146,7 +23146,7 @@
       "month_day": "12-31",
       "year": "1973",
       "title": "HMCS Victoriaville is paid off",
-      "fact": "HMCS Victoriaville is paid off.",
+      "fact": "",
       "category": "ship history",
       "priority": "4",
       "collections": [
@@ -23592,7 +23592,7 @@
       "month_day": "09-14",
       "year": "1963",
       "title": "HMCS Qu’Appelle (DDE 264) is commissioned",
-      "fact": "HMCS Qu’Appelle (DDE 264) commissions into the Royal Canadian Navy.",
+      "fact": "",
       "category": "ship lifecycle",
       "priority": "3",
       "collections": [
@@ -23673,7 +23673,7 @@
       "month_day": "04-27",
       "year": "1940",
       "title": "HMCS Chaleur (Z20/J20) is commissioned",
-      "fact": "The Second World War patrol vessel and tender HMCS Chaleur (Z20/J20) is commissioned.",
+      "fact": "",
       "category": "ship lifecycle",
       "priority": "3",
       "collections": [
@@ -23700,7 +23700,7 @@
       "month_day": "10-21",
       "year": "1945",
       "title": "HMCS Chaleur (Z20/J20) is paid off",
-      "fact": "The Second World War patrol vessel and tender HMCS Chaleur (Z20/J20) is paid off.",
+      "fact": "",
       "category": "ship lifecycle",
       "priority": "3",
       "collections": [
@@ -23781,7 +23781,7 @@
       "month_day": "06-18",
       "year": "1954",
       "title": "HMCS Chaleur (MCB 144) is commissioned",
-      "fact": "The Bay-class minesweeper HMCS Chaleur (MCB 144) is commissioned.",
+      "fact": "",
       "category": "ship lifecycle",
       "priority": "3",
       "collections": [
@@ -23889,7 +23889,7 @@
       "month_day": "05-11",
       "year": "1957",
       "title": "HMCS Chaleur (MCB 164) is launched",
-      "fact": "HMCS Chaleur (MCB 164) is launched.",
+      "fact": "",
       "category": "ship lifecycle",
       "priority": "3",
       "collections": [
@@ -23916,7 +23916,7 @@
       "month_day": "09-12",
       "year": "1957",
       "title": "HMCS Chaleur (MCB 164) is commissioned",
-      "fact": "HMCS Chaleur (MCB 164) is commissioned.",
+      "fact": "",
       "category": "ship lifecycle",
       "priority": "3",
       "collections": [
@@ -23943,7 +23943,7 @@
       "month_day": "12-18",
       "year": "1998",
       "title": "HMCS Chaleur (MCB 164) is paid off",
-      "fact": "HMCS Chaleur (MCB 164) is paid off.",
+      "fact": "",
       "category": "ship lifecycle",
       "priority": "3",
       "collections": [
@@ -23965,7 +23965,7 @@
       "graphic": "ships-naval-service"
     }
   ],
-  "editorial_revision": "v1.4.13 — headline and narrative clarity audit",
+  "editorial_revision": "v1.4.14: removed duplicate title/fact narratives and routine lifecycle restatements; substantive narratives retained.",
   "editorial_note": "Editorial pass: concise self-contained headlines; redundant simple-event narratives removed; historical dates, categories, graphics and source metadata preserved.",
   "graphic_revision": "v1.4.11: apply approved chronological cutoff (pre-1900 = maritime heritage), institutional Naval Reserve precursor precedence after 1900, and operations versus ship facts. Robert Hampton Gray VC graphic remains a future optional addition; no facts or dates modified. v1.4.12 classification correction: five Mill Cove and Aldergrove records assigned Ships & Naval Service (naval history / ships-naval-service); historical content unchanged."
 }
