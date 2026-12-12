@@ -1,6 +1,6 @@
 {
-  "version": "1.4.22",
-  "publication_status": "approved for publication; historical source review closed",
+  "version": "1.4.23",
+  "publication_status": "editorially integrated; provisional February 2 record flagged",
   "days": {
     "01-01": [
       "VP-0001",
@@ -10,6 +10,12 @@
       "VP-0225",
       "VP-0228",
       "VP-0443"
+    ],
+    "01-02": [
+      "VP-U21-005"
+    ],
+    "01-03": [
+      "VP-U21-006"
     ],
     "01-04": [
       "VP-0002"
@@ -21,6 +27,9 @@
     "01-06": [
       "VP-0823"
     ],
+    "01-07": [
+      "VP-U21-007"
+    ],
     "01-08": [
       "VP-0231",
       "VP-0869",
@@ -28,6 +37,10 @@
     ],
     "01-09": [
       "VP-0254"
+    ],
+    "01-10": [
+      "VP-U21-008",
+      "VP-U21-009"
     ],
     "01-11": [
       "VP-0321"
@@ -91,6 +104,9 @@
       "VP-0218",
       "VP-0627"
     ],
+    "01-27": [
+      "VP-U21-010"
+    ],
     "01-28": [
       "VP-0006",
       "VP-0348",
@@ -115,6 +131,9 @@
     "02-01": [
       "VP-0271",
       "VP-0272"
+    ],
+    "02-02": [
+      "VP-U23-001"
     ],
     "02-03": [
       "VP-0273"
@@ -141,6 +160,9 @@
       "VP-0280",
       "VP-U1-009"
     ],
+    "02-09": [
+      "VP-U22-001"
+    ],
     "02-10": [
       "VP-0009",
       "VP-0282"
@@ -151,6 +173,9 @@
     ],
     "02-12": [
       "VP14-001"
+    ],
+    "02-13": [
+      "VP-U22-002"
     ],
     "02-14": [
       "VP-0284"
@@ -171,6 +196,9 @@
     "02-18": [
       "VP-0837",
       "VP-0646"
+    ],
+    "02-19": [
+      "VP-U21-013"
     ],
     "02-20": [
       "VP-U1-023",
@@ -210,11 +238,17 @@
     "02-28": [
       "VP-0307"
     ],
+    "02-29": [
+      "VP-U22-003"
+    ],
     "03-01": [
       "VP14-012",
       "VP-0311",
       "VP-0312",
       "VP-0310"
+    ],
+    "03-02": [
+      "VP-U22-004"
     ],
     "03-03": [
       "VP-0012",
@@ -222,6 +256,9 @@
     ],
     "03-04": [
       "VP-0314"
+    ],
+    "03-05": [
+      "VP-U22-005"
     ],
     "03-06": [
       "VP-0315"
@@ -236,8 +273,14 @@
       "VP-0319",
       "VP-0320"
     ],
+    "03-09": [
+      "VP-U22-006"
+    ],
     "03-10": [
       "VP-0322"
+    ],
+    "03-11": [
+      "VP-U22-007"
     ],
     "03-12": [
       "VP-0867",
@@ -253,6 +296,12 @@
     "03-15": [
       "VP-0326",
       "VP-0868"
+    ],
+    "03-16": [
+      "VP-U22-008",
+      "VP-U22-009",
+      "VP-U22-010",
+      "VP-U22-011"
     ],
     "03-17": [
       "VP-0329",
@@ -327,12 +376,16 @@
       "VP-0292",
       "VP-U1-002"
     ],
+    "04-02": [
+      "VP-U22-012"
+    ],
     "04-03": [
       "VP-0352",
       "VP-BOR-010"
     ],
     "04-04": [
-      "VP-0163"
+      "VP-0163",
+      "VP-U23-037"
     ],
     "04-05": [
       "VP-0353"
@@ -354,9 +407,21 @@
       "VP-0362",
       "VP-0361"
     ],
+    "04-11": [
+      "VP-U23-002",
+      "VP-U23-003",
+      "VP-U23-004",
+      "VP-U23-005",
+      "VP-U23-006"
+    ],
     "04-12": [
       "VP-0845",
       "VP-0363"
+    ],
+    "04-13": [
+      "VP-U23-007",
+      "VP-U23-008",
+      "VP-U23-009"
     ],
     "04-14": [
       "VP-0018",
@@ -385,6 +450,12 @@
     ],
     "04-19": [
       "VP-0827"
+    ],
+    "04-20": [
+      "VP-U23-010",
+      "VP-U23-011",
+      "VP-U23-012",
+      "VP-U23-013"
     ],
     "04-21": [
       "VP-0375",
@@ -457,6 +528,11 @@
       "VP-0859",
       "VP-0400"
     ],
+    "05-06": [
+      "VP-U23-014",
+      "VP-U23-015",
+      "VP-U23-016"
+    ],
     "05-07": [
       "VP-0025",
       "VP-0402",
@@ -490,6 +566,13 @@
     "05-13": [
       "VP-0418"
     ],
+    "05-14": [
+      "VP-U23-017",
+      "VP-U23-018",
+      "VP-U23-019",
+      "VP-U23-020",
+      "VP-U23-021"
+    ],
     "05-15": [
       "VP-0028",
       "VP-0723"
@@ -506,11 +589,18 @@
       "VP-0426",
       "VP-0428"
     ],
+    "05-19": [
+      "VP-U23-022",
+      "VP-U23-023",
+      "VP-U23-024",
+      "VP-U23-025"
+    ],
     "05-20": [
       "VP-0430"
     ],
     "05-21": [
-      "VP-0167"
+      "VP-0167",
+      "VP-U23-038"
     ],
     "05-22": [
       "VP-0029",
@@ -537,6 +627,23 @@
     "05-26": [
       "VP14-004",
       "VP-0444"
+    ],
+    "05-27": [
+      "VP-U23-026",
+      "VP-U23-027",
+      "VP-U23-028"
+    ],
+    "05-28": [
+      "VP-U23-029",
+      "VP-U23-030",
+      "VP-U23-031",
+      "VP-U23-032"
+    ],
+    "05-29": [
+      "VP-U23-033",
+      "VP-U23-034",
+      "VP-U23-035",
+      "VP-U23-036"
     ],
     "05-30": [
       "VP-0445",
@@ -572,6 +679,9 @@
     ],
     "06-09": [
       "VP-0033"
+    ],
+    "06-10": [
+      "VP-U23-039"
     ],
     "06-11": [
       "VP-0172",
@@ -1401,6 +1511,11 @@
       "VP-0081",
       "VP-0740"
     ],
+    "12-17": [
+      "VP-U21-001",
+      "VP-U21-002",
+      "VP-U21-003"
+    ],
     "12-18": [
       "VP-0742",
       "VP-0318",
@@ -1433,6 +1548,9 @@
     "12-25": [
       "VP14-015"
     ],
+    "12-26": [
+      "VP-U21-004"
+    ],
     "12-27": [
       "VP-0751",
       "VP-0752"
@@ -1453,63 +1571,6 @@
       "VP-0173",
       "VP-0429",
       "VP-0708"
-    ],
-    "12-17": [
-      "VP-U21-001",
-      "VP-U21-002",
-      "VP-U21-003"
-    ],
-    "12-26": [
-      "VP-U21-004"
-    ],
-    "01-02": [
-      "VP-U21-005"
-    ],
-    "01-03": [
-      "VP-U21-006"
-    ],
-    "01-07": [
-      "VP-U21-007"
-    ],
-    "01-10": [
-      "VP-U21-008",
-      "VP-U21-009"
-    ],
-    "01-27": [
-      "VP-U21-010"
-    ],
-    "02-19": [
-      "VP-U21-013"
-    ],
-    "02-09": [
-      "VP-U22-001"
-    ],
-    "02-13": [
-      "VP-U22-002"
-    ],
-    "02-29": [
-      "VP-U22-003"
-    ],
-    "03-02": [
-      "VP-U22-004"
-    ],
-    "03-05": [
-      "VP-U22-005"
-    ],
-    "03-09": [
-      "VP-U22-006"
-    ],
-    "03-11": [
-      "VP-U22-007"
-    ],
-    "03-16": [
-      "VP-U22-008",
-      "VP-U22-009",
-      "VP-U22-010",
-      "VP-U22-011"
-    ],
-    "04-02": [
-      "VP-U22-012"
     ]
   },
   "records": [
@@ -25138,9 +25199,984 @@
       "end_date": "1942-04-02",
       "display_note": "On This Date",
       "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-U23-001",
+      "date": "1945-02-02",
+      "month_day": "02-02",
+      "year": "1945",
+      "title": "Preparations to reunite Canadian forces in Northwest Europe",
+      "fact": "During 1–2 February, planning continues for the transfer of I Canadian Corps from Italy to Northwest Europe. Operation GOLDFLAKE subsequently moves Canadian troops, vehicles and equipment to join First Canadian Army for the final campaign against Germany. The first troop convoys do not depart until later in February.",
+      "category": "military history",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [
+        {
+          "url": "https://www.veterans.gc.ca/en/remembrance/military-history/second-world-war/chronology-second-world-war"
+        }
+      ],
+      "review_status": "v1.4.23 editorial integration",
+      "research_notes": "PROVISIONAL: broader operation context, no independently verified event specific to February 2",
+      "source_status": "source supplied in research review; final audit",
+      "date_precision": "day",
+      "end_date": "1945-02-02",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-U23-002",
+      "date": "1885-04-11",
+      "month_day": "04-11",
+      "year": "1885",
+      "title": "Halifax Provisional Battalion departs for the North-West",
+      "fact": "The Halifax Provisional Battalion departs Nova Scotia for western Canada during the North-West Resistance. Its militia soldiers travel west to protect transport routes, depots and settlements.",
+      "category": "military history",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [
+        {
+          "url": "https://www.swiftcurrent.ca/divisions/community-services/culture/swift-current-museum/exhibitions/in-remembrance-a-military-history-of-swift-current"
+        }
+      ],
+      "review_status": "v1.4.23 editorial integration",
+      "research_notes": "confirmed",
+      "source_status": "source supplied in research review; final audit",
+      "date_precision": "day",
+      "end_date": "1885-04-11",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-U23-003",
+      "date": "1917-04-11",
+      "month_day": "04-11",
+      "year": "1917",
+      "title": "Canadian Corps consolidates Vimy Ridge",
+      "fact": "Canadian soldiers strengthen newly captured positions on Vimy Ridge and prepare for the final assault on the northern strongpoint known as the Pimple, captured the following day.",
+      "category": "military history",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [
+        {
+          "url": "https://www.veterans.gc.ca/en/remembrance/military-history/first-world-war/battle-vimy-ridge"
+        }
+      ],
+      "review_status": "v1.4.23 editorial integration",
+      "research_notes": "confirmed",
+      "source_status": "source supplied in research review; final audit",
+      "date_precision": "day",
+      "end_date": "1917-04-11",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-U23-004",
+      "date": "1945-04-11",
+      "month_day": "04-11",
+      "year": "1945",
+      "title": "Canadian engineers demolish submarine facilities at Ostend",
+      "fact": "A detachment of No. 2 Drilling Company, Royal Canadian Engineers, undertakes demolition work on reinforced German submarine facilities at Ostend, Belgium, as Allied forces secure formerly occupied territory.",
+      "category": "military history",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [
+        {
+          "url": "https://cmea-agmc.ca/en/day-history?page=2"
+        }
+      ],
+      "review_status": "v1.4.23 editorial integration",
+      "research_notes": "confirmed",
+      "source_status": "source supplied in research review; final audit",
+      "date_precision": "day",
+      "end_date": "1945-04-11",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-U23-005",
+      "date": "1989-04-11",
+      "month_day": "04-11",
+      "year": "1989",
+      "title": "Canadian peacekeeping units established for Namibia",
+      "fact": "Canada establishes contingent headquarters and support organizations for Operation MATADOR, its contribution to the United Nations Transition Assistance Group overseeing Namibia’s transition to independence.",
+      "category": "military history",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/past-operations/africa/matador.html"
+        }
+      ],
+      "review_status": "v1.4.23 editorial integration",
+      "research_notes": "confirmed",
+      "source_status": "source supplied in research review; final audit",
+      "date_precision": "day",
+      "end_date": "1989-04-11",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-U23-006",
+      "date": "2007-04-11",
+      "month_day": "04-11",
+      "year": "2007",
+      "title": "Two Royal Canadian Dragoons killed in Afghanistan",
+      "fact": "Master Corporal Allan Stewart and Trooper Patrick James Pentland are killed when an improvised explosive device strikes their vehicle west of Kandahar City while assisting another damaged vehicle. Two other Canadians are injured.",
+      "category": "military history",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/news/archive/2007/04/two-canadian-soldiers-killed-afghanistan.html"
+        }
+      ],
+      "review_status": "v1.4.23 editorial integration",
+      "research_notes": "confirmed",
+      "source_status": "source supplied in research review; final audit",
+      "date_precision": "day",
+      "end_date": "2007-04-11",
+      "display_note": "On This Date",
+      "graphic": "personnel-remembrance"
+    },
+    {
+      "id": "VP-U23-007",
+      "date": "1917-04-13",
+      "month_day": "04-13",
+      "year": "1917",
+      "title": "Canadian Corps advances beyond Vimy Ridge",
+      "fact": "Following the capture of Vimy Ridge, Canadian commanders order an advance eastward across the corps front. German resistance stiffens near Oppy and Méricourt as the pursuit moves beyond the captured heights.",
+      "category": "military history",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [
+        {
+          "url": "https://canadahistory.ca/sections/war/WW%20I/Vimy/The%20Attack.html"
+        }
+      ],
+      "review_status": "v1.4.23 editorial integration",
+      "research_notes": "confirmed",
+      "source_status": "source supplied in research review; final audit",
+      "date_precision": "day",
+      "end_date": "1917-04-13",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-U23-008",
+      "date": "1945-04-13",
+      "month_day": "04-13",
+      "year": "1945",
+      "title": "Battle of Groningen begins",
+      "fact": "Troops of the 2nd Canadian Infantry Division begin fighting into Groningen in the Netherlands. Canadian soldiers face determined resistance in the city and seek to limit civilian losses and damage; liberation follows on 16 April.",
+      "category": "military history",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [
+        {
+          "url": "https://www.veterans.gc.ca/en/remembrance/military-history/second-world-war/liberation-netherlands"
+        }
+      ],
+      "review_status": "v1.4.23 editorial integration",
+      "research_notes": "confirmed",
+      "source_status": "source supplied in research review; final audit",
+      "date_precision": "day",
+      "end_date": "1945-04-13",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-U23-009",
+      "date": "2009-04-13",
+      "month_day": "04-13",
+      "year": "2009",
+      "title": "Trooper Karine Blais killed in Afghanistan",
+      "fact": "Trooper Karine Blais of the 12e Régiment blindé du Canada is killed when her armoured vehicle strikes an improvised explosive device north of Kandahar. Four Canadian soldiers are wounded. Blais is posthumously promoted to corporal.",
+      "category": "military history",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/department-national-defence.html"
+        }
+      ],
+      "review_status": "v1.4.23 editorial integration",
+      "research_notes": "confirmed",
+      "source_status": "source supplied in research review; final audit",
+      "date_precision": "day",
+      "end_date": "2009-04-13",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-U23-010",
+      "date": "1885-04-20",
+      "month_day": "04-20",
+      "year": "1885",
+      "title": "Alberta Field Force begins departing Calgary",
+      "fact": "Major-General Thomas Bland Strange begins dispatching the Alberta Field Force from Calgary during the North-West Resistance. The force moves north in stages toward Edmonton and the North Saskatchewan River.",
+      "category": "military history",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [
+        {
+          "url": "https://www.thecanadianencyclopedia.ca/en/article/north-west-rebellion"
+        }
+      ],
+      "review_status": "v1.4.23 editorial integration",
+      "research_notes": "confirmed",
+      "source_status": "source supplied in research review; final audit",
+      "date_precision": "day",
+      "end_date": "1885-04-20",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-U23-011",
+      "date": "1900-04-20",
+      "month_day": "04-20",
+      "year": "1900",
+      "title": "William Henry Snyder Nickerson performs Victoria Cross action",
+      "fact": "Canadian-born Royal Army Medical Corps officer William Henry Snyder Nickerson tends a wounded soldier under fire at Wakkerstroom during the South African War. His courage earns him the Victoria Cross.",
+      "category": "military history",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [
+        {
+          "url": "https://www.veterans.gc.ca/en/remembrance/people-and-stories/victoria-cross-recipients"
+        }
+      ],
+      "review_status": "v1.4.23 editorial integration",
+      "research_notes": "confirmed",
+      "source_status": "source supplied in research review; final audit",
+      "date_precision": "day",
+      "end_date": "1900-04-20",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-U23-012",
+      "date": "1910-04-20",
+      "month_day": "04-20",
+      "year": "1910",
+      "title": "Naval Service Bill passes House of Commons",
+      "fact": "The House of Commons passes the Naval Service Bill introduced by Prime Minister Wilfrid Laurier. The legislation receives Royal Assent on 4 May and establishes a permanent Canadian naval service.",
+      "category": "military history",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/naval-service-1910-2010/toward.html"
+        }
+      ],
+      "review_status": "v1.4.23 editorial integration",
+      "research_notes": "confirmed",
+      "source_status": "source supplied in research review; final audit",
+      "date_precision": "day",
+      "end_date": "1910-04-20",
+      "display_note": "On This Date",
+      "graphic": "ships-naval-service"
+    },
+    {
+      "id": "VP-U23-013",
+      "date": "1941-04-20",
+      "month_day": "04-20",
+      "year": "1941",
+      "title": "Hyde Park Declaration coordinates Allied war production",
+      "fact": "Prime Minister William Lyon Mackenzie King and President Franklin D. Roosevelt announce the Hyde Park Declaration, coordinating Canadian and American defence manufacturing and procurement during the Second World War.",
+      "category": "military history",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [
+        {
+          "url": "https://www.thecanadianencyclopedia.ca/en/article/hyde-park-declaration"
+        }
+      ],
+      "review_status": "v1.4.23 editorial integration",
+      "research_notes": "confirmed",
+      "source_status": "source supplied in research review; final audit",
+      "date_precision": "day",
+      "end_date": "1941-04-20",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-U23-014",
+      "date": "1945-05-06",
+      "month_day": "05-06",
+      "year": "1945",
+      "title": "German surrender arrangements finalized at Wageningen",
+      "fact": "Lieutenant-General Charles Foulkes and German commander Johannes Blaskowitz complete further surrender documentation and arrangements at Wageningen following the 5 May negotiations. Dutch accounts identify 6 May with the signing of the detailed capitulation document.",
+      "category": "military history",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [
+        {
+          "url": "https://www.veterans.gc.ca/en/remembrance/military-history/second-world-war/liberation-netherlands"
+        }
+      ],
+      "review_status": "v1.4.23 editorial integration",
+      "research_notes": "confirmed",
+      "source_status": "source supplied in research review; final audit",
+      "date_precision": "day",
+      "end_date": "1945-05-06",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-U23-015",
+      "date": "1947-05-06",
+      "month_day": "05-06",
+      "year": "1947",
+      "title": "First postwar enlistment in 23rd Field Squadron",
+      "fact": "Sapper R. C. Spencer, MM, becomes the first other rank to enlist in the postwar 23rd Field Squadron, Royal Canadian Engineers, at Camp Chilliwack, British Columbia.",
+      "category": "military history",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [
+        {
+          "url": "https://cmea-agmc.ca/en/day-history?page=1"
+        }
+      ],
+      "review_status": "v1.4.23 editorial integration",
+      "research_notes": "confirmed",
+      "source_status": "source supplied in research review; final audit",
+      "date_precision": "day",
+      "end_date": "1947-05-06",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-U23-016",
+      "date": "1954-05-06",
+      "month_day": "05-06",
+      "year": "1954",
+      "title": "RCN Avenger aircraft lost south of Nova Scotia",
+      "fact": "An Avenger aircraft of Royal Canadian Navy squadron VS 880 disappears while returning from Bermuda, approximately 75 miles south of Yarmouth. An air-and-sea search confirms the loss; Sub-Lieutenant James Douglas Holden is among the crew who die.",
+      "category": "military history",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [
+        {
+          "url": "https://publications.gc.ca/collections/collection_2013/dn-nd/D61-30-1965-eng.pdf"
+        }
+      ],
+      "review_status": "v1.4.23 editorial integration",
+      "research_notes": "confirmed",
+      "source_status": "source supplied in research review; final audit",
+      "date_precision": "day",
+      "end_date": "1954-05-06",
+      "display_note": "On This Date",
+      "graphic": "ships-naval-service"
+    },
+    {
+      "id": "VP-U23-017",
+      "date": "1814-05-14",
+      "month_day": "05-14",
+      "year": "1814",
+      "title": "American force lands near Port Dover",
+      "fact": "During the War of 1812, American troops land near Port Dover on Lake Erie. They burn buildings and supplies at Port Dover and Ryerse’s Mills the following day, including civilian property.",
+      "category": "military history",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [
+        {
+          "url": "https://www.thecanadianencyclopedia.ca/en/article/war-of-1812"
+        }
+      ],
+      "review_status": "v1.4.23 editorial integration",
+      "research_notes": "confirmed",
+      "source_status": "source supplied in research review; final audit",
+      "date_precision": "day",
+      "end_date": "1814-05-14",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-U23-018",
+      "date": "1870-05-14",
+      "month_day": "05-14",
+      "year": "1870",
+      "title": "First Red River Expedition troops leave Toronto",
+      "fact": "Two companies of the 1st Ontario Rifles depart Toronto by rail for Collingwood as part of the Red River Expedition. The force later travels through the Great Lakes and Canadian Shield toward Fort Garry.",
+      "category": "military history",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [
+        {
+          "url": "https://www.thecanadianencyclopedia.ca/en/article/red-river-expedition"
+        }
+      ],
+      "review_status": "v1.4.23 editorial integration",
+      "research_notes": "confirmed",
+      "source_status": "source supplied in research review; final audit",
+      "date_precision": "day",
+      "end_date": "1870-05-14",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-U23-019",
+      "date": "1940-05-14",
+      "month_day": "05-14",
+      "year": "1940",
+      "title": "Lord Beaverbrook appointed Minister of Aircraft Production",
+      "fact": "Canadian-born Max Aitken, Lord Beaverbrook, becomes Britain’s Minister of Aircraft Production and takes charge of expanding aircraft manufacture and repair ahead of the Battle of Britain.",
+      "category": "military history",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [
+        {
+          "url": "https://www.thecanadianencyclopedia.ca/en/article/lord-beaverbrook"
+        }
+      ],
+      "review_status": "v1.4.23 editorial integration",
+      "research_notes": "confirmed",
+      "source_status": "source supplied in research review; final audit",
+      "date_precision": "day",
+      "end_date": "1940-05-14",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-U23-020",
+      "date": "1944-05-14",
+      "month_day": "05-14",
+      "year": "1944",
+      "title": "Canadian armour supports Gustav Line offensive",
+      "fact": "During the Allied offensive in Italy’s Liri Valley, Canadian armoured units support British and Indian infantry as the Gustav Line is breached. The fighting precedes I Canadian Corps’ later assault on the Hitler Line.",
+      "category": "military history",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [
+        {
+          "url": "https://www.veterans.gc.ca/en/remembrance/military-history/second-world-war/italian-campaign"
+        }
+      ],
+      "review_status": "v1.4.23 editorial integration",
+      "research_notes": "confirmed",
+      "source_status": "source supplied in research review; final audit",
+      "date_precision": "day",
+      "end_date": "1944-05-14",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-U23-021",
+      "date": "2003-05-14",
+      "month_day": "05-14",
+      "year": "2003",
+      "title": "First modernized CF-18 Hornet delivered",
+      "fact": "The Canadian Forces accepts its first upgraded CF-18 Hornet under the fighter modernization program. Improved radar, communications and mission systems are introduced across a planned fleet of 80 aircraft.",
+      "category": "military history",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [
+        {
+          "url": "https://www.boeing.com/"
+        }
+      ],
+      "review_status": "v1.4.23 editorial integration",
+      "research_notes": "confirmed",
+      "source_status": "source supplied in research review; final audit",
+      "date_precision": "day",
+      "end_date": "2003-05-14",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-U23-022",
+      "date": "1776-05-19",
+      "month_day": "05-19",
+      "year": "1776",
+      "title": "American garrison at the Cedars surrenders",
+      "fact": "During the American Revolutionary War, the American garrison at Les Cèdres west of Montreal surrenders to British-led forces supported by Canadian volunteers and Indigenous allies. The action contributes to the collapse of the American campaign in Quebec.",
+      "category": "military history",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [
+        {
+          "url": "https://www.thecanadianencyclopedia.ca/en/article/american-revolution"
+        }
+      ],
+      "review_status": "v1.4.23 editorial integration",
+      "research_notes": "confirmed",
+      "source_status": "source supplied in research review; final audit",
+      "date_precision": "day",
+      "end_date": "1776-05-19",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-U23-023",
+      "date": "1855-05-19",
+      "month_day": "05-19",
+      "year": "1855",
+      "title": "Militia Act receives Royal Assent",
+      "fact": "The Province of Canada’s Militia Act receives Royal Assent, providing for a paid and uniformed volunteer Active Militia of up to 5,000 men. The act is a major milestone in the development of Canada’s military institutions.",
+      "category": "military history",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/army/corporate/history/history.html"
+        }
+      ],
+      "review_status": "v1.4.23 editorial integration",
+      "research_notes": "confirmed",
+      "source_status": "source supplied in research review; final audit",
+      "date_precision": "day",
+      "end_date": "1855-05-19",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-U23-024",
+      "date": "1918-05-19",
+      "month_day": "05-19",
+      "year": "1918",
+      "title": "German aircraft bomb No. 1 Canadian General Hospital",
+      "fact": "German aircraft bomb No. 1 Canadian General Hospital at Étaples, France. Nursing Sister Katherine Maud MacDonald is killed, while Nursing Sisters Gladys Wake and Margaret Lowe suffer wounds from which they later die. The attack also kills patients and other hospital personnel.",
+      "category": "military history",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [
+        {
+          "url": "https://eservices.wellington.ca/Museum.WellingtonRemembers/SoldiersSearch/GetFile/?desiredFileSize=na&id=d9d57f50-9452-4116-80a1-f0e798064c1e"
+        }
+      ],
+      "review_status": "v1.4.23 editorial integration",
+      "research_notes": "confirmed",
+      "source_status": "source supplied in research review; final audit",
+      "date_precision": "day",
+      "end_date": "1918-05-19",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-U23-025",
+      "date": "1943-05-19",
+      "month_day": "05-19",
+      "year": "1943",
+      "title": "Canadian engineers conduct vehicle load trials",
+      "fact": "Canadian military engineers in Britain trial arrangements for carrying specialized stores and equipment on vehicles, improving the mobility and readiness of engineer units preparing for operations in Europe.",
+      "category": "military history",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [
+        {
+          "url": "https://cmea-agmc.ca/en/day-history?page=5"
+        }
+      ],
+      "review_status": "v1.4.23 editorial integration",
+      "research_notes": "confirmed",
+      "source_status": "source supplied in research review; final audit",
+      "date_precision": "day",
+      "end_date": "1943-05-19",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-U23-026",
+      "date": "1813-05-27",
+      "month_day": "05-27",
+      "year": "1813",
+      "title": "American forces capture Fort George",
+      "fact": "During the War of 1812, American troops land near Fort George on the Niagara frontier. British regulars, Canadian militia and Indigenous allies resist but withdraw toward Burlington Heights after the fort falls.",
+      "category": "military history",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [
+        {
+          "url": "https://parks.canada.ca/lhn-nhs/on/fortgeorge/culture/histoire-history"
+        }
+      ],
+      "review_status": "v1.4.23 editorial integration",
+      "research_notes": "confirmed",
+      "source_status": "source supplied in research review; final audit",
+      "date_precision": "day",
+      "end_date": "1813-05-27",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-U23-027",
+      "date": "1919-05-27",
+      "month_day": "05-27",
+      "year": "1919",
+      "title": "First successful transatlantic flight reaches Lisbon",
+      "fact": "The United States Navy flying boat NC-4 reaches Lisbon, completing the first successful transatlantic flight after departing Trepassey Bay, Newfoundland, on 16 May and staging through the Azores.",
+      "category": "military history",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [
+        {
+          "url": "https://airandspace.si.edu/stories/editorial/first-transatlantic-flight"
+        }
+      ],
+      "review_status": "v1.4.23 editorial integration",
+      "research_notes": "confirmed",
+      "source_status": "source supplied in research review; final audit",
+      "date_precision": "day",
+      "end_date": "1919-05-27",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-U23-028",
+      "date": "1941-05-27",
+      "month_day": "05-27",
+      "year": "1941",
+      "title": "Royal Navy sinks German battleship Bismarck",
+      "fact": "British naval forces sink the German battleship Bismarck in the North Atlantic. The loss removes a major surface-raider threat from Allied Atlantic shipping routes protected in part by Canadian convoy escorts; Canadian warships do not participate in the final engagement.",
+      "category": "military history",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [
+        {
+          "url": "https://www.iwm.org.uk/history/how-the-royal-navy-sank-the-bismarck"
+        }
+      ],
+      "review_status": "v1.4.23 editorial integration",
+      "research_notes": "confirmed",
+      "source_status": "source supplied in research review; final audit",
+      "date_precision": "day",
+      "end_date": "1941-05-27",
+      "display_note": "On This Date",
+      "graphic": "ships-naval-service"
+    },
+    {
+      "id": "VP-U23-029",
+      "date": "1754-05-28",
+      "month_day": "05-28",
+      "year": "1754",
+      "title": "Jumonville Glen clash intensifies colonial conflict",
+      "fact": "A Virginia colonial force led by George Washington attacks a French detachment from New France in the Ohio Country. French commander Joseph Coulon de Jumonville is killed; disputed accounts of the encounter fuel the conflict that becomes the French and Indian War.",
+      "category": "military history",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [
+        {
+          "url": "https://www.nps.gov/fone/learn/historyculture/jumonville-glen.htm"
+        }
+      ],
+      "review_status": "v1.4.23 editorial integration",
+      "research_notes": "confirmed",
+      "source_status": "source supplied in research review; final audit",
+      "date_precision": "day",
+      "end_date": "1754-05-28",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-U23-030",
+      "date": "1918-05-28",
+      "month_day": "05-28",
+      "year": "1918",
+      "title": "Nursing Sister Margaret Lowe dies of wounds",
+      "fact": "Canadian Army Medical Corps Nursing Sister Margaret Lowe dies of wounds sustained during the German air raid on No. 1 Canadian General Hospital at Étaples on 19 May. She is buried in Étaples Military Cemetery.",
+      "category": "military history",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [
+        {
+          "url": "https://thediscoverblog.com/2018/06/27/nursing-sisters-who-died-in-service-during-the-first-world-war-part-2/"
+        }
+      ],
+      "review_status": "v1.4.23 editorial integration",
+      "research_notes": "confirmed",
+      "source_status": "source supplied in research review; final audit",
+      "date_precision": "day",
+      "end_date": "1918-05-28",
+      "display_note": "On This Date",
+      "graphic": "personnel-remembrance"
+    },
+    {
+      "id": "VP-U23-031",
+      "date": "1945-05-28",
+      "month_day": "05-28",
+      "year": "1945",
+      "title": "Admiralty ends many wartime trade convoys",
+      "fact": "The British Admiralty announces that trade convoys will cease in non-combat areas and that merchant ships may sail independently with navigation lights illuminated. The order marks the end of wartime Atlantic convoy restrictions, central to Canadian naval and merchant marine service.",
+      "category": "military history",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [
+        {
+          "url": "https://paperspast.natlib.govt.nz/newspapers/GEST19450529.2.44"
+        }
+      ],
+      "review_status": "v1.4.23 editorial integration",
+      "research_notes": "confirmed",
+      "source_status": "source supplied in research review; final audit",
+      "date_precision": "day",
+      "end_date": "1945-05-28",
+      "display_note": "On This Date",
+      "graphic": "ships-naval-service"
+    },
+    {
+      "id": "VP-U23-032",
+      "date": "2000-05-28",
+      "month_day": "05-28",
+      "year": "2000",
+      "title": "Canada’s Unknown Soldier laid to rest in Ottawa",
+      "fact": "An unidentified Canadian soldier from the First World War is laid to rest in the Tomb of the Unknown Soldier at the National War Memorial in Ottawa after repatriation from a cemetery near Vimy Ridge. The tomb becomes a national place of remembrance.",
+      "category": "military history",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [
+        {
+          "url": "https://www.veterans.gc.ca/en/remembrance/memorials/national-war-memorial/tomb-unknown-soldier"
+        }
+      ],
+      "review_status": "v1.4.23 editorial integration",
+      "research_notes": "confirmed",
+      "source_status": "source supplied in research review; final audit",
+      "date_precision": "day",
+      "end_date": "2000-05-28",
+      "display_note": "On This Date",
+      "graphic": "personnel-remembrance"
+    },
+    {
+      "id": "VP-U23-033",
+      "date": "1813-05-29",
+      "month_day": "05-29",
+      "year": "1813",
+      "title": "British and Canadian forces attack Sackett’s Harbor",
+      "fact": "A British-led amphibious force from Kingston attacks the American naval base at Sackett’s Harbor. American defenders destroy stores to prevent their capture and the attacking force withdraws.",
+      "category": "military history",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [
+        {
+          "url": "https://www.thecanadianencyclopedia.ca/en/article/battle-of-sacketts-harbor"
+        }
+      ],
+      "review_status": "v1.4.23 editorial integration",
+      "research_notes": "confirmed",
+      "source_status": "source supplied in research review; final audit",
+      "date_precision": "day",
+      "end_date": "1813-05-29",
+      "display_note": "On This Date",
+      "graphic": "ships-naval-service"
+    },
+    {
+      "id": "VP-U23-034",
+      "date": "1838-05-29",
+      "month_day": "05-29",
+      "year": "1838",
+      "title": "Patriot raiders seize steamer Sir Robert Peel",
+      "fact": "During the night of 29–30 May, armed raiders board and loot the British-Canadian steamer Sir Robert Peel at Wellesley Island in the St. Lawrence River. The vessel is burned early on 30 May, worsening cross-border tensions after the Rebellions of 1837.",
+      "category": "military history",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [
+        {
+          "url": "https://www.thecanadianencyclopedia.ca/en/article/rebellions-of-1837"
+        }
+      ],
+      "review_status": "v1.4.23 editorial integration",
+      "research_notes": "confirmed",
+      "source_status": "source supplied in research review; final audit",
+      "date_precision": "day",
+      "end_date": "1838-05-29",
+      "display_note": "On This Date",
+      "graphic": "ships-naval-service"
+    },
+    {
+      "id": "VP-U23-035",
+      "date": "1945-05-29",
+      "month_day": "05-29",
+      "year": "1945",
+      "title": "Canadian engineers open bridges at Zutphen",
+      "fact": "General Harry Crerar officially opens two major Bailey bridges built across the IJssel River at Zutphen in the Netherlands by 2nd Battalion, Royal Canadian Engineers. The bridges, completed on 26 May, restore vital transport links after liberation.",
+      "category": "military history",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [
+        {
+          "url": "https://cmea-agmc.ca/day-history?page=1"
+        }
+      ],
+      "review_status": "v1.4.23 editorial integration",
+      "research_notes": "confirmed",
+      "source_status": "source supplied in research review; final audit",
+      "date_precision": "day",
+      "end_date": "1945-05-29",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-U23-036",
+      "date": "2003-05-29",
+      "month_day": "05-29",
+      "year": "2003",
+      "title": "International Day of United Nations Peacekeepers",
+      "fact": "May 29 is observed annually as the International Day of United Nations Peacekeepers, commemorating the first UN peacekeeping mission established in 1948. Canada recognizes the military, police and civilian personnel who have served in peace operations and those who died in service.",
+      "category": "military history",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [
+        {
+          "url": "https://peacekeeping.un.org/en/international-day-of-un-peacekeepers"
+        }
+      ],
+      "review_status": "v1.4.23 editorial integration",
+      "research_notes": "confirmed",
+      "source_status": "source supplied in research review; final audit",
+      "date_precision": "day",
+      "end_date": "2003-05-29",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-U23-037",
+      "date": "1942-04-04",
+      "month_day": "04-04",
+      "year": "1942",
+      "title": "Leonard Birchall spots Japanese fleet approaching Ceylon",
+      "fact": "On his first patrol from Ceylon, RCAF Squadron Leader Leonard Birchall spots a Japanese naval force and radios a warning before his Catalina is shot down. His warning gives defenders time to prepare for the attack.",
+      "category": "military history",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [
+        {
+          "url": "https://www.veterans.gc.ca/en/remembrance/military-history/second-world-war/asia-and-pacific"
+        }
+      ],
+      "review_status": "v1.4.23 editorial integration",
+      "research_notes": "Date-corrected follow-up from April 2 arrival",
+      "source_status": "source supplied in research review; final audit",
+      "date_precision": "day",
+      "end_date": "1942-04-04",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-U23-038",
+      "date": "1918-05-21",
+      "month_day": "05-21",
+      "year": "1918",
+      "title": "Nursing Sister Gladys Wake dies after Étaples bombing",
+      "fact": "Nursing Sister Gladys Wake dies of wounds suffered in the 19 May German bombing of No. 1 Canadian General Hospital at Étaples. Her death is one of several Canadian nursing casualties from the raid.",
+      "category": "military history",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [
+        {
+          "url": "https://thediscoverblog.com/2018/06/27/nursing-sisters-who-died-in-service-during-the-first-world-war-part-2/"
+        }
+      ],
+      "review_status": "v1.4.23 editorial integration",
+      "research_notes": "Confirmed distinct death date; cross-reference May 19 and May 28",
+      "source_status": "source supplied in research review; final audit",
+      "date_precision": "day",
+      "end_date": "1918-05-21",
+      "display_note": "On This Date",
+      "graphic": "personnel-remembrance"
+    },
+    {
+      "id": "VP-U23-039",
+      "date": "1931-06-10",
+      "month_day": "06-10",
+      "year": "1931",
+      "title": "HMCS Skeena commissions",
+      "fact": "HMCS Skeena, one of the first destroyers purpose-built for the Royal Canadian Navy, commissions in Britain. Her sister ship HMCS Saguenay had commissioned on 22 May 1931.",
+      "category": "service",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/skeena.html"
+        }
+      ],
+      "review_status": "v1.4.23 editorial integration",
+      "research_notes": "Corrected from erroneous joint May 29 commissioning claim",
+      "source_status": "source supplied in research review; final audit",
+      "date_precision": "day",
+      "end_date": "1931-06-10",
+      "display_note": "On This Date",
+      "graphic": "ships-naval-service"
     }
   ],
-  "editorial_revision": "1.4.22 — conservative orphan-date integration",
-  "editorial_note": "12 selected entries added after final review. Weak, disputed, non-specific and misdated candidates excluded. February 2 remains unfilled because official Canadian military history dates the first North African group to January 3, not February 2. HMCS Uganda is retained on March 9 at editorial request, with Sydney Harbour arrival explicitly dated March 10.",
+  "editorial_revision": "1.4.23 — orphan date integration and corrected-date additions",
+  "editorial_note": "39 records added, original 829 preserved. February 2 is provisional; uncertain candidates excluded; corrected-date additions include April 4, May 21 and June 10.",
   "graphic_revision": "v1.4.11: apply approved chronological cutoff (pre-1900 = maritime heritage), institutional Naval Reserve precursor precedence after 1900, and operations versus ship facts. Robert Hampton Gray VC graphic remains a future optional addition; no facts or dates modified. v1.4.12 classification correction: five Mill Cove and Aldergrove records assigned Ships & Naval Service (naval history / ships-naval-service); historical content unchanged."
 }
