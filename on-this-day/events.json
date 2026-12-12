@@ -23265,7 +23265,7 @@
       "year": "1967",
       "title": "CFS Mill Cove is officially commissioned",
       "fact": "Canadian Forces Radio Station Mill Cove, Nova Scotia, is officially commissioned. The radio facility later continues operating remotely after its formal station designation ends.",
-      "category": "institutional history",
+      "category": "naval history",
       "priority": "3",
       "collections": [
         "RCN",
@@ -23284,7 +23284,7 @@
       "date_precision": "day",
       "end_date": "1967-12-19",
       "display_note": "On This Date",
-      "graphic": "tecumseh"
+      "graphic": "ships-naval-service"
     },
     {
       "id": "VP-U1-002",
@@ -23293,7 +23293,7 @@
       "year": "1996",
       "title": "CFS Mill Cove ceases as a designated Canadian Forces Station",
       "fact": "CFS Mill Cove ceases operating under its formal Canadian Forces Station designation. The radio facilities continue to operate remotely; the change does not mark the end of radio operations at Mill Cove.",
-      "category": "institutional history",
+      "category": "naval history",
       "priority": "3",
       "collections": [
         "RCN",
@@ -23312,7 +23312,7 @@
       "date_precision": "day",
       "end_date": "1996-04-01",
       "display_note": "On This Date",
-      "graphic": "tecumseh"
+      "graphic": "ships-naval-service"
     },
     {
       "id": "VP-U1-003",
@@ -23321,7 +23321,7 @@
       "year": "1955",
       "title": "HMC NRS Aldergrove is commissioned",
       "fact": "The Aldergrove receiving site and Matsqui transmitting site are amalgamated and commissioned as Her Majesty’s Canadian Naval Radio Station Aldergrove.",
-      "category": "institutional history",
+      "category": "naval history",
       "priority": "3",
       "collections": [
         "RCN"
@@ -23339,7 +23339,7 @@
       "date_precision": "day",
       "end_date": "1955-06-01",
       "display_note": "On This Date",
-      "graphic": "tecumseh"
+      "graphic": "ships-naval-service"
     },
     {
       "id": "VP-U1-004",
@@ -23348,7 +23348,7 @@
       "year": "1967",
       "title": "HMC NRS Aldergrove is redesignated CFS Aldergrove",
       "fact": "Her Majesty’s Canadian Naval Radio Station Aldergrove is renamed Canadian Forces Station Aldergrove in the period of Canadian Forces unification.",
-      "category": "institutional history",
+      "category": "naval history",
       "priority": "3",
       "collections": [
         "RCN",
@@ -23367,7 +23367,7 @@
       "date_precision": "day",
       "end_date": "1967-08-10",
       "display_note": "On This Date",
-      "graphic": "tecumseh"
+      "graphic": "ships-naval-service"
     },
     {
       "id": "VP-U1-005",
@@ -23376,7 +23376,7 @@
       "year": "1996",
       "title": "CFS Aldergrove is disbanded as an independent station",
       "fact": "Following defence reductions and automation, CFS Aldergrove is disbanded as an independent station and its radio facilities continue under remote control as a detachment of CFB Esquimalt. The site remains an operational radio facility.",
-      "category": "institutional history",
+      "category": "naval history",
       "priority": "3",
       "collections": [
         "RCN",
@@ -23395,7 +23395,7 @@
       "date_precision": "day",
       "end_date": "1996-03-31",
       "display_note": "On This Date",
-      "graphic": "tecumseh"
+      "graphic": "ships-naval-service"
     },
     {
       "id": "VP-U1-006",
@@ -23967,5 +23967,5 @@
   ],
   "editorial_revision": "v1.4.12: Update 1, 26 dated additions and one Algonquin hull-number correction; existing Qu’Appelle 4 April 1992 entry retained.",
   "editorial_note": "Update 1 entries from user intake; source-level verification of new events remains pending. Formal station status distinguished from continued remote radio operations.",
-  "graphic_revision": "v1.4.11: apply approved chronological cutoff (pre-1900 = maritime heritage), institutional Naval Reserve precursor precedence after 1900, and operations versus ship facts. Robert Hampton Gray VC graphic remains a future optional addition; no facts or dates modified."
+  "graphic_revision": "v1.4.11: apply approved chronological cutoff (pre-1900 = maritime heritage), institutional Naval Reserve precursor precedence after 1900, and operations versus ship facts. Robert Hampton Gray VC graphic remains a future optional addition; no facts or dates modified. v1.4.12 classification correction: five Mill Cove and Aldergrove records assigned Ships & Naval Service (naval history / ships-naval-service); historical content unchanged."
 }
