@@ -1,5 +1,5 @@
 {
-  "version": "1.4.15",
+  "version": "1.4.16",
   "publication_status": "approved for publication; historical source review closed",
   "days": {
     "01-01": [
@@ -3014,8 +3014,8 @@
       "date": "1911-02-01",
       "month_day": "02-01",
       "year": "1911",
-      "title": "The first recruiting posters for the Royal Canadian Naval Service issued to Post Offices across Canada",
-      "fact": "",
+      "title": "Royal Canadian Naval Service recruiting posters distributed",
+      "fact": "The first recruiting posters for the Royal Canadian Naval Service are issued to post offices across Canada.",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -3645,8 +3645,8 @@
       "date": "1945-02-16",
       "month_day": "02-16",
       "year": "1945",
-      "title": "The River class frigate HMCS Saint John (K456) sinks the submarine U- 309 northeast of Scotland",
-      "fact": "",
+      "title": "HMCS Saint John (K456) sinks U-309",
+      "fact": "The River class frigate HMCS Saint John (K456) sinks German submarine U-309 northeast of Scotland.",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -4380,8 +4380,8 @@
       "date": "1974-03-01",
       "month_day": "03-01",
       "year": "1974",
-      "title": "The supply vessel HMCS Preserver (510) transports needed supplies to underprivileged areas of Haiti",
-      "fact": "",
+      "title": "HMCS Preserver (510) delivers supplies to Haiti",
+      "fact": "The supply vessel HMCS Preserver (510) transports needed supplies to underprivileged areas of Haiti.",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -4635,8 +4635,8 @@
       "date": "1866-03-08",
       "month_day": "03-08",
       "year": "1866",
-      "title": "Four Naval Companies called to active service during Fenian threat",
-      "fact": "",
+      "title": "Four Naval Companies mobilized during Fenian threat",
+      "fact": "Four Naval Companies are called to active service during the Fenian threat.",
       "category": "institutional history",
       "priority": "3",
       "collections": [
@@ -5094,8 +5094,8 @@
       "date": "1964-03-18",
       "month_day": "03-18",
       "year": "1964",
-      "title": "The aircraft-carrier HMCS Bonaventure (22) sails on re-supply mission to Canadian Contingent, Cyprus",
-      "fact": "",
+      "title": "HMCS Bonaventure (22) sails on Cyprus resupply mission",
+      "fact": "The aircraft carrier HMCS Bonaventure (22) sails on a resupply mission for the Canadian contingent in Cyprus.",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -5932,8 +5932,8 @@
       "date": "1941-04-01",
       "month_day": "04-01",
       "year": "1941",
-      "title": "The armed merchant cruiser HMCS Prince Henry intercepts the German freighters Hermonthes and Muenchen",
-      "fact": "",
+      "title": "HMCS Prince Henry intercepts German freighters",
+      "fact": "The armed merchant cruiser HMCS Prince Henry intercepts the German freighters Hermonthes and Muenchen.",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -7730,8 +7730,8 @@
       "date": "1911-05-04",
       "month_day": "05-04",
       "year": "1911",
-      "title": "His Majesty’s Dockyard Esquimalt, British Columbia, transfers to Canadian control",
-      "fact": "",
+      "title": "Esquimalt dockyard transfers to Canadian control",
+      "fact": "His Majesty’s Dockyard at Esquimalt, British Columbia, transfers to Canadian control.",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -7786,8 +7786,8 @@
       "date": "1945-05-04",
       "month_day": "05-04",
       "year": "1945",
-      "title": "The cruiser HMCS Uganda sails for the bombardment of Miyako Jima, Okinawa (Japan)",
-      "fact": "The cruiser HMCS Uganda sails for the bombardment of Miyako Jima, Okinawa (Japan) with American task force.",
+      "title": "HMCS Uganda sails for Japan",
+      "fact": "The cruiser HMCS Uganda sails with an American task force to participate in the bombardment of Miyako Jima, Okinawa, Japan.",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -8323,8 +8323,8 @@
       "date": "1943-05-12",
       "month_day": "05-12",
       "year": "1943",
-      "title": "The Flower class corvette HMCS Chambly (K116) participates in sinking the submarine U-89",
-      "fact": "",
+      "title": "HMCS Chambly (K116) helps sink U-89",
+      "fact": "The Flower class corvette HMCS Chambly (K116) participates in sinking German submarine U-89.",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -8578,8 +8578,8 @@
       "date": "1914-05-18",
       "month_day": "05-18",
       "year": "1914",
-      "title": "The Royal Naval Canadian Volunteer Reserve (RNCVR) is established",
-      "fact": "",
+      "title": "Royal Naval Canadian Volunteer Reserve established",
+      "fact": "The Royal Naval Canadian Volunteer Reserve (RNCVR) is established.",
       "category": "institutional history",
       "priority": "3",
       "collections": [
@@ -10164,8 +10164,8 @@
       "date": "1922-07-01",
       "month_day": "07-01",
       "year": "1922",
-      "title": "The cruiser HMCS Aurora is paid off; she is sold for scrap in 1928",
-      "fact": "",
+      "title": "HMCS Aurora is paid off",
+      "fact": "The cruiser HMCS Aurora is paid off. She is sold for scrap in 1928.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -10444,8 +10444,8 @@
       "date": "1955-07-04",
       "month_day": "07-04",
       "year": "1955",
-      "title": "HS-50 formed as an anti-submarine warfare helicopter squadron utilizing six Sikorsky H04SC Horse helicopters",
-      "fact": "",
+      "title": "Helicopter Squadron HS-50 Formed",
+      "fact": "Helicopter Squadron HS-50 is formed as an anti-submarine warfare squadron, initially equipped with six Sikorsky H04S-C Horse helicopters.",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -10953,8 +10953,8 @@
       "date": "1943-07-10",
       "month_day": "07-10",
       "year": "1943",
-      "title": "Flottillas of Canadian landing craft land in Sicily during operation- HUSKY",
-      "fact": "",
+      "title": "Canadian landing craft take part in Operation HUSKY",
+      "fact": "Flotillas of Canadian landing craft land in Sicily during Operation HUSKY.",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -11036,8 +11036,8 @@
       "date": "1930-07-11",
       "month_day": "07-11",
       "year": "1930",
-      "title": "The destroyer HMCS Saguenay (D59 later I79) launches in Portsmouth",
-      "fact": "",
+      "title": "HMCS Saguenay launches at Portsmouth",
+      "fact": "The destroyer HMCS Saguenay (D59, later I79) launches at Portsmouth.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -12812,8 +12812,8 @@
       "date": "1931-08-07",
       "month_day": "08-07",
       "year": "1931",
-      "title": "The destroyer HMCS Skeena (D59 later I59) arrives in Esquimalt, British Columbia",
-      "fact": "",
+      "title": "HMCS Skeena arrives at Esquimalt",
+      "fact": "The destroyer HMCS Skeena (D59, later I59) arrives at Esquimalt, British Columbia.",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -13129,8 +13129,8 @@
       "date": "1938-08-11",
       "month_day": "08-11",
       "year": "1938",
-      "title": "A Royal Canadian Navy Volunteer Reserve (RCNVR) Half Company is raised in London, Ontario",
-      "fact": "A Royal Canadian Navy Volunteer Reserve (RCNVR) Half Company is raised in London, Ontario. This unit later becomes HMCS Prevost. The unit will be paid off on November 30, 1964.",
+      "title": "RCNVR Half Company established in London, Ontario",
+      "fact": "A Royal Canadian Navy Volunteer Reserve (RCNVR) Half Company is raised in London, Ontario. The unit later becomes HMCS Prevost and is paid off on 30 November 1964.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -13635,8 +13635,8 @@
       "date": "1957-08-22",
       "month_day": "08-22",
       "year": "1957",
-      "title": "The first CS2F Tracker anti-submarine warfare aircraft joins the fleet",
-      "fact": "",
+      "title": "First CS2F Tracker joins the fleet",
+      "fact": "The first CS2F Tracker anti-submarine warfare aircraft joins the fleet.",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -15335,8 +15335,8 @@
       "date": "1939-09-14",
       "month_day": "09-14",
       "year": "1939",
-      "title": "HMS Foxhound, later HMCS Qu’Appelle, participates in sinking U-39",
-      "fact": "",
+      "title": "HMS Foxhound helps sink U-39",
+      "fact": "HMS Foxhound, later HMCS Qu’Appelle, participates in the sinking of German submarine U-39.",
       "category": "historical event",
       "priority": "4",
       "collections": [
@@ -16308,8 +16308,8 @@
       "date": "1953-09-27",
       "month_day": "09-27",
       "year": "1953",
-      "title": "HMCS Labrador reportedly completes Northwest Passage voyage at Esquimalt",
-      "fact": "",
+      "title": "HMCS Labrador completes Northwest Passage voyage",
+      "fact": "HMCS Labrador reportedly completes its Northwest Passage voyage at Esquimalt.",
       "category": "historical event",
       "priority": "4",
       "collections": [
@@ -17555,8 +17555,8 @@
       "date": "1944-10-16",
       "month_day": "10-16",
       "year": "1944",
-      "title": "The frigate HMCS Annan (K404) sinks the German submarine U-1006 South of the Faeroe Islands",
-      "fact": "",
+      "title": "HMCS Annan (K404) sinks U-1006",
+      "fact": "The frigate HMCS Annan (K404) sinks German submarine U-1006 south of the Faeroe Islands.",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -17583,8 +17583,8 @@
       "date": "1944-10-17",
       "month_day": "10-17",
       "year": "1944",
-      "title": "The infantry landing ships HMCS Prince Henry and HMCS Prince David land liberation forces in Greece",
-      "fact": "",
+      "title": "Canadian landing ships land forces in Greece",
+      "fact": "The infantry landing ships HMCS Prince Henry and HMCS Prince David land liberation forces in Greece.",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -17611,8 +17611,8 @@
       "date": "1940-10-18",
       "month_day": "10-18",
       "year": "1940",
-      "title": "The destroyer HMCS Skeena (D59 later I59) rescues 6 survivors from the torpedoed SS Bruse",
-      "fact": "",
+      "title": "HMCS Skeena rescues survivors of SS Bruse",
+      "fact": "The destroyer HMCS Skeena (D59, later I59) rescues six survivors from the torpedoed SS Bruse.",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -19154,8 +19154,8 @@
       "date": "1910-11-07",
       "month_day": "11-07",
       "year": "1910",
-      "title": "The Apollo Class cruiser HMCS Rainbow arrives at home port of Esquimalt, British Columbia",
-      "fact": "",
+      "title": "HMCS Rainbow arrives at Esquimalt",
+      "fact": "The Apollo class cruiser HMCS Rainbow arrives at her home port of Esquimalt, British Columbia.",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -19353,7 +19353,7 @@
       "date": "1939-11-08",
       "month_day": "11-08",
       "year": "1939",
-      "title": "A Royal Canadian Navy Volunteer Reserve (RCNVR) division is raised in Windsor, Ontario",
+      "title": "RCNVR division established in Windsor, Ontario",
       "fact": "A Royal Canadian Navy Volunteer Reserve (RCNVR) division is raised in Windsor, Ontario. This unit later becomes HMCS Hunter and.",
       "category": "institutional history",
       "priority": "3",
@@ -19438,8 +19438,8 @@
       "date": "1910-11-09",
       "month_day": "11-09",
       "year": "1910",
-      "title": "The naval base at Esquimalt, British Columbia, passes from British to Canadian hands",
-      "fact": "",
+      "title": "Esquimalt naval base passes to Canadian control",
+      "fact": "The naval base at Esquimalt, British Columbia, passes from British to Canadian hands.",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -19856,8 +19856,8 @@
       "date": "1964-11-14",
       "month_day": "11-14",
       "year": "1964",
-      "title": "The support vessel HMCS Cape Scott (101) sails for a scientific expedition to Easter Island",
-      "fact": "",
+      "title": "HMCS Cape Scott sails for Easter Island",
+      "fact": "The support vessel HMCS Cape Scott (101) sails on a scientific expedition to Easter Island.",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -20638,8 +20638,8 @@
       "date": "1936-11-25",
       "month_day": "11-25",
       "year": "1936",
-      "title": "The “S” Class destroyers HMCS Champlain and Vancouver pay off and are sold for scrap",
-      "fact": "",
+      "title": "HMCS Champlain and Vancouver are paid off",
+      "fact": "The S-class destroyers HMCS Champlain and HMCS Vancouver are paid off and sold for scrap.",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -21033,8 +21033,8 @@
       "date": "1954-11-28",
       "month_day": "11-28",
       "year": "1954",
-      "title": "Forty-eight Royal Canadian Navy volunteers commence submarine training in Great Britain",
-      "fact": "",
+      "title": "RCN volunteers begin submarine training in Britain",
+      "fact": "Forty-eight Royal Canadian Navy volunteers commence submarine training in Great Britain.",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -22174,8 +22174,8 @@
       "date": "1955-12-12",
       "month_day": "12-12",
       "year": "1955",
-      "title": "McDonnell F2H-3 Banshee fighter aircraft commence operations in the Royal Canadian Navy",
-      "fact": "",
+      "title": "Banshee fighters begin RCN operations",
+      "fact": "McDonnell F2H-3 Banshee fighter aircraft commence operations in the Royal Canadian Navy.",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -23965,7 +23965,7 @@
       "graphic": "ships-naval-service"
     }
   ],
-  "editorial_revision": "1.4.15 — concise ship commissioning and lifecycle headlines",
-  "editorial_note": "Shortened ship commissioning headlines while preserving descriptive narratives, dates, identifiers, sources and classifications.",
+  "editorial_revision": "v1.4.16: focused concise-headline and narrative separation pass",
+  "editorial_note": "29 targeted editorial changes; historical dates, sources, classifications, graphics and identifiers retained. Source-level verification not performed.",
   "graphic_revision": "v1.4.11: apply approved chronological cutoff (pre-1900 = maritime heritage), institutional Naval Reserve precursor precedence after 1900, and operations versus ship facts. Robert Hampton Gray VC graphic remains a future optional addition; no facts or dates modified. v1.4.12 classification correction: five Mill Cove and Aldergrove records assigned Ships & Naval Service (naval history / ships-naval-service); historical content unchanged."
 }
