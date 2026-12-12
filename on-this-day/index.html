@@ -105,8 +105,8 @@ function card(r,featured=false,archive=false){
  const content=document.createElement('div');content.className='entry-content';
  const meta=document.createElement('div');meta.className='meta';meta.textContent=[archive?r.date:r.year,r.category,(r.collections||[]).join(' · ')].filter(Boolean).join('  ·  ');
  const title=document.createElement('h3');title.textContent=r.title||'Untitled historical entry';
- const fact=document.createElement('p');fact.textContent=r.fact||'';
- content.append(meta,title,fact);
+ content.append(meta,title);
+ if(typeof r.fact==='string' && r.fact.trim()){const fact=document.createElement('p');fact.textContent=r.fact.trim();content.append(fact);}
  const links=(r.links||[]).filter(x=>typeof x==='string'&&x.startsWith('/')&&!x.startsWith('//'));
  if(links.length){const p=document.createElement('p');p.className='related';for(const link of links){const a=document.createElement('a');a.href=link;a.textContent='Read related record →';p.append(a,' ')}content.append(p)}
  div.append(img,content);return div;
@@ -145,7 +145,16 @@ for(const [key,label] of graphicChoices){
  button.addEventListener('click',()=>{browseActivated=true;browseGraphic=key;browseVisible=20;for(const b of browseCategories.children)b.setAttribute('aria-pressed',String(b.dataset.graphic===key));renderBrowse()});
  browseCategories.append(button);
 }
-function browseMatches(r,q){if(!q)return true;const text=[r.title,r.fact,r.year,r.date,r.category,(r.collections||[]).join(' '),r.id].join(' ').toLocaleLowerCase();return q.split(/\s+/).every(word=>text.includes(word))}
+// Match punctuation variants (Qu'Appelle, Qu’Appelle, Qu Appelle, QuAppelle).
+// Normalize both indexed text and visitor input, including accents and apostrophes.
+function searchKey(value){return String(value??'').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLocaleLowerCase().replace(/[^a-z0-9]+/g,'')}
+function browseMatches(r,q){
+ if(!q)return true;
+ const text=[r.title,r.fact,r.year,r.date,r.category,(r.collections||[]).join(' '),r.id].join(' ');
+ const key=searchKey(text);
+ const terms=q.trim().split(/\s+/).map(searchKey).filter(Boolean);
+ return terms.length>0 && terms.every(term=>key.includes(term));
+}
 function renderBrowse(){
  if(!browseActivated){browseResults.replaceChildren();browseSummary.textContent='Enter a search term or select a category to browse historical events.';browseLoadMore.hidden=true;return;}
  const q=browseSearch.value.trim().toLocaleLowerCase();
