@@ -1,5 +1,5 @@
 {
-  "version": "1.4.11",
+  "version": "1.4.12",
   "publication_status": "approved for publication; historical source review closed",
   "days": {
     "01-01": [
@@ -37,7 +37,11 @@
     ],
     "01-13": [
       "VP-0233",
-      "VP-0234"
+      "VP-0234",
+      "VP-U1-015"
+    ],
+    "01-14": [
+      "VP-U1-011"
     ],
     "01-15": [
       "VP-0236",
@@ -133,7 +137,8 @@
     ],
     "02-08": [
       "VP-0279",
-      "VP-0280"
+      "VP-0280",
+      "VP-U1-009"
     ],
     "02-10": [
       "VP-0009",
@@ -165,6 +170,9 @@
     "02-18": [
       "VP-0837",
       "VP-0646"
+    ],
+    "02-20": [
+      "VP-U1-023"
     ],
     "02-21": [
       "VP-0010",
@@ -300,7 +308,8 @@
       "VP-0160",
       "VP-0347",
       "VP-0706",
-      "VP-0565"
+      "VP-0565",
+      "VP-U1-005"
     ],
     "04-01": [
       "VP14-002",
@@ -309,7 +318,8 @@
       "VP-0351",
       "VP-0158",
       "VP-0861",
-      "VP-0292"
+      "VP-0292",
+      "VP-U1-002"
     ],
     "04-03": [
       "VP-0352"
@@ -395,6 +405,9 @@
       "VP-0489",
       "VP-0385"
     ],
+    "04-27": [
+      "VP-U1-016"
+    ],
     "04-28": [
       "VP-0386"
     ],
@@ -416,7 +429,8 @@
       "VP-0483"
     ],
     "05-02": [
-      "VP-0580"
+      "VP-0580",
+      "VP-U1-012"
     ],
     "05-03": [
       "VP-0024",
@@ -455,7 +469,8 @@
       "VP-0411"
     ],
     "05-11": [
-      "VP-0412"
+      "VP-0412",
+      "VP-U1-024"
     ],
     "05-12": [
       "VP-0026",
@@ -507,7 +522,8 @@
       "VP-0030",
       "VP-0440",
       "VP-0441",
-      "VP-0442"
+      "VP-0442",
+      "VP-U1-014"
     ],
     "05-26": [
       "VP14-004",
@@ -523,6 +539,9 @@
       "VP-0448",
       "VP-0741"
     ],
+    "06-01": [
+      "VP-U1-003"
+    ],
     "06-02": [
       "VP-0841",
       "VP-0641"
@@ -532,13 +551,15 @@
     ],
     "06-06": [
       "VP-0032",
-      "VP-0857"
+      "VP-0857",
+      "VP-U1-008"
     ],
     "06-07": [
       "VP-0154"
     ],
     "06-08": [
-      "VP-0465"
+      "VP-0465",
+      "VP-U1-018"
     ],
     "06-09": [
       "VP-0033"
@@ -564,10 +585,14 @@
       "VP-0583"
     ],
     "06-18": [
-      "VP-0832"
+      "VP-0832",
+      "VP-U1-020"
     ],
     "06-20": [
       "VP-0235"
+    ],
+    "06-21": [
+      "VP-U1-019"
     ],
     "06-22": [
       "VP-0257"
@@ -774,7 +799,8 @@
     ],
     "08-10": [
       "VP-0050",
-      "VP-0532"
+      "VP-0532",
+      "VP-U1-004"
     ],
     "08-11": [
       "VP-0534"
@@ -809,7 +835,8 @@
     "08-21": [
       "VP-0051",
       "VP-0546",
-      "VP-0547"
+      "VP-0547",
+      "VP-U1-006"
     ],
     "08-22": [
       "VP-0549",
@@ -911,7 +938,8 @@
       "VP-0112"
     ],
     "09-12": [
-      "VP-0113"
+      "VP-0113",
+      "VP-U1-025"
     ],
     "09-13": [
       "VP-0054",
@@ -920,7 +948,8 @@
     ],
     "09-14": [
       "VP-0116",
-      "VP-0119"
+      "VP-0119",
+      "VP-U1-013"
     ],
     "09-15": [
       "VP-0120",
@@ -995,7 +1024,8 @@
       "VP-0147",
       "VP-0148",
       "VP-0149",
-      "VP-0151"
+      "VP-0151",
+      "VP-U1-021"
     ],
     "10-01": [
       "VP-0190"
@@ -1028,7 +1058,8 @@
       "VP-0590"
     ],
     "10-09": [
-      "VP-0592"
+      "VP-0592",
+      "VP-U1-022"
     ],
     "10-10": [
       "VP-0156",
@@ -1038,7 +1069,11 @@
     ],
     "10-11": [
       "VP-0281",
-      "VP-0570"
+      "VP-0570",
+      "VP-U1-010"
+    ],
+    "10-12": [
+      "VP-U1-007"
     ],
     "10-13": [
       "VP-0834"
@@ -1077,7 +1112,8 @@
       "VP-0613",
       "VP-0610",
       "VP-0611",
-      "VP-0614"
+      "VP-0614",
+      "VP-U1-017"
     ],
     "10-22": [
       "VP-0061",
@@ -1351,12 +1387,14 @@
     ],
     "12-18": [
       "VP-0742",
-      "VP-0318"
+      "VP-0318",
+      "VP-U1-026"
     ],
     "12-19": [
       "VP-0165",
       "VP-0744",
-      "VP-0587"
+      "VP-0587",
+      "VP-U1-001"
     ],
     "12-20": [
       "VP-0082",
@@ -5977,8 +6015,8 @@
       "date": "1970-04-01",
       "month_day": "04-01",
       "year": "1970",
-      "title": "HMCS Algonquin is paid off.",
-      "fact": "HMCS Algonquin is paid off.",
+      "title": "HMCS Algonquin (224) is paid off.",
+      "fact": "HMCS Algonquin (224) is paid off.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -5993,7 +6031,7 @@
         }
       ],
       "review_status": "editorial baseline",
-      "research_notes": "Secondary date extracted from primary entry; verify vessel and date.",
+      "research_notes": "Secondary date extracted from primary entry; verify vessel and date. | Update 1: hull number clarified as (224).",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1970-04-01",
@@ -23219,9 +23257,715 @@
       "end_date": "2026-12-11",
       "display_note": "On This Date",
       "graphic": "tecumseh"
+    },
+    {
+      "id": "VP-U1-001",
+      "date": "1967-12-19",
+      "month_day": "12-19",
+      "year": "1967",
+      "title": "CFS Mill Cove is officially commissioned",
+      "fact": "Canadian Forces Radio Station Mill Cove, Nova Scotia, is officially commissioned. The radio facility later continues operating remotely after its formal station designation ends.",
+      "category": "institutional history",
+      "priority": "3",
+      "collections": [
+        "RCN",
+        "CAF"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "reference": "Jerry Proc, Naval Radio History; On This Day Update 1"
+        }
+      ],
+      "review_status": "intake addition; editorial review pending",
+      "research_notes": "Date and detail from intake; not independently source-verified",
+      "source_status": "user-supplied",
+      "date_precision": "day",
+      "end_date": "1967-12-19",
+      "display_note": "On This Date",
+      "graphic": "tecumseh"
+    },
+    {
+      "id": "VP-U1-002",
+      "date": "1996-04-01",
+      "month_day": "04-01",
+      "year": "1996",
+      "title": "CFS Mill Cove ceases as a designated Canadian Forces Station",
+      "fact": "CFS Mill Cove ceases operating under its formal Canadian Forces Station designation. The radio facilities continue to operate remotely; the change does not mark the end of radio operations at Mill Cove.",
+      "category": "institutional history",
+      "priority": "3",
+      "collections": [
+        "RCN",
+        "CAF"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "reference": "Jerry Proc, Naval Radio History; user firsthand operational context"
+        }
+      ],
+      "review_status": "intake addition; editorial review pending",
+      "research_notes": "Date and detail from intake; not independently source-verified",
+      "source_status": "user-supplied",
+      "date_precision": "day",
+      "end_date": "1996-04-01",
+      "display_note": "On This Date",
+      "graphic": "tecumseh"
+    },
+    {
+      "id": "VP-U1-003",
+      "date": "1955-06-01",
+      "month_day": "06-01",
+      "year": "1955",
+      "title": "HMC NRS Aldergrove is commissioned",
+      "fact": "The Aldergrove receiving site and Matsqui transmitting site are amalgamated and commissioned as Her Majesty’s Canadian Naval Radio Station Aldergrove.",
+      "category": "institutional history",
+      "priority": "3",
+      "collections": [
+        "RCN"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "reference": "Jerry Proc, Naval Radio History; On This Day Update 1"
+        }
+      ],
+      "review_status": "intake addition; editorial review pending",
+      "research_notes": "Date and detail from intake; not independently source-verified",
+      "source_status": "user-supplied",
+      "date_precision": "day",
+      "end_date": "1955-06-01",
+      "display_note": "On This Date",
+      "graphic": "tecumseh"
+    },
+    {
+      "id": "VP-U1-004",
+      "date": "1967-08-10",
+      "month_day": "08-10",
+      "year": "1967",
+      "title": "HMC NRS Aldergrove is redesignated CFS Aldergrove",
+      "fact": "Her Majesty’s Canadian Naval Radio Station Aldergrove is renamed Canadian Forces Station Aldergrove in the period of Canadian Forces unification.",
+      "category": "institutional history",
+      "priority": "3",
+      "collections": [
+        "RCN",
+        "CAF"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "reference": "On This Day Update 1"
+        }
+      ],
+      "review_status": "intake addition; editorial review pending",
+      "research_notes": "Date and detail from intake; not independently source-verified",
+      "source_status": "user-supplied",
+      "date_precision": "day",
+      "end_date": "1967-08-10",
+      "display_note": "On This Date",
+      "graphic": "tecumseh"
+    },
+    {
+      "id": "VP-U1-005",
+      "date": "1996-03-31",
+      "month_day": "03-31",
+      "year": "1996",
+      "title": "CFS Aldergrove is disbanded as an independent station",
+      "fact": "Following defence reductions and automation, CFS Aldergrove is disbanded as an independent station and its radio facilities continue under remote control as a detachment of CFB Esquimalt. The site remains an operational radio facility.",
+      "category": "institutional history",
+      "priority": "3",
+      "collections": [
+        "RCN",
+        "CAF"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "reference": "Jerry Proc, Naval Radio History; user operational context"
+        }
+      ],
+      "review_status": "intake addition; editorial review pending",
+      "research_notes": "Date and detail from intake; not independently source-verified",
+      "source_status": "user-supplied",
+      "date_precision": "day",
+      "end_date": "1996-03-31",
+      "display_note": "On This Date",
+      "graphic": "tecumseh"
+    },
+    {
+      "id": "VP-U1-006",
+      "date": "1933-08-21",
+      "month_day": "08-21",
+      "year": "1933",
+      "title": "HMS Foxhound (later HMCS Qu’Appelle) is laid down",
+      "fact": "The River-class destroyer HMS Foxhound, later transferred to Canada as HMCS Qu’Appelle (H69), is laid down.",
+      "category": "ship lifecycle",
+      "priority": "3",
+      "collections": [
+        "RCN"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "reference": "On This Day Update 1 (user-supplied research notes)"
+        }
+      ],
+      "review_status": "intake addition; editorial review pending",
+      "research_notes": "Date and detail from intake; not independently source-verified",
+      "source_status": "user-supplied",
+      "date_precision": "day",
+      "end_date": "1933-08-21",
+      "display_note": "On This Date",
+      "graphic": "ships-naval-service"
+    },
+    {
+      "id": "VP-U1-007",
+      "date": "1934-10-12",
+      "month_day": "10-12",
+      "year": "1934",
+      "title": "HMS Foxhound (later HMCS Qu’Appelle) is launched",
+      "fact": "HMS Foxhound, later HMCS Qu’Appelle (H69), is launched.",
+      "category": "ship lifecycle",
+      "priority": "3",
+      "collections": [
+        "RCN"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "reference": "On This Day Update 1 (user-supplied research notes)"
+        }
+      ],
+      "review_status": "intake addition; editorial review pending",
+      "research_notes": "Date and detail from intake; not independently source-verified",
+      "source_status": "user-supplied",
+      "date_precision": "day",
+      "end_date": "1934-10-12",
+      "display_note": "On This Date",
+      "graphic": "ships-naval-service"
+    },
+    {
+      "id": "VP-U1-008",
+      "date": "1935-06-06",
+      "month_day": "06-06",
+      "year": "1935",
+      "title": "HMS Foxhound commissions into the Royal Navy",
+      "fact": "HMS Foxhound, the destroyer later commissioned into the RCN as HMCS Qu’Appelle (H69), enters Royal Navy service.",
+      "category": "ship lifecycle",
+      "priority": "3",
+      "collections": [
+        "RCN"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "reference": "On This Day Update 1 (user-supplied research notes)"
+        }
+      ],
+      "review_status": "intake addition; editorial review pending",
+      "research_notes": "Date and detail from intake; not independently source-verified",
+      "source_status": "user-supplied",
+      "date_precision": "day",
+      "end_date": "1935-06-06",
+      "display_note": "On This Date",
+      "graphic": "ships-naval-service"
+    },
+    {
+      "id": "VP-U1-009",
+      "date": "1944-02-08",
+      "month_day": "02-08",
+      "year": "1944",
+      "title": "HMCS Qu’Appelle (H69) commissions into the RCN",
+      "fact": "The former HMS Foxhound commissions into the Royal Canadian Navy as HMCS Qu’Appelle (H69).",
+      "category": "ship lifecycle",
+      "priority": "3",
+      "collections": [
+        "RCN"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "reference": "On This Day Update 1 (user-supplied research notes)"
+        }
+      ],
+      "review_status": "intake addition; editorial review pending",
+      "research_notes": "Date and detail from intake; not independently source-verified",
+      "source_status": "user-supplied",
+      "date_precision": "day",
+      "end_date": "1944-02-08",
+      "display_note": "On This Date",
+      "graphic": "ships-naval-service"
+    },
+    {
+      "id": "VP-U1-010",
+      "date": "1945-10-11",
+      "month_day": "10-11",
+      "year": "1945",
+      "title": "HMCS Qu’Appelle (H69) is paid off",
+      "fact": "The River-class destroyer HMCS Qu’Appelle (H69) is paid off; the intake notes its removal from service records in June 1946.",
+      "category": "ship lifecycle",
+      "priority": "3",
+      "collections": [
+        "RCN"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "reference": "On This Day Update 1 (user-supplied research notes)"
+        }
+      ],
+      "review_status": "intake addition; editorial review pending",
+      "research_notes": "Date and detail from intake; not independently source-verified",
+      "source_status": "user-supplied",
+      "date_precision": "day",
+      "end_date": "1945-10-11",
+      "display_note": "On This Date",
+      "graphic": "ships-naval-service"
+    },
+    {
+      "id": "VP-U1-011",
+      "date": "1960-01-14",
+      "month_day": "01-14",
+      "year": "1960",
+      "title": "HMCS Qu’Appelle (DDE 264) is laid down",
+      "fact": "The Mackenzie-class destroyer escort HMCS Qu’Appelle (DDE 264) is laid down.",
+      "category": "ship lifecycle",
+      "priority": "3",
+      "collections": [
+        "RCN"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "reference": "On This Day Update 1 (user-supplied research notes)"
+        }
+      ],
+      "review_status": "intake addition; editorial review pending",
+      "research_notes": "Date and detail from intake; not independently source-verified",
+      "source_status": "user-supplied",
+      "date_precision": "day",
+      "end_date": "1960-01-14",
+      "display_note": "On This Date",
+      "graphic": "ships-naval-service"
+    },
+    {
+      "id": "VP-U1-012",
+      "date": "1962-05-02",
+      "month_day": "05-02",
+      "year": "1962",
+      "title": "HMCS Qu’Appelle (DDE 264) is launched",
+      "fact": "The Mackenzie-class destroyer escort HMCS Qu’Appelle (DDE 264) is launched.",
+      "category": "ship lifecycle",
+      "priority": "3",
+      "collections": [
+        "RCN"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "reference": "On This Day Update 1 (user-supplied research notes)"
+        }
+      ],
+      "review_status": "intake addition; editorial review pending",
+      "research_notes": "Date and detail from intake; not independently source-verified",
+      "source_status": "user-supplied",
+      "date_precision": "day",
+      "end_date": "1962-05-02",
+      "display_note": "On This Date",
+      "graphic": "ships-naval-service"
+    },
+    {
+      "id": "VP-U1-013",
+      "date": "1963-09-14",
+      "month_day": "09-14",
+      "year": "1963",
+      "title": "HMCS Qu’Appelle (DDE 264) is commissioned",
+      "fact": "HMCS Qu’Appelle (DDE 264) commissions into the Royal Canadian Navy.",
+      "category": "ship lifecycle",
+      "priority": "3",
+      "collections": [
+        "RCN"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "reference": "On This Day Update 1 (user-supplied research notes)"
+        }
+      ],
+      "review_status": "intake addition; editorial review pending",
+      "research_notes": "Date and detail from intake; not independently source-verified",
+      "source_status": "user-supplied",
+      "date_precision": "day",
+      "end_date": "1963-09-14",
+      "display_note": "On This Date",
+      "graphic": "ships-naval-service"
+    },
+    {
+      "id": "VP-U1-014",
+      "date": "1983-05-25",
+      "month_day": "05-25",
+      "year": "1983",
+      "title": "HMCS Qu’Appelle (DDE 264) begins DELEX refit",
+      "fact": "HMCS Qu’Appelle (DDE 264) begins its Destroyer Life Extension (DELEX) refit, which runs until 13 January 1984.",
+      "category": "ship lifecycle",
+      "priority": "3",
+      "collections": [
+        "RCN"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "reference": "On This Day Update 1 (user-supplied research notes)"
+        }
+      ],
+      "review_status": "intake addition; editorial review pending",
+      "research_notes": "Date and detail from intake; not independently source-verified",
+      "source_status": "user-supplied",
+      "date_precision": "day",
+      "end_date": "1983-05-25",
+      "display_note": "On This Date",
+      "graphic": "ships-naval-service"
+    },
+    {
+      "id": "VP-U1-015",
+      "date": "1984-01-13",
+      "month_day": "01-13",
+      "year": "1984",
+      "title": "HMCS Qu’Appelle (DDE 264) completes DELEX refit",
+      "fact": "HMCS Qu’Appelle (DDE 264) completes the DELEX refit begun on 25 May 1983.",
+      "category": "ship lifecycle",
+      "priority": "3",
+      "collections": [
+        "RCN"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "reference": "On This Day Update 1 (user-supplied research notes)"
+        }
+      ],
+      "review_status": "intake addition; editorial review pending",
+      "research_notes": "Date and detail from intake; not independently source-verified",
+      "source_status": "user-supplied",
+      "date_precision": "day",
+      "end_date": "1984-01-13",
+      "display_note": "On This Date",
+      "graphic": "ships-naval-service"
+    },
+    {
+      "id": "VP-U1-016",
+      "date": "1940-04-27",
+      "month_day": "04-27",
+      "year": "1940",
+      "title": "HMCS Chaleur (Z20/J20) is commissioned",
+      "fact": "The Second World War patrol vessel and tender HMCS Chaleur (Z20/J20) is commissioned.",
+      "category": "ship lifecycle",
+      "priority": "3",
+      "collections": [
+        "RCN"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "reference": "On This Day Update 1 (user-supplied research notes)"
+        }
+      ],
+      "review_status": "intake addition; editorial review pending",
+      "research_notes": "Date and detail from intake; not independently source-verified",
+      "source_status": "user-supplied",
+      "date_precision": "day",
+      "end_date": "1940-04-27",
+      "display_note": "On This Date",
+      "graphic": "ships-naval-service"
+    },
+    {
+      "id": "VP-U1-017",
+      "date": "1945-10-21",
+      "month_day": "10-21",
+      "year": "1945",
+      "title": "HMCS Chaleur (Z20/J20) is paid off",
+      "fact": "The Second World War patrol vessel and tender HMCS Chaleur (Z20/J20) is paid off.",
+      "category": "ship lifecycle",
+      "priority": "3",
+      "collections": [
+        "RCN"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "reference": "On This Day Update 1 (user-supplied research notes)"
+        }
+      ],
+      "review_status": "intake addition; editorial review pending",
+      "research_notes": "Date and detail from intake; not independently source-verified",
+      "source_status": "user-supplied",
+      "date_precision": "day",
+      "end_date": "1945-10-21",
+      "display_note": "On This Date",
+      "graphic": "ships-naval-service"
+    },
+    {
+      "id": "VP-U1-018",
+      "date": "1951-06-08",
+      "month_day": "06-08",
+      "year": "1951",
+      "title": "HMCS Chaleur (MCB 144) is laid down",
+      "fact": "The Bay-class minesweeper HMCS Chaleur (MCB 144) is laid down.",
+      "category": "ship lifecycle",
+      "priority": "3",
+      "collections": [
+        "RCN"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "reference": "On This Day Update 1 (user-supplied research notes)"
+        }
+      ],
+      "review_status": "intake addition; editorial review pending",
+      "research_notes": "Date and detail from intake; not independently source-verified",
+      "source_status": "user-supplied",
+      "date_precision": "day",
+      "end_date": "1951-06-08",
+      "display_note": "On This Date",
+      "graphic": "ships-naval-service"
+    },
+    {
+      "id": "VP-U1-019",
+      "date": "1952-06-21",
+      "month_day": "06-21",
+      "year": "1952",
+      "title": "HMCS Chaleur (MCB 144) is launched",
+      "fact": "The Bay-class minesweeper HMCS Chaleur (MCB 144) is launched.",
+      "category": "ship lifecycle",
+      "priority": "3",
+      "collections": [
+        "RCN"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "reference": "On This Day Update 1 (user-supplied research notes)"
+        }
+      ],
+      "review_status": "intake addition; editorial review pending",
+      "research_notes": "Date and detail from intake; not independently source-verified",
+      "source_status": "user-supplied",
+      "date_precision": "day",
+      "end_date": "1952-06-21",
+      "display_note": "On This Date",
+      "graphic": "ships-naval-service"
+    },
+    {
+      "id": "VP-U1-020",
+      "date": "1954-06-18",
+      "month_day": "06-18",
+      "year": "1954",
+      "title": "HMCS Chaleur (MCB 144) is commissioned",
+      "fact": "The Bay-class minesweeper HMCS Chaleur (MCB 144) is commissioned.",
+      "category": "ship lifecycle",
+      "priority": "3",
+      "collections": [
+        "RCN"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "reference": "On This Day Update 1 (user-supplied research notes)"
+        }
+      ],
+      "review_status": "intake addition; editorial review pending",
+      "research_notes": "Date and detail from intake; not independently source-verified",
+      "source_status": "user-supplied",
+      "date_precision": "day",
+      "end_date": "1954-06-18",
+      "display_note": "On This Date",
+      "graphic": "ships-naval-service"
+    },
+    {
+      "id": "VP-U1-021",
+      "date": "1954-09-30",
+      "month_day": "09-30",
+      "year": "1954",
+      "title": "HMCS Chaleur (MCB 144) is paid off",
+      "fact": "HMCS Chaleur (MCB 144) is paid off before transfer to the French Navy.",
+      "category": "ship lifecycle",
+      "priority": "3",
+      "collections": [
+        "RCN"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "reference": "On This Day Update 1 (user-supplied research notes)"
+        }
+      ],
+      "review_status": "intake addition; editorial review pending",
+      "research_notes": "Date and detail from intake; not independently source-verified",
+      "source_status": "user-supplied",
+      "date_precision": "day",
+      "end_date": "1954-09-30",
+      "display_note": "On This Date",
+      "graphic": "ships-naval-service"
+    },
+    {
+      "id": "VP-U1-022",
+      "date": "1954-10-09",
+      "month_day": "10-09",
+      "year": "1954",
+      "title": "HMCS Chaleur (MCB 144) transfers to the French Navy",
+      "fact": "The former HMCS Chaleur (MCB 144) transfers to the French Navy and is renamed La Dieppoise.",
+      "category": "ship lifecycle",
+      "priority": "3",
+      "collections": [
+        "RCN"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "reference": "On This Day Update 1 (user-supplied research notes)"
+        }
+      ],
+      "review_status": "intake addition; editorial review pending",
+      "research_notes": "Date and detail from intake; not independently source-verified",
+      "source_status": "user-supplied",
+      "date_precision": "day",
+      "end_date": "1954-10-09",
+      "display_note": "On This Date",
+      "graphic": "ships-naval-service"
+    },
+    {
+      "id": "VP-U1-023",
+      "date": "1956-02-20",
+      "month_day": "02-20",
+      "year": "1956",
+      "title": "HMCS Chaleur (MCB 164) is laid down",
+      "fact": "The Bay-class minesweeper and patrol vessel HMCS Chaleur (MCB 164) is laid down.",
+      "category": "ship lifecycle",
+      "priority": "3",
+      "collections": [
+        "RCN"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "reference": "On This Day Update 1 (user-supplied research notes)"
+        }
+      ],
+      "review_status": "intake addition; editorial review pending",
+      "research_notes": "Date and detail from intake; not independently source-verified",
+      "source_status": "user-supplied",
+      "date_precision": "day",
+      "end_date": "1956-02-20",
+      "display_note": "On This Date",
+      "graphic": "ships-naval-service"
+    },
+    {
+      "id": "VP-U1-024",
+      "date": "1957-05-11",
+      "month_day": "05-11",
+      "year": "1957",
+      "title": "HMCS Chaleur (MCB 164) is launched",
+      "fact": "HMCS Chaleur (MCB 164) is launched.",
+      "category": "ship lifecycle",
+      "priority": "3",
+      "collections": [
+        "RCN"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "reference": "On This Day Update 1 (user-supplied research notes)"
+        }
+      ],
+      "review_status": "intake addition; editorial review pending",
+      "research_notes": "Date and detail from intake; not independently source-verified",
+      "source_status": "user-supplied",
+      "date_precision": "day",
+      "end_date": "1957-05-11",
+      "display_note": "On This Date",
+      "graphic": "ships-naval-service"
+    },
+    {
+      "id": "VP-U1-025",
+      "date": "1957-09-12",
+      "month_day": "09-12",
+      "year": "1957",
+      "title": "HMCS Chaleur (MCB 164) is commissioned",
+      "fact": "HMCS Chaleur (MCB 164) is commissioned.",
+      "category": "ship lifecycle",
+      "priority": "3",
+      "collections": [
+        "RCN"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "reference": "On This Day Update 1 (user-supplied research notes)"
+        }
+      ],
+      "review_status": "intake addition; editorial review pending",
+      "research_notes": "Date and detail from intake; not independently source-verified",
+      "source_status": "user-supplied",
+      "date_precision": "day",
+      "end_date": "1957-09-12",
+      "display_note": "On This Date",
+      "graphic": "ships-naval-service"
+    },
+    {
+      "id": "VP-U1-026",
+      "date": "1998-12-18",
+      "month_day": "12-18",
+      "year": "1998",
+      "title": "HMCS Chaleur (MCB 164) is paid off",
+      "fact": "HMCS Chaleur (MCB 164) is paid off.",
+      "category": "ship lifecycle",
+      "priority": "3",
+      "collections": [
+        "RCN"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "reference": "On This Day Update 1 (user-supplied research notes)"
+        }
+      ],
+      "review_status": "intake addition; editorial review pending",
+      "research_notes": "Date and detail from intake; not independently source-verified",
+      "source_status": "user-supplied",
+      "date_precision": "day",
+      "end_date": "1998-12-18",
+      "display_note": "On This Date",
+      "graphic": "ships-naval-service"
     }
   ],
-  "editorial_revision": "v1.4.8: added 11 December 2026 Voice Pipe On This Day live launch event (VP-0900)",
-  "editorial_note": "Historical source review closed; project launch record added 11 December 2026.",
+  "editorial_revision": "v1.4.12: Update 1, 26 dated additions and one Algonquin hull-number correction; existing Qu’Appelle 4 April 1992 entry retained.",
+  "editorial_note": "Update 1 entries from user intake; source-level verification of new events remains pending. Formal station status distinguished from continued remote radio operations.",
   "graphic_revision": "v1.4.11: apply approved chronological cutoff (pre-1900 = maritime heritage), institutional Naval Reserve precursor precedence after 1900, and operations versus ship facts. Robert Hampton Gray VC graphic remains a future optional addition; no facts or dates modified."
 }
