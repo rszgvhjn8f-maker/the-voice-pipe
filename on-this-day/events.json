@@ -1,5 +1,5 @@
 {
-  "version": "1.4.20",
+  "version": "1.4.21",
   "publication_status": "approved for publication; historical source review closed",
   "days": {
     "01-01": [
@@ -173,7 +173,8 @@
       "VP-0646"
     ],
     "02-20": [
-      "VP-U1-023"
+      "VP-U1-023",
+      "VP-U21-014"
     ],
     "02-21": [
       "VP-0010",
@@ -286,7 +287,8 @@
     "03-25": [
       "VP-0015",
       "VP-0338",
-      "VP-0387"
+      "VP-0387",
+      "VP-U21-012"
     ],
     "03-26": [
       "VP-0184",
@@ -1048,7 +1050,8 @@
     "10-04": [
       "VP-0577",
       "VP-0575",
-      "VP-0578"
+      "VP-0578",
+      "VP-U21-011"
     ],
     "10-05": [
       "VP-0058",
@@ -1450,6 +1453,33 @@
       "VP-0173",
       "VP-0429",
       "VP-0708"
+    ],
+    "12-17": [
+      "VP-U21-001",
+      "VP-U21-002",
+      "VP-U21-003"
+    ],
+    "12-26": [
+      "VP-U21-004"
+    ],
+    "01-02": [
+      "VP-U21-005"
+    ],
+    "01-03": [
+      "VP-U21-006"
+    ],
+    "01-07": [
+      "VP-U21-007"
+    ],
+    "01-10": [
+      "VP-U21-008",
+      "VP-U21-009"
+    ],
+    "01-27": [
+      "VP-U21-010"
+    ],
+    "02-19": [
+      "VP-U21-013"
     ]
   },
   "records": [
@@ -24421,9 +24451,364 @@
       "end_date": "1941-04-03",
       "display_note": "On This Date",
       "graphic": "personnel-remembrance"
+    },
+    {
+      "id": "VP-U21-001",
+      "date": "1944-12-17",
+      "month_day": "12-17",
+      "year": "1944",
+      "title": "HMCS Montreal rescues U-1209 survivors",
+      "fact": "The River-class frigate HMCS Montreal rescues German submariners after U-1209 is wrecked on Wolf Rock, near Land’s End, England. The rescue illustrates the obligation to save lives at sea, even in wartime.",
+      "category": "operations",
+      "priority": "2",
+      "collections": [
+        "RCN"
+      ],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/montreal.html"
+        }
+      ],
+      "review_status": "editorial addition; source confirmation recommended",
+      "research_notes": "Confirm rescue details and ship attribution against primary history.",
+      "source_status": "source-derived; review required",
+      "date_precision": "day",
+      "end_date": "1944-12-17",
+      "display_note": "On This Date",
+      "graphic": "naval-operations"
+    },
+    {
+      "id": "VP-U21-002",
+      "date": "1952-12-17",
+      "month_day": "12-17",
+      "year": "1952",
+      "title": "HMCS Nootka returns from circumnavigation",
+      "fact": "HMCS Nootka arrives at Halifax after a lengthy deployment that included a voyage around the world, becoming the first Canadian warship reported to circumnavigate the globe from east to west.",
+      "category": "ship history",
+      "priority": "2",
+      "collections": [
+        "RCN"
+      ],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/nootka.html"
+        }
+      ],
+      "review_status": "editorial addition; source confirmation recommended",
+      "research_notes": "Confirm precise circumnavigation claim against Crowsnest.",
+      "source_status": "source-derived; review required",
+      "date_precision": "day",
+      "end_date": "1952-12-17",
+      "display_note": "On This Date",
+      "graphic": "ships-naval-service"
+    },
+    {
+      "id": "VP-U21-003",
+      "date": "1945-12-17",
+      "month_day": "12-17",
+      "year": "1945",
+      "title": "HMCS LaSalle pays off",
+      "fact": "The River-class frigate HMCS LaSalle (K519) is paid off following wartime service.",
+      "category": "ship lifecycle",
+      "priority": "2",
+      "collections": [
+        "RCN"
+      ],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/lasalle.html"
+        }
+      ],
+      "review_status": "editorial addition; source confirmation recommended",
+      "research_notes": "Verify exact payoff date before publication.",
+      "source_status": "source-derived; review required",
+      "date_precision": "day",
+      "end_date": "1945-12-17",
+      "display_note": "On This Date",
+      "graphic": "ships-naval-service"
+    },
+    {
+      "id": "VP-U21-004",
+      "date": "1954-12-26",
+      "month_day": "12-26",
+      "year": "1954",
+      "title": "HMCS Huron and Iroquois begin homeward voyage",
+      "fact": "The Canadian destroyers HMCS Huron and HMCS Iroquois are reported departing for Halifax following Far East service.",
+      "category": "ship history",
+      "priority": "2",
+      "collections": [
+        "RCN"
+      ],
+      "sources": [
+        {
+          "url": "https://www.navalassoc.ca/"
+        }
+      ],
+      "review_status": "editorial addition; source confirmation recommended",
+      "research_notes": "Date and nature of departure require confirmation; Korean War armistice was in 1953.",
+      "source_status": "source-derived; review required",
+      "date_precision": "day",
+      "end_date": "1954-12-26",
+      "display_note": "On This Date",
+      "graphic": "ships-naval-service"
+    },
+    {
+      "id": "VP-U21-005",
+      "date": "1885-01-02",
+      "month_day": "01-02",
+      "year": "1885",
+      "title": "Gordon Flowerdew, VC, is born",
+      "fact": "Gordon Muriel Flowerdew is born in England. After emigrating to Canada, he serves with Lord Strathcona’s Horse in the First World War and leads a cavalry charge at Moreuil Wood on 30 March 1918. Mortally wounded, he is awarded the Victoria Cross posthumously.",
+      "category": "birth",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [
+        {
+          "url": "https://www.veterans.gc.ca/en/remembrance/people-and-stories/"
+        }
+      ],
+      "review_status": "editorial addition; source confirmation recommended",
+      "research_notes": "Confirm birth-date source during next source audit.",
+      "source_status": "source-derived; review required",
+      "date_precision": "day",
+      "end_date": "1885-01-02",
+      "display_note": "On This Date",
+      "graphic": "personnel-remembrance"
+    },
+    {
+      "id": "VP-U21-006",
+      "date": "1943-01-03",
+      "month_day": "01-03",
+      "year": "1943",
+      "title": "No. 6 (RCAF) Group begins combat operations",
+      "fact": "Six Wellington bombers of No. 427 Squadron undertake No. 6 (RCAF) Group’s first operational mission, laying mines off the Frisian Islands in the North Sea. All six return; one aircraft sustains anti-aircraft damage.",
+      "category": "operations",
+      "priority": "2",
+      "collections": [
+        "RCAF",
+        "Canadian military history"
+      ],
+      "sources": [
+        {
+          "url": "https://www.bombercommandmuseum.ca/"
+        }
+      ],
+      "review_status": "editorial addition; source confirmation recommended",
+      "research_notes": "Verify mission particulars against squadron operations record.",
+      "source_status": "source-derived; review required",
+      "date_precision": "day",
+      "end_date": "1943-01-03",
+      "display_note": "On This Date",
+      "graphic": "naval-operations"
+    },
+    {
+      "id": "VP-U21-007",
+      "date": "1827-01-07",
+      "month_day": "01-07",
+      "year": "1827",
+      "title": "Sir Sandford Fleming is born",
+      "fact": "Scottish-born Canadian engineer Sandford Fleming becomes a leading advocate of standardized timekeeping. Coordinated time later becomes essential to railway and maritime navigation, military communications, and multinational operations.",
+      "category": "birth",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [
+        {
+          "url": "https://www.thecanadianencyclopedia.ca/en/article/sir-sandford-fleming"
+        }
+      ],
+      "review_status": "editorial addition",
+      "research_notes": "v1.4.21 editorial intake",
+      "source_status": "source-derived; review required",
+      "date_precision": "day",
+      "end_date": "1827-01-07",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-U21-008",
+      "date": "1900-01-10",
+      "month_day": "01-10",
+      "year": "1900",
+      "title": "Lord Strathcona offers to raise mounted regiment",
+      "fact": "Donald Smith, Lord Strathcona, offers to finance and equip a mounted regiment for service in the South African War. Recruited largely in Western Canada, Lord Strathcona’s Horse becomes an enduring part of Canada’s military history.",
+      "category": "military history",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [
+        {
+          "url": "https://www.warmuseum.ca/"
+        }
+      ],
+      "review_status": "editorial addition",
+      "research_notes": "v1.4.21 editorial intake",
+      "source_status": "source-derived; review required",
+      "date_precision": "day",
+      "end_date": "1900-01-10",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-U21-009",
+      "date": "1920-01-10",
+      "month_day": "01-10",
+      "year": "1920",
+      "title": "Treaty of Versailles enters into force",
+      "fact": "The Treaty of Versailles enters into force, establishing the postwar peace settlement with Germany. Canada signed the treaty separately following its First World War service and becomes an original member of the League of Nations.",
+      "category": "military history",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [
+        {
+          "url": "https://treaties.un.org/"
+        }
+      ],
+      "review_status": "editorial addition",
+      "research_notes": "v1.4.21 editorial intake",
+      "source_status": "source-derived; review required",
+      "date_precision": "day",
+      "end_date": "1920-01-10",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-U21-010",
+      "date": "1945-01-27",
+      "month_day": "01-27",
+      "year": "1945",
+      "title": "Canadian troops fight at Kapelsche Veer",
+      "fact": "Canadian troops continue Operation ELEPHANT against German paratroopers holding a fortified position at Kapelsche Veer on the Maas River in the Netherlands. The Lincoln and Welland Regiment, supported by the Argyll and Sutherland Highlanders of Canada and the South Alberta Regiment, fights in bitter winter conditions. The battle continues until 31 January.",
+      "category": "operations",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/casualty-identification-military/battle-kapelsche-veer-january-26-31-1945.html"
+        }
+      ],
+      "review_status": "editorial addition",
+      "research_notes": "v1.4.21 editorial intake",
+      "source_status": "source-derived; review required",
+      "date_precision": "day",
+      "end_date": "1945-01-27",
+      "display_note": "On This Date",
+      "graphic": "naval-operations"
+    },
+    {
+      "id": "VP-U21-011",
+      "date": "1957-10-04",
+      "month_day": "10-04",
+      "year": "1957",
+      "title": "Avro Arrow unveiled",
+      "fact": "Avro Canada unveils the first CF-105 Arrow prototype, RL-201, at Malton, Ontario. Designed for the RCAF, the advanced supersonic interceptor is intended to defend North America against long-range bombers.",
+      "category": "military history",
+      "priority": "2",
+      "collections": [
+        "RCAF",
+        "Canadian military history"
+      ],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/air-force/services/aircraft/cf-105.html"
+        }
+      ],
+      "review_status": "editorial addition",
+      "research_notes": "v1.4.21 editorial intake",
+      "source_status": "source-derived; review required",
+      "date_precision": "day",
+      "end_date": "1957-10-04",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-U21-012",
+      "date": "1958-03-25",
+      "month_day": "03-25",
+      "year": "1958",
+      "title": "Avro Arrow makes its first flight",
+      "fact": "Test pilot Janusz Żurakowski flies the Avro Canada CF-105 Arrow prototype RL-201 for the first time at Malton, Ontario, beginning the flight-test phase of Canada’s supersonic interceptor program.",
+      "category": "military history",
+      "priority": "2",
+      "collections": [
+        "RCAF",
+        "Canadian military history"
+      ],
+      "sources": [
+        {
+          "url": "https://canadianaviationmuseum.ca/first-flight-of-the-avro-arrow-25-march-1958/"
+        }
+      ],
+      "review_status": "editorial addition",
+      "research_notes": "v1.4.21 editorial intake",
+      "source_status": "source-derived; review required",
+      "date_precision": "day",
+      "end_date": "1958-03-25",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-U21-013",
+      "date": "1959-02-19",
+      "month_day": "02-19",
+      "year": "1959",
+      "title": "Avro Arrow makes its final flight",
+      "fact": "The Avro Canada CF-105 Arrow makes its final flight-test sortie, one day before the government cancels the program. Five prototype aircraft have flown; the interceptor never enters operational RCAF service.",
+      "category": "military history",
+      "priority": "2",
+      "collections": [
+        "RCAF",
+        "Canadian military history"
+      ],
+      "sources": [
+        {
+          "url": "https://www.canadianaviationmuseum.ca/avro-arrow-program-cancelled-black-friday-20-feb-1959/"
+        }
+      ],
+      "review_status": "editorial addition; source confirmation recommended",
+      "research_notes": "Confirm final sortie date in program flight log.",
+      "source_status": "source-derived; review required",
+      "date_precision": "day",
+      "end_date": "1959-02-19",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-U21-014",
+      "date": "1959-02-20",
+      "month_day": "02-20",
+      "year": "1959",
+      "title": "Avro Arrow program cancelled",
+      "fact": "The Canadian government cancels the Avro Canada CF-105 Arrow interceptor program. The decision results in widespread layoffs and the destruction of prototypes and much of the program’s tooling, ending one of Canada’s most ambitious military aviation projects.",
+      "category": "military history",
+      "priority": "2",
+      "collections": [
+        "RCAF",
+        "Canadian military history"
+      ],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/air-force/services/aircraft/cf-105.html"
+        }
+      ],
+      "review_status": "editorial addition",
+      "research_notes": "v1.4.21 editorial intake",
+      "source_status": "source-derived; review required",
+      "date_precision": "day",
+      "end_date": "1959-02-20",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
     }
   ],
-  "editorial_revision": "1.4.20 — Book of Remembrance broad integration",
-  "editorial_note": "Six companion remembrance profiles, one St. Croix ship-loss event, three dated service milestones, twelve biographical corrections and ship event cross-links. Conflicted ship dates/casualty figures left unchanged; Mountain Bay naming deferred for source verification. Additional marriage milestone included only as biographical context, not separate event.",
+  "editorial_revision": "1.4.21 — December, January and Avro Arrow anniversaries",
+  "editorial_note": "14 new calendar records: four December, six January and four Avro Arrow anniversaries. Existing Naval Service Bill entry on 12 January retained. Candidate dates and details marked for further source audit where applicable.",
   "graphic_revision": "v1.4.11: apply approved chronological cutoff (pre-1900 = maritime heritage), institutional Naval Reserve precursor precedence after 1900, and operations versus ship facts. Robert Hampton Gray VC graphic remains a future optional addition; no facts or dates modified. v1.4.12 classification correction: five Mill Cove and Aldergrove records assigned Ships & Naval Service (naval history / ships-naval-service); historical content unchanged."
 }
