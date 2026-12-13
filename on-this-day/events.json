@@ -1,5 +1,5 @@
 {
-  "version": "1.4.44",
+  "version": "1.4.46",
   "publication_status": "educational editorial edition — all 366 calendar dates covered",
   "days": {
     "01-01": [
@@ -52,10 +52,13 @@
     ],
     "01-13": [
       "VP-0233",
-      "VP-U1-015"
+      "VP-U1-015",
+      "VP-1213"
     ],
     "01-14": [
-      "VP-U1-011"
+      "VP-U1-011",
+      "VP-1211",
+      "VP-1212"
     ],
     "01-15": [
       "VP-0236",
@@ -347,7 +350,8 @@
       "VP-0334"
     ],
     "03-22": [
-      "VP-0014"
+      "VP-0014",
+      "VP-1214"
     ],
     "03-23": [
       "VP-0260"
@@ -1939,7 +1943,10 @@
       "VP14-015"
     ],
     "12-26": [
-      "VP-U21-004"
+      "VP-U21-004",
+      "VP-1215",
+      "VP-1216",
+      "VP-1217"
     ],
     "12-27": [
       "VP-0751",
@@ -4195,7 +4202,7 @@
       "month_day": "02-12",
       "year": "1894",
       "title": "W. H. Mitchell joins the Royal Navy",
-      "fact": "Future Calgary naval instructor W. H. Mitchell begins his naval career as a boy seaman.",
+      "fact": "Mitchell arrives at HMS Impregnable as a Boy Seaman, 2nd Class, beginning 24 years in the Royal Navy. He rises to Chief Petty Officer and earns the Distinguished Service Medal. After settling in Calgary, he becomes an instructor in the city’s Naval Reserve division, helps establish its early training, trains thousands of Prairie sailors during the Second World War, and later volunteers with Sea Cadets; Calgarians remember him as “the recognized father of the reserve.”",
       "category": "institutional history",
       "priority": "1",
       "collections": [
@@ -4208,10 +4215,14 @@
         {
           "file": "Calgary’s Stone Frigate (E. Corbet, 1975)",
           "page": 11
+        },
+        {
+          "url": "https://navalandmilitarymuseum.org/wp-content/uploads/2021/09/CFB-Esquimalt-Museum-Crowsnest-Volume02-Number-05-Mar-1950.pdf",
+          "note": "The Man of the Month, vol. 2, no. 5, March 1950, pp. 7–8"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
+      "review_status": "expanded from Calgary reserve history and contemporary profile",
+      "research_notes": "The Crowsnest profile is in the March 1950 issue (Vol. 2, No. 5), not the February issue. The February 12, 1894 date is retained from Calgary’s Stone Frigate.",
       "source_status": "source-derived",
       "date_precision": "day",
       "end_date": "1894-02-12",
@@ -25147,7 +25158,7 @@
       "month_day": "10-12",
       "year": "1934",
       "title": "HMS Foxhound (later HMCS Qu’Appelle) is launched",
-      "fact": "HMS Foxhound, later HMCS Qu’Appelle (H69), is launched.",
+      "fact": "HMS Foxhound, an F-class destroyer, is launched at John Brown & Company in Clydebank. She serves in the Home Fleet, Norway, the Mediterranean, the Eastern Fleet and West Africa before transferring to Canada as HMCS Qu’Appelle (H69) in 1944. Her wartime service includes the first U-boat sinking of the war, escort duty on D-Day, and patrols in the Bay of Biscay. She pays off on 11 October 1945. Battle Honours: {Atlantic 1944} {Normandy 1944} {Biscay 1944}.",
       "category": "ship lifecycle",
       "priority": "3",
       "collections": [
@@ -25157,12 +25168,18 @@
       "links": [],
       "sources": [
         {
-          "reference": "On This Day Update 1 (user-supplied research notes)"
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/quappelle.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/normandy-1944.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/biscay.html"
         }
       ],
-      "review_status": "intake addition; editorial review pending",
-      "research_notes": "Date and detail from intake; not independently source-verified",
-      "source_status": "user-supplied",
+      "review_status": "expanded and checked against official RCN history",
+      "research_notes": "Launch date and later service cross-checked against the official HMCS Qu’Appelle history; Canadian battle honours are listed in the RCN history.",
+      "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1934-10-12",
       "display_note": "On This Date",
@@ -25413,8 +25430,8 @@
       "date": "1940-04-27",
       "month_day": "04-27",
       "year": "1940",
-      "title": "HMCS Chaleur (Z20/J20) commissions",
-      "fact": "HMCS Chaleur (Z20/J20) commissions on 27 April 1940 as the designation for the Naval Officer in Charge responsible for Quebec City’s wartime examination service. It identifies a shore-based command function rather than a conventional seagoing ship.",
+      "title": "HMCS Chaleur (Z20/J20) commissions as a patrol vessel",
+      "fact": "The former RCMP patrol vessel HMCS Chaleur (Z20/J20) commissions on 27 April 1940. She serves as tender to the Naval Officer in Charge at Quebec City while actively examining vessels arriving through the port. The NOIC was a separate shore establishment, also named HMCS Chaleur, created in September 1939.",
       "category": "ship lifecycle",
       "priority": "3",
       "collections": [
@@ -25424,15 +25441,15 @@
       "links": [],
       "sources": [
         {
-          "reference": "On This Day Update 1 (user-supplied research notes)"
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/chaleur.html"
         },
         {
-          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/chaleur.html"
+          "url": "https://www.warmuseum.ca/cwm/exhibitions/navy/print_description-e.aspx%40source%3Dexplore%26section%3D2-E-2-f%26h_number%3D4-A-4-y%26img_file%3De-19920085-1018.html"
         }
       ],
-      "review_status": "editorially reformatted using existing calendar information",
-      "research_notes": "Date and detail from intake; not independently source-verified; Reviewed for April lifecycle update: Added the hull/designation and clarified the vessel's shore-command role.; Reformatted to the agreed commissioning-entry style using information already in the calendar.",
-      "source_status": "user-supplied",
+      "review_status": "fact checked; distinguishes patrol vessel from shore establishment",
+      "research_notes": "The 27 April 1940 date is the patrol vessel’s commissioning. The NOIC Quebec shore establishment was created in September 1939 and shared the name HMCS Chaleur.",
+      "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1940-04-27",
       "display_note": "On This Date",
@@ -25443,9 +25460,9 @@
       "date": "1945-10-21",
       "month_day": "10-21",
       "year": "1945",
-      "title": "HMCS Chaleur (Z20/J20) is paid off",
-      "fact": "HMCS Chaleur (Z20/J20), the wartime designation for the Naval Officer in Charge responsible for Quebec City’s examination service, pays off on 21 October 1945. The shore-based command function had been commissioned on 27 April 1940.",
-      "category": "ship lifecycle",
+      "title": "Quebec NOIC establishment (HMCS Chaleur) pays off",
+      "fact": "The Naval Officer in Charge establishment at Quebec City, known as HMCS Chaleur, pays off on 21 October 1945. Its former RCMP patrol-vessel tender, HMCS Chaleur (Z20/J20), had already paid off in June 1945.",
+      "category": "institutional history",
       "priority": "3",
       "collections": [
         "RCN"
@@ -25454,12 +25471,16 @@
       "links": [],
       "sources": [
         {
-          "reference": "On This Day Update 1 (user-supplied research notes)"
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/chaleur.html"
+        },
+        {
+          "url": "https://readyayeready.com/crowsnest/1957/1957-07.pdf",
+          "note": "Crowsnest, July 1957, identifies the first Chaleur as an ex-RCMP motor boat and distinguishes it from the Quebec shore establishment of the same name."
         }
       ],
-      "review_status": "editorially revised to lifecycle format",
-      "research_notes": "Date and detail from intake; not independently source-verified; September–November lifecycle entry standardized to the established format; narrative retained or expanded from the project’s existing source material.",
-      "source_status": "user-supplied",
+      "review_status": "corrected after distinguishing vessel from shore establishment",
+      "research_notes": "The October 21, 1945 date applies to the NOIC Quebec shore establishment. The patrol-vessel tender was paid off earlier, in June 1945.",
+      "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1945-10-21",
       "display_note": "On This Date",
@@ -37585,9 +37606,232 @@
       "end_date": "1957-08-23",
       "display_note": "On This Date",
       "graphic": "ships-naval-service"
+    },
+    {
+      "id": "VP-1211",
+      "date": "1943-01-14",
+      "month_day": "01-14",
+      "year": "1943",
+      "title": "Casablanca Conference opens",
+      "fact": "The Casablanca Conference opens on 14 January, bringing U.S. President Franklin D. Roosevelt and British Prime Minister Winston Churchill together with senior military staffs to set Allied strategy for 1943. The conference set preparations for the invasion of Sicily and kept defeating German U-boats a top Allied priority. Canada was not yet committed to the Sicilian assault; the decision to add the 1st Canadian Infantry Division came in April, setting the stage for its first major ground campaign. The leaders also adopted the demand for Axis unconditional surrender.",
+      "category": "military history",
+      "priority": "2",
+      "collections": [
+        "Canadian military history",
+        "CAF"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/content/dam/themes/defence/caf/militaryhistory/dhh/reports/cmhq-reports/cmhq126.pdf#page=6"
+        },
+        {
+          "url": "https://history.state.gov/milestones/1937-1945/casablanca"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/sicily-1943.html"
+        }
+      ],
+      "review_status": "added following January singleton-date audit",
+      "research_notes": "The conference ran 14–24 January. Canadian official history says the Sicily operation was decided upon in January, while Canada’s participation was not decided until April. The record describes subsequent Canadian consequences, not Canadian attendance at Casablanca.",
+      "source_status": "source documented",
+      "date_precision": "day",
+      "end_date": "1943-01-14",
+      "display_note": "On This Date",
+      "graphic": "military-operations"
+    },
+    {
+      "id": "VP-1212",
+      "date": "1784-01-14",
+      "month_day": "01-14",
+      "year": "1784",
+      "title": "Treaty of Paris ratified by Congress",
+      "fact": "The Confederation Congress ratifies the Treaty of Paris at Annapolis, Maryland, confirming peace after the American Revolutionary War and setting the boundary between the United States and British North America. The 1783 peace settlement reshaped military society in the northern colonies: Loyalist regiments were disbanded, and many former soldiers and their families settled in the colonies that became Canada, helping defend new communities. Indigenous nations were excluded from the treaty negotiations, with lasting consequences.",
+      "category": "military history",
+      "priority": "3",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://avalon.law.yale.edu/18th_century/parisrat.asp"
+        },
+        {
+          "url": "https://www.canada.ca/content/dam/themes/defence/caf/militaryhistory/dhh/general/book-1995-military-heritage-2-en.pdf#page=69"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/popular-books/aboriginal-people-canadian-military/defence-homelands.html"
+        }
+      ],
+      "review_status": "added following January singleton-date audit",
+      "research_notes": "The treaty was signed in 1783; the Confederation Congress ratified it on 14 January 1784. Canadian context is the settlement of Loyalist soldiers and families and the resulting changes to British North America.",
+      "source_status": "source documented",
+      "date_precision": "day",
+      "end_date": "1784-01-14",
+      "display_note": "On This Date",
+      "graphic": "military-operations"
+    },
+    {
+      "id": "VP-1213",
+      "date": "1942-01-13",
+      "month_day": "01-13",
+      "year": "1942",
+      "title": "SS Friar Rock is sunk by U-130",
+      "fact": "The Panamanian-flagged freighter SS Friar Rock, carrying war cargo, is torpedoed by German submarine U-130 after falling back from convoy SC.64 off Cape Race, Newfoundland. She sinks later that morning, with 31 crew members killed, including Canadian Merchant Navy sailors.",
+      "category": "naval history",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://veterans.gc.ca/en/remembrance/memorials/canadian-virtual-war-memorial/650552"
+        },
+        {
+          "url": "https://www.uboatarchive.net/U-130/KTB130-2.htm"
+        },
+        {
+          "url": "https://www.uboat.net/allies/merchants/ship/1245.html"
+        }
+      ],
+      "review_status": "date corrected and added following January singleton-date audit",
+      "research_notes": "The ship’s sinking is dated 13 January in the Veterans Affairs Canada account and U-130 patrol log. Some crew death and remembrance records list 14 January; this entry uses the ship’s loss date. Friar Rock was Panamanian-flagged, not Canadian-registered.",
+      "source_status": "source documented",
+      "date_precision": "day",
+      "end_date": "1942-01-13",
+      "display_note": "On This Date",
+      "graphic": "military-operations"
+    },
+    {
+      "id": "VP-1214",
+      "date": "1945-03-22",
+      "month_day": "03-22",
+      "year": "1945",
+      "title": "Queen’s Own Rifles prepare for Operation PLUNDER",
+      "fact": "In the Reichswald Forest, the Queen’s Own Rifles of Canada practise tank–infantry cooperation and receive maps and air photographs for the coming Rhine crossing. Their war diary lists the PLUNDER target plan. The Rhine assault begins the night of 23–24 March; this entry records the regiment’s final preparations.",
+      "category": "operations",
+      "priority": "2",
+      "collections": [
+        "Canadian Army",
+        "Second World War"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://qormuseum.org/history/timeline-1925-1949/the-second-world-war/war-diaries-1945/"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/official-military-history-lineages/reports/army-headquarters-1948-1959/operation-plunder.html"
+        }
+      ],
+      "review_status": "added after date audit; factual detail checked",
+      "research_notes": "The Queen’s Own Rifles war diary entry for 22 March documents tank–infantry schemes, maps and air photographs for the coming operation. Operation PLUNDER began on 23/24 March.",
+      "source_status": "source documented",
+      "date_precision": "day",
+      "end_date": "1945-03-22",
+      "display_note": "On This Date",
+      "graphic": "military-operations"
+    },
+    {
+      "id": "VP-1215",
+      "date": "1943-12-26",
+      "month_day": "12-26",
+      "year": "1943",
+      "title": "Canadian reinforcements join the Battle of Ortona",
+      "fact": "As Canadian troops fight German paratroopers in Ortona’s close-quarters, house-to-house battle, Princess Patricia’s Canadian Light Infantry and the Three Rivers Regiment join the fighting on 26 December. The battle continues until the German withdrawal on 28 December.",
+      "category": "operations",
+      "priority": "2",
+      "collections": [
+        "Canadian Army",
+        "Second World War"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.veterans.gc.ca/en/remembrance/memorials/canada/ortona-circle"
+        },
+        {
+          "url": "https://www.canada.ca/en/army/services/line-sight/articles/2021/12/the-capture-of-ortona.html"
+        }
+      ],
+      "review_status": "added after date audit; factual detail checked",
+      "research_notes": "Veterans Affairs Canada dates the arrival of PPCLI and the Three Rivers Regiment to 26 December and gives the Battle of Ortona as 20–28 December.",
+      "source_status": "source documented",
+      "date_precision": "day",
+      "end_date": "1943-12-26",
+      "display_note": "On This Date",
+      "graphic": "military-operations"
+    },
+    {
+      "id": "VP-1216",
+      "date": "1942-12-26",
+      "month_day": "12-26",
+      "year": "1942",
+      "title": "Convoy ONS-154 enters a U-boat attack",
+      "fact": "U-664 sights the 46-ship ONS-154 convoy on 26 December as it passes beyond Allied shore-based air cover. The convoy is escorted by Canadian Escort Group C-1: HMCS St. Laurent and corvettes Battleford, Chilliwack, Kenogami, Napanee and Shediac. The running battle lasts several days; U-356 is sunk on 27 December, while fourteen merchant ships are lost.",
+      "category": "naval history",
+      "priority": "2",
+      "collections": [
+        "RCN",
+        "Battle of the Atlantic",
+        "Second World War"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://cnrs-scrn.org/northern_mariner/vol07/tnm_7_2_41-50.pdf"
+        },
+        {
+          "url": "https://www.canada.ca/content/dam/themes/defence/caf/militaryhistory/dhh/general/book-2000-military-heritage-3-en.pdf#page=157"
+        }
+      ],
+      "review_status": "added after date audit; factual detail checked",
+      "research_notes": "The scholarly account dates the first U-boat sighting and first attacks to 26 December, lists all six Canadian escorts and reports 14 merchant ships lost from a 46-ship convoy. U-356 was sunk on 27 December, not on the 26th.",
+      "source_status": "source documented",
+      "date_precision": "day",
+      "end_date": "1942-12-26",
+      "display_note": "On This Date",
+      "graphic": "military-operations"
+    },
+    {
+      "id": "VP-1217",
+      "date": "1943-12-26",
+      "month_day": "12-26",
+      "year": "1943",
+      "title": "RCN destroyers cover Convoy JW 55B at the Battle of North Cape",
+      "fact": "HMCS Haida, Huron and Iroquois form part of the covering force for Arctic convoy JW 55B when German battleship Scharnhorst is intercepted and sunk by a Royal Navy force off Norway on Boxing Day. The Canadian destroyers are not directly involved in the action, but help protect the convoy Scharnhorst had put to sea to attack.",
+      "category": "naval history",
+      "priority": "2",
+      "collections": [
+        "RCN",
+        "Second World War",
+        "Arctic convoys"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/naval-service-1910-2010/stepping.html"
+        }
+      ],
+      "review_status": "added after date audit; factual detail checked",
+      "research_notes": "The RCN history confirms the three Tribal-class destroyers were part of the covering force for JW 55B, but explicitly states they were not directly involved in the action against Scharnhorst.",
+      "source_status": "source documented",
+      "date_precision": "day",
+      "end_date": "1943-12-26",
+      "display_note": "On This Date",
+      "graphic": "military-operations"
     }
   ],
-  "editorial_revision": "Full named HMC ships lifecycle audit; distinct hulls, documented recommissionings, the sail training ship, submarines, newer fleet ships and year-precision Algerine service included.",
-  "editorial_note": "September–November commissioning, recommissioning and paying-off records standardized to the established lifecycle format, including hull or unit designations, short service context, known commission/final paying-off dates, and Battle Honours in braces where applicable. Corrected HMCS Cormorant’s commission date to 10 November 1978 (1989 was a deployment date), corrected HMCS Comox’s commission date to 23 November 1938, and reclassified the erroneous HMCS Fraser 1945 paying-off entry as the ship’s loss in 1940, moving it to 28 June. Added HMCS Kingston’s final paying-off date of 3 October 2025. v1.4.44: Added 309 lifecycle records from the full named HMC ships audit, covering distinct hulls, commissioning, recommissioning and paying-off milestones, submarines, newer commissioned ships, sail training ships, the 2025 paying off of HMCS Summerside (711), and year-precision Algerine service where the official source gives no exact day.",
+  "editorial_revision": "Expanded W. H. Mitchell and HMS Foxhound/HMCS Qu’Appelle entries; added date-specific March 22 and December 26 events; corrected HMCS Chaleur vessel versus Quebec NOIC establishment records; carried forward January 14 additions from v1.4.45.",
+  "editorial_note": "September–November commissioning, recommissioning and paying-off records standardized to the established lifecycle format, including hull or unit designations, short service context, known commission/final paying-off dates, and Battle Honours in braces where applicable. Corrected HMCS Cormorant’s commission date to 10 November 1978 (1989 was a deployment date), corrected HMCS Comox’s commission date to 23 November 1938, and reclassified the erroneous HMCS Fraser 1945 paying-off entry as the ship’s loss in 1940, moving it to 28 June. Added HMCS Kingston’s final paying-off date of 3 October 2025. v1.4.44: Added 309 lifecycle records from the full named HMC ships audit, covering distinct hulls, commissioning, recommissioning and paying-off milestones, submarines, newer commissioned ships, sail training ships, the 2025 paying off of HMCS Summerside (711), and year-precision Algerine service where the official source gives no exact day. v1.4.45: Added 14 January 1943 Casablanca Conference opening and 14 January 1784 Treaty of Paris ratification with Canadian military context. Added the loss of Panamanian-flagged SS Friar Rock to 13 January 1942, correcting the proposed 14 January date based on Veterans Affairs Canada and the U-130 patrol log. v1.4.46: Expanded W. H. Mitchell’s Calgary Naval Reserve biography and HMS Foxhound/HMCS Qu’Appelle’s launch entry. Added the Queen’s Own Rifles’ 22 March preparations for Operation PLUNDER, date-specific events at Ortona, Convoy ONS-154, and the Battle of North Cape on 26 December. Corrected the 27 April 1940 HMCS Chaleur entry to describe the commissioned former RCMP patrol vessel and reclassified 21 October 1945 as the paying off of the separate Quebec NOIC shore establishment; the vessel’s tender paid off in June 1945.",
   "graphic_revision": "v1.4.11: apply approved chronological cutoff (pre-1900 = maritime heritage), institutional Naval Reserve precursor precedence after 1900, and operations versus ship facts. Robert Hampton Gray VC graphic remains a future optional addition; no facts or dates modified. v1.4.12 classification correction: five Mill Cove and Aldergrove records assigned Ships & Naval Service (naval history / ships-naval-service); historical content unchanged. v1.4.34 consolidates operations under military-operations, including Canadian-connected combat, peacekeeping, deployments and domestic operations."
 }
