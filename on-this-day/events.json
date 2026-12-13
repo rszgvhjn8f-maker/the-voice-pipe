@@ -1,11 +1,10 @@
 {
-  "version": "1.4.50",
+  "version": "1.4.56",
   "publication_status": "educational editorial edition — all 366 calendar dates covered",
   "days": {
     "01-01": [
       "VP-0001",
       "VP14-008",
-      "VP14-009",
       "VP-0226",
       "VP-0225",
       "VP-0228"
@@ -36,6 +35,10 @@
       "VP-0230"
     ],
     "01-09": [
+      "VP14-JAN09-01",
+      "VP14-JAN09-04",
+      "VP14-JAN09-02",
+      "VP14-JAN09-03",
       "VP-U26-001"
     ],
     "01-10": [
@@ -57,7 +60,6 @@
       "VP14-BIO-BIM004"
     ],
     "01-14": [
-      "VP-U1-011",
       "VP-1211",
       "VP-1212"
     ],
@@ -1988,6 +1990,8 @@
       "VP-0748"
     ],
     "12-24": [
+      "VP14-DEC24-001",
+      "VP14-DEC24-002",
       "VP-0750"
     ],
     "12-25": [
@@ -2668,6 +2672,31 @@
       "source_status": "source supplied in research review; final audit",
       "date_precision": "day",
       "end_date": "1814-05-14",
+      "display_note": "On This Date",
+      "graphic": "military-operations"
+    },
+    {
+      "id": "VP14-DEC24-001",
+      "date": "1814-12-24",
+      "month_day": "12-24",
+      "year": "1814",
+      "title": "Treaty of Ghent signed",
+      "fact": "British and American representatives sign the Treaty of Ghent in present-day Belgium, bringing the War of 1812 toward its formal conclusion upon ratification in February 1815. The agreement restores pre-war territorial boundaries, preserving British North America after more than two years of fighting on land and the Great Lakes.",
+      "category": "military history",
+      "priority": "3",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [
+        {
+          "url": "https://www.defensematrixlab.com/en/on-this-day-in-military-history/24-december"
+        }
+      ],
+      "review_status": "v1.4.51 editorial addition",
+      "research_notes": "",
+      "source_status": "user-supplied historical summary",
+      "date_precision": "day",
+      "end_date": "1814-12-24",
       "display_note": "On This Date",
       "graphic": "military-operations"
     },
@@ -3544,7 +3573,7 @@
       "month_day": "01-12",
       "year": "1910",
       "title": "Naval Service Bill introduced in Parliament",
-      "fact": "The Naval Service Bill is introduced into the House of Commons. The government proposal is for a naval force of 11 ships, costing $3,000,000.00 annually. Though the house is split, the Naval Service Bill passes on the third reading.",
+      "fact": "Prime Minister Sir Wilfrid Laurier introduces the Naval Service Bill in the House of Commons, proposing a Canadian-controlled navy of five cruisers and six destroyers at an estimated annual cost of $3 million. Debate centres on Canadian naval independence and obligations to the British Empire. The bill receives Royal Assent on 4 May 1910, establishing the Naval Service of Canada, which receives the Royal Canadian Navy designation in 1911.",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -3558,13 +3587,13 @@
           "page": 2
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.56 — editorial review",
       "research_notes": "",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1910-01-12",
       "display_note": "On This Date",
-      "graphic": "tecumseh"
+      "graphic": "maritime-heritage"
     },
     {
       "id": "VP-U23-012",
@@ -3601,7 +3630,6 @@
       "category": "institutional history",
       "priority": "3",
       "collections": [
-        "Naval Reserve",
         "RCN"
       ],
       "memorial_ids": [],
@@ -3615,13 +3643,13 @@
           "url": "https://www.canada.ca/en/navy/services/history/research/naval-act-1910.html"
         }
       ],
-      "review_status": "v1.4.28 — narrative expanded",
+      "review_status": "v1.4.56 — editorial review",
       "research_notes": "",
       "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1910-05-04",
       "display_note": "On This Date",
-      "graphic": "tecumseh"
+      "graphic": "maritime-heritage"
     },
     {
       "id": "VP-0396",
@@ -3633,8 +3661,7 @@
       "category": "institutional history",
       "priority": "3",
       "collections": [
-        "RCN",
-        "Naval Reserve"
+        "RCN"
       ],
       "memorial_ids": [],
       "links": [],
@@ -3644,13 +3671,13 @@
           "page": 1
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.56 — editorial review",
       "research_notes": "",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1910-05-04",
       "display_note": "On This Date",
-      "graphic": "tecumseh"
+      "graphic": "maritime-heritage"
     },
     {
       "id": "VP-0515",
@@ -4420,6 +4447,27 @@
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1914-11-01",
+      "display_note": "On This Date",
+      "graphic": "military-operations"
+    },
+    {
+      "id": "VP14-DEC24-002",
+      "date": "1914-12-24",
+      "month_day": "12-24",
+      "year": "1914",
+      "title": "Christmas Truce begins on the Western Front",
+      "fact": "On Christmas Eve, informal truces begin in parts of the Western Front. British and German soldiers exchange greetings and sing carols; in some sectors they meet in no man’s land, exchange gifts and bury their dead. The episode becomes an enduring reminder of shared humanity amid war. The main Canadian contingent is still training in Britain, preparing for its deployment to France in 1915.",
+      "category": "military history",
+      "priority": "3",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [],
+      "review_status": "v1.4.51 editorial addition",
+      "research_notes": "",
+      "source_status": "user-supplied historical summary",
+      "date_precision": "day",
+      "end_date": "1914-12-24",
       "display_note": "On This Date",
       "graphic": "military-operations"
     },
@@ -7015,7 +7063,7 @@
       "month_day": "01-15",
       "year": "1923",
       "title": "Royal Canadian Naval Reserve is established",
-      "fact": "This day sees the creation of the Royal Canadian Naval Reserve (RCNR) with nine divisions, though soon reduced to five at Charlottetown, Halifax, Quebec City, Montreal and Vancouver.",
+      "fact": "The government establishes the Royal Canadian Naval Reserve (RCNR), recruiting professional seafarers with merchant marine experience. Its authorized strength is 70 officers and 430 ratings. Nine recruiting centres are established in 1923, later consolidated into five at Charlottetown, Halifax, Quebec City, Montreal and Vancouver. Unlike the volunteer reserve established on 31 January 1923, the RCNR draws on existing maritime skills. Both reserves support the Navy’s wartime expansion and amalgamate on 1 January 1946. In late 1961 the combined reserve adopts the original RCNR name.",
       "category": "institutional history",
       "priority": "3",
       "collections": [
@@ -7028,9 +7076,18 @@
         {
           "file": "01-Jan-RCN-Historical-Events.pdf",
           "page": 2
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/naval-service-1910-2010/interwar.html"
+        },
+        {
+          "url": "https://forposterityssake.ca/RCN-DOCS/CN-48-65/Crowsnest-May-Jun-1960-RCN-50TH.pdf#page=10"
+        },
+        {
+          "url": "https://publications.gc.ca/collections/collection_2015/mdn-dnd/D12-19-14-3-eng.pdf#page=18"
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.56 — editorial review",
       "research_notes": "",
       "source_status": "source-derived; review required",
       "date_precision": "day",
@@ -7044,7 +7101,7 @@
       "month_day": "01-31",
       "year": "1923",
       "title": "Royal Canadian Naval Volunteer Reserve is established",
-      "fact": "An order-in-council establishes the Royal Canadian Naval Volunteer Reserve. Under Walter Hose’s plan, local companies and half-companies bring naval service within reach of people who live far from a coast. Volunteers can learn the basics in their own cities and go to the coast for training afloat. Calgary’s Half-Company is part of that network and eventually becomes HMCS Tecumseh. When war comes in 1939, the Navy already has local units through which it can mobilize reservists, recruit new sailors and begin training them.",
+      "fact": "The government establishes the Canadian Naval Volunteer Reserve, soon granted the Royal designation (RCNVR), with an authorized complement of 70 officers and 930 ratings. Unlike the professional seafarers’ RCNR established on 15 January 1923, it recruits citizens without prior maritime experience. Walter Hose’s network of local companies and half-companies brings naval training to inland communities, including Calgary, whose Half-Company evolves into HMCS Tecumseh. The volunteer reserve becomes the principal source of wartime naval manpower. On 1 January 1946 the two reserves amalgamate as the RCN(R), which adopts the RCNR name in late 1961.",
       "category": "institutional history",
       "priority": "3",
       "collections": [
@@ -7070,9 +7127,18 @@
         },
         {
           "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/official-military-history-lineages/lineages/naval-reserve-divisions.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/naval-service-1910-2010/interwar.html"
+        },
+        {
+          "url": "https://forposterityssake.ca/RCN-DOCS/CN-48-65/Crowsnest-May-Jun-1960-RCN-50TH.pdf#page=10"
+        },
+        {
+          "url": "https://publications.gc.ca/collections/collection_2015/mdn-dnd/D12-19-14-3-eng.pdf#page=18"
         }
       ],
-      "review_status": "v1.4.29 — expanded historical narrative",
+      "review_status": "v1.4.56 — editorial review",
       "research_notes": "",
       "source_status": "source documented",
       "date_precision": "day",
@@ -22013,7 +22079,7 @@
       "month_day": "12-24",
       "year": "1944",
       "title": "HMCS Clayoquot (J174) torpedoed and sunk",
-      "fact": "The Bangor-class minesweeper HMCS Clayoquot (J174) is torpedoed and sunk by U-807, with the loss of eight crew members.",
+      "fact": "On Christmas Eve, the Bangor-class minesweeper HMCS Clayoquot (J174) is sunk by German submarine U-806 while joining convoy XB-139 near Sambro Light at the entrance to Halifax Harbour. Eight sailors die, and HMCS Fennel rescues survivors. The loss demonstrates that the Battle of the Atlantic remains a threat even in Canadian coastal waters late in the war.",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -22025,11 +22091,17 @@
         {
           "file": "12-Dec-RCN-Historical-Events.pdf",
           "page": 5
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/clayoquot.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/naval-service-1910-2010/battle-atlantic-1939-1945.html"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
-      "source_status": "source-derived; review required",
+      "review_status": "v1.4.51 editorial update",
+      "research_notes": "Corrected U-807 to U-806 using official RCN history; sources differ on distance and complement, so exact figures omitted.",
+      "source_status": "RCN history",
       "date_precision": "day",
       "end_date": "1944-12-24",
       "display_note": "On This Date",
@@ -28497,7 +28569,7 @@
       "month_day": "12-29",
       "year": "1945",
       "title": "Remembering Frederick James Moyer",
-      "fact": "Stoker 1st Class Frederick James Moyer died aged 21 while serving with HMCS Naden. Born in Medicine Hat and enlisted in Calgary in May 1943. Died at Esquimalt.",
+      "fact": "Stoker 1st Class (M) Frederick James Moyer died at the HMCS Naden hospital in Esquimalt, aged 21, from injuries sustained in a motorcycle accident on Johnson Street in Victoria on Christmas Eve. Born in Medicine Hat, Alberta, Moyer worked as a locomotive fireman for the Canadian Pacific Railway before enlisting at HMCS Tecumseh on 25 May 1943. He served aboard the diesel-powered Bangor-class minesweepers HMCS Truro and HMCS Noranda, qualifying as a motor mechanic and participating in convoy escort operations during the Battle of the Atlantic. Having survived the war, he transferred to the West Coast in October 1945 and was assigned to HMCS Ehkoli in December. He was buried in Hillside Cemetery in his hometown of Medicine Hat, with full naval honours provided by a contingent of sailors from HMCS Tecumseh. His name is commemorated on the unit’s Roll of Honour.",
       "category": "remembrance",
       "priority": "1",
       "collections": [
@@ -28512,11 +28584,15 @@
       "sources": [
         {
           "profile": "/book-of-remembrance/profiles/038.html"
+        },
+        {
+          "title": "Citizen Sailors Virtual Cenotaph — Frederick James Moyer",
+          "attribution": "Prepared by the Citizen Sailors Virtual Cenotaph project of the Naval Reserve Association of Canada from interviews and publicly accessible sources."
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "CSVC biography expanded",
       "research_notes": "",
-      "source_status": "profile-derived; editorial review required",
+      "source_status": "profile-derived; CSVC biography",
       "date_precision": "day",
       "end_date": "1945-12-29",
       "display_note": "On This Date",
@@ -28559,7 +28635,7 @@
       "month_day": "01-01",
       "year": "1946",
       "title": "Canada’s naval reserves amalgamate",
-      "fact": "The RCNR and RCNVR merge into the RCN(R), adopting the regular navy’s straight officer sleeve lace.",
+      "fact": "The Royal Canadian Naval Reserve, established on 15 January 1923, and the Royal Canadian Naval Volunteer Reserve, established on 31 January 1923, amalgamate as the Royal Canadian Navy (Reserve), or RCN(R). Announced in October 1945, the reorganization brings reservists under common regulations and aligns their uniforms with the regular navy, replacing the distinctive wavy officer braid. Naval Reserve divisions return to peacetime training, including HMCS Tecumseh in Calgary. In late 1961 the combined reserve is renamed the Royal Canadian Naval Reserve (RCNR).",
       "category": "institutional history",
       "priority": "1",
       "collections": [
@@ -28580,9 +28656,18 @@
         {
           "file": "01-Jan-RCN-Historical-Events.pdf",
           "page": 1
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/naval-service-1910-2010/brave-new-world.html"
+        },
+        {
+          "url": "https://navalandmilitarymuseum.org/wp-content/uploads/2021/10/CFB-Esquimalt-Museum-Crowsnest-Volume12-Number-07-08-May-Jun-1960.pdf#page=11"
+        },
+        {
+          "url": "https://publications.gc.ca/collections/collection_2015/mdn-dnd/D12-19-14-3-eng.pdf#page=18"
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.56 — editorial review",
       "research_notes": "",
       "source_status": "source-derived",
       "date_precision": "day",
@@ -33956,33 +34041,6 @@
       "graphic": "ships-naval-service"
     },
     {
-      "id": "VP-U1-011",
-      "date": "1960-01-14",
-      "month_day": "01-14",
-      "year": "1960",
-      "title": "HMCS Qu’Appelle (DDE 264) is laid down",
-      "fact": "The Mackenzie-class destroyer escort HMCS Qu’Appelle (DDE 264) is laid down. This marks a stage in the construction of a warship intended for fleet escort duties.",
-      "category": "ship lifecycle",
-      "priority": "3",
-      "collections": [
-        "RCN"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "reference": "On This Day Update 1 (user-supplied research notes)"
-        }
-      ],
-      "review_status": "intake addition; editorial review pending",
-      "research_notes": "Date and detail from intake; not independently source-verified",
-      "source_status": "user-supplied",
-      "date_precision": "day",
-      "end_date": "1960-01-14",
-      "display_note": "On This Date",
-      "graphic": "ships-naval-service"
-    },
-    {
       "id": "VP-0671",
       "date": "1960-01-15",
       "month_day": "01-15",
@@ -34015,11 +34073,10 @@
     },
     {
       "id": "VP14-009",
-      "date": "1961-01-01",
-      "month_day": "01-01",
+      "date": "1961",
       "year": "1961",
       "title": "Naval Reserve designation changes",
-      "fact": "The brackets in RCN(R) are dropped, creating the designation RCNR.",
+      "fact": "In the closing days of 1961, on the authority of the Minister of National Defence, the Royal Canadian Navy (Reserve) is renamed the Royal Canadian Naval Reserve (RCNR). The change restores the name of the professional seafarers’ reserve established on 15 January 1923. That organization and the volunteer reserve established on 31 January 1923 had amalgamated on 1 January 1946. The new designation applies to the unified reserve, not a revival of the separate professional reserve.",
       "category": "institutional history",
       "priority": "1",
       "collections": [
@@ -34031,14 +34088,17 @@
         {
           "file": "Calgary’s Stone Frigate (E. Corbet, 1975)",
           "page": 27
+        },
+        {
+          "url": "https://publications.gc.ca/collections/collection_2015/mdn-dnd/D12-19-14-3-eng.pdf#page=18"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
+      "review_status": "v1.4.56 — editorial review",
+      "research_notes": "Corbet gives 1 January 1961; contemporary Crowsnest places the change in the closing days of 1961. Exact day not established.",
       "source_status": "source-derived",
-      "date_precision": "day",
-      "end_date": "1961-01-01",
-      "display_note": "On This Date",
+      "date_precision": "year",
+      "end_date": "1961",
+      "display_note": "Late 1961",
       "graphic": "tecumseh"
     },
     {
@@ -38123,8 +38183,8 @@
       "date": "1998-01-08",
       "month_day": "01-08",
       "year": "1998",
-      "title": "Operation Recuperation",
-      "fact": "Canadian forces respond to the devastating ice storm in eastern Canada.",
+      "title": "Operation RECUPERATION: The Great Ice Storm",
+      "fact": "The Canadian Forces begin the largest domestic military deployment in Canadian history in response to a devastating ice storm across eastern Ontario, Quebec and New Brunswick. Days of freezing rain bring down trees, electrical transmission towers and power lines, leaving millions of Canadians without electricity and forcing approximately 600,000 people from their homes. Some 15,000 Regular and Reserve Force personnel from approximately 200 military units across Canada participate in Operation RECUPERATION. Military personnel clear roads, rescue stranded residents, distribute food and emergency supplies, support farmers and establish emergency shelters. Military engineers and technicians assist civilian utility crews in restoring essential services. At the time, Operation RECUPERATION represents Canada’s largest military deployment since the Korean War. It remains a landmark example of the importance of the Canadian military’s domestic disaster response capability and the contribution of Canada’s Reserve Force to national emergencies.",
       "category": "military history",
       "priority": "5",
       "collections": [
@@ -38135,11 +38195,20 @@
       "sources": [
         {
           "url": "https://www.canada.ca/en/services/defence/caf/militaryhistory/military-history-heritage/timelines-military-history.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/veterans-affairs-canada/news/2023/01/ministers-of-veterans-affairs-and-national-defence-mark-25th-anniversary-of-1998-ice-storm-and-operation-recuperation.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/air-force/corporate/reports-publications/on-windswept-heights-2/64-history-1989-present.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/health-canada/services/science-research/reports-publications/health-policy-research/emergency-management-taking-health-perspective.html"
         }
       ],
       "review_status": "editorial baseline",
       "research_notes": "",
-      "source_status": "editorial addition; source review required",
+      "source_status": "Reviewed against official Government of Canada sources",
       "date_precision": "day",
       "end_date": "1998-01-08",
       "display_note": "On This Date",
@@ -38150,10 +38219,10 @@
       "date": "1998-01-09",
       "month_day": "01-09",
       "year": "1998",
-      "title": "Canadian troops from Petawawa arrive in Ottawa after the ice storm",
-      "fact": "A convoy of Canadian troops from Petawawa arrives in Ottawa to assist during the ice-storm emergency. The deployment is part of Operation RECUPERATION, launched the previous day to support storm recovery in Ontario, Quebec and New Brunswick.",
+      "title": "Operation RECUPERATION: Petawawa troops reach Ottawa",
+      "fact": "A convoy of troops from CFB Petawawa arrives in Ottawa to assist residents affected by the ice storm. Soldiers help clear blocked roads, deliver emergency supplies and support civilian recovery efforts. Their arrival marks the local implementation of Operation RECUPERATION, launched the previous day.",
       "category": "operations",
-      "priority": "2",
+      "priority": "5",
       "collections": [
         "Canadian military history"
       ],
@@ -38167,7 +38236,7 @@
           "url": "https://veterans.gc.ca/en/remembrance/military-history/service-canada/1998-ice-storm"
         }
       ],
-      "review_status": "v1.4.26 — approve with correction",
+      "review_status": "v1.4.56 — editorial review",
       "research_notes": "The convoy arrival has its own dated photo caption. Retain January 8 for the start of Operation RECUPERATION (VP-0869).",
       "source_status": "source documented",
       "date_precision": "day",
@@ -38979,8 +39048,8 @@
       "date": "2005-01-06",
       "month_day": "01-06",
       "year": "2005",
-      "title": "Disaster relief in Sri Lanka",
-      "fact": "Canada deploys its Disaster Assistance Response Team following the Indian Ocean tsunami.",
+      "title": "Operation STRUCTURE: Disaster relief in Sri Lanka",
+      "fact": "Canada begins deploying its 200-member Disaster Assistance Response Team (DART) to Sri Lanka following the devastating Indian Ocean earthquake and tsunami of 26 December 2004. The first equipment flight departs 8 Wing Trenton aboard a chartered Antonov An-124 transport aircraft.\n\nThe Canadian team establishes operations in the eastern district of Ampara, where more than 10,000 people lost their lives. During the mission, Canadian military personnel produce approximately 3.5 million litres of safe drinking water, treat more than 7,600 patients and ferry some 70,000 people across a waterway where a bridge had been destroyed. They also repair infrastructure, clear debris from schools and assist local humanitarian organizations.\n\nThe last Canadian personnel return home on 26 February 2005. Operation STRUCTURE demonstrates the value of Canadian military engineering, medical and logistical capabilities in international humanitarian relief operations.",
       "category": "military history",
       "priority": "5",
       "collections": [
@@ -38991,11 +39060,20 @@
       "sources": [
         {
           "url": "https://veterans.gc.ca/en/news-and-media/salute/january-2024"
+        },
+        {
+          "url": "https://www.canada.ca/en/news/archive/2005/01/dart-deployed-ampara-sri-lanka.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/past-operations/asia-pacific/operation-structure-2004.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/operations/military-operations/types/dart/deployments.html"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "Previously proposed or gap-filling candidate; verify exact date and source.",
-      "source_status": "editorial addition; source review required",
+      "review_status": "editorial review completed",
+      "research_notes": "Deployment date and mission outcomes confirmed in official DND operational history and deployment records.",
+      "source_status": "official DND sources",
       "date_precision": "day",
       "end_date": "2005-01-06",
       "display_note": "On This Date",
@@ -39508,9 +39586,117 @@
       "end_date": "2026-12-11",
       "display_note": "On This Date",
       "graphic": "tecumseh"
+    },
+    {
+      "id": "VP14-JAN09-01",
+      "date": "1916-01-09",
+      "month_day": "01-09",
+      "year": "1916",
+      "title": "Newfoundland Regiment completes Gallipoli evacuation",
+      "fact": "The Newfoundland Regiment completes its evacuation from Cape Helles, having helped cover the final Allied withdrawal from Gallipoli. Newfoundland was then a separate dominion, and its regiment had served on the peninsula since September 1915. Today the Royal Newfoundland Regiment is the only Canadian Armed Forces regiment to hold the Gallipoli battle honour.",
+      "category": "military history",
+      "priority": "1",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/gallipoli.html"
+        }
+      ],
+      "review_status": "v1.4.56 — editorial review",
+      "research_notes": "Added from user-supplied historical references; source not independently reopened.",
+      "source_status": "user-supplied source",
+      "date_precision": "day",
+      "end_date": "1916-01-09",
+      "display_note": "On This Date",
+      "graphic": "military-operations"
+    },
+    {
+      "id": "VP14-JAN09-02",
+      "date": "1941-01-09",
+      "month_day": "01-09",
+      "year": "1941",
+      "title": "Avro Lancaster makes its maiden flight",
+      "fact": "The prototype Avro Lancaster heavy bomber makes its first flight in England. The four-engine aircraft becomes a mainstay of RAF Bomber Command, including No. 6 (RCAF) Group. More than 430 Lancaster Mk X aircraft are subsequently built by Victory Aircraft at Malton, Ontario, making the bomber an important part of Canada’s wartime industrial and aviation heritage.",
+      "category": "military history",
+      "priority": "3",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.onthisday.com/events/january/9"
+        }
+      ],
+      "review_status": "editorial review completed",
+      "research_notes": "Added from user-supplied historical references; source not independently reopened.",
+      "source_status": "user-supplied source",
+      "date_precision": "day",
+      "end_date": "1941-01-09",
+      "display_note": "On This Date",
+      "graphic": "military-operations"
+    },
+    {
+      "id": "VP14-JAN09-03",
+      "date": "1893-01-09",
+      "month_day": "01-09",
+      "year": "1893",
+      "title": "Edwin Albert Baker — birth",
+      "fact": "Edwin Albert Baker is born in Collins Bay, Ontario. Serving with the Canadian Engineers during the First World War, he loses his sight in 1915 after being wounded by a sniper. In 1918 he helps establish the Canadian National Institute for the Blind (CNIB), becoming a leading advocate for rehabilitation and independence for blind Canadians, including veterans. He dies on 7 April 1968.",
+      "category": "birth",
+      "priority": "4",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://cmea-agmc.ca/en/day-history?page=8"
+        }
+      ],
+      "review_status": "editorial review completed",
+      "research_notes": "Added from user-supplied historical references; source not independently reopened.",
+      "source_status": "user-supplied source",
+      "date_precision": "day",
+      "end_date": "1893-01-09",
+      "display_note": "On This Date",
+      "graphic": "military-operations"
+    },
+    {
+      "id": "VP14-JAN09-04",
+      "date": "2023-01-09",
+      "month_day": "01-09",
+      "year": "2023",
+      "title": "HMCS Glace Bay and HMCS Moncton depart for West Africa",
+      "fact": "The Kingston-class maritime coastal defence vessels HMCS Glace Bay and HMCS Moncton depart Halifax for West Africa under Operation PROJECTION. Their deployment supports maritime security cooperation in the Gulf of Guinea, strengthening relationships with regional navies and international partners in waters affected by piracy and other maritime crime.",
+      "category": "operations",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/operations/military-operations/current-operations/operation-projection.html"
+        }
+      ],
+      "review_status": "editorial review completed",
+      "research_notes": "Added from user-supplied historical references; source not independently reopened.",
+      "source_status": "user-supplied source",
+      "date_precision": "day",
+      "end_date": "2023-01-09",
+      "display_note": "On This Date",
+      "graphic": "military-operations"
     }
   ],
-  "editorial_revision": "v1.4.50: targeted narrative expansion, HMS Pickle series, unnecessary qualifier cleanup, and selected ship nomenclature and extraction corrections. Calendar index retained.",
+  "editorial_revision": "v1.4.56: January 9 corrections; Naval Service Bill and Act heritage classification; Qu’Appelle keel-laying removed; four Naval Reserve milestones expanded and cross-referenced in narrative; 1961 redesignation corrected to year precision.",
   "editorial_note": "September–November commissioning, recommissioning and paying-off records standardized to the established lifecycle format, including hull or unit designations, short service context, known commission/final paying-off dates, and Battle Honours in braces where applicable. Corrected HMCS Cormorant’s commission date to 10 November 1978 (1989 was a deployment date), corrected HMCS Comox’s commission date to 23 November 1938, and reclassified the erroneous HMCS Fraser 1945 paying-off entry as the ship’s loss in 1940, moving it to 28 June. Added HMCS Kingston’s final paying-off date of 3 October 2025. v1.4.44: Added 309 lifecycle records from the full named HMC ships audit, covering distinct hulls, commissioning, recommissioning and paying-off milestones, submarines, newer commissioned ships, sail training ships, the 2025 paying off of HMCS Summerside (711), and year-precision Algerine service where the official source gives no exact day. v1.4.45: Added 14 January 1943 Casablanca Conference opening and 14 January 1784 Treaty of Paris ratification with Canadian military context. Added the loss of Panamanian-flagged SS Friar Rock to 13 January 1942, correcting the proposed 14 January date based on Veterans Affairs Canada and the U-130 patrol log. v1.4.46: Expanded W. H. Mitchell’s Calgary Naval Reserve biography and HMS Foxhound/HMCS Qu’Appelle’s launch entry. Added the Queen’s Own Rifles’ 22 March preparations for Operation PLUNDER, date-specific events at Ortona, Convoy ONS-154, and the Battle of North Cape on 26 December. Corrected the 27 April 1940 HMCS Chaleur entry to describe the commissioned former RCMP patrol vessel and reclassified 21 October 1945 as the paying off of the separate Quebec NOIC shore establishment; the vessel’s tender paid off in June 1945. v1.4.47: Expanded Charles Edward Dawson’s 8 December 1943 entry with his motor-mechanic role aboard MTB 459, the boat’s operations with the 29th MTB Flotilla, its D-Day assignment, the fatal shell hit off Le Havre on 16 July 1944, and its loss in the Ostend harbour fire on 14 February 1945. Clarified that MTB 459 was a tender to HMCS Stadacona, not a commissioned RCN ship. v1.4.48: Added and expanded Book of Remembrance biographical birth/death entries for all 62 named profiles. Birth dates retain the precision recorded in the profiles; Kenneth Lloyd Keith is recorded at year precision because no exact day or month is available. v1.4.49: Revised the 62 birth-event narratives for the 57 Roll of Honour and related memorial profiles and five In Memoriam profiles so each closes with the recorded death date and known context; uncertain or unknown circumstances are stated accordingly.",
   "graphic_revision": "v1.4.11: apply approved chronological cutoff (pre-1900 = maritime heritage), institutional Naval Reserve precursor precedence after 1900, and operations versus ship facts. Robert Hampton Gray VC graphic remains a future optional addition; no facts or dates modified. v1.4.12 classification correction: five Mill Cove and Aldergrove records assigned Ships & Naval Service (naval history / ships-naval-service); historical content unchanged. v1.4.34 consolidates operations under military-operations, including Canadian-connected combat, peacekeeping, deployments and domestic operations."
 }
