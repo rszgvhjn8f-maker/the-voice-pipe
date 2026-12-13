@@ -89,7 +89,9 @@ try {
 const db=await fetch('./events.json',{cache:'no-cache'}).then(response=>{if(!response.ok)throw new Error('Calendar data HTTP '+response.status);return response.json()});
 const records=new Map(db.records.map(r=>[r.id,r]));
 const zone='America/Edmonton';
-const graphicSrc=key=>'./graphics/'+(['tecumseh','personnel-remembrance','ships-naval-service','naval-operations','maritime-heritage'].includes(key)?key:'ships-naval-service')+'.webp';
+const operationsGraphics=new Set(['military-operations','naval-operations','canadian-military-operations','peacekeeping-international-operations']);
+const graphicCategory=key=>operationsGraphics.has(key)?'military-operations':key;
+const graphicSrc=key=>'./graphics/'+(operationsGraphics.has(key)?'naval-operations':['tecumseh','personnel-remembrance','ships-naval-service','maritime-heritage'].includes(key)?key:'ships-naval-service')+'.webp';
 const nowParts=new Intl.DateTimeFormat('en-CA',{timeZone:zone,year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date());
 const getPart=t=>nowParts.find(p=>p.type===t).value;
 const today=`${getPart('year')}-${getPart('month')}-${getPart('day')}`;
@@ -101,7 +103,7 @@ function formatDate(s){const [y,m,d]=s.split('-').map(Number);return new Intl.Da
 function changeDays(n){let [y,m,d]=selected.split('-').map(Number);const date=new Date(Date.UTC(y,m-1,d+n));selected=date.toISOString().slice(0,10);dateInput.value=selected;render()}
 function card(r,featured=false,archive=false){
  const div=document.createElement('article');div.className='card'+(featured?' featured':'');
- const img=document.createElement('img');img.className='entry-thumb';img.src=graphicSrc(r.graphic);img.alt=({tecumseh:'HMCS Tecumseh crest','personnel-remembrance':'Sailor silhouette','ships-naval-service':'Warship silhouette','naval-operations':'Warship and helicopter silhouettes','maritime-heritage':'Age-of-sail ship silhouette'})[r.graphic]||'Naval history illustration';img.loading='lazy';
+ const img=document.createElement('img');img.className='entry-thumb';img.src=graphicSrc(r.graphic);img.alt=({tecumseh:'HMCS Tecumseh crest','personnel-remembrance':'Sailor silhouette','ships-naval-service':'Warship silhouette','military-operations':'Warship and helicopter silhouettes','maritime-heritage':'Age-of-sail ship silhouette'})[graphicCategory(r.graphic)]||'Naval history illustration';img.loading='lazy';
  const content=document.createElement('div');content.className='entry-content';
  const meta=document.createElement('div');meta.className='meta';meta.textContent=[archive?r.date:r.year,r.category,(r.collections||[]).join(' · ')].filter(Boolean).join('  ·  ');
  const title=document.createElement('h3');title.textContent=r.title||'Untitled historical entry';
@@ -136,7 +138,7 @@ const browseSummary=document.getElementById('browseSummary');
 const browseResults=document.getElementById('archiveResults');
 const browseLoadMore=document.getElementById('archiveLoadMore');
 let browseGraphic='',browseVisible=20,browseActivated=false;
-const graphicChoices=[['','All events'],['tecumseh','Tecumseh & Naval Reserve'],['personnel-remembrance','Personnel & Remembrance'],['ships-naval-service','Ships & Naval Service'],['naval-operations','Naval Operations'],['maritime-heritage','History & Heritage']];
+const graphicChoices=[['','All events'],['tecumseh','Tecumseh & Naval Reserve'],['personnel-remembrance','Personnel & Remembrance'],['ships-naval-service','Ships & Naval Service'],['military-operations','Military Operations'],['maritime-heritage','History & Heritage']];
 for(const [key,label] of graphicChoices){
  const button=document.createElement('button');button.type='button';button.className='browse-category';button.dataset.graphic=key;button.setAttribute('aria-pressed',String(key===browseGraphic));
  if(key){const img=document.createElement('img');img.src=graphicSrc(key);img.alt='';img.loading='lazy';button.append(img)}
@@ -158,7 +160,7 @@ function browseMatches(r,q){
 function renderBrowse(){
  if(!browseActivated){browseResults.replaceChildren();browseSummary.textContent='Enter a search term or select a category to browse historical events.';browseLoadMore.hidden=true;return;}
  const q=browseSearch.value.trim().toLocaleLowerCase();
- const matched=db.records.filter(r=>(!browseGraphic||r.graphic===browseGraphic)&&browseMatches(r,q));
+ const matched=db.records.filter(r=>(!browseGraphic||graphicCategory(r.graphic)===browseGraphic)&&browseMatches(r,q));
  matched.sort((a,b)=>browseSort.value==='oldest'?(a.date.localeCompare(b.date)||a.id.localeCompare(b.id)):(b.date.localeCompare(a.date)||a.id.localeCompare(b.id)));
  browseResults.replaceChildren();
  for(const r of matched.slice(0,browseVisible))browseResults.append(card(r,false,true));
@@ -174,4 +176,4 @@ renderBrowse();
 setInterval(()=>{const parts=new Intl.DateTimeFormat('en-CA',{timeZone:zone,year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date());const val=t=>parts.find(p=>p.type===t).value;const current=`${val('year')}-${val('month')}-${val('day')}`;if(current!==today)location.reload()},60000);
 } catch(error) { console.error('On This Day could not load:',error); const el=document.getElementById('featured'); if(el) el.textContent='The historical calendar is temporarily unavailable. Please refresh the page or try again later.'; }
 })();
-</script><script>(()=>{const nav=document.querySelector('.vp-nav'),mobile=nav.querySelector('.vp-mobile'),search=nav.querySelector('.vp-search'),note=document.getElementById('vp-search-note'),menus=[...nav.querySelectorAll('details')];function close(){menus.forEach(m=>m.open=false);note.hidden=true;search.setAttribute('aria-expanded','false');nav.classList.remove('mobile-open');mobile.setAttribute('aria-expanded','false')}mobile.addEventListener('click',()=>{const open=nav.classList.toggle('mobile-open');mobile.setAttribute('aria-expanded',String(open));if(!open)close()});menus.forEach(m=>m.addEventListener('toggle',()=>{if(m.open){menus.filter(x=>x!==m).forEach(x=>x.open=false);note.hidden=true;search.setAttribute('aria-expanded','false')}}));search.addEventListener('click',()=>{note.hidden=!note.hidden;search.setAttribute('aria-expanded',String(!note.hidden));if(!note.hidden)menus.forEach(m=>m.open=false)});nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',close));document.addEventListener('click',e=>{if(!nav.contains(e.target))close()});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.contains(document.activeElement)){const target=nav.querySelector('details[open] summary')|| (nav.classList.contains('mobile-open')?mobile:search);close();if(target.getClientRects().length)target.focus();else mobile.focus()}})})();</script><script data-cf-beacon='{"token":"33bc4d41b1cd49cfba8378850d2d4f4c"}' src="https://static.cloudflareinsights.com/beacon.min.js" type="module"></script></body></html>
+</script><script>(()=>{const nav=document.querySelector('.vp-nav'),mobile=nav.querySelector('.vp-mobile'),search=nav.querySelector('.vp-search'),note=document.getElementById('vp-search-note'),menus=[...nav.querySelectorAll('details')];function close(){menus.forEach(m=>m.open=false);note.hidden=true;search.setAttribute('aria-expanded','false');nav.classList.remove('mobile-open');mobile.setAttribute('aria-expanded','false')}mobile.addEventListener('click',()=>{const open=nav.classList.toggle('mobile-open');mobile.setAttribute('aria-expanded',String(open));if(!open)close()});menus.forEach(m=>m.addEventListener('toggle',()=>{if(m.open){menus.filter(x=>x!==m).forEach(x=>x.open=false);note.hidden=true;search.setAttribute('aria-expanded','false')}}));search.addEventListener('click',()=>{note.hidden=!note.hidden;search.setAttribute('aria-expanded',String(!note.hidden));if(!note.hidden)menus.forEach(m=>m.open=false)});nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',close));document.addEventListener('click',e=>{if(!nav.contains(e.target))close()});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.contains(document.activeElement)){const target=nav.querySelector('details[open] summary')|| (nav.classList.contains('mobile-open')?mobile:search);close();if(target.getClientRects().length)target.focus();else mobile.focus()}})})();</script></body></html>

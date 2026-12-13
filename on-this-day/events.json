@@ -1,5 +1,5 @@
 {
-  "version": "1.4.33",
+  "version": "1.4.34",
   "publication_status": "educational editorial edition — all 366 calendar dates covered",
   "days": {
     "01-01": [
@@ -1997,7 +1997,7 @@
       "date_precision": "day",
       "end_date": "2005-01-06",
       "display_note": "On This Date",
-      "graphic": "maritime-heritage"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0231",
@@ -2025,7 +2025,7 @@
       "date_precision": "day",
       "end_date": "1944-01-08",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0869",
@@ -2052,7 +2052,7 @@
       "date_precision": "day",
       "end_date": "1998-01-08",
       "display_note": "On This Date",
-      "graphic": "maritime-heritage"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0230",
@@ -2208,7 +2208,7 @@
       "date_precision": "day",
       "end_date": "1943-01-13",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0234",
@@ -2569,7 +2569,7 @@
       "date_precision": "day",
       "end_date": "1943-01-19",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0246",
@@ -2631,7 +2631,7 @@
       "date_precision": "day",
       "end_date": "1975-01-21",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0248",
@@ -2749,7 +2749,7 @@
       "date_precision": "day",
       "end_date": "1951-01-22",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0159",
@@ -2934,7 +2934,7 @@
       "date_precision": "day",
       "end_date": "1782-01-25",
       "display_note": "On This Date",
-      "graphic": "maritime-heritage"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0218",
@@ -3090,7 +3090,7 @@
       "date_precision": "day",
       "end_date": "1973-01-29",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0261",
@@ -3318,7 +3318,7 @@
       "date_precision": "day",
       "end_date": "1917-01-31",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0269",
@@ -3613,7 +3613,7 @@
       "date_precision": "day",
       "end_date": "1943-02-06",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0421",
@@ -3725,7 +3725,7 @@
       "date_precision": "day",
       "end_date": "1943-02-08",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0009",
@@ -3788,7 +3788,7 @@
       "date_precision": "day",
       "end_date": "1942-02-10",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0283",
@@ -3902,7 +3902,7 @@
       "date_precision": "day",
       "end_date": "1945-02-14",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0285",
@@ -3990,7 +3990,7 @@
       "date_precision": "day",
       "end_date": "1945-02-16",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0287",
@@ -4132,7 +4132,7 @@
       "date_precision": "day",
       "end_date": "1900-02-18",
       "display_note": "On This Date",
-      "graphic": "maritime-heritage"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0646",
@@ -4293,7 +4293,7 @@
       "date_precision": "day",
       "end_date": "1943-02-22",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0298",
@@ -4389,7 +4389,7 @@
       "date_precision": "day",
       "end_date": "1945-02-22",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0301",
@@ -4556,7 +4556,7 @@
       "date_precision": "day",
       "end_date": "1900-02-27",
       "display_note": "On This Date",
-      "graphic": "maritime-heritage"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0305",
@@ -4697,7 +4697,7 @@
       "date_precision": "day",
       "end_date": "1964-03-01",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0312",
@@ -4840,7 +4840,7 @@
       "date_precision": "day",
       "end_date": "1943-03-04",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0315",
@@ -4868,7 +4868,7 @@
       "date_precision": "day",
       "end_date": "1944-03-06",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0316",
@@ -4896,7 +4896,7 @@
       "date_precision": "day",
       "end_date": "1945-03-07",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0249",
@@ -5013,7 +5013,7 @@
       "date_precision": "day",
       "end_date": "1940-03-08",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0320",
@@ -5081,7 +5081,7 @@
       "date_precision": "day",
       "end_date": "1944-03-10",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0867",
@@ -5111,7 +5111,7 @@
       "date_precision": "day",
       "end_date": "2014-03-12",
       "display_note": "On This Date",
-      "graphic": "maritime-heritage"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0779",
@@ -5167,7 +5167,7 @@
       "date_precision": "day",
       "end_date": "1943-03-13",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0324",
@@ -5195,7 +5195,7 @@
       "date_precision": "day",
       "end_date": "1944-03-13",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0325",
@@ -5283,7 +5283,7 @@
       "date_precision": "day",
       "end_date": "1964-03-15",
       "display_note": "On This Date",
-      "graphic": "maritime-heritage"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0329",
@@ -5319,7 +5319,7 @@
       "date_precision": "day",
       "end_date": "1945-03-17",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0327",
@@ -5468,7 +5468,7 @@
       "date_precision": "day",
       "end_date": "1964-03-18",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0331",
@@ -5553,7 +5553,7 @@
       "date_precision": "day",
       "end_date": "1945-03-21",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0334",
@@ -5862,7 +5862,7 @@
       "date_precision": "day",
       "end_date": "1941-03-26",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0340",
@@ -5950,7 +5950,7 @@
       "date_precision": "day",
       "end_date": "1945-03-29",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0341",
@@ -6067,7 +6067,7 @@
       "date_precision": "day",
       "end_date": "1941-03-31",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0349",
@@ -6095,7 +6095,7 @@
       "date_precision": "day",
       "end_date": "1944-03-31",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0160",
@@ -6333,7 +6333,7 @@
       "date_precision": "day",
       "end_date": "1941-04-01",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0158",
@@ -6588,7 +6588,7 @@
       "date_precision": "day",
       "end_date": "1951-04-08",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0358",
@@ -6643,7 +6643,7 @@
       "date_precision": "day",
       "end_date": "1917-04-09",
       "display_note": "On This Date",
-      "graphic": "maritime-heritage"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0362",
@@ -6727,7 +6727,7 @@
       "date_precision": "day",
       "end_date": "1917-04-12",
       "display_note": "On This Date",
-      "graphic": "maritime-heritage"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0363",
@@ -7085,7 +7085,7 @@
       "date_precision": "day",
       "end_date": "1945-04-16",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0369",
@@ -7258,7 +7258,7 @@
       "date_precision": "day",
       "end_date": "1952-04-21",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0247",
@@ -7319,7 +7319,7 @@
       "date_precision": "day",
       "end_date": "1915-04-22",
       "display_note": "On This Date",
-      "graphic": "maritime-heritage"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0864",
@@ -7346,7 +7346,7 @@
       "date_precision": "day",
       "end_date": "1951-04-22",
       "display_note": "On This Date",
-      "graphic": "maritime-heritage"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0278",
@@ -7757,7 +7757,7 @@
       "date_precision": "day",
       "end_date": "1944-04-29",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0390",
@@ -7791,7 +7791,7 @@
       "date_precision": "day",
       "end_date": "1944-04-29",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0391",
@@ -7819,7 +7819,7 @@
       "date_precision": "day",
       "end_date": "1953-04-29",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0392",
@@ -8232,7 +8232,7 @@
       "date_precision": "day",
       "end_date": "1945-05-04",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0870",
@@ -8259,7 +8259,7 @@
       "date_precision": "day",
       "end_date": "2016-05-04",
       "display_note": "On This Date",
-      "graphic": "maritime-heritage"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0308",
@@ -8314,7 +8314,7 @@
       "date_precision": "day",
       "end_date": "1813-05-05",
       "display_note": "On This Date",
-      "graphic": "maritime-heritage"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0859",
@@ -8344,7 +8344,7 @@
       "date_precision": "day",
       "end_date": "1945-05-05",
       "display_note": "On This Date",
-      "graphic": "maritime-heritage"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0400",
@@ -8756,7 +8756,7 @@
       "date_precision": "day",
       "end_date": "1943-05-12",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0413",
@@ -9189,7 +9189,7 @@
       "date_precision": "day",
       "end_date": "1943-05-22",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0432",
@@ -9301,7 +9301,7 @@
       "date_precision": "day",
       "end_date": "1940-05-24",
       "display_note": "On This Date",
-      "graphic": "ships-naval-service"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0438",
@@ -9329,7 +9329,7 @@
       "date_precision": "day",
       "end_date": "1944-05-24",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0730",
@@ -9444,7 +9444,7 @@
       "date_precision": "day",
       "end_date": "1952-05-25",
       "display_note": "On This Date",
-      "graphic": "ships-naval-service"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0442",
@@ -9535,7 +9535,7 @@
       "date_precision": "day",
       "end_date": "1920-05-26",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0445",
@@ -9715,7 +9715,7 @@
       "date_precision": "day",
       "end_date": "1916-06-02",
       "display_note": "On This Date",
-      "graphic": "maritime-heritage"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0641",
@@ -9812,7 +9812,7 @@
       "date_precision": "day",
       "end_date": "1944-06-06",
       "display_note": "On This Date",
-      "graphic": "personnel-remembrance"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0857",
@@ -9851,7 +9851,7 @@
       "date_precision": "day",
       "end_date": "1944-06-06",
       "display_note": "On This Date",
-      "graphic": "maritime-heritage"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0154",
@@ -10573,7 +10573,7 @@
       "date_precision": "day",
       "end_date": "1954-07-01",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0842",
@@ -10600,7 +10600,7 @@
       "date_precision": "day",
       "end_date": "1916-07-01",
       "display_note": "On This Date",
-      "graphic": "maritime-heritage"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0453",
@@ -10774,7 +10774,7 @@
       "date_precision": "day",
       "end_date": "1940-07-02",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0457",
@@ -10889,7 +10889,7 @@
       "date_precision": "day",
       "end_date": "1943-07-04",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0462",
@@ -10917,7 +10917,7 @@
       "date_precision": "day",
       "end_date": "1955-07-04",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0460",
@@ -11029,7 +11029,7 @@
       "date_precision": "day",
       "end_date": "1950-07-05",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0866",
@@ -11171,7 +11171,7 @@
       "date_precision": "day",
       "end_date": "1944-07-06",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0157",
@@ -11401,7 +11401,7 @@
       "date_precision": "day",
       "end_date": "1917-07-10",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0471",
@@ -11660,7 +11660,7 @@
       "date_precision": "day",
       "end_date": "1945-07-14",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0478",
@@ -11803,7 +11803,7 @@
       "date_precision": "day",
       "end_date": "1940-07-17",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0041",
@@ -12554,7 +12554,7 @@
       "date_precision": "day",
       "end_date": "1942-07-31",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0502",
@@ -12694,7 +12694,7 @@
       "date_precision": "day",
       "end_date": "1914-08-01",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0511",
@@ -12722,7 +12722,7 @@
       "date_precision": "day",
       "end_date": "1954-08-01",
       "display_note": "On This Date",
-      "graphic": "ships-naval-service"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0512",
@@ -12843,7 +12843,7 @@
       "date_precision": "day",
       "end_date": "1951-08-02",
       "display_note": "On This Date",
-      "graphic": "ships-naval-service"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0045",
@@ -13133,7 +13133,7 @@
       "date_precision": "day",
       "end_date": "1942-08-06",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0523",
@@ -13161,7 +13161,7 @@
       "date_precision": "day",
       "end_date": "1944-08-06",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0047",
@@ -13339,7 +13339,7 @@
       "date_precision": "day",
       "end_date": "1944-08-08",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0850",
@@ -13366,7 +13366,7 @@
       "date_precision": "day",
       "end_date": "1918-08-08",
       "display_note": "On This Date",
-      "graphic": "maritime-heritage"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0528",
@@ -13643,7 +13643,7 @@
       "date_precision": "day",
       "end_date": "1944-08-15",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0538",
@@ -13729,7 +13729,7 @@
       "date_precision": "day",
       "end_date": "1917-08-15",
       "display_note": "On This Date",
-      "graphic": "maritime-heritage"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0540",
@@ -13868,7 +13868,7 @@
       "date_precision": "day",
       "end_date": "1942-08-19",
       "display_note": "On This Date",
-      "graphic": "maritime-heritage"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0544",
@@ -13987,7 +13987,7 @@
       "date_precision": "day",
       "end_date": "1944-08-21",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0547",
@@ -14043,7 +14043,7 @@
       "date_precision": "day",
       "end_date": "1944-08-22",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0552",
@@ -14071,7 +14071,7 @@
       "date_precision": "day",
       "end_date": "1957-08-22",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0550",
@@ -14240,7 +14240,7 @@
       "date_precision": "day",
       "end_date": "1990-08-24",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0558",
@@ -14380,7 +14380,7 @@
       "date_precision": "day",
       "end_date": "1942-08-28",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0563",
@@ -14465,7 +14465,7 @@
       "date_precision": "day",
       "end_date": "1964-08-29",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0743",
@@ -14681,7 +14681,7 @@
       "date_precision": "day",
       "end_date": "1939-08-31",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0574",
@@ -14897,7 +14897,7 @@
       "date_precision": "day",
       "end_date": "1942-09-01",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0091",
@@ -14928,7 +14928,7 @@
       "date_precision": "day",
       "end_date": "1944-09-01",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0858",
@@ -14958,7 +14958,7 @@
       "date_precision": "day",
       "end_date": "1944-09-01",
       "display_note": "On This Date",
-      "graphic": "maritime-heritage"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0092",
@@ -14992,7 +14992,7 @@
       "date_precision": "day",
       "end_date": "1940-09-02",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0093",
@@ -15048,7 +15048,7 @@
       "date_precision": "day",
       "end_date": "1955-09-02",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0095",
@@ -15268,7 +15268,7 @@
       "date_precision": "day",
       "end_date": "1939-09-07",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0101",
@@ -15395,7 +15395,7 @@
       "date_precision": "day",
       "end_date": "1944-09-09",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0105",
@@ -15531,7 +15531,7 @@
       "date_precision": "day",
       "end_date": "1941-09-10",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0108",
@@ -15655,7 +15655,7 @@
       "date_precision": "day",
       "end_date": "1942-09-11",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0112",
@@ -15829,7 +15829,7 @@
       "date_precision": "day",
       "end_date": "1939-09-14",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0120",
@@ -15915,7 +15915,7 @@
       "date_precision": "day",
       "end_date": "1916-09-15",
       "display_note": "On This Date",
-      "graphic": "maritime-heritage"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0747",
@@ -16002,7 +16002,7 @@
       "date_precision": "day",
       "end_date": "1939-09-16",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0125",
@@ -16191,7 +16191,7 @@
       "date_precision": "day",
       "end_date": "1941-09-19",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0414",
@@ -16644,7 +16644,7 @@
       "date_precision": "day",
       "end_date": "1940-09-25",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0139",
@@ -16846,7 +16846,7 @@
       "date_precision": "day",
       "end_date": "1918-09-27",
       "display_note": "On This Date",
-      "graphic": "maritime-heritage"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0380",
@@ -17261,7 +17261,7 @@
       "date_precision": "day",
       "end_date": "1944-10-04",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0575",
@@ -17611,7 +17611,7 @@
       "date_precision": "day",
       "end_date": "1944-10-08",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0590",
@@ -17841,7 +17841,7 @@
       "date_precision": "day",
       "end_date": "1812-10-13",
       "display_note": "On This Date",
-      "graphic": "maritime-heritage"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0595",
@@ -17897,7 +17897,7 @@
       "date_precision": "day",
       "end_date": "1940-10-14",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0597",
@@ -18068,7 +18068,7 @@
       "date_precision": "day",
       "end_date": "1944-10-16",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0599",
@@ -18096,7 +18096,7 @@
       "date_precision": "day",
       "end_date": "1944-10-17",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0600",
@@ -18124,7 +18124,7 @@
       "date_precision": "day",
       "end_date": "1940-10-18",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0601",
@@ -18152,7 +18152,7 @@
       "date_precision": "day",
       "end_date": "1953-10-18",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0604",
@@ -18320,7 +18320,7 @@
       "date_precision": "day",
       "end_date": "1943-10-21",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0610",
@@ -18494,7 +18494,7 @@
       "date_precision": "day",
       "end_date": "1914-10-22",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0617",
@@ -18701,7 +18701,7 @@
       "date_precision": "day",
       "end_date": "1944-10-25",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0622",
@@ -18787,7 +18787,7 @@
       "date_precision": "day",
       "end_date": "1917-10-26",
       "display_note": "On This Date",
-      "graphic": "maritime-heritage"
+      "graphic": "military-operations"
     },
     {
       "id": "VP12-0833",
@@ -18980,7 +18980,7 @@
       "date_precision": "day",
       "end_date": "1952-10-29",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0631",
@@ -19036,7 +19036,7 @@
       "date_precision": "day",
       "end_date": "1918-10-30",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0296",
@@ -19139,7 +19139,7 @@
       "date_precision": "day",
       "end_date": "1914-11-01",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0634",
@@ -19652,7 +19652,7 @@
       "date_precision": "day",
       "end_date": "1917-11-06",
       "display_note": "On This Date",
-      "graphic": "maritime-heritage"
+      "graphic": "military-operations"
     },
     {
       "id": "VP12-0838",
@@ -19761,7 +19761,7 @@
       "date_precision": "day",
       "end_date": "1954-11-07",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0529",
@@ -20100,7 +20100,7 @@
       "date_precision": "day",
       "end_date": "1917-11-10",
       "display_note": "On This Date",
-      "graphic": "maritime-heritage"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0606",
@@ -20379,7 +20379,7 @@
       "date_precision": "day",
       "end_date": "1964-11-14",
       "display_note": "On This Date",
-      "graphic": "ships-naval-service"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0662",
@@ -20523,7 +20523,7 @@
       "date_precision": "day",
       "end_date": "1942-11-15",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0669",
@@ -20821,7 +20821,7 @@
       "date_precision": "day",
       "end_date": "1945-11-18",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0675",
@@ -20853,7 +20853,7 @@
       "date_precision": "day",
       "end_date": "1943-11-20",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0680",
@@ -21160,7 +21160,7 @@
       "date_precision": "day",
       "end_date": "1944-11-24",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0682",
@@ -21272,7 +21272,7 @@
       "date_precision": "day",
       "end_date": "1950-11-25",
       "display_note": "On This Date",
-      "graphic": "ships-naval-service"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0686",
@@ -21300,7 +21300,7 @@
       "date_precision": "day",
       "end_date": "1953-11-25",
       "display_note": "On This Date",
-      "graphic": "ships-naval-service"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0683",
@@ -21942,7 +21942,7 @@
       "date_precision": "day",
       "end_date": "1940-12-01",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0335",
@@ -22698,7 +22698,7 @@
       "date_precision": "day",
       "end_date": "1939-12-10",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0727",
@@ -23602,7 +23602,7 @@
       "date_precision": "day",
       "end_date": "1944-12-24",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP14-015",
@@ -23662,7 +23662,7 @@
       "date_precision": "day",
       "end_date": "1942-12-27",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0752",
@@ -23690,7 +23690,7 @@
       "date_precision": "day",
       "end_date": "1944-12-27",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0856",
@@ -23720,7 +23720,7 @@
       "date_precision": "day",
       "end_date": "1943-12-28",
       "display_note": "On This Date",
-      "graphic": "maritime-heritage"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0753",
@@ -23822,7 +23822,7 @@
       "date_precision": "day",
       "end_date": "1951-12-30",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0086",
@@ -25003,7 +25003,7 @@
       "date_precision": "day",
       "end_date": "1943-09-20",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-BOR-008",
@@ -25069,7 +25069,7 @@
       "date_precision": "day",
       "end_date": "1941-05-07",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-BOR-010",
@@ -25125,7 +25125,7 @@
       "date_precision": "day",
       "end_date": "1944-12-17",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-U21-002",
@@ -25257,7 +25257,7 @@
       "date_precision": "day",
       "end_date": "1943-01-03",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-U21-007",
@@ -25357,7 +25357,7 @@
       "date_precision": "day",
       "end_date": "1945-01-27",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-U21-011",
@@ -25486,7 +25486,7 @@
       "date_precision": "day",
       "end_date": "1945-02-09",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-U22-002",
@@ -25511,7 +25511,7 @@
       "date_precision": "day",
       "end_date": "2022-02-13",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-U22-003",
@@ -25536,7 +25536,7 @@
       "date_precision": "day",
       "end_date": "2004-02-29",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-U22-004",
@@ -25561,7 +25561,7 @@
       "date_precision": "day",
       "end_date": "1945-03-02",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-U22-005",
@@ -25662,7 +25662,7 @@
       "date_precision": "day",
       "end_date": "1900-03-16",
       "display_note": "On This Date",
-      "graphic": "maritime-heritage"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-U22-009",
@@ -25713,7 +25713,7 @@
       "date_precision": "day",
       "end_date": "1945-03-16",
       "display_note": "On This Date",
-      "graphic": "naval-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-U22-011",
@@ -25763,7 +25763,7 @@
       "date_precision": "day",
       "end_date": "1942-04-02",
       "display_note": "On This Date",
-      "graphic": "maritime-heritage"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-U23-002",
@@ -25788,7 +25788,7 @@
       "date_precision": "day",
       "end_date": "1885-04-11",
       "display_note": "On This Date",
-      "graphic": "maritime-heritage"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-U23-003",
@@ -25813,7 +25813,7 @@
       "date_precision": "day",
       "end_date": "1917-04-11",
       "display_note": "On This Date",
-      "graphic": "maritime-heritage"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-U23-004",
@@ -25838,7 +25838,7 @@
       "date_precision": "day",
       "end_date": "1945-04-11",
       "display_note": "On This Date",
-      "graphic": "maritime-heritage"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-U23-005",
@@ -25863,7 +25863,7 @@
       "date_precision": "day",
       "end_date": "1989-04-11",
       "display_note": "On This Date",
-      "graphic": "maritime-heritage"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-U23-006",
@@ -25913,7 +25913,7 @@
       "date_precision": "day",
       "end_date": "1917-04-13",
       "display_note": "On This Date",
-      "graphic": "maritime-heritage"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-U23-008",
@@ -25938,7 +25938,7 @@
       "date_precision": "day",
       "end_date": "1945-04-13",
       "display_note": "On This Date",
-      "graphic": "maritime-heritage"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-U23-009",
@@ -25988,7 +25988,7 @@
       "date_precision": "day",
       "end_date": "1885-04-20",
       "display_note": "On This Date",
-      "graphic": "maritime-heritage"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-U23-011",
@@ -26163,7 +26163,7 @@
       "date_precision": "day",
       "end_date": "1814-05-14",
       "display_note": "On This Date",
-      "graphic": "maritime-heritage"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-U23-018",
@@ -26188,7 +26188,7 @@
       "date_precision": "day",
       "end_date": "1870-05-14",
       "display_note": "On This Date",
-      "graphic": "maritime-heritage"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-U23-019",
@@ -26238,7 +26238,7 @@
       "date_precision": "day",
       "end_date": "1944-05-14",
       "display_note": "On This Date",
-      "graphic": "maritime-heritage"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-U23-021",
@@ -26288,7 +26288,7 @@
       "date_precision": "day",
       "end_date": "1776-05-19",
       "display_note": "On This Date",
-      "graphic": "maritime-heritage"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-U23-023",
@@ -26388,7 +26388,7 @@
       "date_precision": "day",
       "end_date": "1813-05-27",
       "display_note": "On This Date",
-      "graphic": "maritime-heritage"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-U23-027",
@@ -26438,7 +26438,7 @@
       "date_precision": "day",
       "end_date": "1941-05-27",
       "display_note": "On This Date",
-      "graphic": "ships-naval-service"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-U23-029",
@@ -26463,7 +26463,7 @@
       "date_precision": "day",
       "end_date": "1754-05-28",
       "display_note": "On This Date",
-      "graphic": "maritime-heritage"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-U23-030",
@@ -26513,7 +26513,7 @@
       "date_precision": "day",
       "end_date": "1945-05-28",
       "display_note": "On This Date",
-      "graphic": "ships-naval-service"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-U23-032",
@@ -26563,7 +26563,7 @@
       "date_precision": "day",
       "end_date": "1813-05-29",
       "display_note": "On This Date",
-      "graphic": "ships-naval-service"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-U23-034",
@@ -26613,7 +26613,7 @@
       "date_precision": "day",
       "end_date": "1945-05-29",
       "display_note": "On This Date",
-      "graphic": "maritime-heritage"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-U23-036",
@@ -26663,7 +26663,7 @@
       "date_precision": "day",
       "end_date": "1942-04-04",
       "display_note": "On This Date",
-      "graphic": "maritime-heritage"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-U23-038",
@@ -26738,7 +26738,7 @@
       "date_precision": "day",
       "end_date": "1974-06-03",
       "display_note": "On This Date",
-      "graphic": "peacekeeping-international-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-U24-003",
@@ -26780,7 +26780,7 @@
       "date_precision": "day",
       "end_date": "1944-06-05",
       "display_note": "On This Date",
-      "graphic": "canadian-military-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-U24-005",
@@ -26822,7 +26822,7 @@
       "date_precision": "day",
       "end_date": "1944-06-05",
       "display_note": "On This Date",
-      "graphic": "canadian-military-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-U24-007",
@@ -26843,7 +26843,7 @@
       "date_precision": "day",
       "end_date": "1944-06-05",
       "display_note": "On This Date",
-      "graphic": "canadian-military-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-U24-008",
@@ -26927,7 +26927,7 @@
       "date_precision": "day",
       "end_date": "1915-06-16",
       "display_note": "On This Date",
-      "graphic": "canadian-military-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-U24-012",
@@ -27011,7 +27011,7 @@
       "date_precision": "day",
       "end_date": "1816-06-19",
       "display_note": "On This Date",
-      "graphic": "maritime-heritage"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-U24-018",
@@ -27053,7 +27053,7 @@
       "date_precision": "day",
       "end_date": "1944-06-19",
       "display_note": "On This Date",
-      "graphic": "canadian-military-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-U24-020",
@@ -27200,7 +27200,7 @@
       "date_precision": "day",
       "end_date": "1950-06-28",
       "display_note": "On This Date",
-      "graphic": "peacekeeping-international-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-U24-028",
@@ -27221,7 +27221,7 @@
       "date_precision": "day",
       "end_date": "1998-06-28",
       "display_note": "On This Date",
-      "graphic": "peacekeeping-international-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-U24-029",
@@ -27263,7 +27263,7 @@
       "date_precision": "day",
       "end_date": "1943-07-13",
       "display_note": "On This Date",
-      "graphic": "canadian-military-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-U24-031",
@@ -27376,7 +27376,7 @@
       "date_precision": "day",
       "end_date": "1944-08-13",
       "display_note": "On This Date",
-      "graphic": "canadian-military-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-U24-036",
@@ -27397,7 +27397,7 @@
       "date_precision": "day",
       "end_date": "1917-08-17",
       "display_note": "On This Date",
-      "graphic": "canadian-military-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-U24-037",
@@ -27418,7 +27418,7 @@
       "date_precision": "day",
       "end_date": "1943-08-17",
       "display_note": "On This Date",
-      "graphic": "canadian-military-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-U24-038",
@@ -27460,7 +27460,7 @@
       "date_precision": "day",
       "end_date": "1943-08-17",
       "display_note": "On This Date",
-      "graphic": "canadian-military-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-U24-040",
@@ -27481,7 +27481,7 @@
       "date_precision": "day",
       "end_date": "1944-08-17",
       "display_note": "On This Date",
-      "graphic": "canadian-military-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-U24-041",
@@ -27523,7 +27523,7 @@
       "date_precision": "day",
       "end_date": "1916-09-22",
       "display_note": "On This Date",
-      "graphic": "canadian-military-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-U24-043",
@@ -27544,7 +27544,7 @@
       "date_precision": "day",
       "end_date": "1918-09-22",
       "display_note": "On This Date",
-      "graphic": "canadian-military-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-U24-044",
@@ -27586,7 +27586,7 @@
       "date_precision": "day",
       "end_date": "1914-10-03",
       "display_note": "On This Date",
-      "graphic": "ships-naval-service"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-U24-046",
@@ -27607,7 +27607,7 @@
       "date_precision": "day",
       "end_date": "1918-10-03",
       "display_note": "On This Date",
-      "graphic": "canadian-military-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-U24-047",
@@ -27628,7 +27628,7 @@
       "date_precision": "day",
       "end_date": "1940-10-31",
       "display_note": "On This Date",
-      "graphic": "canadian-military-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-U24-048",
@@ -27649,7 +27649,7 @@
       "date_precision": "day",
       "end_date": "1944-10-31",
       "display_note": "On This Date",
-      "graphic": "canadian-military-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-U24-049",
@@ -27670,7 +27670,7 @@
       "date_precision": "day",
       "end_date": "1944-10-31",
       "display_note": "On This Date",
-      "graphic": "canadian-military-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-U24-050",
@@ -27695,7 +27695,7 @@
       "date_precision": "day",
       "end_date": "1979-10-31",
       "display_note": "On This Date",
-      "graphic": "peacekeeping-international-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-U24-051",
@@ -27850,7 +27850,7 @@
       "date_precision": "day",
       "end_date": "1951-11-23",
       "display_note": "On This Date",
-      "graphic": "canadian-military-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-U24-058",
@@ -27875,7 +27875,7 @@
       "date_precision": "day",
       "end_date": "2026-11-23",
       "display_note": "On This Date",
-      "graphic": "peacekeeping-international-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-U24-059",
@@ -27980,7 +27980,7 @@
       "date_precision": "day",
       "end_date": "2006-07-18",
       "display_note": "On This Date",
-      "graphic": "peacekeeping-international-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-U24-064",
@@ -28064,7 +28064,7 @@
       "date_precision": "range",
       "end_date": "2002-02-03",
       "display_note": "2–3 February 2002",
-      "graphic": "maritime-heritage"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-U25-002",
@@ -28115,7 +28115,7 @@
       "date_precision": "day",
       "end_date": "1998-01-09",
       "display_note": "On This Date",
-      "graphic": "canadian-military-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-U26-002",
@@ -28175,7 +28175,7 @@
       "date_precision": "day",
       "end_date": "2004-02-07",
       "display_note": "On This Date",
-      "graphic": "peacekeeping-international-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-U26-004",
@@ -28202,7 +28202,7 @@
       "date_precision": "day",
       "end_date": "1991-02-28",
       "display_note": "On This Date",
-      "graphic": "canadian-military-operations"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-U26-005",
@@ -28271,7 +28271,7 @@
       "graphic": "ships-naval-service"
     }
   ],
-  "editorial_revision": "1.4.33 — December commissioning and paying-off review",
-  "editorial_note": "Addressed the 58 records from the headline audit and consolidated ten duplicate pairs across the calendar. Dates supported by existing reasonable historical or project sources were accepted for educational use. Expanded six significant milestones with Canadian aviation, Naval Reserve and Tecumseh context. Updated 14 ship lifecycle records with pennants, commissioning and paying-off dates, and documented battle honours where applicable. Corrected the paying-off dates for Agassiz and Bonaventure. Updated 21 existing ship lifecycle records and added the documented 1950 recommissioning of Sioux. Calendar coverage remains 366 dates. Updated 26 existing ship lifecycle entries. Corrected the dates of Orkney’s paying-off, Wentworth’s commissioning and both Fort Erie paying-off milestones. Reviewed all December commissioning and paying-off entries, corrected related dates and consolidated Lasalle’s duplicate paying-off.",
-  "graphic_revision": "v1.4.11: apply approved chronological cutoff (pre-1900 = maritime heritage), institutional Naval Reserve precursor precedence after 1900, and operations versus ship facts. Robert Hampton Gray VC graphic remains a future optional addition; no facts or dates modified. v1.4.12 classification correction: five Mill Cove and Aldergrove records assigned Ships & Naval Service (naval history / ships-naval-service); historical content unchanged."
+  "editorial_revision": "1.4.34 — Military Operations tag",
+  "editorial_note": "Addressed the 58 records from the headline audit and consolidated ten duplicate pairs across the calendar. Dates supported by existing reasonable historical or project sources were accepted for educational use. Expanded six significant milestones with Canadian aviation, Naval Reserve and Tecumseh context. Updated 14 ship lifecycle records with pennants, commissioning and paying-off dates, and documented battle honours where applicable. Corrected the paying-off dates for Agassiz and Bonaventure. Updated 21 existing ship lifecycle records and added the documented 1950 recommissioning of Sioux. Calendar coverage remains 366 dates. Updated 26 existing ship lifecycle entries. Corrected the dates of Orkney’s paying-off, Wentworth’s commissioning and both Fort Erie paying-off milestones. Reviewed all December commissioning and paying-off entries, corrected related dates and consolidated Lasalle’s duplicate paying-off. Consolidated the naval, Canadian military, and peacekeeping operations tags as Military Operations, and applied the tag to 59 additional operational entries.",
+  "graphic_revision": "v1.4.11: apply approved chronological cutoff (pre-1900 = maritime heritage), institutional Naval Reserve precursor precedence after 1900, and operations versus ship facts. Robert Hampton Gray VC graphic remains a future optional addition; no facts or dates modified. v1.4.12 classification correction: five Mill Cove and Aldergrove records assigned Ships & Naval Service (naval history / ships-naval-service); historical content unchanged. v1.4.34 consolidates operations under military-operations, including Canadian-connected combat, peacekeeping, deployments and domestic operations."
 }
