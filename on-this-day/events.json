@@ -1,5 +1,5 @@
 {
-  "version": "1.4.26",
+  "version": "1.4.27",
   "publication_status": "research audit candidate — all 366 calendar dates covered; source documentation pending",
   "days": {
     "01-01": [
@@ -161,7 +161,6 @@
     ],
     "02-08": [
       "VP-0279",
-      "VP-0280",
       "VP-U1-009"
     ],
     "02-09": [
@@ -657,7 +656,6 @@
       "VP-0446"
     ],
     "05-31": [
-      "VP-0155",
       "VP-0448",
       "VP-0741"
     ],
@@ -1273,9 +1271,8 @@
       "VP-0290"
     ],
     "10-11": [
-      "VP-0281",
-      "VP-0570",
-      "VP-U1-010"
+      "VP-U1-010",
+      "VP-0570"
     ],
     "10-12": [
       "VP-U1-007"
@@ -3617,34 +3614,6 @@
       "end_date": "1943-02-08",
       "display_note": "On This Date",
       "graphic": "naval-operations"
-    },
-    {
-      "id": "VP-0280",
-      "date": "1944-02-08",
-      "month_day": "02-08",
-      "year": "1944",
-      "title": "HMCS Qu’Appelle (H69) commissions",
-      "fact": "The “F” Class destroyer HMCS Qu’Appelle (H69) commissions into the Royal Canadian Navy. She is paid off 11 Oct 1945.",
-      "category": "ship lifecycle",
-      "priority": "8",
-      "collections": [
-        "RCN"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "file": "02-Feb-RCN-Historical-Events.pdf",
-          "page": 2
-        }
-      ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
-      "source_status": "source-derived; review required",
-      "date_precision": "day",
-      "end_date": "1944-02-08",
-      "display_note": "On This Date",
-      "graphic": "ships-naval-service"
     },
     {
       "id": "VP-0009",
@@ -9471,40 +9440,12 @@
       "graphic": "ships-naval-service"
     },
     {
-      "id": "VP-0155",
-      "date": "1920-05-31",
-      "month_day": "05-31",
-      "year": "1920",
-      "title": "HMCS Niobe is paid off",
-      "fact": "",
-      "category": "ship history",
-      "priority": "4",
-      "collections": [
-        "RCN"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "file": "09-Sep-RCN-Historical-Events.pdf",
-          "page": 2
-        }
-      ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
-      "source_status": "source-derived; review required",
-      "date_precision": "day",
-      "end_date": "1920-05-31",
-      "display_note": "On This Date",
-      "graphic": "ships-naval-service"
-    },
-    {
       "id": "VP-0448",
       "date": "1920-05-31",
       "month_day": "05-31",
       "year": "1920",
       "title": "HMCS Niobe is paid off.",
-      "fact": "",
+      "fact": "The cruiser HMCS Niobe is paid off after serving as a depot ship at Halifax. She had remained in that role after suffering extensive damage in the Halifax Explosion of 1917.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -9516,11 +9457,21 @@
         {
           "file": "05-May-RCN-Historical-Events.pdf",
           "page": 6
+        },
+        {
+          "file": "09-Sep-RCN-Historical-Events.pdf",
+          "page": 2
+        },
+        {
+          "url": "https://www.navalassoc.ca/nac-news-edition-566/"
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/niobe.html"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
-      "source_status": "source-derived; review required",
+      "review_status": "v1.4.27 — duplicate consolidated",
+      "research_notes": "The Naval Association of Canada dates the final paying-off to 31 May 1920. The RCN ship history corroborates depot service through 1920 and separately lists a 1915 paying-off date.",
+      "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1920-05-31",
       "display_note": "On This Date",
@@ -17572,34 +17523,6 @@
       "graphic": "ships-naval-service"
     },
     {
-      "id": "VP-0281",
-      "date": "1945-10-11",
-      "month_day": "10-11",
-      "year": "1945",
-      "title": "HMCS Qu’Appelle is paid off.",
-      "fact": "",
-      "category": "ship lifecycle",
-      "priority": "8",
-      "collections": [
-        "RCN"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "file": "02-Feb-RCN-Historical-Events.pdf",
-          "page": 2
-        }
-      ],
-      "review_status": "editorial baseline",
-      "research_notes": "Secondary date extracted from primary entry; verify vessel and date.",
-      "source_status": "source-derived; review required",
-      "date_precision": "day",
-      "end_date": "1945-10-11",
-      "display_note": "On This Date",
-      "graphic": "ships-naval-service"
-    },
-    {
       "id": "VP-0570",
       "date": "1963-10-11",
       "month_day": "10-11",
@@ -23811,7 +23734,7 @@
       "month_day": "02-08",
       "year": "1944",
       "title": "HMCS Qu’Appelle (H69) commissions",
-      "fact": "The former HMS Foxhound commissions into the Royal Canadian Navy as HMCS Qu’Appelle (H69).",
+      "fact": "The former HMS Foxhound, an F-class destroyer, commissions into the Royal Canadian Navy as HMCS Qu’Appelle (H69) after a refit in Britain. She goes on to serve with Escort Group 12 on D-Day.",
       "category": "ship lifecycle",
       "priority": "3",
       "collections": [
@@ -23822,11 +23745,18 @@
       "sources": [
         {
           "reference": "On This Day Update 1 (user-supplied research notes)"
+        },
+        {
+          "file": "02-Feb-RCN-Historical-Events.pdf",
+          "page": 2
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/quappelle.html"
         }
       ],
-      "review_status": "intake addition; editorial review pending",
-      "research_notes": "Date and detail from intake; not independently source-verified",
-      "source_status": "user-supplied",
+      "review_status": "v1.4.27 — duplicate consolidated",
+      "research_notes": "Combined the former name and class. The paying-off details are in the separate October 11 entry.",
+      "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1944-02-08",
       "display_note": "On This Date",
@@ -23838,7 +23768,7 @@
       "month_day": "10-11",
       "year": "1945",
       "title": "HMCS Qu’Appelle (H69) is paid off",
-      "fact": "The River-class destroyer HMCS Qu’Appelle (H69) is paid off; the intake notes its removal from service records in June 1946.",
+      "fact": "HMCS Qu’Appelle (H69) is paid off after carrying troops between Greenock and Halifax. She then serves as a stationary training ship attached to the Torpedo School at Halifax until her removal from service in June 1946.",
       "category": "ship lifecycle",
       "priority": "3",
       "collections": [
@@ -23849,11 +23779,18 @@
       "sources": [
         {
           "reference": "On This Day Update 1 (user-supplied research notes)"
+        },
+        {
+          "file": "02-Feb-RCN-Historical-Events.pdf",
+          "page": 2
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/quappelle.html"
         }
       ],
-      "review_status": "intake addition; editorial review pending",
-      "research_notes": "Date and detail from intake; not independently source-verified",
-      "source_status": "user-supplied",
+      "review_status": "v1.4.27 — duplicate consolidated",
+      "research_notes": "The RCN ship history identifies H69 as F-class and confirms her training role and later removal from service.",
+      "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1945-10-11",
       "display_note": "On This Date",
@@ -27768,7 +27705,7 @@
       "graphic": "personnel-remembrance"
     }
   ],
-  "editorial_revision": "1.4.26 — five additions to thin dates",
-  "editorial_note": "Added five source-documented events to January 9 and 11, February 7 and 28, and March 28. Retained all v1.4.25 records. Refreshed the thin-date queues with two previously omitted routine ship entries. Source verification remains ongoing for the wider calendar.",
+  "editorial_revision": "1.4.27 — three duplicate pairs consolidated",
+  "editorial_note": "Added five source-documented events to January 9 and 11, February 7 and 28, and March 28. Retained all v1.4.25 records. Refreshed the thin-date queues with two previously omitted routine ship entries. Source verification remains ongoing for the wider calendar. Consolidated the duplicate entries for Qu’Appelle (H69) commissioning and paying off, and Niobe’s final paying-off. Preserved both records’ source references in each surviving entry.",
   "graphic_revision": "v1.4.11: apply approved chronological cutoff (pre-1900 = maritime heritage), institutional Naval Reserve precursor precedence after 1900, and operations versus ship facts. Robert Hampton Gray VC graphic remains a future optional addition; no facts or dates modified. v1.4.12 classification correction: five Mill Cove and Aldergrove records assigned Ships & Naval Service (naval history / ships-naval-service); historical content unchanged."
 }
