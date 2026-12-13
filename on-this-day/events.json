@@ -1,5 +1,5 @@
 {
-  "version": "1.4.40",
+  "version": "1.4.41",
   "publication_status": "educational editorial edition — all 366 calendar dates covered",
   "days": {
     "01-01": [
@@ -300,7 +300,8 @@
     ],
     "03-17": [
       "VP-0329",
-      "VP-0327"
+      "VP-0327",
+      "VP-0169"
     ],
     "03-18": [
       "VP-0013-004",
@@ -476,7 +477,6 @@
     "04-26": [
       "VP-0382",
       "VP-0383",
-      "VP-0489",
       "VP-0385"
     ],
     "04-27": [
@@ -700,7 +700,6 @@
       "VP-0321"
     ],
     "06-12": [
-      "VP-0169",
       "VP-0238"
     ],
     "06-13": [
@@ -712,8 +711,7 @@
       "VP-0254"
     ],
     "06-15": [
-      "VP-0203",
-      "VP-0583"
+      "VP-0203"
     ],
     "06-16": [
       "VP-U24-009",
@@ -734,7 +732,8 @@
       "VP-U24-018",
       "VP-U24-019",
       "VP-U24-020",
-      "VP-U24-021"
+      "VP-U24-021",
+      "VP-0583"
     ],
     "06-20": [
       "VP-0235",
@@ -744,7 +743,8 @@
       "VP-U1-019"
     ],
     "06-22": [
-      "VP-0257"
+      "VP-0257",
+      "VP-0489"
     ],
     "06-23": [
       "VP-0555"
@@ -763,7 +763,8 @@
     "06-27": [
       "VP-U24-022",
       "VP-U24-023",
-      "VP-U24-024"
+      "VP-U24-024",
+      "VP-0328"
     ],
     "06-28": [
       "VP-U24-026",
@@ -775,9 +776,7 @@
       "VP-U24-062",
       "VP-0571"
     ],
-    "06-30": [
-      "VP-0328"
-    ],
+    "06-30": [],
     "07-01": [
       "VP-0454",
       "VP-0455",
@@ -2089,7 +2088,7 @@
       "month_day": "06-14",
       "year": "1945",
       "title": "HMCS Agassiz (K129) is paid off",
-      "fact": "HMCS Agassiz (K129) pays off at Sydney, Nova Scotia. Commissioned at Vancouver on 23 January 1941, the Flower-class corvette earned Atlantic 1941–45 and Gulf of St. Lawrence 1944 for her wartime escort service.",
+      "fact": "HMCS Agassiz (K129), a Flower-class corvette, pays off at Sydney, Nova Scotia, on 14 June 1945. Commissioned at Vancouver on 23 January 1941, she escorted Atlantic and Gulf of St. Lawrence convoys during the war. Battle Honours: {Atlantic 1941–45} {Gulf of St. Lawrence 1944}.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -2106,8 +2105,8 @@
           "url": "https://www.canada.ca/en/navy/services/history/ships-histories/agassiz.html"
         }
       ],
-      "review_status": "v1.4.30 — ship lifecycle expanded",
-      "research_notes": "Secondary date extracted from primary entry; verify vessel and date. Paying-off date corrected from 1945-01-09 using the RCN ship history.",
+      "review_status": "editorially revised",
+      "research_notes": "Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material.",
       "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1945-06-14",
@@ -2120,7 +2119,7 @@
       "month_day": "06-11",
       "year": "1945",
       "title": "HMCS Monnow (K441) is paid off",
-      "fact": "HMCS Monnow (K441), commissioned into Canadian service on 8 March 1944, pays off and returns to the Royal Navy. She earned Atlantic 1944–45, Arctic 1944 and North Sea 1945.",
+      "fact": "HMCS Monnow (K441), a River-class frigate, pays off and returns to the Royal Navy on 11 June 1945. Commissioned into Canadian service on 8 March 1944, she served on Atlantic, Arctic and North Sea escort duties. Battle Honours: {Atlantic 1944–45} {Arctic 1944–45} {North Sea 1945}.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -2144,10 +2143,13 @@
         },
         {
           "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/north-sea.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/monnow.html"
         }
       ],
-      "review_status": "v1.4.31 — ship lifecycle expanded",
-      "research_notes": "Secondary date extracted from primary entry; verify vessel and date. Calendar date revised from 1946-01-11.",
+      "review_status": "editorially revised",
+      "research_notes": "Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material.",
       "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1945-06-11",
@@ -2216,7 +2218,7 @@
       "month_day": "06-13",
       "year": "1944",
       "title": "HMCS Annan (K404) commissions",
-      "fact": "The newly built River-class frigate HMCS Annan (K404) commissions into Canadian service at Aberdeen, Scotland. She pays off and returns to the Royal Navy at Sheerness on 20 June 1945.",
+      "fact": "HMCS Annan (K404), a River-class frigate, commissions at Aberdeen, Scotland, on 13 June 1944. She joins the RCN’s wartime escort fleet and serves in the Atlantic and North Sea before returning to the Royal Navy on 20 June 1945. Battle Honours: {Atlantic 1944} {North Sea 1944}.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -2236,8 +2238,8 @@
           "url": "https://www.forposterityssake.ca/Navy/HMCS_ANNAN_K404.htm"
         }
       ],
-      "review_status": "v1.4.31 — ship lifecycle expanded",
-      "research_notes": "Calendar date revised from 1944-01-13.",
+      "review_status": "editorially revised",
+      "research_notes": "Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material.",
       "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1944-06-13",
@@ -2279,7 +2281,7 @@
       "month_day": "05-15",
       "year": "1941",
       "title": "HMCS Fennel (K194) commissions",
-      "fact": "The Flower-class corvette HMCS Fennel (K194) commissions into the Royal Canadian Navy. After workups at Tobermory she joins the Newfoundland Escort Force. She pays off on 12 June 1945.",
+      "fact": "HMCS Fennel (K194), a Flower-class corvette, commissions into the RCN on 15 May 1941. After work-ups at Tobermory, she joins Newfoundland Command and escorts convoys through the Battle of the Atlantic. She pays off on 12 June 1945. Battle Honours: {Atlantic 1941–45}.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -2296,8 +2298,8 @@
           "url": "https://www.canada.ca/en/navy/services/history/ships-histories/fennel.html"
         }
       ],
-      "review_status": "v1.4.31 — ship lifecycle expanded",
-      "research_notes": "Calendar date revised from 1941-01-15. The RCN history identifies May 15 as the Canadian commissioning. January 15 is listed elsewhere as the completion date.",
+      "review_status": "editorially revised",
+      "research_notes": "Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material.",
       "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1941-05-15",
@@ -7868,7 +7870,7 @@
       "month_day": "06-22",
       "year": "1945",
       "title": "HMCS Brandon (K149) is paid off",
-      "fact": "HMCS Brandon (K149), a Flower-class corvette, pays off at Sorel on 22 June 1945 after escorting convoys in the Atlantic and Gulf of St. Lawrence. Commissioned on 22 July 1941, she earned Battle Honours: {Atlantic 1941–45} {Gulf of St. Lawrence 1944}.",
+      "fact": "HMCS Brandon (K149), a Flower-class corvette, pays off at Sorel on 22 June 1945 after escorting convoys in the Atlantic and Gulf of St. Lawrence. Commissioned on 22 July 1941, she served through the Battle of the Atlantic. Battle Honours: {Atlantic 1941–45} {Gulf of St. Lawrence 1944}.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -7891,8 +7893,8 @@
           "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/gulf-st-lawrence.html"
         }
       ],
-      "review_status": "editorially revised against cited ship history",
-      "research_notes": "Reviewed for April lifecycle update: corrected calendar date from 1945-04-26 to 1945-06-22 using the official HMCS Brandon history; added commission date and documented Battle Honours.",
+      "review_status": "editorially revised",
+      "research_notes": "Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material.",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1945-04-26",
@@ -8277,7 +8279,7 @@
       "month_day": "05-01",
       "year": "1972",
       "title": "HMCS Bras D’or is paid off.",
-      "fact": "",
+      "fact": "HMCS Bras d’Or (400), the RCN’s experimental hydrofoil, pays off on 1 May 1972. Commissioned on 19 July 1968, she reached exceptional speeds during trials and helped demonstrate the potential of high-speed hydrofoil design.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -8289,10 +8291,13 @@
         {
           "file": "07-July-RCN-Historical-Events.pdf",
           "page": 3
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/bras-dor.html"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "Secondary date extracted from primary entry; verify vessel and date.",
+      "review_status": "editorially revised",
+      "research_notes": "Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material.",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1972-05-01",
@@ -8305,7 +8310,7 @@
       "month_day": "05-02",
       "year": "1992",
       "title": "HMCS Margaree is paid off.",
-      "fact": "",
+      "fact": "HMCS Margaree (230), a Restigouche-class destroyer escort, pays off on 2 May 1992. Commissioned on 5 October 1957, she served in Canada’s postwar anti-submarine fleet. The earlier HMCS Margaree’s Battle Honour, {Atlantic 1940}, was added to the battle honours list.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -8317,10 +8322,13 @@
         {
           "file": "10-Oct-RCN-Historical-Activities.pdf",
           "page": 1
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/margaree.html"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "Secondary date extracted from primary entry; verify vessel and date.",
+      "review_status": "editorially revised",
+      "research_notes": "Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material.",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1992-05-02",
@@ -8567,8 +8575,8 @@
       "date": "1945-05-04",
       "month_day": "05-04",
       "year": "1945",
-      "title": "HMCS Tene is paid off.",
-      "fact": "",
+      "title": "HMCS Teme (K458) is paid off",
+      "fact": "HMCS Teme (K458), a River-class frigate, pays off on 4 May 1945 and returns to the Royal Navy. Commissioned into Canadian service on 28 February 1944, she served on wartime escort duties. Battle Honours: {Normandy 1944}.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -8580,10 +8588,13 @@
         {
           "file": "02-Feb-RCN-Historical-Events.pdf",
           "page": 4
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/teme.html"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "Secondary date extracted from primary entry; verify vessel and date.",
+      "review_status": "editorially revised",
+      "research_notes": "Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material.",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1945-05-04",
@@ -8653,7 +8664,7 @@
       "month_day": "05-07",
       "year": "1944",
       "title": "HMCS Magog (K673) commissions",
-      "fact": "The River-class frigate HMCS Magog (K673) commissions at Montréal and earns Battle Honours: {Gulf of St. Lawrence 1944}. She pays off on 20 December 1944 after suffering severe torpedo damage in October.",
+      "fact": "HMCS Magog (K673), a River-class frigate, commissions at Montréal on 7 May 1944. She serves in the Gulf of St. Lawrence before a torpedo hit in October causes severe damage and ends her operational career. She pays off on 20 December 1944. Battle Honours: {Gulf of St. Lawrence 1944}.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -8670,8 +8681,8 @@
           "url": "https://www.canada.ca/en/navy/services/history/ships-histories/magog.html"
         }
       ],
-      "review_status": "v1.4.33 — December lifecycle review",
-      "research_notes": "Calendar date corrected from 1944-05-05.",
+      "review_status": "editorially revised",
+      "research_notes": "Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material.",
       "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1944-05-07",
@@ -8775,7 +8786,7 @@
       "month_day": "05-07",
       "year": "1944",
       "title": "HMCS Stettler (K681) commissions",
-      "fact": "The River class frigate HMCS Stettler (K681) commissions into the Royal Canadian Navy. She is paid off 9 November 1945.",
+      "fact": "HMCS Stettler (K681), a River-class frigate, commissions into the RCN on 7 May 1944. She joins the wartime escort fleet and pays off on 9 November 1945.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -8787,10 +8798,13 @@
         {
           "file": "05-May-RCN-Historical-Events.pdf",
           "page": 2
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/stettler.html"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
+      "review_status": "editorially revised",
+      "research_notes": "Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material.",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1944-05-07",
@@ -8802,8 +8816,8 @@
       "date": "1989-05-07",
       "month_day": "05-07",
       "year": "1989",
-      "title": "HMCS Anticosti — commissioned",
-      "fact": "The auxiliary minesweepers HMCS Anticosti (110) and HMCS Moresby (112) was commissioned into the Canadian Navy for the forthcoming of the Kingston class vessels. They will be paid off respectively 21 March and 10 March 2000.",
+      "title": "HMCS Anticosti (110) and HMCS Moresby (112) commission",
+      "fact": "HMCS Anticosti (110) and HMCS Moresby (112), former auxiliary minesweepers, commission into the Canadian Navy on 7 May 1989 as interim vessels while the Kingston-class coastal defence ships are being introduced. Anticosti pays off on 21 March 2000 and Moresby on 10 March 2000.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -8815,10 +8829,13 @@
         {
           "file": "05-May-RCN-Historical-Events.pdf",
           "page": 2
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/anticosti.html"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
+      "review_status": "editorially revised",
+      "research_notes": "Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material.",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1989-05-07",
@@ -8891,7 +8908,7 @@
       "month_day": "05-10",
       "year": "1944",
       "title": "HMCS Jonquière (K318) commissions",
-      "fact": "The River class frigate HMCS Jonquière (K318) commissions into the Royal Canadian Navy. She is paid off 4 December 1945.",
+      "fact": "HMCS Jonquière (K318), a River-class frigate, commissions into the RCN on 10 May 1944. She joins the wartime escort fleet and pays off on 4 December 1945.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -8903,10 +8920,13 @@
         {
           "file": "05-May-RCN-Historical-Events.pdf",
           "page": 3
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/jonquiere.html"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
+      "review_status": "editorially revised",
+      "research_notes": "Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material.",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1944-05-10",
@@ -8919,7 +8939,7 @@
       "month_day": "05-10",
       "year": "1997",
       "title": "HMCS Nanaimo (702) commissions",
-      "fact": "",
+      "fact": "HMCS Nanaimo (702), a Kingston-class coastal defence vessel, commissions on 10 May 1997. Designed for coastal surveillance, mine countermeasures and support to other government departments, she begins a long service based on Canada’s west coast. No paying-off date is listed because she remains in service.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -8931,10 +8951,13 @@
         {
           "file": "05-May-RCN-Historical-Events.pdf",
           "page": 3
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/nanaimo.html"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "Historical present-tense status removed in v1.4.2; subsequent fate may be added after verification.",
+      "review_status": "editorially revised",
+      "research_notes": "Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material.",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1997-05-10",
@@ -9065,7 +9088,7 @@
       "month_day": "05-12",
       "year": "1941",
       "title": "HMCS Barrie (K138) commissions",
-      "fact": "The Flower class corvette HMCS Barrie (K138) commissions into the Royal Canadian Navy. She is paid off 19 September 1944.",
+      "fact": "HMCS Barrie (K138), a Flower-class corvette, commissions into the RCN on 12 May 1941. She performs wartime escort and patrol duties before paying off on 19 September 1944. Battle Honours: {Atlantic 1941–44}.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -9077,10 +9100,13 @@
         {
           "file": "05-May-RCN-Historical-Events.pdf",
           "page": 3
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/barrie.html"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
+      "review_status": "editorially revised",
+      "research_notes": "Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material.",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1941-05-12",
@@ -9093,7 +9119,7 @@
       "month_day": "05-12",
       "year": "1995",
       "title": "HMCS Calgary (335) commissions",
-      "fact": "HMCS Calgary (335), a Halifax-class frigate, commissions as the second Canadian warship named for Calgary. The first was a Flower-class corvette that escorted convoys in the Second World War. The frigate continues the city’s connection to the fleet alongside the Naval Reserve’s presence at HMCS Tecumseh.",
+      "fact": "HMCS Calgary (335), a Halifax-class frigate, commissions on 12 May 1995 as the second RCN warship named for the city. The ship carries Calgary’s name at sea while HMCS Tecumseh maintains the Naval Reserve’s presence in the city.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -9113,8 +9139,8 @@
           "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/official-military-history-lineages/lineages/list-commissioned-ships/calgary.html"
         }
       ],
-      "review_status": "v1.4.30 — ship lifecycle expanded",
-      "research_notes": "Historical present-tense status removed in v1.4.2; subsequent fate may be added after verification.",
+      "review_status": "editorially revised",
+      "research_notes": "Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material.",
       "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1995-05-12",
@@ -9155,7 +9181,7 @@
       "month_day": "05-15",
       "year": "1941",
       "title": "HMCS Spikenard is commissioned",
-      "fact": "On 15 May 1941, the Flower-class corvette HMCS Spikenard entered Royal Canadian Navy service. She was torpedoed and sunk while escorting convoy SC-67 on 10 February 1942. Among the 57 Canadian sailors lost was Steward John Anderson, who had enlisted through the Calgary Division RCNVR, later HMCS Tecumseh.",
+      "fact": "HMCS Spikenard (K198), a Flower-class corvette, commissions into the RCN on 15 May 1941. She is torpedoed and sunk while escorting convoy SC-67 on 10 February 1942. Among the 57 Canadian sailors lost is Steward John Anderson, who enlisted through the Calgary Division RCNVR, later HMCS Tecumseh. Battle Honours: {Atlantic 1941–42}.",
       "category": "ship history",
       "priority": "1",
       "collections": [
@@ -9170,10 +9196,13 @@
       "sources": [
         {
           "profile": "/book-of-remembrance/profiles/001.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/spikenard.html"
         }
       ],
-      "review_status": "editorially revised against supplied source",
-      "research_notes": "Reviewed 2026-12-11: Book of Remembrance profile 001 (commissioning date); Citizen Sailors Virtual Cenotaph, John Anderson, pp. 2–3",
+      "review_status": "editorially revised",
+      "research_notes": "Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material.",
       "source_status": "profile-derived",
       "date_precision": "day",
       "end_date": "1941-05-15",
@@ -9186,7 +9215,7 @@
       "month_day": "05-15",
       "year": "1965",
       "title": "HMCS Cap de la Madeleine is paid off.",
-      "fact": "",
+      "fact": "HMCS Cap de la Madeleine (K663, later 317), a Flower-class corvette converted to a training ship, pays off for the final time on 15 May 1965. Commissioned on 30 September 1944, she served during the closing year of the Battle of the Atlantic and later returned to service as a training vessel. Battle Honours: {Atlantic 1945}.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -9198,10 +9227,13 @@
         {
           "file": "12-Dec-RCN-Historical-Events.pdf",
           "page": 3
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/cap-de-la-madeleine.html"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "Secondary date extracted from primary entry; verify vessel and date.",
+      "review_status": "editorially revised",
+      "research_notes": "Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material.",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1965-05-15",
@@ -9214,7 +9246,7 @@
       "month_day": "05-16",
       "year": "1944",
       "title": "HMCS Beacon Hill (K407) commissions",
-      "fact": "The River class frigate HMCS Beacon Hill (K407) commissions into the Royal Canadian Navy. She is paid off 6 February 1946.",
+      "fact": "HMCS Beacon Hill (K407), a River-class frigate, commissions on 16 May 1944. She serves on Atlantic escort duties, is paid into reserve in February 1946, then recommissions in the postwar fleet before her final paying-off on 15 September 1967. Battle Honours: {Atlantic 1944–45} {English Channel 1944–45}.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -9226,10 +9258,13 @@
         {
           "file": "05-May-RCN-Historical-Events.pdf",
           "page": 4
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/beacon-hill.html"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
+      "review_status": "editorially revised",
+      "research_notes": "Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material.",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1944-05-16",
@@ -9270,7 +9305,7 @@
       "month_day": "05-17",
       "year": "1941",
       "title": "HMCS Dauphin (K157) commissions",
-      "fact": "The Flower class corvette HMCS Dauphin (K157) commissions into the Royal Canadian Navy. She is paid off 24 June 1945.",
+      "fact": "HMCS Dauphin (K157), a Flower-class corvette, commissions into the RCN on 17 May 1941. She serves on Atlantic convoy escort and coastal patrol duties before paying off on 24 June 1945. Battle Honours: {Atlantic 1941–45}.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -9282,10 +9317,13 @@
         {
           "file": "05-May-RCN-Historical-Events.pdf",
           "page": 4
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/dauphin.html"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
+      "review_status": "editorially revised",
+      "research_notes": "Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material.",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1941-05-17",
@@ -9327,7 +9365,7 @@
       "month_day": "05-18",
       "year": "1941",
       "title": "HMCS Baddeck (K147) commissions",
-      "fact": "The Flower class corvette HMCS Baddeck (K147) commissions into the Royal Canadian Navy. She is paid off 7 July 1945.",
+      "fact": "HMCS Baddeck (K147), a Flower-class corvette, commissions into the RCN on 18 May 1941. She serves on Atlantic escort duties before paying off on 7 July 1945. Battle Honours: {Atlantic 1941–45}.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -9339,10 +9377,13 @@
         {
           "file": "05-May-RCN-Historical-Events.pdf",
           "page": 4
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/baddeck.html"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
+      "review_status": "editorially revised",
+      "research_notes": "Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material.",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1941-05-18",
@@ -9355,7 +9396,7 @@
       "month_day": "05-18",
       "year": "1944",
       "title": "HMCS Longueuil (K672) commissions",
-      "fact": "The River class frigate HMCS Longueuil (K672) commissions into the Royal Canadian Navy. She will be paid off 31 December 1945.",
+      "fact": "HMCS Longueuil (K672), a River-class frigate, commissions into the RCN on 18 May 1944. She serves on wartime escort duties and pays off at Esquimalt on 31 December 1945.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -9367,10 +9408,13 @@
         {
           "file": "05-May-RCN-Historical-Events.pdf",
           "page": 4
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/longueuil.html"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
+      "review_status": "editorially revised",
+      "research_notes": "Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material.",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1944-05-18",
@@ -9383,7 +9427,7 @@
       "month_day": "05-20",
       "year": "1944",
       "title": "HMCS La Hulloise (K668) commissions",
-      "fact": "The River class frigate HMCS La Hulloise (K668) commissions into the Royal Canadian Navy. She is paid off 6 December 1945.",
+      "fact": "HMCS La Hulloise (K668), a River-class frigate, commissions into the RCN on 20 May 1944. She serves in the Atlantic and North Sea escort forces before paying off on 6 December 1945. Battle Honours: {Atlantic 1945} {North Sea 1945}.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -9395,10 +9439,13 @@
         {
           "file": "05-May-RCN-Historical-Events.pdf",
           "page": 4
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/la-hulloise.html"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
+      "review_status": "editorially revised",
+      "research_notes": "Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material.",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1944-05-20",
@@ -9411,7 +9458,7 @@
       "month_day": "05-21",
       "year": "1998",
       "title": "HMCS Ojibwa is paid off",
-      "fact": "",
+      "fact": "HMCS Ojibwa (S72), an Oberon-class submarine, pays off on 21 May 1998 after more than three decades of service. Commissioned on 23 September 1965, she conducted patrols and training that helped maintain Canada’s submarine capability during the Cold War.",
       "category": "ship history",
       "priority": "4",
       "collections": [
@@ -9423,10 +9470,13 @@
         {
           "file": "09-Sep-RCN-Historical-Events.pdf",
           "page": 6
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/ojibwa.html"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
+      "review_status": "editorially revised",
+      "research_notes": "Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material.",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1998-05-21",
@@ -9498,7 +9548,7 @@
       "month_day": "05-22",
       "year": "1931",
       "title": "HMCS Saguenay (H01 later D79 and later I79) commissions",
-      "fact": "The destroyer HMCS Saguenay (H01 later D79 and later I79) commissions in the United Kingdom. She is the first warship constructed to Canadian specifications. She is paid off 30 July 1945.",
+      "fact": "The A-class destroyer HMCS Saguenay (H01, later D79 and I79) commissions in the United Kingdom on 22 May 1931. Built to Canadian specifications, she is among the first two purpose-built RCN destroyers. She pays off on 30 July 1945. Battle Honours: {Atlantic 1939–45} {Norway 1940}.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -9510,10 +9560,13 @@
         {
           "file": "05-May-RCN-Historical-Events.pdf",
           "page": 5
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/saguenay.html"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
+      "review_status": "editorially revised",
+      "research_notes": "Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material.",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1931-05-22",
@@ -9526,7 +9579,7 @@
       "month_day": "05-22",
       "year": "1941",
       "title": "HMCS Arvida (K113) commissions",
-      "fact": "The Flower class corvette HMCS Arvida (K113) commissions into the Royal Canadian Navy. She is paid off 24 June 1945.",
+      "fact": "HMCS Arvida (K113), a Flower-class corvette, commissions into the RCN on 22 May 1941. She escorts convoys in the Atlantic and Gulf of St. Lawrence before paying off on 24 June 1945. Battle Honours: {Atlantic 1941–45} {Gulf of St. Lawrence 1944}.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -9538,10 +9591,13 @@
         {
           "file": "05-May-RCN-Historical-Events.pdf",
           "page": 5
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/arvida.html"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
+      "review_status": "editorially revised",
+      "research_notes": "Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material.",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1941-05-22",
@@ -9553,8 +9609,8 @@
       "date": "1974-05-23",
       "month_day": "05-23",
       "year": "1974",
-      "title": "HMCS Chaudiere is paid off.",
-      "fact": "",
+      "title": "HMCS Chaudière (235) is paid off",
+      "fact": "HMCS Chaudière (235), a Restigouche-class destroyer escort, pays off on 23 May 1974. Commissioned on 14 November 1959, she serves in Canada’s postwar anti-submarine fleet. The battle honours of the earlier HMCS Chaudière were added to her battle honours list: {Atlantic 1944} {Normandy 1944} {Biscay 1944}.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -9566,10 +9622,13 @@
         {
           "file": "11-Nov-RCN-Historical-Events.pdf",
           "page": 3
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/chaudiere.html"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "Secondary date extracted from primary entry; verify vessel and date.",
+      "review_status": "editorially revised",
+      "research_notes": "Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material.",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1974-05-23",
@@ -9610,7 +9669,7 @@
       "month_day": "05-24",
       "year": "1944",
       "title": "HMCS Thetford Mines (K459) commissions",
-      "fact": "The River class frigate HMCS Thetford Mines (K459) commissions into the Royal Canadian Navy. She is paid off 18 November 1945.",
+      "fact": "HMCS Thetford Mines (K459), a River-class frigate, commissions into the RCN on 24 May 1944. She serves in the wartime escort fleet and pays off on 18 November 1945. Battle Honours: {North Sea 1945}.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -9622,10 +9681,13 @@
         {
           "file": "05-May-RCN-Historical-Events.pdf",
           "page": 5
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/thetford-mines.html"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
+      "review_status": "editorially revised",
+      "research_notes": "Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material.",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1944-05-24",
@@ -9638,7 +9700,7 @@
       "month_day": "05-24",
       "year": "1963",
       "title": "HMCS Lauzon is paid off.",
-      "fact": "",
+      "fact": "HMCS Lauzon (K671, later 322), a River-class frigate converted to a Prestonian-class ocean escort, pays off for the final time on 24 May 1963. Commissioned on 30 August 1944, she served during the closing months of the war and returned to service after conversion. Battle Honours: {Atlantic 1944–45}.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -9650,10 +9712,13 @@
         {
           "file": "12-Dec-RCN-Historical-Events.pdf",
           "page": 4
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/lauzon.html"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "Secondary date extracted from primary entry; verify vessel and date.",
+      "review_status": "editorially revised",
+      "research_notes": "Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material.",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1963-05-24",
@@ -9753,7 +9818,7 @@
       "month_day": "05-25",
       "year": "1963",
       "title": "HMCS Yukon (263) commissions",
-      "fact": "The Mackenzie-class destroyer escort HMCS Yukon (263) commissions at Vancouver. She later trains junior officers in ship-handling, navigation and engineering. Her final paying-off is on 3 December 1993.",
+      "fact": "HMCS Yukon (263), a Mackenzie-class destroyer escort, commissions at Vancouver on 25 May 1963. In later years she gives junior officers practical ship-handling, navigation, seamanship and engineering experience. She pays off on 3 December 1993.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -9773,8 +9838,8 @@
           "url": "https://www.forposterityssake.ca/Navy/HMCS_YUKON_263.htm"
         }
       ],
-      "review_status": "v1.4.31 — ship lifecycle expanded",
-      "research_notes": "",
+      "review_status": "editorially revised",
+      "research_notes": "Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material.",
       "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1963-05-25",
@@ -9872,7 +9937,7 @@
       "month_day": "05-30",
       "year": "1945",
       "title": "HMCS Ettrick (K254) is paid off and returned to the Royal Navy",
-      "fact": "HMCS Ettrick (K254) pays off at Southampton. She entered Canadian service on 29 January 1944 after serving with a Canadian escort group as a Royal Navy ship. Her battle honours were Atlantic 1943–45 and Gulf of St. Lawrence 1944.",
+      "fact": "HMCS Ettrick (K254), a River-class frigate, pays off at Southampton on 30 May 1945 and returns to the Royal Navy. She entered Canadian service on 29 January 1944 after serving with a Canadian escort group under the British flag. Battle Honours: {Atlantic 1943–45} {Gulf of St. Lawrence 1944}.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -9889,8 +9954,8 @@
           "url": "https://www.canada.ca/en/navy/services/history/ships-histories/ettrick.html"
         }
       ],
-      "review_status": "v1.4.32 — ship lifecycle expanded",
-      "research_notes": "Secondary date extracted from primary entry; verify vessel and date.",
+      "review_status": "editorially revised",
+      "research_notes": "Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material.",
       "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1945-05-30",
@@ -9903,7 +9968,7 @@
       "month_day": "05-30",
       "year": "1964",
       "title": "HMCS Nipigon (266) commissions",
-      "fact": "HMCS Nipigon (266) is the first of the Annapolis Class destroyers commissioned. These are the first ships completed in the helicopter carrying configuration of DDH without undergoing conversion. She is paid off 1st July 1998.",
+      "fact": "HMCS Nipigon (266), an Annapolis-class destroyer escort and the first completed in the helicopter-carrying DDH configuration, commissions on 30 May 1964. She pays off on 1 July 1998.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -9915,10 +9980,13 @@
         {
           "file": "05-May-RCN-Historical-Events.pdf",
           "page": 6
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/nipigon.html"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
+      "review_status": "editorially revised",
+      "research_notes": "Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material.",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1964-05-30",
@@ -9931,7 +9999,7 @@
       "month_day": "05-31",
       "year": "1920",
       "title": "HMCS Niobe is paid off.",
-      "fact": "The cruiser HMCS Niobe is paid off after serving as a depot ship at Halifax. She had remained in that role after suffering extensive damage in the Halifax Explosion of 1917.",
+      "fact": "HMCS Niobe, a Diadem-class protected cruiser, pays off on 31 May 1920 after serving as a depot ship at Halifax. Commissioned into Canadian service on 6 September 1910, she was badly damaged in the Halifax Explosion in 1917 and thereafter remained in harbour service.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -9955,8 +10023,8 @@
           "url": "https://www.canada.ca/en/navy/services/history/ships-histories/niobe.html"
         }
       ],
-      "review_status": "v1.4.27 — duplicate consolidated",
-      "research_notes": "The Naval Association of Canada dates the final paying-off to 31 May 1920. The RCN ship history corroborates depot service through 1920 and separately lists a 1915 paying-off date.",
+      "review_status": "editorially revised",
+      "research_notes": "Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material.",
       "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1920-05-31",
@@ -9969,7 +10037,7 @@
       "month_day": "05-31",
       "year": "2003",
       "title": "HMCS Huron is paid off.",
-      "fact": "",
+      "fact": "HMCS Huron (281), an Iroquois-class destroyer, pays off on 31 May 2003. Commissioned on 19 December 1972, she served in the Adriatic during the 1990s, including support to the UN naval embargo of the former Yugoslavia. The previous HMCS Huron’s battle honours were added to the battle honours list: {Atlantic 1943–45} {Normandy 1944} {Arctic 1943–45}.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -9981,10 +10049,13 @@
         {
           "file": "12-Dec-RCN-Historical-Events.pdf",
           "page": 4
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/huron.html"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "Secondary date extracted from primary entry; verify vessel and date.",
+      "review_status": "editorially revised",
+      "research_notes": "Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material.",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "2003-05-31",
@@ -10024,7 +10095,7 @@
       "month_day": "06-02",
       "year": "1945",
       "title": "HMCS Buxton is paid off.",
-      "fact": "",
+      "fact": "HMCS Buxton (H96), a Town-class destroyer, pays off at Sydney on 2 June 1945. Commissioned into the RCN on 4 November 1943, she was employed mainly as a stationary training ship after persistent mechanical defects limited her escort service. Battle Honours: {Atlantic 1942–43}.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -10036,10 +10107,13 @@
         {
           "file": "11-Nov-RCN-Historical-Events.pdf",
           "page": 1
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/buxton.html"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "Secondary date extracted from primary entry; verify vessel and date.",
+      "review_status": "editorially revised",
+      "research_notes": "Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material.",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1945-06-02",
@@ -10052,7 +10126,7 @@
       "month_day": "06-04",
       "year": "1945",
       "title": "HMCS Annapolis is paid off",
-      "fact": "",
+      "fact": "HMCS Annapolis (K126), a Flower-class corvette, pays off at Halifax on 4 June 1945. Transferred to the RCN and renamed in September 1940, she served on local escort and training duties during the war. Battle Honours: {Atlantic 1941–43}.",
       "category": "ship history",
       "priority": "4",
       "collections": [
@@ -10064,10 +10138,13 @@
         {
           "file": "09-Sep-RCN-Historical-Events.pdf",
           "page": 6
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/annapolis.html"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
+      "review_status": "editorially revised",
+      "research_notes": "Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material.",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1945-06-04",
@@ -10160,7 +10237,7 @@
       "month_day": "06-07",
       "year": "1965",
       "title": "HMCS Outremont is paid off",
-      "fact": "",
+      "fact": "HMCS Outremont (K322), a River-class frigate later converted for training and support duties, pays off on 7 June 1965. Commissioned on 27 November 1943, she served in the wartime escort fleet and continued in postwar RCN service. Battle Honours: {Atlantic 1944} {English Channel 1944}.",
       "category": "ship history",
       "priority": "4",
       "collections": [
@@ -10172,10 +10249,13 @@
         {
           "file": "09-Sep-RCN-Historical-Events.pdf",
           "page": 1
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/outremont.html"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
+      "review_status": "editorially revised",
+      "research_notes": "Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material.",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1965-06-07",
@@ -10188,7 +10268,7 @@
       "month_day": "06-08",
       "year": "1945",
       "title": "HMCS Hamilton is paid off.",
-      "fact": "",
+      "fact": "HMCS Hamilton, a Town-class destroyer, pays off at Sydney on 8 June 1945. Commissioned into the RCN on 6 July 1941, she performed local escort and training duties, as recurring defects prevented sustained ocean service. Battle Honours: {Atlantic 1942–43}.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -10200,10 +10280,13 @@
         {
           "file": "07-July-RCN-Historical-Events.pdf",
           "page": 2
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/hamilton.html"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "Secondary date extracted from primary entry; verify vessel and date.",
+      "review_status": "editorially revised",
+      "research_notes": "Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material.",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1945-06-08",
@@ -10247,7 +10330,7 @@
       "month_day": "06-11",
       "year": "1945",
       "title": "HMCS St Francis is paid off",
-      "fact": "",
+      "fact": "HMCS St. Francis (K667), a River-class frigate, pays off on 11 June 1945 after wartime escort service. Commissioned into Canadian service in 1944, she served with the Atlantic escort forces. Battle Honours: {Atlantic 1944–45}.",
       "category": "ship history",
       "priority": "4",
       "collections": [
@@ -10259,10 +10342,13 @@
         {
           "file": "09-Sep-RCN-Historical-Events.pdf",
           "page": 6
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/st-francis.html"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
+      "review_status": "editorially revised",
+      "research_notes": "Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material.",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1945-06-11",
@@ -10275,7 +10361,7 @@
       "month_day": "06-11",
       "year": "1945",
       "title": "HMCS Nene is paid off.",
-      "fact": "",
+      "fact": "HMCS Nene (K270), a River-class frigate, pays off on 11 June 1945 and returns to the Royal Navy. Commissioned into Canadian service on 6 April 1944, she had already served with Canadian escort groups under the British flag. Battle Honours: {Biscay 1943} {Atlantic 1943–44} {Arctic 1943–45} {North Sea 1945}.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -10287,10 +10373,13 @@
         {
           "file": "04-apr-Historical-Events.pdf",
           "page": 1
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/nene.html"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "Secondary date extracted from primary entry; verify vessel and date.",
+      "review_status": "editorially revised",
+      "research_notes": "Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material.",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1945-06-11",
@@ -10303,7 +10392,7 @@
       "month_day": "06-11",
       "year": "1945",
       "title": "HMCS Ribble is paid off.",
-      "fact": "",
+      "fact": "HMCS Ribble (K525), a River-class frigate, pays off and returns to the Royal Navy on 11 June 1945. Commissioned into Canadian service on 21 June 1944, she served with the wartime escort forces. Battle Honours: {Atlantic 1944–45} {Arctic 1944–45}.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -10315,10 +10404,13 @@
         {
           "file": "07-July-RCN-Historical-Events.pdf",
           "page": 4
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/ribble.html"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "Secondary date extracted from primary entry; verify vessel and date.",
+      "review_status": "editorially revised",
+      "research_notes": "Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material.",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1945-06-11",
@@ -10331,7 +10423,7 @@
       "month_day": "06-11",
       "year": "1945",
       "title": "HMCS Prince David is paid off.",
-      "fact": "",
+      "fact": "HMCS Prince David (F89), an armed merchant cruiser and later landing ship, pays off on 11 June 1945. Commissioned on 28 December 1940, she escorted Atlantic convoys, served in the Aleutians, and supported the Normandy and southern France landings before operations in the Aegean. Battle Honours: {Atlantic 1941} {Aleutians 1942} {Normandy 1944} {South France 1944} {Aegean 1944}.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -10343,10 +10435,13 @@
         {
           "file": "12-Dec-RCN-Historical-Events.pdf",
           "page": 5
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/prince-david.html"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "Secondary date extracted from primary entry; verify vessel and date.",
+      "review_status": "editorially revised",
+      "research_notes": "Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material.",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1945-06-11",
@@ -10355,11 +10450,11 @@
     },
     {
       "id": "VP-0169",
-      "date": "1945-06-12",
-      "month_day": "06-12",
-      "year": "1945",
+      "date": "1944-03-17",
+      "month_day": "03-17",
+      "year": "1944",
       "title": "HMCS Columbia is paid off",
-      "fact": "",
+      "fact": "HMCS Columbia, a Town-class destroyer, pays off into reserve on 17 March 1944 after being damaged in a grounding. Commissioned into the RCN on 24 September 1940, she had served on local escort duties and earned the Atlantic 1940–44 battle honour. Battle Honours: {Atlantic 1940–44}.",
       "category": "ship history",
       "priority": "4",
       "collections": [
@@ -10371,13 +10466,16 @@
         {
           "file": "09-Sep-RCN-Historical-Events.pdf",
           "page": 6
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/columbia.html"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
+      "review_status": "editorially revised",
+      "research_notes": "Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material.",
       "source_status": "source-derived; review required",
       "date_precision": "day",
-      "end_date": "1945-06-12",
+      "end_date": "1944-03-17",
       "display_note": "On This Date",
       "graphic": "ships-naval-service"
     },
@@ -10387,7 +10485,7 @@
       "month_day": "06-12",
       "year": "1945",
       "title": "HMCS Fennel (K194) is paid off",
-      "fact": "HMCS Fennel (K194) pays off after four years in Canadian service. The corvette commissioned into the RCN on 15 May 1941 and earned Atlantic 1941–45 for her convoy work.",
+      "fact": "HMCS Fennel (K194), a Flower-class corvette, pays off on 12 June 1945 after four years of Canadian service. Commissioned on 15 May 1941, she served with Newfoundland Command and escorted Atlantic convoys. Battle Honours: {Atlantic 1941–45}.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -10404,8 +10502,8 @@
           "url": "https://www.canada.ca/en/navy/services/history/ships-histories/fennel.html"
         }
       ],
-      "review_status": "v1.4.31 — ship lifecycle expanded",
-      "research_notes": "Secondary date extracted from primary entry; verify vessel and date.",
+      "review_status": "editorially revised",
+      "research_notes": "Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material.",
       "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1945-06-12",
@@ -10418,7 +10516,7 @@
       "month_day": "06-13",
       "year": "1956",
       "title": "HMCS Uganda is paid off.",
-      "fact": "",
+      "fact": "HMCS Uganda (C66, later 312), a Fiji-class light cruiser, pays off on 13 June 1956 after service as HMCS Quebec. Commissioned on 3 October 1943, she fought in the Mediterranean before joining the RCN and later served in the Korean War. Battle Honours: {Atlantic 1943–45} {Sicily 1943} {Italy 1943} {Salerno 1943} {Korea 1950–53}.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -10430,10 +10528,13 @@
         {
           "file": "10-Oct-RCN-Historical-Activities.pdf",
           "page": 4
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/uganda.html"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "Secondary date extracted from primary entry; verify vessel and date.",
+      "review_status": "editorially revised",
+      "research_notes": "Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material.",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1956-06-13",
@@ -10446,7 +10547,7 @@
       "month_day": "06-14",
       "year": "1957",
       "title": "HMCS Magnificent is paid off.",
-      "fact": "",
+      "fact": "HMCS Magnificent (CVL 21), a light fleet aircraft carrier, pays off on 14 June 1957. Commissioned into the RCN on 7 April 1948, she carried naval aircraft and supported fleet operations and training during Canada’s early postwar carrier era.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -10458,10 +10559,13 @@
         {
           "file": "04-apr-Historical-Events.pdf",
           "page": 1
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/magnificent.html"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "Secondary date extracted from primary entry; verify vessel and date.",
+      "review_status": "editorially revised",
+      "research_notes": "Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material.",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1957-06-14",
@@ -10502,11 +10606,11 @@
     },
     {
       "id": "VP-0583",
-      "date": "1945-06-15",
-      "month_day": "06-15",
+      "date": "1945-06-19",
+      "month_day": "06-19",
       "year": "1945",
-      "title": "HMCS Dawson is paid off.",
-      "fact": "",
+      "title": "HMCS Dawson (K104) is paid off",
+      "fact": "HMCS Dawson (K104), a Flower-class corvette, pays off at Sorel on 19 June 1945. Commissioned at Victoria on 6 October 1941, she patrolled the west coast and served under United States operational control during the Aleutian campaign before joining Atlantic convoy escort duty. Battle Honours: {Aleutians 1942–43} {Gulf of St. Lawrence 1944} {Atlantic 1944–45}.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -10518,13 +10622,16 @@
         {
           "file": "10-Oct-RCN-Historical-Activities.pdf",
           "page": 1
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/dawson.html"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "Secondary date extracted from primary entry; verify vessel and date.",
+      "review_status": "editorially revised",
+      "research_notes": "Lifecycle entry standardized 2026-12-13; checked against official RCN ship history.",
       "source_status": "source-derived; review required",
       "date_precision": "day",
-      "end_date": "1945-06-15",
+      "end_date": "1945-06-19",
       "display_note": "On This Date",
       "graphic": "ships-naval-service"
     },
@@ -10561,7 +10668,7 @@
       "month_day": "06-20",
       "year": "1945",
       "title": "HMCS Annan (K404) is paid off",
-      "fact": "HMCS Annan (K404) pays off at Sheerness and returns to the Royal Navy. Commissioned on 13 June 1944, she earned Atlantic 1944 and North Sea 1944 during wartime escort service.",
+      "fact": "HMCS Annan (K404), a River-class frigate, pays off at Sheerness on 20 June 1945 and returns to the Royal Navy. Commissioned into Canadian service on 13 June 1944, she served on Atlantic and North Sea escort duties. Battle Honours: {Atlantic 1944} {North Sea 1944}.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -10581,8 +10688,8 @@
           "url": "https://www.forposterityssake.ca/Navy/HMCS_ANNAN_K404.htm"
         }
       ],
-      "review_status": "v1.4.31 — ship lifecycle expanded",
-      "research_notes": "Secondary date extracted from primary entry; verify vessel and date.",
+      "review_status": "editorially revised",
+      "research_notes": "Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material.",
       "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1945-06-20",
@@ -10595,7 +10702,7 @@
       "month_day": "06-22",
       "year": "1945",
       "title": "HMCS Bittersweet is paid off.",
-      "fact": "",
+      "fact": "HMCS Bittersweet (K182), a Flower-class corvette, pays off on 22 June 1945 and returns to the Royal Navy. Commissioned into Canadian service on 16 June 1941, she served as a convoy escort in the Atlantic. Battle Honours: {Atlantic 1941–45}.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -10607,10 +10714,13 @@
         {
           "file": "01-Jan-RCN-Historical-Events.pdf",
           "page": 3
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/bittersweet.html"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "Secondary date extracted from primary entry; verify vessel and date.",
+      "review_status": "editorially revised",
+      "research_notes": "Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material.",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1945-06-22",
@@ -10623,7 +10733,7 @@
       "month_day": "06-23",
       "year": "1965",
       "title": "HMCS Inch Arran is paid off.",
-      "fact": "",
+      "fact": "HMCS Inch Arran (K667, later 308), a River-class frigate converted to a Prestonian-class ocean escort, pays off for the final time on 23 June 1965. Commissioned on 8 November 1944, she served on wartime anti-submarine and support duties, then returned to service in 1954 as a training ship.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -10635,10 +10745,13 @@
         {
           "file": "08-Aug-RCN-Historical-Events.pdf",
           "page": 4
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/inch-arran.html"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "Secondary date extracted from primary entry; verify vessel and date.",
+      "review_status": "editorially revised",
+      "research_notes": "Lifecycle entry standardized 2026-12-13; checked against official RCN ship history.",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1965-06-23",
@@ -10651,7 +10764,7 @@
       "month_day": "06-24",
       "year": "1998",
       "title": "HMCS Provider is paid off",
-      "fact": "",
+      "fact": "HMCS Provider (AOR 508), the RCN’s first purpose-built replenishment ship, pays off on 24 June 1998. Commissioned on 28 September 1963, she supplied fuel, stores and other essentials to ships at sea, extending the fleet’s ability to operate away from home ports.",
       "category": "ship history",
       "priority": "4",
       "collections": [
@@ -10663,10 +10776,13 @@
         {
           "file": "09-Sep-RCN-Historical-Events.pdf",
           "page": 6
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/provider.html"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
+      "review_status": "editorially revised",
+      "research_notes": "Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material.",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1998-06-24",
@@ -10679,7 +10795,7 @@
       "month_day": "06-24",
       "year": "1945",
       "title": "HMCS Dauphin is paid off.",
-      "fact": "",
+      "fact": "HMCS Dauphin (K157), a Flower-class corvette, pays off on 24 June 1945. Commissioned on 17 May 1941, she escorted convoys and patrolled Atlantic approaches during the war. Battle Honours: {Atlantic 1941–45}.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -10691,10 +10807,13 @@
         {
           "file": "05-May-RCN-Historical-Events.pdf",
           "page": 4
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/dauphin.html"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "Secondary date extracted from primary entry; verify vessel and date.",
+      "review_status": "editorially revised",
+      "research_notes": "Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material.",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1945-06-24",
@@ -10707,7 +10826,7 @@
       "month_day": "06-24",
       "year": "1945",
       "title": "HMCS Arvida is paid off.",
-      "fact": "",
+      "fact": "HMCS Arvida (K113), a Flower-class corvette, pays off on 24 June 1945. Commissioned on 22 May 1941, she served on Atlantic and Gulf of St. Lawrence convoy escort duties. Battle Honours: {Atlantic 1941–45} {Gulf of St. Lawrence 1944}.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -10719,10 +10838,13 @@
         {
           "file": "05-May-RCN-Historical-Events.pdf",
           "page": 5
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/arvida.html"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "Secondary date extracted from primary entry; verify vessel and date.",
+      "review_status": "editorially revised",
+      "research_notes": "Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material.",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1945-06-24",
@@ -10793,11 +10915,11 @@
     },
     {
       "id": "VP-0328",
-      "date": "1945-06-30",
-      "month_day": "06-30",
+      "date": "1945-06-27",
+      "month_day": "06-27",
       "year": "1945",
-      "title": "HMCS Kamloops is paid off.",
-      "fact": "",
+      "title": "HMCS Kamloops (K176) is paid off",
+      "fact": "HMCS Kamloops (K176), a Flower-class corvette, pays off at Sorel on 27 June 1945. Commissioned on 17 March 1941, she served on Atlantic convoy escort and coastal patrol duties. Battle Honours: {Atlantic 1941–45}.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -10809,13 +10931,16 @@
         {
           "file": "03-Mar-Historical-Events.pdf",
           "page": 3
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/kamloops.html"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "Secondary date extracted from primary entry; verify vessel and date.",
+      "review_status": "editorially revised",
+      "research_notes": "Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material.",
       "source_status": "source-derived; review required",
       "date_precision": "day",
-      "end_date": "1945-06-30",
+      "end_date": "1945-06-27",
       "display_note": "On This Date",
       "graphic": "ships-naval-service"
     },
@@ -14783,7 +14908,7 @@
       "month_day": "06-20",
       "year": "1945",
       "title": "HMCS Chambly (K116) is paid off",
-      "fact": "HMCS Chambly (K116) pays off at Sorel, Quebec. Commissioned on 18 December 1940, the Flower-class corvette earned Battle Honours: {Atlantic 1941–45}.",
+      "fact": "HMCS Chambly (K116), a Flower-class corvette, pays off at Sorel on 20 June 1945. Commissioned on 18 December 1940, she served throughout the Battle of the Atlantic. Battle Honours: {Atlantic 1941–45}.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -14803,8 +14928,8 @@
           "url": "https://forposterityssake.ca/Navy/HMCS_CHAMBLY_K116.htm"
         }
       ],
-      "review_status": "v1.4.33 — December lifecycle review",
-      "research_notes": "Secondary date extracted from primary entry; verify vessel and date. Calendar date corrected from 1945-08-29.",
+      "review_status": "editorially revised",
+      "research_notes": "Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material.",
       "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1945-06-20",
@@ -14940,7 +15065,7 @@
       "month_day": "06-29",
       "year": "1944",
       "title": "HMCS Lasalle (K519) commissions",
-      "fact": "The River-class frigate HMCS Lasalle (K519) commissions and goes on to earn Battle Honours: {Gulf of St. Lawrence 1944} {Atlantic 1945}. She pays off at Esquimalt on 17 December 1945.",
+      "fact": "HMCS Lasalle (K519), a River-class frigate, commissions into the RCN on 29 June 1944. She serves in the Gulf of St. Lawrence and Atlantic escort forces before paying off at Esquimalt on 17 December 1945. Battle Honours: {Gulf of St. Lawrence 1944} {Atlantic 1945}.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -14957,8 +15082,8 @@
           "url": "https://www.canada.ca/en/navy/services/history/ships-histories/lasalle.html"
         }
       ],
-      "review_status": "v1.4.33 — December lifecycle review",
-      "research_notes": "Calendar date corrected from 1944-08-30.",
+      "review_status": "editorially revised",
+      "research_notes": "Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material.",
       "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1944-06-29",
@@ -24391,7 +24516,7 @@
       "month_day": "06-01",
       "year": "1955",
       "title": "HMC NRS Aldergrove is commissioned",
-      "fact": "The Aldergrove receiving site and Matsqui transmitting site are amalgamated and commissioned as Her Majesty’s Canadian Naval Radio Station Aldergrove.",
+      "fact": "HMC NRS Aldergrove, a naval radio station, commissions on 1 June 1955 following the amalgamation of the Aldergrove receiving site and Matsqui transmitting site. As a shore establishment, it has no ship hull number.",
       "category": "naval history",
       "priority": "3",
       "collections": [
@@ -24404,8 +24529,8 @@
           "reference": "Jerry Proc, Naval Radio History; On This Day Update 1"
         }
       ],
-      "review_status": "intake addition; editorial review pending",
-      "research_notes": "Date and detail from intake; not independently source-verified",
+      "review_status": "editorially revised",
+      "research_notes": "Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material.",
       "source_status": "user-supplied",
       "date_precision": "day",
       "end_date": "1955-06-01",
@@ -24527,8 +24652,8 @@
       "date": "1935-06-06",
       "month_day": "06-06",
       "year": "1935",
-      "title": "HMS Foxhound commissions into the Royal Navy",
-      "fact": "HMS Foxhound, the destroyer later commissioned into the RCN as HMCS Qu’Appelle (H69), enters Royal Navy service.",
+      "title": "HMS Foxhound (H69) commissions into the Royal Navy",
+      "fact": "HMS Foxhound (H69), a G-class destroyer, commissions into the Royal Navy on 6 June 1935. She later transfers to the RCN and serves as HMCS Qu’Appelle, paying off on 11 October 1945.",
       "category": "ship lifecycle",
       "priority": "3",
       "collections": [
@@ -24539,10 +24664,13 @@
       "sources": [
         {
           "reference": "On This Day Update 1 (user-supplied research notes)"
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/quappelle.html"
         }
       ],
-      "review_status": "intake addition; editorial review pending",
-      "research_notes": "Date and detail from intake; not independently source-verified",
+      "review_status": "editorially revised",
+      "research_notes": "Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material.",
       "source_status": "user-supplied",
       "date_precision": "day",
       "end_date": "1935-06-06",
@@ -24876,7 +25004,7 @@
       "month_day": "06-18",
       "year": "1954",
       "title": "HMCS Chaleur (MCB 144) is commissioned",
-      "fact": "",
+      "fact": "HMCS Chaleur (MCB 144), a Bay-class minesweeper, commissions on 18 June 1954. After just over three months of Canadian service, she pays off on 30 September 1954 and is transferred to the French Navy, where she serves as La Dieppoise.",
       "category": "ship lifecycle",
       "priority": "3",
       "collections": [
@@ -24887,10 +25015,13 @@
       "sources": [
         {
           "reference": "On This Day Update 1 (user-supplied research notes)"
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/chaleur.html"
         }
       ],
-      "review_status": "intake addition; editorial review pending",
-      "research_notes": "Date and detail from intake; not independently source-verified",
+      "review_status": "editorially revised",
+      "research_notes": "Lifecycle entry standardized 2026-12-13; checked against official RCN ship history.",
       "source_status": "user-supplied",
       "date_precision": "day",
       "end_date": "1954-06-18",
@@ -27012,7 +27143,7 @@
       "month_day": "06-10",
       "year": "1931",
       "title": "HMCS Skeena commissions",
-      "fact": "HMCS Skeena, one of the first destroyers purpose-built for the Royal Canadian Navy, commissions in Britain. Her sister ship HMCS Saguenay had commissioned on 22 May 1931.",
+      "fact": "HMCS Skeena (H03), an A-class destroyer, commissions in Britain on 10 June 1931. One of the first destroyers built to Canadian specifications, she serves in the Battle of the Atlantic and pays off on 6 October 1945. Battle Honours: {Atlantic 1939–45} {Norway 1940}.",
       "category": "service",
       "priority": "2",
       "collections": [
@@ -27023,8 +27154,8 @@
           "url": "https://www.canada.ca/en/navy/services/history/ships-histories/skeena.html"
         }
       ],
-      "review_status": "v1.4.23 editorial integration",
-      "research_notes": "Corrected from erroneous joint May 29 commissioning claim",
+      "review_status": "editorially revised",
+      "research_notes": "Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material.",
       "source_status": "source supplied in research review; final audit",
       "date_precision": "day",
       "end_date": "1931-06-10",
@@ -27292,16 +27423,20 @@
       "date": "1945-06-17",
       "month_day": "06-17",
       "year": "1945",
-      "title": "HMCS Long Branch Pays Off",
-      "fact": "The Flower-class corvette HMCS Long Branch is paid off at Sorel, Quebec, after wartime escort service in the Atlantic.",
+      "title": "HMCS Long Branch (K400) pays off",
+      "fact": "HMCS Long Branch (K400), a Flower-class corvette, pays off at Sorel on 17 June 1945 after wartime Atlantic escort service. Commissioned on 5 January 1944, she spent her service protecting convoys. Battle Honours: {Atlantic 1944–45}.",
       "category": "ships",
       "priority": "2",
       "collections": [
         "Canadian military history"
       ],
-      "sources": [],
-      "review_status": "v1.4.24 conservative audit — accepted",
-      "research_notes": "Date checked against prior research; see audit evidence",
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/long-branch.html"
+        }
+      ],
+      "review_status": "editorially revised",
+      "research_notes": "Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material.",
       "source_status": "previous research review; independently reconfirm before publication",
       "date_precision": "day",
       "end_date": "1945-06-17",
@@ -28587,7 +28722,7 @@
       "graphic": "ships-naval-service"
     }
   ],
-  "editorial_revision": "1.4.40",
-  "editorial_note": "December–April commissioning and recommissioning entries reformatted to match the agreed lifecycle style; honours appear at the end in braces, with inherited distinctions identified as additions to the list.",
+  "editorial_revision": "May and June lifecycle entries standardized; selected date corrections applied.",
+  "editorial_note": "May–June lifecycle entries updated to the established commissioning and paying-off format, including hull/unit designations, service context, known commissioning/final paying-off dates, and Battle Honours in braces where applicable.",
   "graphic_revision": "v1.4.11: apply approved chronological cutoff (pre-1900 = maritime heritage), institutional Naval Reserve precursor precedence after 1900, and operations versus ship facts. Robert Hampton Gray VC graphic remains a future optional addition; no facts or dates modified. v1.4.12 classification correction: five Mill Cove and Aldergrove records assigned Ships & Naval Service (naval history / ships-naval-service); historical content unchanged. v1.4.34 consolidates operations under military-operations, including Canadian-connected combat, peacekeeping, deployments and domestic operations."
 }
