@@ -1,5 +1,5 @@
 {
-  "version": "1.4.29",
+  "version": "1.4.30",
   "publication_status": "educational editorial edition — all 366 calendar dates covered",
   "days": {
     "01-01": [
@@ -36,7 +36,6 @@
       "VP-0230"
     ],
     "01-09": [
-      "VP-0254",
       "VP-U26-001"
     ],
     "01-10": [
@@ -712,7 +711,8 @@
       "VP-0615"
     ],
     "06-14": [
-      "VP-0357"
+      "VP-0357",
+      "VP-0254"
     ],
     "06-15": [
       "VP-0203",
@@ -784,7 +784,6 @@
       "VP-0455",
       "VP-0842",
       "VP-0453",
-      "VP-0241",
       "VP-0294",
       "VP-0447",
       "VP-0745"
@@ -795,7 +794,8 @@
       "VP-0656"
     ],
     "07-03": [
-      "VP-0458"
+      "VP-0458",
+      "VP-0241"
     ],
     "07-04": [
       "VP-0459",
@@ -2073,11 +2073,11 @@
     },
     {
       "id": "VP-0254",
-      "date": "1945-01-09",
-      "month_day": "01-09",
+      "date": "1945-06-14",
+      "month_day": "06-14",
       "year": "1945",
-      "title": "HMCS Agassiz is paid off.",
-      "fact": "",
+      "title": "HMCS Agassiz (K129) is paid off",
+      "fact": "HMCS Agassiz (K129) pays off at Sydney, Nova Scotia. Commissioned at Vancouver on 23 January 1941, the Flower-class corvette earned Atlantic 1941–45 and Gulf of St. Lawrence 1944 for her wartime escort service.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -2089,13 +2089,16 @@
         {
           "file": "01-Jan-RCN-Historical-Events.pdf",
           "page": 3
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/agassiz.html"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "Secondary date extracted from primary entry; verify vessel and date.",
-      "source_status": "source-derived; review required",
+      "review_status": "v1.4.30 — ship lifecycle expanded",
+      "research_notes": "Secondary date extracted from primary entry; verify vessel and date. Paying-off date corrected from 1945-01-09 using the RCN ship history.",
+      "source_status": "source documented",
       "date_precision": "day",
-      "end_date": "1945-01-09",
+      "end_date": "1945-06-14",
       "display_note": "On This Date",
       "graphic": "ships-naval-service"
     },
@@ -2389,8 +2392,8 @@
       "date": "1957-01-17",
       "month_day": "01-17",
       "year": "1957",
-      "title": "HMCS Bonaventure, Canada’s last aircraft carrier, commissions",
-      "fact": "The Royal Canadian Navy commissions HMCS Bonaventure, its third and last postwar aircraft carrier. Her angled flight deck and steam catapult allow her to operate a mix of aircraft, including Canadian-built Trackers and Banshee jet fighters. In the Cold War Atlantic, Trackers and anti-submarine helicopters give the fleet a way to search for submarines well beyond the immediate reach of its escorts. Canadian sailors call her the Bonnie. When she pays off in 1970, Canada’s era of operating its own aircraft carriers ends.",
+      "title": "HMCS Bonaventure (22), Canada’s last aircraft carrier, commissions",
+      "fact": "The Royal Canadian Navy commissions HMCS Bonaventure (22), its third and last postwar aircraft carrier. Her angled flight deck and steam catapult allow her to operate a mix of aircraft, including Canadian-built Trackers and Banshee jet fighters. In the Cold War Atlantic, Trackers and anti-submarine helicopters give the fleet a way to search for submarines well beyond the immediate reach of its escorts. Canadian sailors call her the Bonnie. When she pays off on 3 July 1970, Canada’s era of operating its own aircraft carriers ends.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -2411,9 +2414,12 @@
         },
         {
           "url": "https://www.warmuseum.ca/cwm/exhibitions/navy/print_description-e.aspx%40source%3Dexplore%26section%3D2-F-4%26h_number%3D4-A-12-s%26img_file%3De-19900076-998.html"
+        },
+        {
+          "url": "https://www.carpentersbc.org/Navy/HMCS_BONAVENTURE_CVL22.htm"
         }
       ],
-      "review_status": "v1.4.29 — expanded historical narrative",
+      "review_status": "v1.4.30 — ship lifecycle expanded",
       "research_notes": "",
       "source_status": "source documented",
       "date_precision": "day",
@@ -2713,7 +2719,7 @@
       "month_day": "01-23",
       "year": "1941",
       "title": "HMCS Agassiz (K129) commissions",
-      "fact": "The Flower class corvette HMCS Agassiz (K129) commissions into the Royal Canadian Navy. She is paid off 9 January 1945.",
+      "fact": "The Flower-class corvette HMCS Agassiz (K129) commissions at Vancouver. She escorts North Atlantic convoys and rescues survivors from HMCS Levis in September 1941. She pays off at Sydney, Nova Scotia, on 14 June 1945.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -2725,11 +2731,14 @@
         {
           "file": "01-Jan-RCN-Historical-Events.pdf",
           "page": 3
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/agassiz.html"
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.30 — ship lifecycle expanded",
       "research_notes": "",
-      "source_status": "source-derived; review required",
+      "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1941-01-23",
       "display_note": "On This Date",
@@ -5624,8 +5633,8 @@
       "date": "1947-03-25",
       "month_day": "03-25",
       "year": "1947",
-      "title": "HMCS Charlottetown is paid off.",
-      "fact": "",
+      "title": "The second HMCS Charlottetown (K244) is paid off",
+      "fact": "The second HMCS Charlottetown (K244) pays off at Esquimalt, where she had been training cadets and new entrants. The River-class frigate commissioned on 28 April 1944 and earned Gulf of St. Lawrence 1944. Atlantic 1942 and Gulf of St. Lawrence 1942 were earned by the earlier corvette of the same name.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -5637,11 +5646,17 @@
         {
           "file": "04-apr-Historical-Events.pdf",
           "page": 4
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/charlottetown.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/official-military-history-lineages/lineages/list-commissioned-ships/charlottetown.html"
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.30 — ship lifecycle expanded",
       "research_notes": "Secondary date extracted from primary entry; verify vessel and date.",
-      "source_status": "source-derived; review required",
+      "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1947-03-25",
       "display_note": "On This Date",
@@ -6291,7 +6306,7 @@
       "month_day": "04-04",
       "year": "1992",
       "title": "HMCS Qu’Appelle (264) is paid off",
-      "fact": "",
+      "fact": "The second HMCS Qu’Appelle (264) pays off after nearly 29 years in commission. The Mackenzie-class destroyer escort entered service on 14 September 1963. The Qu’Appelle name’s battle honours, Atlantic 1944, Normandy 1944 and Biscay 1944, were earned by her wartime predecessor.",
       "category": "ship history",
       "priority": "4",
       "collections": [
@@ -6303,11 +6318,14 @@
         {
           "file": "09-Sep-RCN-Historical-Events.pdf",
           "page": 4
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/quappelle.html"
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.30 — ship lifecycle expanded",
       "research_notes": "",
-      "source_status": "source-derived; review required",
+      "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1992-04-04",
       "display_note": "On This Date",
@@ -7463,8 +7481,8 @@
       "date": "1944-04-28",
       "month_day": "04-28",
       "year": "1944",
-      "title": "HMCS Charlottetown (K244) commissions",
-      "fact": "The River class frigate HMCS Charlottetown (K244) commissions into the Royal Canadian Navy. She is paid off 25 March 1947.",
+      "title": "The second HMCS Charlottetown (K244) commissions",
+      "fact": "The second HMCS Charlottetown, a River-class frigate, commissions at Quebec City. She carries pennant K244, also used by the Flower-class corvette of the same name lost in 1942. The frigate pays off at Esquimalt on 25 March 1947.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -7476,11 +7494,17 @@
         {
           "file": "04-apr-Historical-Events.pdf",
           "page": 4
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/charlottetown.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/official-military-history-lineages/lineages/list-commissioned-ships/charlottetown.html"
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.30 — ship lifecycle expanded",
       "research_notes": "",
-      "source_status": "source-derived; review required",
+      "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1944-04-28",
       "display_note": "On This Date",
@@ -8606,7 +8630,7 @@
       "month_day": "05-12",
       "year": "1995",
       "title": "HMCS Calgary (335) commissions",
-      "fact": "",
+      "fact": "HMCS Calgary (335), a Halifax-class frigate, commissions as the second Canadian warship named for Calgary. The first was a Flower-class corvette that escorted convoys in the Second World War. The frigate continues the city’s connection to the fleet alongside the Naval Reserve’s presence at HMCS Tecumseh.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -8618,11 +8642,17 @@
         {
           "file": "05-May-RCN-Historical-Events.pdf",
           "page": 3
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/calgary.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/official-military-history-lineages/lineages/list-commissioned-ships/calgary.html"
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.30 — ship lifecycle expanded",
       "research_notes": "Historical present-tense status removed in v1.4.2; subsequent fate may be added after verification.",
-      "source_status": "source-derived; review required",
+      "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1995-05-12",
       "display_note": "On This Date",
@@ -10422,11 +10452,11 @@
     },
     {
       "id": "VP-0241",
-      "date": "1970-07-01",
-      "month_day": "07-01",
+      "date": "1970-07-03",
+      "month_day": "07-03",
       "year": "1970",
-      "title": "HMCS Bonaventure is paid off.",
-      "fact": "",
+      "title": "HMCS Bonaventure (22) is paid off",
+      "fact": "HMCS Bonaventure (22) pays off. Commissioned on 17 January 1957, the carrier served as flagship of the Canadian Atlantic Fleet, trained aircrews in anti-submarine warfare and carried personnel and supplies to Cyprus in 1964. Her paying-off ends Canada’s carrier era.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -10438,13 +10468,19 @@
         {
           "file": "01-Jan-RCN-Historical-Events.pdf",
           "page": 2
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/bonaventure.html"
+        },
+        {
+          "url": "https://www.carpentersbc.org/Navy/HMCS_BONAVENTURE_CVL22.htm"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "Secondary date extracted from primary entry; verify vessel and date.",
-      "source_status": "source-derived; review required",
+      "review_status": "v1.4.30 — ship lifecycle expanded",
+      "research_notes": "Secondary date extracted from primary entry; verify vessel and date. Paying-off date corrected from 1970-07-01 using the RCN ship history.",
+      "source_status": "source documented",
       "date_precision": "day",
-      "end_date": "1970-07-01",
+      "end_date": "1970-07-03",
       "display_note": "On This Date",
       "graphic": "ships-naval-service"
     },
@@ -14373,8 +14409,8 @@
       "date": "1943-08-30",
       "month_day": "08-30",
       "year": "1943",
-      "title": "HMCS Haida (G63 and later 215) commissions",
-      "fact": "The destroyer HMCS Haida (G63 and later 215) commissions into the Royal Canadian Navy. She is paid off 11 October 1963, but becomes a floating memorial berthed, first in Toronto, and now in Hamilton, Ontario.",
+      "title": "HMCS Haida (G63, later 215) commissions",
+      "fact": "The Tribal-class destroyer HMCS Haida commissions at Newcastle upon Tyne as G63. She first pays off on 20 March 1946, returns to service in 1947 and later carries pennant 215. Her final paying-off is at Sydney, Nova Scotia, on 11 October 1963. She is now preserved in Hamilton, Ontario.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -14386,11 +14422,14 @@
         {
           "file": "08-Aug-RCN-Historical-Events.pdf",
           "page": 5
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/haida.html"
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.30 — ship lifecycle expanded",
       "research_notes": "Source-era status; verify before publication.",
-      "source_status": "source-derived; review required",
+      "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1943-08-30",
       "display_note": "On This Date",
@@ -15172,7 +15211,7 @@
       "month_day": "09-09",
       "year": "1995",
       "title": "HMCS Charlottetown (339) commissions",
-      "fact": "",
+      "fact": "HMCS Charlottetown (339), a Halifax-class frigate, commissions in her namesake city. She is the third RCN ship to carry the name, following the wartime Flower-class corvette and River-class frigate, both of which carried pennant K244.",
       "category": "ship history",
       "priority": "4",
       "collections": [
@@ -15184,11 +15223,17 @@
         {
           "file": "09-Sep-RCN-Historical-Events.pdf",
           "page": 3
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/charlottetown.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/official-military-history-lineages/lineages/list-commissioned-ships/charlottetown.html"
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.30 — ship lifecycle expanded",
       "research_notes": "",
-      "source_status": "source-derived; review required",
+      "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1995-09-09",
       "display_note": "On This Date",
@@ -17547,8 +17592,8 @@
       "date": "1963-10-11",
       "month_day": "10-11",
       "year": "1963",
-      "title": "HMCS Haida is paid off.",
-      "fact": "",
+      "title": "HMCS Haida (215) is paid off",
+      "fact": "HMCS Haida (215) pays off for the last time at Sydney, Nova Scotia. First commissioned as G63 on 30 August 1943, she earned five battle honours over two wars: Arctic 1943–45, English Channel 1944, Normandy 1944, Biscay 1944 and Korea 1952–53.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -17560,11 +17605,14 @@
         {
           "file": "08-Aug-RCN-Historical-Events.pdf",
           "page": 5
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/haida.html"
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.30 — ship lifecycle expanded",
       "research_notes": "Secondary date extracted from primary entry; verify vessel and date.",
-      "source_status": "source-derived; review required",
+      "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1963-10-11",
       "display_note": "On This Date",
@@ -23757,7 +23805,7 @@
       "month_day": "02-08",
       "year": "1944",
       "title": "HMCS Qu’Appelle (H69) commissions",
-      "fact": "The former HMS Foxhound, an F-class destroyer, commissions into the Royal Canadian Navy as HMCS Qu’Appelle (H69) after a refit in Britain. She goes on to serve with Escort Group 12 on D-Day.",
+      "fact": "The former HMS Foxhound, an F-class destroyer, commissions into the Royal Canadian Navy as HMCS Qu’Appelle (H69) after a refit in Britain. She goes on to serve with Escort Group 12 on D-Day. She pays off on 11 October 1945 and becomes a stationary training ship at Halifax.",
       "category": "ship lifecycle",
       "priority": "3",
       "collections": [
@@ -23777,7 +23825,7 @@
           "url": "https://www.canada.ca/en/navy/services/history/ships-histories/quappelle.html"
         }
       ],
-      "review_status": "v1.4.27 — duplicate consolidated",
+      "review_status": "v1.4.30 — ship lifecycle expanded",
       "research_notes": "Combined the former name and class. The paying-off details are in the separate October 11 entry.",
       "source_status": "source documented",
       "date_precision": "day",
@@ -23791,7 +23839,7 @@
       "month_day": "10-11",
       "year": "1945",
       "title": "HMCS Qu’Appelle (H69) is paid off",
-      "fact": "HMCS Qu’Appelle (H69) is paid off after carrying troops between Greenock and Halifax. She then serves as a stationary training ship attached to the Torpedo School at Halifax until her removal from service in June 1946.",
+      "fact": "HMCS Qu’Appelle (H69) pays off after carrying troops between Greenock and Halifax. Commissioned into the RCN on 8 February 1944, she earned Atlantic 1944, Normandy 1944 and Biscay 1944. She serves as a stationary training ship at Halifax until her removal from service in June 1946.",
       "category": "ship lifecycle",
       "priority": "3",
       "collections": [
@@ -23811,7 +23859,7 @@
           "url": "https://www.canada.ca/en/navy/services/history/ships-histories/quappelle.html"
         }
       ],
-      "review_status": "v1.4.27 — duplicate consolidated",
+      "review_status": "v1.4.30 — ship lifecycle expanded",
       "research_notes": "The RCN ship history identifies H69 as F-class and confirms her training role and later removal from service.",
       "source_status": "source documented",
       "date_precision": "day",
@@ -23879,7 +23927,7 @@
       "month_day": "09-14",
       "year": "1963",
       "title": "HMCS Qu’Appelle (DDE 264) commissions",
-      "fact": "The second HMCS Qu’Appelle, a Mackenzie-class destroyer, commissions at Lauzon, Quebec. She joins Pacific Command the following spring.",
+      "fact": "The second HMCS Qu’Appelle (DDE 264), a Mackenzie-class destroyer escort, commissions at Lauzon, Quebec. She joins Pacific Command the following spring and pays off on 4 April 1992.",
       "category": "ship lifecycle",
       "priority": "3",
       "collections": [
@@ -23899,9 +23947,9 @@
           "url": "https://www.canada.ca/en/navy/services/history/ships-histories/quappelle.html"
         }
       ],
-      "review_status": "v1.4.28 — duplicate consolidated",
+      "review_status": "v1.4.30 — ship lifecycle expanded",
       "research_notes": "Date and detail from intake; not independently source-verified",
-      "source_status": "user-supplied",
+      "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1963-09-14",
       "display_note": "On This Date",
@@ -27738,7 +27786,7 @@
       "graphic": "personnel-remembrance"
     }
   ],
-  "editorial_revision": "1.4.29 — six expanded historical narratives",
-  "editorial_note": "Addressed the 58 records from the headline audit and consolidated ten duplicate pairs across the calendar. Dates supported by existing reasonable historical or project sources were accepted for educational use. Expanded six significant milestones with Canadian aviation, Naval Reserve and Tecumseh context.",
+  "editorial_revision": "1.4.30 — first ship commissioning and paying-off updates",
+  "editorial_note": "Addressed the 58 records from the headline audit and consolidated ten duplicate pairs across the calendar. Dates supported by existing reasonable historical or project sources were accepted for educational use. Expanded six significant milestones with Canadian aviation, Naval Reserve and Tecumseh context. Updated 14 ship lifecycle records with pennants, commissioning and paying-off dates, and documented battle honours where applicable. Corrected the paying-off dates for Agassiz and Bonaventure.",
   "graphic_revision": "v1.4.11: apply approved chronological cutoff (pre-1900 = maritime heritage), institutional Naval Reserve precursor precedence after 1900, and operations versus ship facts. Robert Hampton Gray VC graphic remains a future optional addition; no facts or dates modified. v1.4.12 classification correction: five Mill Cove and Aldergrove records assigned Ships & Naval Service (naval history / ships-naval-service); historical content unchanged."
 }
