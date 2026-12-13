@@ -1,5 +1,5 @@
 {
-  "version": "1.4.60",
+  "version": "1.4.61",
   "publication_status": "educational editorial edition — all 366 calendar dates covered",
   "days": {
     "01-01": [
@@ -378,7 +378,6 @@
     ],
     "03-25": [
       "VP-0015",
-      "VP-0338",
       "VP-0387",
       "VP-U21-012"
     ],
@@ -402,7 +401,10 @@
       "VP-0341"
     ],
     "03-30": [
-      "VP-0343"
+      "VP-0343",
+      "VP-U61-002",
+      "VP-U61-003",
+      "VP-U61-004"
     ],
     "03-31": [
       "VP14-003",
@@ -417,12 +419,12 @@
       "VP-1139"
     ],
     "04-01": [
+      "VP-0861",
       "VP14-002",
       "VP-0016",
       "VP-0017",
       "VP-0351",
       "VP-0158",
-      "VP-0861",
       "VP-0292",
       "VP-U1-002",
       "VP-0911",
@@ -797,7 +799,8 @@
       "VP-U24-061"
     ],
     "06-10": [
-      "VP-U23-039"
+      "VP-U23-039",
+      "VP-U61-001"
     ],
     "06-11": [
       "VP-0321",
@@ -3165,7 +3168,7 @@
       "month_day": "02-12",
       "year": "1894",
       "title": "William Mitchell, DSM — Calgary’s “Mr. Navy”",
-      "fact": "Born in Liverpool in 1878, William H. Mitchell first went to sea aboard a fishing trawler at nine. In February 1894 he entered HMS Impregnable as a Boy Seaman Second Class. He served in more than twenty Royal Navy ships, including HMS Ramillies, HMS Renown and HMS Vanguard, and in destroyers during the First World War, earning the Distinguished Service Medal and reaching Chief Petty Officer. He left the Royal Navy in 1919.\n\nIn 1923 Mitchell became one of six founders of the Calgary Half-Company, RCNVR, helping establish its accommodation and training programme. After retiring in 1933 he volunteered with the Sea Cadets, returning to naval service in 1940 to help train Prairie recruits. Promoted Boatswain in 1944, he retired again in 1945. The Crowsnest featured him in March 1950 as a pioneer of the reserve. A plaque presented by the ship’s company and Calgary Naval Officers Association in June 1970 remains on display at HMCS Tecumseh.",
+      "fact": "Born in Liverpool in 1878, William H. Mitchell first went to sea aboard a fishing trawler at nine. In February 1894 he entered HMS Impregnable as a Boy Seaman Second Class. He served in more than twenty Royal Navy ships, including HMS Ramillies, HMS Renown and HMS Vanguard, and in destroyers during the First World War, earning the Distinguished Service Medal and reaching Chief Petty Officer. He left the Royal Navy in 1919.\n\nIn 1923 Mitchell became one of six founders of the Calgary Half-Company, RCNVR, helping establish its accommodation and training programme. After retiring in 1933 he volunteered with the Sea Cadets, returning to naval service in 1940 to help train Prairie recruits. Promoted Boatswain in 1944, he retired again in 1945. The Crowsnest featured him in March 1950 as a pioneer of the reserve. A plaque presented by the ship’s company and Calgary Naval Officers Association in June 1970 remains on display at HMCS Tecumseh.\n\nSee also 1 April 1919, his retirement from British naval service.",
       "category": "institutional history",
       "priority": "1",
       "collections": [
@@ -3187,9 +3190,9 @@
           "url": "https://www.forposterityssake.ca/RCN-DOCS/CN-48-65/Crowsnest-Mar-1950.pdf"
         }
       ],
-      "review_status": "v1.4.60 editorial revision",
+      "review_status": "v1.4.61 editorial revision",
       "research_notes": "Contemporary interview preferred over plaque service dates; exact February day retained from baseline, not independently confirmed.",
-      "source_status": "source-derived",
+      "source_status": "editorial revision; independent source review pending",
       "date_precision": "day",
       "end_date": "1894-02-12",
       "display_note": "On This Date",
@@ -4979,10 +4982,10 @@
       "date": "1917-04-09",
       "month_day": "04-09",
       "year": "1917",
-      "title": "Vimy Ridge",
-      "fact": "All four divisions of the Canadian Corps fight together at Vimy Ridge in France. The capture of the heavily defended ridge becomes a defining event in Canadian military history and is commemorated by the Canadian National Vimy Memorial.",
+      "title": "Battle of Vimy Ridge",
+      "fact": "On Easter Monday, all four divisions of the Canadian Corps under Lieutenant-General Sir Julian Byng launch a coordinated assault on Vimy Ridge in northern France. It is the first occasion on which all four Canadian divisions fight together as a single formation.\n\nThe ridge provides German forces with commanding views over the strategically important Douai Plain. Earlier French offensives had failed to secure the heights despite enormous losses. The Canadian assault forms part of the larger Allied Battle of Arras. Months of preparation include intelligence gathering, aerial reconnaissance, engineering works, artillery coordination and infantry rehearsals. Junior leaders and individual soldiers are familiarized with their objectives. See 20 March 1917 for the preparatory bombardment.\n\nSupported by British formations and Allied artillery, the Canadians overcome the German defences. Hill 145 is secured on 10 April and the remaining northern heights on 12 April. The victory costs 3,598 Canadian lives and leaves 7,004 wounded. Four Canadians receive the Victoria Cross for their actions.\n\nAlthough the wider Allied offensive fails to achieve a decisive strategic breakthrough, Vimy strengthens the Canadian Corps’ reputation as an effective fighting formation and demonstrates the importance of planning, training, innovation, coordination and leadership.\n\nIn 1922 France grants Canada perpetual use of part of the battlefield. The Canadian National Vimy Memorial, designed by Walter Seymour Allward, is unveiled on 26 July 1936 by King Edward VIII. It bears the names of 11,285 Canadians who died in France during the First World War and have no known grave. Vimy becomes an enduring symbol of military achievement, national identity, service and sacrifice. April 9 is officially recognized as Vimy Ridge Day.",
       "category": "military history",
-      "priority": "5",
+      "priority": "1",
       "collections": [
         "Canadian military history"
       ],
@@ -4993,9 +4996,9 @@
           "url": "https://www.canada.ca/en/services/defence/caf/militaryhistory/military-history-heritage/timelines-military-history.html"
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.61 editorial revision",
       "research_notes": "",
-      "source_status": "editorial addition; source review required",
+      "source_status": "editorial revision; independent source review pending",
       "date_precision": "day",
       "end_date": "1917-04-09",
       "display_note": "On This Date",
@@ -5032,7 +5035,7 @@
       "month_day": "04-12",
       "year": "1917",
       "title": "Vimy Ridge secured",
-      "fact": "Canadian forces complete the capture of Vimy Ridge after the offensive that began on 9 April. The battle brought all four Canadian divisions together and the ridge later became the site of Canada’s national memorial to its First World War dead in France.",
+      "fact": "Canadian forces complete the capture of Vimy Ridge after the offensive that began on 9 April. The battle brought all four Canadian divisions together and the ridge later became the site of Canada’s national memorial to its First World War dead in France.\n\nSee 9 April 1917 for the principal battle narrative.",
       "category": "military history",
       "priority": "5",
       "collections": [
@@ -5045,9 +5048,9 @@
           "url": "https://www.canada.ca/en/services/defence/caf/militaryhistory/military-history-heritage/timelines-military-history.html"
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.61 editorial revision",
       "research_notes": "",
-      "source_status": "editorial addition; source review required",
+      "source_status": "editorial revision; independent source review pending",
       "date_precision": "day",
       "end_date": "1917-04-12",
       "display_note": "On This Date",
@@ -6162,8 +6165,8 @@
       "date": "1919-04-01",
       "month_day": "04-01",
       "year": "1919",
-      "title": "Chief Mitchell retires from the Royal Fleet Reserve",
-      "fact": "After service through the First World War, Chief Petty Officer W. H. Mitchell retires on pension. He later helps establish Calgary’s naval reserve.",
+      "title": "William Mitchell, DSM, retires from British naval service",
+      "fact": "Chief Petty Officer William H. Mitchell, DSM, retires on pension after approximately 25 years of British naval service, having entered the Royal Navy as a Boy Seaman in February 1894. He serves aboard more than twenty warships and earns the Distinguished Service Medal during the First World War.\n\nAfter settling in Canada, he becomes one of the six founding members of Calgary’s Half-Company of the RCNVR in 1923. As founding instructor he helps establish a naval presence on the Prairies. Recalled in 1940, he trains wartime recruits, is promoted to Boatswain in 1944 and retires again in 1945. Known as Calgary’s “Mr. Navy,” he is commemorated by a plaque presented in June 1970 by the ship’s company of HMCS Tecumseh and the Calgary branch of the Naval Officers Association. See 12 February 1894 for his principal biographical entry.",
       "category": "institutional history",
       "priority": "1",
       "collections": [
@@ -6178,9 +6181,9 @@
           "page": 11
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
-      "source_status": "source-derived",
+      "review_status": "v1.4.61 editorial revision",
+      "research_notes": "April 1 exact retirement day requires independent verification; March 1950 Crowsnest p. 8 supports year.",
+      "source_status": "editorial revision; independent source review pending",
       "date_precision": "day",
       "end_date": "1919-04-01",
       "display_note": "On This Date",
@@ -6504,8 +6507,8 @@
       "date": "1920-03-24",
       "month_day": "03-24",
       "year": "1920",
-      "title": "Canadian Naval Service accepts three replacement warships",
-      "fact": "The Canadian Naval Service accepts one light cruiser and two destroyers as replacements for the cruisers HMCS Niobe and Rainbow which are now useless for training. The replacement ships are the light cruiser HMCS Aurora and destroyers HMCS Patriot and HMCS Patrician.",
+      "title": "Canada accepts three British warships to renew its fleet",
+      "fact": "The Canadian Naval Service accepts an offer from the British Admiralty of a light cruiser and two destroyers to replace HMCS Niobe and HMCS Rainbow, neither of which remains suitable for training at sea.\n\nFollowing the First World War, Britain offers surplus warships to the Dominions to assist in developing their naval forces. The offer coincides with Admiral Lord Jellicoe’s 1919 review of Canadian naval defence requirements. Facing postwar financial pressures, Canada pursues a modest fleet renewal programme rather than adopting a permanent naval policy.\n\nThe Admiralty initially offers HMS Glasgow, but Canada negotiates for the more modern oil-burning HMS Aurora. HMS Patriot and HMS Patrician complete the acquisition. All three are gifts from Britain. Commissioned into the RCN at Devonport on 1 November 1920, they arrive at Halifax on 21 December, with HMCS Aurora becoming the flagship.\n\nDefence cuts in 1922 lead to the withdrawal of Aurora and Canada’s two submarines. These financial constraints help shape Commodore Walter Hose’s vision of a small permanent force supported by a nationwide naval reserve. The establishment of the RCNVR in 1923 brings the Navy to inland communities including Calgary. The acquisition is announced in Parliament on 25 March.",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -6519,41 +6522,13 @@
           "page": 3
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.61 editorial revision",
       "research_notes": "",
-      "source_status": "source-derived; review required",
+      "source_status": "editorial revision; independent source review pending",
       "date_precision": "day",
       "end_date": "1920-03-24",
       "display_note": "On This Date",
-      "graphic": "ships-naval-service"
-    },
-    {
-      "id": "VP-0338",
-      "date": "1920-03-25",
-      "month_day": "03-25",
-      "year": "1920",
-      "title": "Government considers reorganization of naval service",
-      "fact": "The Government decides that it is too early to decide on a permanent naval policy, so three ships would be accepted from the Admiralty to replace the cruisers HMCS Rainbow and Niobe and the naval service would be reorganized.",
-      "category": "naval history",
-      "priority": "4",
-      "collections": [
-        "RCN"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "file": "03-Mar-Historical-Events.pdf",
-          "page": 4
-        }
-      ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
-      "source_status": "source-derived; review required",
-      "date_precision": "day",
-      "end_date": "1920-03-25",
-      "display_note": "On This Date",
-      "graphic": "ships-naval-service"
+      "graphic": "maritime-heritage"
     },
     {
       "id": "VP14-BIO-B035",
@@ -7572,10 +7547,10 @@
       "date": "1924-04-01",
       "month_day": "04-01",
       "year": "1924",
-      "title": "Royal Canadian Air Force",
-      "fact": "The RCAF comes into being as a permanent service.",
+      "title": "Establishment of the Royal Canadian Air Force",
+      "fact": "The Royal Canadian Air Force (RCAF) is formally established as a permanent component of Canada’s defence forces with the introduction of its new King’s Regulations and Orders.\n\nMore than 20,000 Canadians served in British flying services during the First World War, providing a foundation for Canadian military aviation. In 1920 the Canadian Air Force is established as a largely part-time organization under the Air Board. The creation of the Department of National Defence in 1923 and the granting of the Royal designation pave the way for a permanent professional service.\n\nThe new RCAF adopts the RAF’s blue-grey uniform, rank structure and motto, Per Ardua ad Astra — Through Adversity to the Stars. Early duties include aerial surveying, mapping, forest fire patrols and other civilian tasks of national importance, developing the expertise and infrastructure needed for wartime expansion. In November 1938 the RCAF achieves administrative equality with the Army and Navy. The Second World War transforms it into one of the world’s largest air forces.\n\nThe RCAF loses its separate service identity upon unification on 1 February 1968. Its historic designation is restored on 16 August 2011. April 1 remains its official birthday, celebrated with the RCAF centennial in 2024.",
       "category": "military history",
-      "priority": "5",
+      "priority": "1",
       "collections": [
         "Canadian military history"
       ],
@@ -7586,9 +7561,9 @@
           "url": "https://www.canada.ca/en/services/defence/caf/militaryhistory/military-history-heritage/timelines-military-history.html"
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.61 editorial revision",
       "research_notes": "",
-      "source_status": "editorial addition; source review required",
+      "source_status": "editorial revision; independent source review pending",
       "date_precision": "day",
       "end_date": "1924-04-01",
       "display_note": "On This Date",
@@ -8510,7 +8485,7 @@
       "month_day": "07-26",
       "year": "1936",
       "title": "Vimy Memorial unveiled",
-      "fact": "The Canadian National Vimy Memorial is unveiled in France. Built on the ridge captured by the Canadian Corps in April 1917, it commemorates Canadians who served in the First World War and bears the names of those who died in France without a known grave.",
+      "fact": "The Canadian National Vimy Memorial is unveiled in France. Built on the ridge captured by the Canadian Corps in April 1917, it commemorates Canadians who served in the First World War and bears the names of those who died in France without a known grave.\n\nSee 9 April 1917 for the battle commemorated by the memorial.",
       "category": "military history",
       "priority": "5",
       "collections": [
@@ -8523,9 +8498,9 @@
           "url": "https://veterans.gc.ca/en/about-vac/reports-policies-and-legislation/departmental-reports/commemoration-strategic-plan/annex-multi-year-themes-and-notable-military-milestones"
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.61 editorial revision",
       "research_notes": "",
-      "source_status": "editorial addition; source review required",
+      "source_status": "editorial revision; independent source review pending",
       "date_precision": "day",
       "end_date": "1936-07-26",
       "display_note": "On This Date",
@@ -10775,7 +10750,7 @@
       "month_day": "03-26",
       "year": "1941",
       "title": "HMCS Otter (S04) lost to fire",
-      "fact": "The armed yacht HMCS Otter (S04) is lost to fire in the approaches to Halifax, with the loss of 19 lives.",
+      "fact": "The armed yacht HMCS Otter (S04), commanded by Lieutenant Dennis Sinclair Mossman, RCNR, is destroyed by fire near the Sambro lightship in the approaches to Halifax Harbour. Originally the civilian yacht Conseco, built in 1921 at City Island, New York, she was converted for naval service and commissioned on 4 October 1940. Assigned to the Halifax Local Defence Force, she conducts training and anti-submarine patrols.\n\nWhile awaiting the British submarine HMS Talisman, which she is to escort into Halifax, a fire breaks out aboard Otter and disables machinery and firefighting equipment. The crew is forced to abandon ship in heavy seas. HMS Talisman assists in rescuing survivors. Nineteen members of the ship’s company lose their lives, all naval reservists. Six sailors are subsequently Mentioned in Despatches, three posthumously.\n\nThe loss illustrates the hazards of wartime naval service even in home waters and without enemy action, and the sacrifices of naval reservists during the rapid expansion of the RCN.",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -10789,9 +10764,9 @@
           "page": 4
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
-      "source_status": "source-derived; review required",
+      "review_status": "v1.4.61 editorial revision",
+      "research_notes": "Precise cause of initial fire not established.",
+      "source_status": "editorial revision; independent source review pending",
       "date_precision": "day",
       "end_date": "1941-03-26",
       "display_note": "On This Date",
@@ -13335,8 +13310,8 @@
       "date": "1942-04-02",
       "month_day": "04-02",
       "year": "1942",
-      "title": "Leonard Birchall arrives in Ceylon",
-      "fact": "RCAF Squadron Leader Leonard Birchall arrives at Lake Koggala in Ceylon (now Sri Lanka) aboard a Catalina flying boat. On 4 April, during his first patrol from the island, he spots an approaching Japanese naval force and sends a warning before his aircraft is shot down. He survives the war as a prisoner of Japan.",
+      "title": "Leonard Birchall, the “Saviour of Ceylon,” arrives in the Indian Ocean theatre",
+      "fact": "Squadron Leader Leonard Joseph Birchall of No. 413 Squadron, RCAF, arrives at Lake Koggala, Ceylon (now Sri Lanka), aboard a Consolidated Catalina flying boat. His squadron has transferred from maritime reconnaissance duties in Scotland to reinforce Allied defences in the Indian Ocean.\n\nBorn in St. Catharines, Ontario, on 6 July 1915, Birchall graduates from the Royal Military College of Canada in 1937 and becomes an RCAF pilot. On 4 April 1942 his crew discovers an approaching Japanese naval force and transmits a warning before their aircraft is shot down. Birchall is captured and earns the Distinguished Flying Cross for the patrol.\n\nDuring more than three years in captivity he repeatedly risks his life to protect fellow prisoners, confronting his captors over food, medical care, forced labour and mistreatment. His moral courage earns him appointment as an Officer of the Order of the British Empire. After liberation he assists in the prosecution of Japanese war criminals and resumes his RCAF career, rising to Air Commodore and serving as Commandant of the Royal Military College.\n\nHis association with the military continues through Air Reserve service and as Honorary Colonel of No. 413 Squadron. Appointed to the Order of Canada and inducted into Canada’s Aviation Hall of Fame, he dies on 10 September 2004, aged 89. His example of moral courage and responsibility for subordinates remains a model of military leadership. See also 4 April 1942.",
       "category": "military history",
       "priority": "2",
       "collections": [
@@ -13347,21 +13322,21 @@
           "url": "https://cahf.ca/leonard-joseph-birchall/"
         }
       ],
-      "review_status": "editorially verified for v1.4.22",
+      "review_status": "v1.4.61 editorial revision",
       "research_notes": "Conservative integration review, 2026-12-12; date qualifications preserved in narrative where necessary.",
-      "source_status": "verified against cited source",
+      "source_status": "editorial revision; independent source review pending",
       "date_precision": "day",
       "end_date": "1942-04-02",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "maritime-heritage"
     },
     {
       "id": "VP-U23-037",
       "date": "1942-04-04",
       "month_day": "04-04",
       "year": "1942",
-      "title": "Leonard Birchall spots Japanese fleet approaching Ceylon",
-      "fact": "On his first patrol from Ceylon, RCAF Squadron Leader Leonard Birchall spots a Japanese naval force and radios a warning before his Catalina is shot down. His warning gives defenders time to prepare for the attack.",
+      "title": "Leonard Birchall warns Ceylon of approaching Japanese fleet",
+      "fact": "On his first operational patrol from Ceylon, Squadron Leader Leonard Birchall of No. 413 Squadron, RCAF, and his Catalina crew discover a Japanese naval force approaching the island. They transmit a warning before their aircraft is shot down. The warning helps Allied defenders prepare for the attack on Colombo the following day. Birchall survives captivity and receives the Distinguished Flying Cross, becoming known as the “Saviour of Ceylon.” See 2 April 1942 for his broader biography and leadership in captivity.",
       "category": "military history",
       "priority": "2",
       "collections": [
@@ -13372,9 +13347,9 @@
           "url": "https://www.veterans.gc.ca/en/remembrance/military-history/second-world-war/asia-and-pacific"
         }
       ],
-      "review_status": "v1.4.23 editorial integration",
+      "review_status": "v1.4.61 editorial revision",
       "research_notes": "Date-corrected follow-up from April 2 arrival",
-      "source_status": "source supplied in research review; final audit",
+      "source_status": "editorial revision; independent source review pending",
       "date_precision": "day",
       "end_date": "1942-04-04",
       "display_note": "On This Date",
@@ -17604,7 +17579,7 @@
       "month_day": "02-28",
       "year": "1944",
       "title": "HMCS Teme (K458) commissions",
-      "fact": "The River-class frigate HMCS Teme (K458) commissions into the RCN and later supports the Normandy campaign. On 29 March 1945, U-315 torpedoes her off Land’s End; the damage makes her a constructive total loss, and she pays off on 4 May 1945.",
+      "fact": "The River-class frigate HMCS Teme (K458) commissions into the RCN and later supports the Normandy campaign. On 29 March 1945, a German submarine torpedoes her off Land’s End; the damage makes her a constructive total loss, and she pays off on 4 May 1945.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -17624,9 +17599,9 @@
           "url": "https://www.canada.ca/en/department-national-defence/maple-leaf/rcaf/2019/06/d-day-canada-s-three-services-on-operation-overlord.html"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
-      "source_status": "source-derived; review required",
+      "review_status": "v1.4.61 editorial revision",
+      "research_notes": "Attacking submarine attribution disputed; see 29 March 1945.",
+      "source_status": "editorial revision; independent source review pending",
       "date_precision": "day",
       "end_date": "1944-02-28",
       "display_note": "On This Date",
@@ -22521,8 +22496,8 @@
       "date": "1945-03-21",
       "month_day": "03-21",
       "year": "1945",
-      "title": "HMCS New Glasgow",
-      "fact": "The River class frigate HMCS New Glasgow (K320) attacks and sinks the submarine U-1003 off Lough Foyle, Ireland.",
+      "title": "HMCS New Glasgow (K320) fatally damages U-1003",
+      "fact": "The River-class frigate HMCS New Glasgow (K320), commanded by Lieutenant-Commander Ross M. Hanbury, RCNVR, collides with the German submarine U-1003 off Lough Foyle while serving with Escort Group 26. The submarine suffers extensive damage and is subsequently scuttled on 23 March. HMCS Thetford Mines rescues 31 survivors; seventeen members of the submarine crew perish.\n\nHMCS New Glasgow also suffers substantial damage and undergoes repairs at Rosyth, Scotland, until June, ending her wartime operational service. Commissioned at Esquimalt in December 1943, she had served on Atlantic convoy escort duties before joining anti-submarine operations in British waters. She returns to service in 1954 as a modernized Prestonian-class ocean escort and serves until January 1967.\n\nThe engagement marks the RCN’s final successful wartime action against an enemy submarine. See also 7 March 1945, when HMCS Thetford Mines participated in the destruction of U-1302.",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -22536,9 +22511,9 @@
           "page": 3
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
-      "source_status": "source-derived; review required",
+      "review_status": "v1.4.61 editorial revision",
+      "research_notes": "Accounts differ on March 20 versus 21 and deliberate ramming versus collision. Retain existing March 21 index pending independent verification; neutral wording.",
+      "source_status": "editorial revision; independent source review pending",
       "date_precision": "day",
       "end_date": "1945-03-21",
       "display_note": "On This Date",
@@ -22580,8 +22555,8 @@
       "date": "1945-03-29",
       "month_day": "03-29",
       "year": "1945",
-      "title": "HMCS Teme",
-      "fact": "The River class frigate HMCS Teme (K458), torpedoed by the submarine U-246 while on escort duty off Land’s End, is damaged beyond repair and declared a total constructive loss.",
+      "title": "HMCS Teme (K458) torpedoed and declared a total loss",
+      "fact": "The River-class frigate HMCS Teme (K458), commanded by Temporary Lieutenant Dennis Pearce Harvey, RCNVR, is torpedoed while escorting coastal convoy BTC-111 off Land’s End, England. Built in Britain for the Royal Navy, she was transferred to the RCN and commissioned on 28 February 1944.\n\nOn 10 June 1944, during the Normandy campaign, she collided with HMS Tracker and was towed to Cardiff by HMCS Outremont. Repairs continued until December, and she returned to active service in February 1945.\n\nThe torpedo attack destroys approximately 18 metres of her stern and kills four members of her ship’s company. Despite the damage, she remains afloat and is towed to Falmouth. Declared a constructive total loss, meaning repair is considered uneconomical, she is paid off on 4 May 1945 and returned to the Royal Navy for disposal. The loss illustrates the persistent submarine threat in the final weeks of the European war. See also 10 June 1944.",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -22595,9 +22570,9 @@
           "page": 4
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
-      "source_status": "source-derived; review required",
+      "review_status": "v1.4.61 editorial revision",
+      "research_notes": "Conflicting submarine attributions: U-246 in Canadian naval histories; U-315 in other research. Omitted pending resolution.",
+      "source_status": "editorial revision; independent source review pending",
       "date_precision": "day",
       "end_date": "1945-03-29",
       "display_note": "On This Date",
@@ -27252,7 +27227,7 @@
       "month_day": "11-05",
       "year": "1945",
       "title": "HMCS New Glasgow (K320) is paid off into reserve",
-      "fact": "HMCS New Glasgow (K320), a Flower-class corvette, pays off into reserve at Shelburne on 5 November 1945. Commissioned on 23 December 1943, she serves on convoy escort duty and rams U-1003 off Lough Foyle in March 1945. Battle Honours: {Atlantic 1944–45}.",
+      "fact": "HMCS New Glasgow (K320), a River-class frigate, pays off into reserve at Shelburne on 5 November 1945. Commissioned on 23 December 1943, she serves on convoy escort duty and collides with U-1003 off Lough Foyle in March 1945. Battle Honours: {Atlantic 1944–45}.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -27269,9 +27244,9 @@
           "url": "https://www.canada.ca/en/navy/services/history/ships-histories/new-glasgow.html"
         }
       ],
-      "review_status": "editorially revised to lifecycle format",
+      "review_status": "v1.4.61 editorial revision",
       "research_notes": "Secondary date extracted from primary entry; verify vessel and date.; September–November lifecycle entry standardized to the established format; narrative retained or expanded from the project’s existing source material.",
-      "source_status": "source documented",
+      "source_status": "editorial revision; independent source review pending",
       "date_precision": "day",
       "end_date": "1945-11-05",
       "display_note": "On This Date",
@@ -39904,7 +39879,7 @@
       "month_day": "03-20",
       "year": "1917",
       "title": "Preparatory bombardment begins at Vimy Ridge",
-      "fact": "Allied artillery begins preliminary bombardment of German positions on Vimy Ridge ahead of the Canadian Corps assault on 9 April. Under Lieutenant-General Sir Julian Byng, infantry rehearse on full-scale representations of enemy positions behind the lines. Detailed intelligence, realistic training, artillery coordination and clear objectives at every level contribute to the successful capture of the ridge between 9 and 12 April.",
+      "fact": "Allied artillery begins preliminary bombardment of German positions on Vimy Ridge ahead of the Canadian Corps assault on 9 April. Under Lieutenant-General Sir Julian Byng, infantry rehearse on full-scale representations of enemy positions behind the lines. Detailed intelligence, realistic training, artillery coordination and clear objectives at every level contribute to the successful capture of the ridge between 9 and 12 April.\n\nSee 9 April 1917 for the battle itself.",
       "graphic": "military-operations",
       "category": "military history",
       "priority": "2",
@@ -39912,9 +39887,9 @@
         "Canadian military history"
       ],
       "sources": [],
-      "review_status": "v1.4.60 editorial addition",
+      "review_status": "v1.4.61 editorial revision",
       "research_notes": "",
-      "source_status": "editorial addition; source review required",
+      "source_status": "editorial revision; independent source review pending",
       "date_precision": "day",
       "end_date": "1917-03-20",
       "display_note": "On This Date",
@@ -39943,9 +39918,101 @@
       "display_note": "On This Date",
       "memorial_ids": [],
       "links": []
+    },
+    {
+      "id": "VP-U61-001",
+      "date": "1944-06-10",
+      "month_day": "06-10",
+      "year": "1944",
+      "title": "HMCS Teme collides with HMS Tracker off Normandy",
+      "fact": "During anti-submarine operations supporting the Normandy campaign, the River-class frigate HMCS Teme (K458) collides with the British escort carrier HMS Tracker and suffers extensive structural damage. HMCS Outremont tows her to Cardiff, Wales, where repairs continue until December. Teme returns to active service in February 1945, only to suffer a torpedo attack off Land’s End on 29 March 1945 that ends her operational career. See also the entry for that date.",
+      "graphic": "military-operations",
+      "category": "naval history",
+      "priority": "2",
+      "collections": [
+        "RCN"
+      ],
+      "sources": [],
+      "review_status": "v1.4.61 editorial addition",
+      "research_notes": "",
+      "source_status": "editorial addition; independent source review pending",
+      "date_precision": "day",
+      "end_date": "1944-06-10",
+      "display_note": "On This Date",
+      "memorial_ids": [],
+      "links": []
+    },
+    {
+      "id": "VP-U61-002",
+      "date": "1814-03-30",
+      "month_day": "03-30",
+      "year": "1814",
+      "title": "Battle of Lacolle Mills",
+      "fact": "During the War of 1812, an American force of approximately 4,000 troops under Major-General James Wilkinson attacks a fortified mill on the Lacolle River in Lower Canada in an attempt to advance towards Montreal.\n\nThe defenders, commanded by Major Richard B. Handcock, include British regulars, Royal Marines, Canadian troops and Indigenous warriors. Despite their numerical disadvantage, they withstand the assault and Wilkinson withdraws across the American border. The battle ends the last American invasion of Lower Canada during the war. The battlefield is designated a National Historic Site in 1923.",
+      "graphic": "military-operations",
+      "category": "military history",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [],
+      "review_status": "v1.4.61 editorial addition",
+      "research_notes": "",
+      "source_status": "editorial addition; independent source review pending",
+      "date_precision": "day",
+      "end_date": "1814-03-30",
+      "display_note": "On This Date",
+      "memorial_ids": [],
+      "links": []
+    },
+    {
+      "id": "VP-U61-003",
+      "date": "1918-03-30",
+      "month_day": "03-30",
+      "year": "1918",
+      "title": "Battle of Moreuil Wood",
+      "fact": "During the German Spring Offensive, the Canadian Cavalry Brigade is deployed to help stem the advance towards Amiens, France. The Royal Canadian Dragoons, Lord Strathcona’s Horse (Royal Canadians) and the Fort Garry Horse participate in operations to recapture Moreuil Wood overlooking the Avre River.\n\nLieutenant Gordon Muriel Flowerdew leads C Squadron of Lord Strathcona’s Horse in a mounted charge against German infantry positions. The squadron suffers severe losses. Flowerdew dies of his wounds on 31 March, aged 33, and receives the Victoria Cross posthumously.\n\nThe Canadian cavalry helps delay the German offensive at a critical stage of the war, demonstrating the value of mobility as static trench warfare gives way to more fluid operations. The battle remains an important part of the heritage of Lord Strathcona’s Horse (Royal Canadians), now based in Edmonton.",
+      "graphic": "military-operations",
+      "category": "military history",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [],
+      "review_status": "v1.4.61 editorial addition",
+      "research_notes": "",
+      "source_status": "editorial addition; independent source review pending",
+      "date_precision": "day",
+      "end_date": "1918-03-30",
+      "display_note": "On This Date",
+      "memorial_ids": [],
+      "links": []
+    },
+    {
+      "id": "VP-U61-004",
+      "date": "1944-03-30",
+      "month_day": "03-30",
+      "year": "1944",
+      "title": "The Nuremberg Raid: Bomber Command’s costliest night",
+      "fact": "On the night of 30–31 March 1944, RAF Bomber Command dispatches 795 aircraft against Nuremberg, Germany, including 133 heavy bombers from No. 6 (RCAF) Group. Clear skies and moonlight expose the bomber stream to German night fighters, while winds complicate navigation.\n\nNinety-five bombers fail to return, the greatest aircraft loss sustained by Bomber Command in a single night during the Second World War. Canadian squadrons lose thirteen aircraft, and additional Canadian aircrew serve in RAF squadrons. Relatively little damage is inflicted on the intended target.\n\nThe raid marks the end of the period commonly known as the Battle of Berlin. Bomber Command subsequently places greater emphasis on disrupting transportation infrastructure in preparation for the Normandy invasion. The raid illustrates the extraordinary risks faced by Canadian aircrew during the strategic bombing campaign.",
+      "graphic": "military-operations",
+      "category": "military history",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [],
+      "review_status": "v1.4.61 editorial addition",
+      "research_notes": "",
+      "source_status": "editorial addition; independent source review pending",
+      "date_precision": "day",
+      "end_date": "1944-03-30",
+      "display_note": "On This Date",
+      "memorial_ids": [],
+      "links": []
     }
   ],
-  "editorial_revision": "v1.4.60: Consolidated queued historical narrative, classification and date corrections; seven additions and two removals. New and revised historical claims require ongoing source review.",
-  "editorial_note": "September–November commissioning, recommissioning and paying-off records standardized to the established lifecycle format, including hull or unit designations, short service context, known commission/final paying-off dates, and Battle Honours in braces where applicable. Corrected HMCS Cormorant’s commission date to 10 November 1978 (1989 was a deployment date), corrected HMCS Comox’s commission date to 23 November 1938, and reclassified the erroneous HMCS Fraser 1945 paying-off entry as the ship’s loss in 1940, moving it to 28 June. Added HMCS Kingston’s final paying-off date of 3 October 2025. v1.4.44: Added 309 lifecycle records from the full named HMC ships audit, covering distinct hulls, commissioning, recommissioning and paying-off milestones, submarines, newer commissioned ships, sail training ships, the 2025 paying off of HMCS Summerside (711), and year-precision Algerine service where the official source gives no exact day. v1.4.45: Added 14 January 1943 Casablanca Conference opening and 14 January 1784 Treaty of Paris ratification with Canadian military context. Added the loss of Panamanian-flagged SS Friar Rock to 13 January 1942, correcting the proposed 14 January date based on Veterans Affairs Canada and the U-130 patrol log. v1.4.46: Expanded W. H. Mitchell’s Calgary Naval Reserve biography and HMS Foxhound/HMCS Qu’Appelle’s launch entry. Added the Queen’s Own Rifles’ 22 March preparations for Operation PLUNDER, date-specific events at Ortona, Convoy ONS-154, and the Battle of North Cape on 26 December. Corrected the 27 April 1940 HMCS Chaleur entry to describe the commissioned former RCMP patrol vessel and reclassified 21 October 1945 as the paying off of the separate Quebec NOIC shore establishment; the vessel’s tender paid off in June 1945. v1.4.47: Expanded Charles Edward Dawson’s 8 December 1943 entry with his motor-mechanic role aboard MTB 459, the boat’s operations with the 29th MTB Flotilla, its D-Day assignment, the fatal shell hit off Le Havre on 16 July 1944, and its loss in the Ostend harbour fire on 14 February 1945. Clarified that MTB 459 was a tender to HMCS Stadacona, not a commissioned RCN ship. v1.4.48: Added and expanded Book of Remembrance biographical birth/death entries for all 62 named profiles. Birth dates retain the precision recorded in the profiles; Kenneth Lloyd Keith is recorded at year precision because no exact day or month is available. v1.4.49: Revised the 62 birth-event narratives for the 57 Roll of Honour and related memorial profiles and five In Memoriam profiles so each closes with the recorded death date and known context; uncertain or unknown circumstances are stated accordingly.",
+  "editorial_revision": "v1.4.61: queued March–April narrative revisions, four additions, one removal, cross-references and headline priorities.",
+  "editorial_note": "Historical source verification remains ongoing; cross-references are textual pending confirmation of live deep-link format.",
   "graphic_revision": "v1.4.11: apply approved chronological cutoff (pre-1900 = maritime heritage), institutional Naval Reserve precursor precedence after 1900, and operations versus ship facts. Robert Hampton Gray VC graphic remains a future optional addition; no facts or dates modified. v1.4.12 classification correction: five Mill Cove and Aldergrove records assigned Ships & Naval Service (naval history / ships-naval-service); historical content unchanged. v1.4.34 consolidates operations under military-operations, including Canadian-connected combat, peacekeeping, deployments and domestic operations."
 }
