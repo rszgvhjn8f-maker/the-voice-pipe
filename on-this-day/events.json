@@ -1,5 +1,5 @@
 {
-  "version": "1.4.56",
+  "version": "1.4.60",
   "publication_status": "educational editorial edition — all 366 calendar dates covered",
   "days": {
     "01-01": [
@@ -47,7 +47,8 @@
     ],
     "01-11": [
       "VP-U26-002",
-      "VP-1195"
+      "VP-1195",
+      "VP-0283"
     ],
     "01-12": [
       "VP-0232",
@@ -90,7 +91,8 @@
     ],
     "01-21": [
       "VP-0250",
-      "VP-0248"
+      "VP-0248",
+      "VP-1458-01"
     ],
     "01-22": [
       "VP-0373",
@@ -114,7 +116,8 @@
     ],
     "01-27": [
       "VP-U21-010",
-      "VP-1173"
+      "VP-1173",
+      "VP-1458-02"
     ],
     "01-28": [
       "VP-0006",
@@ -126,7 +129,6 @@
       "VP-0261"
     ],
     "01-30": [
-      "VP-0264",
       "VP-0265",
       "VP-0266"
     ],
@@ -165,7 +167,8 @@
     "02-07": [
       "VP-0277",
       "VP-U26-003",
-      "VP14-BIO-B044"
+      "VP14-BIO-B044",
+      "VP-U60-001"
     ],
     "02-08": [
       "VP-0279",
@@ -182,7 +185,6 @@
       "VP14-BIO-B012"
     ],
     "02-11": [
-      "VP-0283",
       "VP-0619"
     ],
     "02-12": [
@@ -224,7 +226,8 @@
     ],
     "02-21": [
       "VP-0010",
-      "VP-0295"
+      "VP-0295",
+      "VP-1458-03"
     ],
     "02-22": [
       "VP-0011",
@@ -241,7 +244,6 @@
       "VP14-BIO-B020"
     ],
     "02-25": [
-      "VP-0302",
       "VP-0303",
       "VP-0713"
     ],
@@ -252,7 +254,6 @@
       "VP-1076"
     ],
     "02-27": [
-      "VP-0304",
       "VP-0838",
       "VP-0305",
       "VP-0608",
@@ -352,10 +353,14 @@
       "VP-1175"
     ],
     "03-19": [
-      "VP-0331"
+      "VP-0331",
+      "VP-U60-004"
     ],
     "03-20": [
-      "VP-0332"
+      "VP-U60-007",
+      "VP-0332",
+      "VP-U60-005",
+      "VP-U60-006"
     ],
     "03-21": [
       "VP-0336",
@@ -1225,7 +1230,8 @@
     ],
     "08-18": [
       "VP-0543",
-      "VP-1030"
+      "VP-1030",
+      "VP-U60-002"
     ],
     "08-19": [
       "VP-0854",
@@ -1284,7 +1290,8 @@
     "08-29": [
       "VP-0566",
       "VP-0564",
-      "VP-1124"
+      "VP-1124",
+      "VP-0264"
     ],
     "08-30": [
       "VP14-016",
@@ -1888,7 +1895,8 @@
       "VP-0410",
       "VP-1027",
       "VP-1029",
-      "VP-1206"
+      "VP-1206",
+      "VP-U60-003"
     ],
     "12-05": [
       "VP-0715"
@@ -2251,8 +2259,8 @@
       "date": "1782-01-25",
       "month_day": "01-25",
       "year": "1782",
-      "title": "Battle of St Kitts",
-      "fact": "British and French fleets contest control of St Kitts.",
+      "title": "Battle of St. Kitts (Frigate Bay)",
+      "fact": "During the American War of Independence, Rear-Admiral Sir Samuel Hood leads a British fleet of 22 ships of the line against a larger French fleet commanded by the Comte de Grasse. On 25 January 1782, Hood draws the French fleet away from its anchorage off Basseterre, St. Kitts, and occupies the position himself. His fleet withstands French attacks the following day. Despite this tactical success, the British garrison on the island surrenders in February. The engagement illustrates the importance of seamanship, fleet coordination and the use of geography in naval warfare. It also forms part of the wider struggle between Britain and France for control of North American and Caribbean waters during the American Revolution.",
       "category": "naval history",
       "priority": "7",
       "collections": [
@@ -2262,12 +2270,18 @@
       "links": [],
       "sources": [
         {
-          "url": "https://www.historicnavalfiction.com/general-hnf-info/this-day-in-history/january"
+          "url": "https://www.history.navy.mil/our-collections/photography/numerical-list-of-images/nhhc-series/nh-series/NH-66000/NH-66495.html"
+        },
+        {
+          "url": "https://www.gutenberg.org/files/16602/16602-h/16602-h.htm"
+        },
+        {
+          "url": "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article/580651558"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "External historical candidate; verify exact date before publication.",
-      "source_status": "source-derived; review required",
+      "review_status": "editorial review completed",
+      "research_notes": "Date and fleet context confirmed by US Naval History and Heritage Command and Oxford Dictionary of National Biography.",
+      "source_status": "historical sources verified",
       "date_precision": "day",
       "end_date": "1782-01-25",
       "display_note": "On This Date",
@@ -2844,7 +2858,7 @@
       "month_day": "03-08",
       "year": "1866",
       "title": "Four Naval Companies mobilized during Fenian threat",
-      "fact": "Four Naval Companies are called to active service during the Fenian threat.",
+      "fact": "Naval Companies at Toronto, Hamilton, Dunnville and Port Stanley are mobilized in response to the Fenian threat. They remain on duty until 26 March and are recalled during the June invasion near Fort Erie. The Dunnville company serves aboard the steamer W. T. Robb, while other companies undertake harbour protection and garrison duties. These locally recruited citizen sailors predate the establishment of the Canadian navy by 44 years and the RCNVR by 57 years.",
       "category": "institutional history",
       "priority": "3",
       "collections": [
@@ -2860,7 +2874,7 @@
           "page": 1
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.60 editorial revision",
       "research_notes": "",
       "source_status": "source-derived; review required",
       "date_precision": "day",
@@ -3150,8 +3164,8 @@
       "date": "1894-02-12",
       "month_day": "02-12",
       "year": "1894",
-      "title": "W. H. Mitchell joins the Royal Navy",
-      "fact": "Mitchell arrives at HMS Impregnable as a Boy Seaman, 2nd Class, beginning 24 years in the Royal Navy. He rises to Chief Petty Officer and earns the Distinguished Service Medal. After settling in Calgary, he becomes an instructor in the city’s Naval Reserve division, helps establish its early training, trains thousands of Prairie sailors during the Second World War, and later volunteers with Sea Cadets; Calgarians remember him as “the recognized father of the reserve.”",
+      "title": "William Mitchell, DSM — Calgary’s “Mr. Navy”",
+      "fact": "Born in Liverpool in 1878, William H. Mitchell first went to sea aboard a fishing trawler at nine. In February 1894 he entered HMS Impregnable as a Boy Seaman Second Class. He served in more than twenty Royal Navy ships, including HMS Ramillies, HMS Renown and HMS Vanguard, and in destroyers during the First World War, earning the Distinguished Service Medal and reaching Chief Petty Officer. He left the Royal Navy in 1919.\n\nIn 1923 Mitchell became one of six founders of the Calgary Half-Company, RCNVR, helping establish its accommodation and training programme. After retiring in 1933 he volunteered with the Sea Cadets, returning to naval service in 1940 to help train Prairie recruits. Promoted Boatswain in 1944, he retired again in 1945. The Crowsnest featured him in March 1950 as a pioneer of the reserve. A plaque presented by the ship’s company and Calgary Naval Officers Association in June 1970 remains on display at HMCS Tecumseh.",
       "category": "institutional history",
       "priority": "1",
       "collections": [
@@ -3168,15 +3182,18 @@
         {
           "url": "https://navalandmilitarymuseum.org/wp-content/uploads/2021/09/CFB-Esquimalt-Museum-Crowsnest-Volume02-Number-05-Mar-1950.pdf",
           "note": "The Man of the Month, vol. 2, no. 5, March 1950, pp. 7–8"
+        },
+        {
+          "url": "https://www.forposterityssake.ca/RCN-DOCS/CN-48-65/Crowsnest-Mar-1950.pdf"
         }
       ],
-      "review_status": "expanded from Calgary reserve history and contemporary profile",
-      "research_notes": "The Crowsnest profile is in the March 1950 issue (Vol. 2, No. 5), not the February issue. The February 12, 1894 date is retained from Calgary’s Stone Frigate.",
+      "review_status": "v1.4.60 editorial revision",
+      "research_notes": "Contemporary interview preferred over plaque service dates; exact February day retained from baseline, not independently confirmed.",
       "source_status": "source-derived",
       "date_precision": "day",
       "end_date": "1894-02-12",
       "display_note": "On This Date",
-      "graphic": "maritime-heritage"
+      "graphic": "tecumseh"
     },
     {
       "id": "VP-U24-044",
@@ -3229,8 +3246,8 @@
       "date": "1900-02-18",
       "month_day": "02-18",
       "year": "1900",
-      "title": "Paardeberg begins",
-      "fact": "Canadian troops participate in the Battle of Paardeberg in South Africa.",
+      "title": "Battle of Paardeberg begins",
+      "fact": "British forces surround Boer troops under Piet Cronjé near the Modder River. The 2nd (Special Service) Battalion, Royal Canadian Regiment of Infantry, commanded by Lieutenant-Colonel William Otter, takes part in the costly opening assault. Private Richard Rowland Thompson subsequently receives the Queen’s Scarf for his courage during the campaign. The Canadian-led advance on 27 February helps bring about the Boer surrender, a major British victory and a milestone in Canadian military history.",
       "category": "military history",
       "priority": "5",
       "collections": [
@@ -3243,7 +3260,7 @@
           "url": "https://www.canada.ca/en/services/defence/caf/militaryhistory/military-history-heritage/timelines-military-history.html"
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.60 editorial revision",
       "research_notes": "",
       "source_status": "editorial addition; source review required",
       "date_precision": "day",
@@ -3257,7 +3274,7 @@
       "month_day": "02-27",
       "year": "1900",
       "title": "Boer surrender at Paardeberg",
-      "fact": "The surrender marks a major British victory involving Canadian troops.",
+      "fact": "Piet Cronjé and his surrounded Boer force surrender after a Canadian-led advance ends the battle that began on 18 February. The success of the 2nd (Special Service) Battalion, Royal Canadian Regiment of Infantry, is celebrated in Canada, where Paardeberg Day becomes an annual commemoration of the country’s first major overseas military campaign.",
       "category": "military history",
       "priority": "5",
       "collections": [
@@ -3270,7 +3287,7 @@
           "url": "https://www.canada.ca/en/services/defence/caf/militaryhistory/military-history-heritage/timelines-military-history.html"
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.60 editorial revision",
       "research_notes": "",
       "source_status": "editorial addition; source review required",
       "date_precision": "day",
@@ -3858,11 +3875,11 @@
     },
     {
       "id": "VP-0264",
-      "date": "1911-01-30",
-      "month_day": "01-30",
+      "date": "1911-08-29",
+      "month_day": "08-29",
       "year": "1911",
-      "title": "Canadian Navy receives the “Royal” designation",
-      "fact": "His Majesty King George V allows the use of “Royal” for the Canadian Navy, and the abbreviation becomes RCN.",
+      "title": "Royal Canadian Navy designation authorized",
+      "fact": "King George V authorizes the Canadian Naval Forces to adopt the title Royal Canadian Navy (RCN). The Naval Service of Canada was established on 4 May 1910. The Royal designation became a defining part of Canadian naval identity. Following unification in 1968, the navy operated as Maritime Command until the Royal Canadian Navy name was restored on 16 August 2011.",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -3874,15 +3891,18 @@
         {
           "file": "01-Jan-RCN-Historical-Events.pdf",
           "page": 4
+        },
+        {
+          "url": "https://publications.gc.ca/collections/collection_2015/mdn-dnd/D12-19-12-3-eng.pdf"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
+      "review_status": "v1.4.60 editorial revision",
+      "research_notes": "August 29 is the date of the formal reply quoted in the contemporary naval historical account; other chronologies give earlier dates.",
       "source_status": "source-derived; review required",
       "date_precision": "day",
-      "end_date": "1911-01-30",
+      "end_date": "1911-08-29",
       "display_note": "On This Date",
-      "graphic": "tecumseh"
+      "graphic": "maritime-heritage"
     },
     {
       "id": "VP-0271",
@@ -3916,7 +3936,7 @@
       "id": "VP14-BIO-B011",
       "date": "1911-03-09",
       "title": "Cyril Duron — birth",
-      "fact": "Born on 9 March 1911 in Dlhá Lúka, in present-day Slovakia, Cyril Duron later served as a Cook (S) with HMCS Mahone. He is buried in Fox Valley, Saskatchewan. He died from injuries caused when SS Fort Townshend collided with HMCS Mahone off Nova Scotia; his recorded death date is 28 January 1944.",
+      "fact": "Born on 9 March 1911 in Dlhá Lúka, in present-day Slovakia, Cyril Duron worked as a farm labourer before enlisting in the Calgary Division of the RCNVR in April 1941. He served as a Cook (S) aboard HMCS Mont Joli and HMCS Mahone. He is buried in Fox Valley, Saskatchewan. He died on 28 January 1944 from injuries sustained in a collision between SS Fort Townshend and HMCS Mahone at Sydney, Nova Scotia.",
       "category": "birth",
       "priority": "1",
       "collections": [
@@ -3931,11 +3951,17 @@
       "sources": [
         {
           "profile": "/book-of-remembrance/profiles/011.html"
+        },
+        {
+          "url": "https://www.veterans.gc.ca/en/remembrance/memorials/canadian-virtual-war-memorial/678434"
+        },
+        {
+          "url": "https://forposterityssake.ca/CTB-BIO/MEM005747.htm"
         }
       ],
-      "review_status": "Book of Remembrance biography audit — death date added",
-      "research_notes": "Birth narrative closes with the death date and circumstances recorded in the linked memorial entry.",
-      "source_status": "profile-derived; editorially expanded",
+      "review_status": "editorial review completed",
+      "research_notes": "Death date confirmed by Canadian Virtual War Memorial and personal service history; conflicting ship-history collision date not asserted separately.",
+      "source_status": "Veterans Affairs Canada and personal service history",
       "date_precision": "day",
       "end_date": "1911-03-09",
       "display_note": "On This Date",
@@ -6112,7 +6138,7 @@
       "month_day": "03-05",
       "year": "1919",
       "title": "Canadian soldiers riot at Kinmel Park",
-      "fact": "Rioting continues at Kinmel Park camp in North Wales as Canadian soldiers awaiting repatriation protest long delays and poor conditions after the First World War. The disturbances of 4–5 March leave five men dead and 23 wounded, exposing serious strains in the demobilization process.",
+      "fact": "Thousands of Canadian soldiers await repatriation at Kinmel Park in North Wales four months after the Armistice. Delays, poor accommodation, illness and uncertainty over departure dates contribute to unrest. During disturbances on 4–5 March, hundreds of soldiers riot, damaging camp facilities and nearby businesses. Five men die and 23 are wounded. Subsequent military proceedings result in convictions for mutiny. Repatriation accelerates and nearly all Canadian troops return by late summer. The incident highlights the importance of leadership, communication and personnel welfare during demobilization.",
       "category": "military history",
       "priority": "2",
       "collections": [
@@ -6123,8 +6149,8 @@
           "url": "https://cbww1.ca/eng/stories/john-roderick-mcdougall.php"
         }
       ],
-      "review_status": "editorially verified for v1.4.22",
-      "research_notes": "Conservative integration review, 2026-12-12; date qualifications preserved in narrative where necessary.",
+      "review_status": "v1.4.60 editorial revision",
+      "research_notes": "",
       "source_status": "verified against cited source",
       "date_precision": "day",
       "end_date": "1919-03-05",
@@ -6843,8 +6869,8 @@
       "date": "1921-03-03",
       "month_day": "03-03",
       "year": "1921",
-      "title": "Submarines CH-14 and CH-15 commission",
-      "fact": "The H-class submarines CH-14 and CH-15 commission into the RCN on 3 March 1921. They patrol off the Atlantic coast but budget cuts bring their short Canadian service to an end; both pay off on 30 June 1922.",
+      "title": "HMCS CH-14 and HMCS CH-15 commission",
+      "fact": "The submarines HMCS CH-14 and HMCS CH-15 enter Canadian service. Built in Massachusetts for the Royal Navy during the First World War, they were transferred to Canada after the war to replace the earlier CC-class submarines. They participate in exercises off Halifax before paying off on 30 June 1922. Canada does not re-establish a permanent submarine capability until the 1960s.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -6867,13 +6893,13 @@
           "url": "https://www.canada.ca/en/navy/services/history/ships-histories/ch-15.html"
         }
       ],
-      "review_status": "v1.4.37 — lifecycle details and Battle Honours formatting updated",
-      "research_notes": "Reviewed 2026-12-13: lifecycle narrative expanded; hull, dates and honours checked against cited ship histories where available.",
+      "review_status": "v1.4.60 editorial revision",
+      "research_notes": "March 3 retained from museum chronology; other sources give April 1.",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1921-03-03",
       "display_note": "On This Date",
-      "graphic": "tecumseh"
+      "graphic": "ships-naval-service"
     },
     {
       "id": "VP14-BIO-B039",
@@ -9478,34 +9504,6 @@
       "end_date": "1940-01-08",
       "display_note": "On This Date",
       "graphic": "ships-naval-service"
-    },
-    {
-      "id": "VP-0304",
-      "date": "1940-02-27",
-      "month_day": "02-27",
-      "year": "1940",
-      "title": "Building of corvettes and minesweepers is well underway",
-      "fact": "Building of corvettes and minesweepers is well underway. So far the battle in the approaches to Britain is going well.",
-      "category": "naval history",
-      "priority": "4",
-      "collections": [
-        "RCN"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "file": "02-Feb-RCN-Historical-Events.pdf",
-          "page": 3
-        }
-      ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
-      "source_status": "source-derived; review required",
-      "date_precision": "day",
-      "end_date": "1940-02-27",
-      "display_note": "On This Date",
-      "graphic": "maritime-heritage"
     },
     {
       "id": "VP-0319",
@@ -13191,34 +13189,6 @@
       "graphic": "ships-naval-service"
     },
     {
-      "id": "VP-0302",
-      "date": "1942-02-25",
-      "month_day": "02-25",
-      "year": "1942",
-      "title": "RMS Queen Elizabeth refits in Esquimalt for troop transport",
-      "fact": "The Royal Mail Ship (RMS) Queen Elizabeth refits in Esquimalt, British Columbia, so as to carry 15,000 troops per trip.",
-      "category": "naval history",
-      "priority": "4",
-      "collections": [
-        "RCN"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "file": "02-Feb-RCN-Historical-Events.pdf",
-          "page": 3
-        }
-      ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
-      "source_status": "source-derived; review required",
-      "date_precision": "day",
-      "end_date": "1942-02-25",
-      "display_note": "On This Date",
-      "graphic": "ships-naval-service"
-    },
-    {
       "id": "VP-0907",
       "date": "1942-02-26",
       "month_day": "02-26",
@@ -15284,8 +15254,8 @@
       "date": "1943-03-04",
       "month_day": "03-04",
       "year": "1943",
-      "title": "HMCS St. Croix — in action",
-      "fact": "The destroyer HMCS St. Croix (I81) and corvette HMCS Shediac (K110) sink the submarine U-87 in North Atlantic.",
+      "title": "HMCS St. Croix and HMCS Shediac sink U-87",
+      "fact": "The destroyer HMCS St. Croix (I81) and corvette HMCS Shediac (K110), escorting convoy KMS-10 from Britain toward Gibraltar, destroy U-87 off Portugal. All 49 aboard the submarine are lost. HMCS St. Croix had previously destroyed U-90 on 24 July 1942 and is herself lost on 20 September 1943. HMCS Shediac survives the war.",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -15299,7 +15269,7 @@
           "page": 1
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.60 editorial revision",
       "research_notes": "",
       "source_status": "source-derived; review required",
       "date_precision": "day",
@@ -15313,7 +15283,7 @@
       "month_day": "03-13",
       "year": "1943",
       "title": "HMCS Prescott (K161) sinks U-163",
-      "fact": "The Flower class corvette HMCS Prescott (K161) sinks the submarine U- 163 in the North Atlantic. The submarine’s loss, previous unknown, has only been credited to Prescott after the war.",
+      "fact": "The Flower-class corvette HMCS Prescott, commanded by Wilfred McIsaac, RCNVR, is escorting convoy MKS-9 toward Britain when she engages a German submarine northwest of Cape Finisterre. No conclusive evidence of the submarine’s destruction is recovered, and the convoy continues. U-163 disappears with all 57 aboard. Its loss is subsequently attributed to an attack by USS Herring, but later historical research comparing Allied operational reports and German submarine communications establishes that U-163 had already disappeared before that attack. HMCS Prescott receives retrospective credit for the sinking, illustrating the difficulty of confirming submarine losses at sea and the value of postwar archival research.",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -15327,7 +15297,7 @@
           "page": 2
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.60 editorial revision",
       "research_notes": "",
       "source_status": "source-derived; review required",
       "date_precision": "day",
@@ -17310,7 +17280,7 @@
       "month_day": "01-28",
       "year": "1944",
       "title": "Remembering Cyril Duron",
-      "fact": "Cook (S) Cyril Duron died aged 32 from injuries sustained when SS Fort Townshend collided with HMCS Mahone off Nova Scotia. He is buried in Fox Valley, Saskatchewan. The recorded death date is retained pending reconciliation with the ship history’s collision date.",
+      "fact": "Cook (S) Cyril Duron died on 28 January 1944, aged 32, from injuries sustained in a collision between the Canadian minesweeper HMCS Mahone and the merchant ship SS Fort Townshend at Sydney, Nova Scotia. He died while being transported to hospital.\n\nBorn in Czechoslovakia on 9 March 1911, Duron worked as a farm labourer before enlisting in the Calgary Division of the RCNVR in April 1941. He served aboard HMCS Mont Joli before joining HMCS Mahone in September 1942.\n\nHe is buried in Fox Valley Cemetery, Saskatchewan, and commemorated on the HMCS Tecumseh Roll of Honour and in Canada’s Second World War Book of Remembrance.",
       "category": "remembrance",
       "priority": "1",
       "collections": [
@@ -17325,11 +17295,17 @@
       "sources": [
         {
           "profile": "/book-of-remembrance/profiles/011.html"
+        },
+        {
+          "url": "https://www.veterans.gc.ca/en/remembrance/memorials/canadian-virtual-war-memorial/678434"
+        },
+        {
+          "url": "https://forposterityssake.ca/CTB-BIO/MEM005747.htm"
         }
       ],
-      "review_status": "editorially revised against supplied remembrance intake",
-      "research_notes": "2026-12-12: Book of Remembrance intake 1; Collision date discrepancy retained in research notes; avoid asserting collision date in narrative.",
-      "source_status": "profile-derived; editorial review required",
+      "review_status": "editorial review completed",
+      "research_notes": "Death date confirmed by Canadian Virtual War Memorial and personal service history; conflicting ship-history collision date not asserted separately.",
+      "source_status": "Veterans Affairs Canada and personal service history",
       "date_precision": "day",
       "end_date": "1944-01-28",
       "display_note": "On This Date",
@@ -22247,7 +22223,7 @@
       "month_day": "02-16",
       "year": "1945",
       "title": "HMCS Saint John (K456) sinks U-309",
-      "fact": "The River class frigate HMCS Saint John (K456) sinks German submarine U-309 northeast of Scotland.",
+      "fact": "HMCS Saint John, serving with Escort Group 9 under temporary command of A. F. C. Layard, RN, destroys U-309 in the Moray Firth off northeastern Scotland. The submarine is lost with all 47 aboard. The frigate had previously shared credit with HMCS Swansea for the destruction of U-247 in September 1944 and served in Normandy and Arctic convoy operations. The engagement illustrates the continuing importance of Canadian escort groups in the final months of the Atlantic campaign.",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -22261,7 +22237,7 @@
           "page": 2
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.60 editorial revision",
       "research_notes": "",
       "source_status": "source-derived; review required",
       "date_precision": "day",
@@ -22334,8 +22310,8 @@
       "date": "1945-03-07",
       "month_day": "03-07",
       "year": "1945",
-      "title": "HMCS La Hulloise — in action",
-      "fact": "HMCS La Hulloise (K668), HMCS Strathadam (K682), and HMCS Thetford Mines (K459) sink the submarine U-1302 in St. George's Channel, Bermuda.",
+      "title": "HMCS La Hulloise, HMCS Strathadam and HMCS Thetford Mines sink U-1302",
+      "fact": "Three Canadian frigates of Escort Group 25 destroy U-1302 in St George’s Channel between Ireland and Wales. Able Seaman Thomas Simpson, a radar operator aboard HMCS La Hulloise, plays a critical role in locating the submarine and receives the Distinguished Service Medal. HMCS Thetford Mines later escorts surrendered German submarines into Lough Foyle in May 1945.",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -22347,9 +22323,12 @@
         {
           "file": "03-Mar-Historical-Events.pdf",
           "page": 2
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/corporate/history-heritage/canadian-naval-heroes/thomas-simpson.html"
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.60 editorial revision",
       "research_notes": "",
       "source_status": "source-derived; review required",
       "date_precision": "day",
@@ -30097,21 +30076,25 @@
       "date": "1948-02-02",
       "month_day": "02-02",
       "year": "1948",
-      "title": "Royal Canadian Navy Begins Full-Scale Operational Flying Course",
-      "fact": "The Royal Canadian Navy begins its first full-scale operational flying course at its Operational Flying School, preparing pilots for service with the 18th and 19th Carrier Air Groups. The course marks an important step in developing Canada’s postwar carrier aviation capability.",
+      "title": "RCN begins full-scale operational flying course",
+      "fact": "The Operational Flying School at Dartmouth, Nova Scotia, begins the RCN’s first full-scale operational flying course for pilots of the 18th and 19th Carrier Air Groups. The programme strengthens Canada’s ability to train its own naval aviators for carrier operations. On 1 December 1948 the Dartmouth naval air station commissions as HMCS Shearwater.",
       "category": "naval aviation",
       "priority": "2",
       "collections": [
         "Canadian military history"
       ],
-      "sources": [],
-      "review_status": "v1.4.25 — accepted from February 2 research",
-      "research_notes": "Date supported by prior research; publication source URL still to be embedded.",
+      "sources": [
+        {
+          "url": "https://www.canada.ca/content/dam/themes/defence/caf/militaryhistory/dhh/official/book-1965-naval-aviation-en.pdf"
+        }
+      ],
+      "review_status": "v1.4.60 editorial revision",
+      "research_notes": "",
       "source_status": "previous research review; source URL pending",
       "date_precision": "day",
       "end_date": "1948-02-02",
       "display_note": "On This Date",
-      "graphic": "maritime-heritage"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0260",
@@ -33077,11 +33060,11 @@
     },
     {
       "id": "VP-0283",
-      "date": "1957-02-11",
-      "month_day": "02-11",
+      "date": "1957-01-11",
+      "month_day": "01-11",
       "year": "1957",
-      "title": "HMCS Magnificent",
-      "fact": "The aircraft-carrier HMCS Magnificent (21) arrives in Port Said, Egypt carrying Canadian personnel, vehicles and stores to aid United Nations in controlling the Israeli and Egyptian border conflict.",
+      "title": "HMCS Magnificent delivers Canadian peacekeepers to Egypt",
+      "fact": "HMCS Magnificent arrives at Port Said during Operation RAPID STEP, carrying 406 Canadian Army personnel, 233 vehicles, 100 tons of stores and four RCAF Otter aircraft for the United Nations Emergency Force established following the Suez Crisis. The carrier departed Halifax on 29 December 1956. Her cargo is unloaded in eight days. This is her final major operational deployment before paying off on 14 June 1957.",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -33093,15 +33076,21 @@
         {
           "file": "02-Feb-RCN-Historical-Events.pdf",
           "page": 2
+        },
+        {
+          "url": "https://forposterityssake.ca/RCN-DOCS/CN-48-65/Crowsnest-Mar-1957.pdf"
+        },
+        {
+          "url": "https://navalandmilitarymuseum.org/archives/articles/hmcs-magnificent/"
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.60 editorial revision",
       "research_notes": "",
       "source_status": "source-derived; review required",
       "date_precision": "day",
-      "end_date": "1957-02-11",
+      "end_date": "1957-01-11",
       "display_note": "On This Date",
-      "graphic": "ships-naval-service"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0343",
@@ -36398,8 +36387,8 @@
       "date": "1975-03-11",
       "month_day": "03-11",
       "year": "1975",
-      "title": "Coroner reports on Valcartier cadet grenade tragedy",
-      "fact": "A Quebec coroner’s report attributes the deaths of six Army Cadets in a July 1974 grenade explosion at CFB Valcartier to negligence by the military instructor conducting the demonstration. The instructor is later acquitted of criminal negligence. The tragedy and its aftermath raise enduring questions about safety and accountability.",
+      "title": "Coroner reports on Valcartier cadet tragedy",
+      "fact": "A Quebec coroner attributes the deaths of six Army Cadets at CFB Valcartier on 30 July 1974 to negligence by the instructor conducting a training demonstration. Six teenagers died and dozens were injured. The instructor is subsequently acquitted of criminal negligence in 1977. Survivors face lasting physical and psychological consequences, and their civilian status complicates access to military benefits. In 2015 the military Ombudsman finds that the cadets received inadequate care and compensation. National Defence accepts recommendations for medical assessment, care and compensation. The tragedy underscores the responsibility of military personnel supervising young Canadians and the enduring obligation to support those harmed under military supervision.",
       "category": "military history",
       "priority": "2",
       "collections": [
@@ -36410,8 +36399,8 @@
           "url": "https://www.canada.ca/en/ombudsman-national-defence-forces/reports-news-statistics/investigative-reports/valcartier-grenade-investigation/report.html"
         }
       ],
-      "review_status": "editorially verified for v1.4.22",
-      "research_notes": "Conservative integration review, 2026-12-12; date qualifications preserved in narrative where necessary.",
+      "review_status": "v1.4.60 editorial revision",
+      "research_notes": "",
       "source_status": "verified against cited source",
       "date_precision": "day",
       "end_date": "1975-03-11",
@@ -37212,8 +37201,8 @@
       "date": "1993-03-16",
       "month_day": "03-16",
       "year": "1993",
-      "title": "Somali teenager Shidane Arone killed by Canadian soldiers",
-      "fact": "Sixteen-year-old Somali civilian Shidane Arone is tortured and killed while detained by members of the Canadian Airborne Regiment during Canada’s deployment to Somalia. The killing leads to criminal proceedings, public scrutiny of military leadership and discipline, and a national inquiry; the regiment is disbanded in 1995.",
+      "title": "Killing of Shidane Arone and the Somalia Affair",
+      "fact": "Sixteen-year-old Somali civilian Shidane Abukar Arone is tortured and killed while detained by members of the Canadian Airborne Regiment at Belet Huen. Canadian personnel are serving with a United Nations-authorized multinational force tasked with securing humanitarian relief operations. Arone’s death leads to courts martial, public scrutiny of military leadership and discipline, and the disbandment of the regiment in 1995. A public inquiry established on 20 March 1995 produces the 1997 report Dishonoured Legacy: The Lessons of the Somalia Affair. The affair contributes to reforms in military justice, professional education, ethics and accountability. Arone’s death remains a reminder of the obligation to uphold the law, protect human dignity and exercise moral courage.",
       "category": "military history",
       "priority": "2",
       "collections": [
@@ -37224,8 +37213,8 @@
           "url": "https://www.canada.ca/en/news/archive/2008/09/charges-against-ex-master-corporal-cayton-matchee-withdrawn.html"
         }
       ],
-      "review_status": "editorially verified for v1.4.22",
-      "research_notes": "Conservative integration review, 2026-12-12; date qualifications preserved in narrative where necessary.",
+      "review_status": "v1.4.60 editorial revision",
+      "research_notes": "",
       "source_status": "verified against cited source",
       "date_precision": "day",
       "end_date": "1993-03-16",
@@ -39694,9 +39683,269 @@
       "end_date": "2023-01-09",
       "display_note": "On This Date",
       "graphic": "military-operations"
+    },
+    {
+      "id": "VP-1458-01",
+      "date": "1900-01-21",
+      "month_day": "01-21",
+      "year": "1900",
+      "title": "Canadian field artillery departs for South Africa",
+      "fact": "D and E Batteries of the Royal Canadian Artillery sail from Halifax aboard SS Laurentian, the first portion of Canada’s second contingent for the South African War (Second Boer War). They reach Cape Town on 17 February. The second contingent adds mounted troops and field artillery to the infantry already sent overseas in October 1899, broadening Canada’s military contribution. Further detachments depart on 27 January and 21 February.",
+      "category": "military history",
+      "priority": "4",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www66.statcan.gc.ca/eng/1900/190000370021_p.%2021.pdf"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Supplementary_Report_of_the_Department_of_Militia_and_Defence_-_-_Organization%2C_equipment%2C_despatch_and_service_of_the_Canadian_Contingents_during_the_war_in_South_Africa%2C_1899-1900._%28IA_1901v35i12p35a_0042%29.pdf"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Canadian_almanac_%26_directory_%28IA_canadianalmanacd0000unse_b1t0%29.pdf#page=152"
+        }
+      ],
+      "review_status": "editorial review completed",
+      "research_notes": "Departure dates confirmed in contemporary Canadian government records.",
+      "source_status": "verified against contemporary sources",
+      "date_precision": "day",
+      "end_date": "1900-01-21",
+      "display_note": "On This Date",
+      "graphic": "military-operations"
+    },
+    {
+      "id": "VP-1458-02",
+      "date": "1900-01-27",
+      "month_day": "01-27",
+      "year": "1900",
+      "title": "Canadian Mounted Rifles depart for South Africa",
+      "fact": "Most of the 2nd Battalion, Canadian Mounted Rifles, sails from Halifax aboard SS Pomeranian, reaching Cape Town on 26 February. The battalion brings horses drawn from Canadian ranches, transported across Canada before the long ocean voyage. Troops spend the crossing caring for their mounts and training. One troop remains behind for lack of space and sails with the final detachment on 21 February. This is the second departure of the contingent that began sailing on 21 January.",
+      "category": "military history",
+      "priority": "4",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www66.statcan.gc.ca/eng/1900/190000370021_p.%2021.pdf"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Supplementary_Report_of_the_Department_of_Militia_and_Defence_-_-_Organization%2C_equipment%2C_despatch_and_service_of_the_Canadian_Contingents_during_the_war_in_South_Africa%2C_1899-1900._%28IA_1901v35i12p35a_0042%29.pdf"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Canadian_almanac_%26_directory_%28IA_canadianalmanacd0000unse_b1t0%29.pdf#page=152"
+        }
+      ],
+      "review_status": "editorial review completed",
+      "research_notes": "Departure dates confirmed in contemporary Canadian government records.",
+      "source_status": "verified against contemporary sources",
+      "date_precision": "day",
+      "end_date": "1900-01-27",
+      "display_note": "On This Date",
+      "graphic": "military-operations"
+    },
+    {
+      "id": "VP-1458-03",
+      "date": "1900-02-21",
+      "month_day": "02-21",
+      "year": "1900",
+      "title": "Final detachment of Canada’s second Boer War contingent sails",
+      "fact": "SS Milwaukee leaves Halifax carrying the 1st Battalion, Canadian Mounted Rifles, C Battery of the field artillery and personnel and horses left behind by earlier transports. The ship replaces SS Montezuma, withdrawn after typhoid fever breaks out among its crew. This departure completes the movement of Canada’s second contingent, following SS Laurentian on 21 January and SS Pomeranian on 27 January. The deployment demonstrates the logistical demands of sending mounted troops and artillery overseas.",
+      "category": "military history",
+      "priority": "4",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www66.statcan.gc.ca/eng/1900/190000370021_p.%2021.pdf"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Supplementary_Report_of_the_Department_of_Militia_and_Defence_-_-_Organization%2C_equipment%2C_despatch_and_service_of_the_Canadian_Contingents_during_the_war_in_South_Africa%2C_1899-1900._%28IA_1901v35i12p35a_0042%29.pdf"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Canadian_almanac_%26_directory_%28IA_canadianalmanacd0000unse_b1t0%29.pdf#page=152"
+        }
+      ],
+      "review_status": "editorial review completed",
+      "research_notes": "Departure dates confirmed in contemporary Canadian government records.",
+      "source_status": "verified against contemporary sources",
+      "date_precision": "day",
+      "end_date": "1900-02-21",
+      "display_note": "On This Date",
+      "graphic": "military-operations"
+    },
+    {
+      "id": "VP-U60-001",
+      "date": "1940-02-07",
+      "month_day": "02-07",
+      "year": "1940",
+      "title": "Canada authorizes wartime escort construction",
+      "fact": "Order in Council P.C. 511 authorizes a two-year programme of 90 corvettes and minesweepers at a cost of $54.25 million. Canadian shipyards build Flower-class corvettes and Bangor-class minesweepers to meet the growing demand for escort and coastal defence vessels. The programme transforms the RCN and creates an urgent need for trained naval reservists, including recruits from Calgary.",
+      "graphic": "ships-naval-service",
+      "category": "military history",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [],
+      "review_status": "v1.4.60 editorial addition",
+      "research_notes": "",
+      "source_status": "editorial addition; source review required",
+      "date_precision": "day",
+      "end_date": "1940-02-07",
+      "display_note": "On This Date",
+      "memorial_ids": [],
+      "links": []
+    },
+    {
+      "id": "VP-U60-002",
+      "date": "1992-08-18",
+      "month_day": "08-18",
+      "year": "1992",
+      "title": "Operation RELIEF begins",
+      "fact": "Canada begins Operation RELIEF in response to famine and civil war in Somalia. Canadian CC-130 Hercules aircraft operating from Nairobi deliver humanitarian supplies for international relief organizations. By the end of the operation in February 1993, Canadian aircraft have conducted 547 relief flights and delivered approximately 7,200 tonnes of supplies. The airlift precedes Canada’s larger military deployment under Operation DELIVERANCE.",
+      "graphic": "military-operations",
+      "category": "military history",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [],
+      "review_status": "v1.4.60 editorial addition",
+      "research_notes": "",
+      "source_status": "editorial addition; source review required",
+      "date_precision": "day",
+      "end_date": "1992-08-18",
+      "display_note": "On This Date",
+      "memorial_ids": [],
+      "links": []
+    },
+    {
+      "id": "VP-U60-003",
+      "date": "1992-12-04",
+      "month_day": "12-04",
+      "year": "1992",
+      "title": "Canada commits forces to Operation DELIVERANCE",
+      "fact": "Following United Nations Security Council Resolution 794, Canada commits the Canadian Airborne Regiment to the American-led Unified Task Force in Somalia. The Canadian battle group, supported by aircraft and HMCS Preserver, helps secure humanitarian relief operations around Belet Huen. The mission is overshadowed by the killing of Shidane Arone on 16 March 1993. The resulting Somalia Affair exposes serious institutional shortcomings and contributes to reforms in military leadership, ethics and accountability.",
+      "graphic": "military-operations",
+      "category": "military history",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [],
+      "review_status": "v1.4.60 editorial addition",
+      "research_notes": "",
+      "source_status": "editorial addition; source review required",
+      "date_precision": "day",
+      "end_date": "1992-12-04",
+      "display_note": "On This Date",
+      "memorial_ids": [],
+      "links": []
+    },
+    {
+      "id": "VP-U60-004",
+      "date": "1885-03-19",
+      "month_day": "03-19",
+      "year": "1885",
+      "title": "Métis proclaim a provisional government at Batoche",
+      "fact": "After unsuccessful efforts to resolve grievances over land ownership, political representation and federal administration, Louis Riel and his supporters establish the Provisional Government of Saskatchewan at Batoche, with Gabriel Dumont as military commander. Ottawa mobilizes militia under Major-General Frederick Middleton, using the nearly completed Canadian Pacific Railway to move troops west. The opening battle occurs at Duck Lake on 26 March. The defeat of Métis forces at Batoche on 12 May has lasting consequences for Métis and First Nations communities and Indigenous–Crown relations. The campaign demonstrates the importance of national mobilization and military logistics.",
+      "graphic": "maritime-heritage",
+      "category": "military history",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [],
+      "review_status": "v1.4.60 editorial addition",
+      "research_notes": "Some accounts date establishment to March 18; March 19 retained pending primary source review.",
+      "source_status": "editorial addition; source review required",
+      "date_precision": "day",
+      "end_date": "1885-03-19",
+      "display_note": "On This Date",
+      "memorial_ids": [],
+      "links": []
+    },
+    {
+      "id": "VP-U60-005",
+      "date": "1916-03-20",
+      "month_day": "03-20",
+      "year": "1916",
+      "title": "Joseph Thomas Kaeble, VC, MM, enlists",
+      "fact": "Joseph Thomas Kaeble, a mechanic from Saint-Moïse, Quebec, enlists in the Canadian Expeditionary Force and later joins the 22nd Infantry Battalion (Canadien-Français), predecessor of the Royal 22e Régiment. He earns the Military Medal and, on 8 June 1918 near Neuville-Vitasse, repels a German raid despite mortal wounds. He dies the following day and becomes the first French Canadian recipient of the Victoria Cross. His service is commemorated by the Canadian Coast Guard patrol vessel CCGS Caporal Kaeble V.C.",
+      "graphic": "maritime-heritage",
+      "category": "military history",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [],
+      "review_status": "v1.4.60 editorial addition",
+      "research_notes": "",
+      "source_status": "editorial addition; source review required",
+      "date_precision": "day",
+      "end_date": "1916-03-20",
+      "display_note": "On This Date",
+      "memorial_ids": [],
+      "links": []
+    },
+    {
+      "id": "VP-U60-006",
+      "date": "1917-03-20",
+      "month_day": "03-20",
+      "year": "1917",
+      "title": "Preparatory bombardment begins at Vimy Ridge",
+      "fact": "Allied artillery begins preliminary bombardment of German positions on Vimy Ridge ahead of the Canadian Corps assault on 9 April. Under Lieutenant-General Sir Julian Byng, infantry rehearse on full-scale representations of enemy positions behind the lines. Detailed intelligence, realistic training, artillery coordination and clear objectives at every level contribute to the successful capture of the ridge between 9 and 12 April.",
+      "graphic": "military-operations",
+      "category": "military history",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [],
+      "review_status": "v1.4.60 editorial addition",
+      "research_notes": "",
+      "source_status": "editorial addition; source review required",
+      "date_precision": "day",
+      "end_date": "1917-03-20",
+      "display_note": "On This Date",
+      "memorial_ids": [],
+      "links": []
+    },
+    {
+      "id": "VP-U60-007",
+      "date": "1949-03-20",
+      "month_day": "03-20",
+      "year": "1949",
+      "title": "Sailors aboard HMCS Magnificent protest working conditions",
+      "fact": "During exercises in the Caribbean, 32 naval aircraft handlers aboard HMCS Magnificent refuse morning cleaning duties. The commanding officer resolves the incident without disciplinary proceedings. Similar incidents had occurred aboard HMCS Athabaskan on 26 February and HMCS Crescent on 15 March. Minister of National Defence Brooke Claxton establishes an inquiry chaired by Rear-Admiral E. R. Mainguy. The Mainguy Report identifies shortcomings in leadership, personnel administration, living conditions and communication, becoming a landmark in the development of a distinctly Canadian naval service and improvements in personnel welfare.",
+      "graphic": "maritime-heritage",
+      "category": "military history",
+      "priority": "1",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [],
+      "review_status": "v1.4.60 editorial addition",
+      "research_notes": "",
+      "source_status": "editorial addition; source review required",
+      "date_precision": "day",
+      "end_date": "1949-03-20",
+      "display_note": "On This Date",
+      "memorial_ids": [],
+      "links": []
     }
   ],
-  "editorial_revision": "v1.4.56: January 9 corrections; Naval Service Bill and Act heritage classification; Qu’Appelle keel-laying removed; four Naval Reserve milestones expanded and cross-referenced in narrative; 1961 redesignation corrected to year precision.",
+  "editorial_revision": "v1.4.60: Consolidated queued historical narrative, classification and date corrections; seven additions and two removals. New and revised historical claims require ongoing source review.",
   "editorial_note": "September–November commissioning, recommissioning and paying-off records standardized to the established lifecycle format, including hull or unit designations, short service context, known commission/final paying-off dates, and Battle Honours in braces where applicable. Corrected HMCS Cormorant’s commission date to 10 November 1978 (1989 was a deployment date), corrected HMCS Comox’s commission date to 23 November 1938, and reclassified the erroneous HMCS Fraser 1945 paying-off entry as the ship’s loss in 1940, moving it to 28 June. Added HMCS Kingston’s final paying-off date of 3 October 2025. v1.4.44: Added 309 lifecycle records from the full named HMC ships audit, covering distinct hulls, commissioning, recommissioning and paying-off milestones, submarines, newer commissioned ships, sail training ships, the 2025 paying off of HMCS Summerside (711), and year-precision Algerine service where the official source gives no exact day. v1.4.45: Added 14 January 1943 Casablanca Conference opening and 14 January 1784 Treaty of Paris ratification with Canadian military context. Added the loss of Panamanian-flagged SS Friar Rock to 13 January 1942, correcting the proposed 14 January date based on Veterans Affairs Canada and the U-130 patrol log. v1.4.46: Expanded W. H. Mitchell’s Calgary Naval Reserve biography and HMS Foxhound/HMCS Qu’Appelle’s launch entry. Added the Queen’s Own Rifles’ 22 March preparations for Operation PLUNDER, date-specific events at Ortona, Convoy ONS-154, and the Battle of North Cape on 26 December. Corrected the 27 April 1940 HMCS Chaleur entry to describe the commissioned former RCMP patrol vessel and reclassified 21 October 1945 as the paying off of the separate Quebec NOIC shore establishment; the vessel’s tender paid off in June 1945. v1.4.47: Expanded Charles Edward Dawson’s 8 December 1943 entry with his motor-mechanic role aboard MTB 459, the boat’s operations with the 29th MTB Flotilla, its D-Day assignment, the fatal shell hit off Le Havre on 16 July 1944, and its loss in the Ostend harbour fire on 14 February 1945. Clarified that MTB 459 was a tender to HMCS Stadacona, not a commissioned RCN ship. v1.4.48: Added and expanded Book of Remembrance biographical birth/death entries for all 62 named profiles. Birth dates retain the precision recorded in the profiles; Kenneth Lloyd Keith is recorded at year precision because no exact day or month is available. v1.4.49: Revised the 62 birth-event narratives for the 57 Roll of Honour and related memorial profiles and five In Memoriam profiles so each closes with the recorded death date and known context; uncertain or unknown circumstances are stated accordingly.",
   "graphic_revision": "v1.4.11: apply approved chronological cutoff (pre-1900 = maritime heritage), institutional Naval Reserve precursor precedence after 1900, and operations versus ship facts. Robert Hampton Gray VC graphic remains a future optional addition; no facts or dates modified. v1.4.12 classification correction: five Mill Cove and Aldergrove records assigned Ships & Naval Service (naval history / ships-naval-service); historical content unchanged. v1.4.34 consolidates operations under military-operations, including Canadian-connected combat, peacekeeping, deployments and domestic operations."
 }
