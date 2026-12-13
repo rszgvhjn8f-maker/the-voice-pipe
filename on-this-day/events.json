@@ -1,6 +1,6 @@
 {
-  "version": "1.4.23",
-  "publication_status": "editorially integrated; provisional February 2 record flagged",
+  "version": "1.4.24",
+  "publication_status": "research audit candidate — February 2 remains unfilled pending dated evidence",
   "days": {
     "01-01": [
       "VP-0001",
@@ -131,9 +131,6 @@
     "02-01": [
       "VP-0271",
       "VP-0272"
-    ],
-    "02-02": [
-      "VP-U23-001"
     ],
     "02-03": [
       "VP-0273"
@@ -656,14 +653,26 @@
       "VP-0741"
     ],
     "06-01": [
-      "VP-U1-003"
+      "VP-U1-003",
+      "VP-U24-066"
     ],
     "06-02": [
       "VP-0841",
       "VP-0641"
     ],
+    "06-03": [
+      "VP-U24-002",
+      "VP-U24-003"
+    ],
     "06-04": [
       "VP-0168"
+    ],
+    "06-05": [
+      "VP-U24-004",
+      "VP-U24-005",
+      "VP-U24-006",
+      "VP-U24-007",
+      "VP-U24-008"
     ],
     "06-06": [
       "VP-0032",
@@ -678,7 +687,8 @@
       "VP-U1-018"
     ],
     "06-09": [
-      "VP-0033"
+      "VP-0033",
+      "VP-U24-061"
     ],
     "06-10": [
       "VP-U23-039"
@@ -687,7 +697,8 @@
       "VP-0172",
       "VP-0355",
       "VP-0492",
-      "VP-0754"
+      "VP-0754",
+      "VP-U24-059"
     ],
     "06-12": [
       "VP-0169",
@@ -703,9 +714,26 @@
       "VP-0203",
       "VP-0583"
     ],
+    "06-16": [
+      "VP-U24-009",
+      "VP-U24-010",
+      "VP-U24-011"
+    ],
+    "06-17": [
+      "VP-U24-012",
+      "VP-U24-013",
+      "VP-U24-016"
+    ],
     "06-18": [
       "VP-0832",
       "VP-U1-020"
+    ],
+    "06-19": [
+      "VP-U24-017",
+      "VP-U24-018",
+      "VP-U24-019",
+      "VP-U24-020",
+      "VP-U24-021"
     ],
     "06-20": [
       "VP-0235"
@@ -730,8 +758,19 @@
     "06-26": [
       "VP-0034"
     ],
+    "06-27": [
+      "VP-U24-022",
+      "VP-U24-023",
+      "VP-U24-024"
+    ],
+    "06-28": [
+      "VP-U24-026",
+      "VP-U24-027",
+      "VP-U24-028"
+    ],
     "06-29": [
-      "VP-0035"
+      "VP-0035",
+      "VP-U24-062"
     ],
     "06-30": [
       "VP-0328"
@@ -799,6 +838,12 @@
     "07-12": [
       "VP-0476"
     ],
+    "07-13": [
+      "VP-U24-029",
+      "VP-U24-030",
+      "VP-U24-031",
+      "VP-U24-032"
+    ],
     "07-14": [
       "VP-0039",
       "VP-0477",
@@ -809,13 +854,15 @@
     ],
     "07-16": [
       "VP-0040",
-      "VP-0593"
+      "VP-0593",
+      "VP-U24-060"
     ],
     "07-17": [
       "VP-0480"
     ],
     "07-18": [
-      "VP-0041"
+      "VP-0041",
+      "VP-U24-063"
     ],
     "07-19": [
       "VP-0042",
@@ -906,7 +953,8 @@
       "VP-0047",
       "VP-0524",
       "VP-0525",
-      "VP-0526"
+      "VP-0526",
+      "VP-U24-064"
     ],
     "08-08": [
       "VP-0048",
@@ -931,6 +979,11 @@
     "08-12": [
       "VP-0535"
     ],
+    "08-13": [
+      "VP-U24-033",
+      "VP-U24-034",
+      "VP-U24-035"
+    ],
     "08-14": [
       "VP-0536"
     ],
@@ -943,7 +996,15 @@
     ],
     "08-16": [
       "VP-0833",
-      "VP-0541"
+      "VP-0541",
+      "VP-U24-065"
+    ],
+    "08-17": [
+      "VP-U24-036",
+      "VP-U24-037",
+      "VP-U24-038",
+      "VP-U24-039",
+      "VP-U24-040"
     ],
     "08-18": [
       "VP-0543"
@@ -1109,6 +1170,11 @@
     "09-21": [
       "VP-0132"
     ],
+    "09-22": [
+      "VP-U24-041",
+      "VP-U24-042",
+      "VP-U24-043"
+    ],
     "09-23": [
       "VP-0133",
       "VP-0134",
@@ -1156,6 +1222,11 @@
     ],
     "10-02": [
       "VP14-013"
+    ],
+    "10-03": [
+      "VP-U24-044",
+      "VP-U24-045",
+      "VP-U24-046"
     ],
     "10-04": [
       "VP-0577",
@@ -1282,6 +1353,12 @@
       "VP-0632",
       "VP-0296"
     ],
+    "10-31": [
+      "VP-U24-047",
+      "VP-U24-048",
+      "VP-U24-049",
+      "VP-U24-050"
+    ],
     "11-01": [
       "VP14-006",
       "VP-0633",
@@ -1380,6 +1457,12 @@
       "VP-0673",
       "VP-0439"
     ],
+    "11-19": [
+      "VP-U24-051",
+      "VP-U24-052",
+      "VP-U24-053",
+      "VP-U24-054"
+    ],
     "11-20": [
       "VP-0675"
     ],
@@ -1390,6 +1473,12 @@
     ],
     "11-22": [
       "VP-0625"
+    ],
+    "11-23": [
+      "VP-U24-055",
+      "VP-U24-056",
+      "VP-U24-057",
+      "VP-U24-058"
     ],
     "11-24": [
       "VP-0073-005",
@@ -25201,31 +25290,6 @@
       "graphic": "maritime-heritage"
     },
     {
-      "id": "VP-U23-001",
-      "date": "1945-02-02",
-      "month_day": "02-02",
-      "year": "1945",
-      "title": "Preparations to reunite Canadian forces in Northwest Europe",
-      "fact": "During 1–2 February, planning continues for the transfer of I Canadian Corps from Italy to Northwest Europe. Operation GOLDFLAKE subsequently moves Canadian troops, vehicles and equipment to join First Canadian Army for the final campaign against Germany. The first troop convoys do not depart until later in February.",
-      "category": "military history",
-      "priority": "2",
-      "collections": [
-        "Canadian military history"
-      ],
-      "sources": [
-        {
-          "url": "https://www.veterans.gc.ca/en/remembrance/military-history/second-world-war/chronology-second-world-war"
-        }
-      ],
-      "review_status": "v1.4.23 editorial integration",
-      "research_notes": "PROVISIONAL: broader operation context, no independently verified event specific to February 2",
-      "source_status": "source supplied in research review; final audit",
-      "date_precision": "day",
-      "end_date": "1945-02-02",
-      "display_note": "On This Date",
-      "graphic": "maritime-heritage"
-    },
-    {
       "id": "VP-U23-002",
       "date": "1885-04-11",
       "month_day": "04-11",
@@ -26174,9 +26238,1339 @@
       "end_date": "1931-06-10",
       "display_note": "On This Date",
       "graphic": "ships-naval-service"
+    },
+    {
+      "id": "VP-U24-002",
+      "date": "1974-06-03",
+      "month_day": "06-03",
+      "year": "1974",
+      "title": "Canada Begins UNDOF Support in the Golan Heights",
+      "fact": "Canadian participation in the United Nations Disengagement Observer Force begins in the Golan Heights, providing logistics, transport and communications support to peacekeeping operations.",
+      "category": "peacekeeping",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/past-operations/middle-east/gladius.html"
+        }
+      ],
+      "review_status": "v1.4.24 conservative audit — accepted",
+      "research_notes": "Date checked against prior research; see audit evidence",
+      "source_status": "officially corroborated",
+      "date_precision": "day",
+      "end_date": "1974-06-03",
+      "display_note": "On This Date",
+      "graphic": "peacekeeping-international-operations"
+    },
+    {
+      "id": "VP-U24-003",
+      "date": "1918-06-03",
+      "month_day": "06-03",
+      "year": "1918",
+      "title": "Canadian Engineers Establish Mechanical Transport Company",
+      "fact": "The Canadian Engineers establish a mechanical transport company to support the growing need for motorized transport and technical services during the First World War.",
+      "category": "heritage",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [],
+      "review_status": "v1.4.24 conservative audit — accepted",
+      "research_notes": "Date checked against prior research; see audit evidence",
+      "source_status": "previous research review; independently reconfirm before publication",
+      "date_precision": "day",
+      "end_date": "1918-06-03",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-U24-004",
+      "date": "1944-06-05",
+      "month_day": "06-05",
+      "year": "1944",
+      "title": "Allied Invasion Fleet Sails for Normandy",
+      "fact": "Canadian soldiers and sailors join the vast Allied invasion force sailing from southern Britain for Normandy after weather postpones the planned landings.",
+      "category": "operations",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [],
+      "review_status": "v1.4.24 conservative audit — accepted",
+      "research_notes": "Date checked against prior research; see audit evidence",
+      "source_status": "previous research review; independently reconfirm before publication",
+      "date_precision": "day",
+      "end_date": "1944-06-05",
+      "display_note": "On This Date",
+      "graphic": "canadian-military-operations"
+    },
+    {
+      "id": "VP-U24-005",
+      "date": "1944-06-05",
+      "month_day": "06-05",
+      "year": "1944",
+      "title": "Canadian Minesweepers Clear the D-Day Approaches",
+      "fact": "The 31st Canadian Minesweeping Flotilla, ten ships commanded by Antony Storrs aboard HMCS Caraquet, begins clearing approach channels for the Allied landings at Omaha Beach.",
+      "category": "ships",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [],
+      "review_status": "v1.4.24 conservative audit — accepted",
+      "research_notes": "Date checked against prior research; see audit evidence",
+      "source_status": "previous research review; independently reconfirm before publication",
+      "date_precision": "day",
+      "end_date": "1944-06-05",
+      "display_note": "On This Date",
+      "graphic": "ships-naval-service"
+    },
+    {
+      "id": "VP-U24-006",
+      "date": "1944-06-05",
+      "month_day": "06-05",
+      "year": "1944",
+      "title": "Canadian Paratroopers Depart for Normandy",
+      "fact": "Aircraft carrying the main body of the 1st Canadian Parachute Battalion depart RAF Down Ampney late on June 5, with the paratroopers landing in Normandy after midnight on D-Day.",
+      "category": "operations",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [],
+      "review_status": "v1.4.24 conservative audit — accepted",
+      "research_notes": "Date checked against prior research; see audit evidence",
+      "source_status": "previous research review; independently reconfirm before publication",
+      "date_precision": "day",
+      "end_date": "1944-06-05",
+      "display_note": "On This Date",
+      "graphic": "canadian-military-operations"
+    },
+    {
+      "id": "VP-U24-007",
+      "date": "1944-06-05",
+      "month_day": "06-05",
+      "year": "1944",
+      "title": "RCAF Bombers Strike Ahead of Normandy Landings",
+      "fact": "RCAF bombers of No. 6 Group participate in the air offensive during the night of June 5–6 to disrupt German defences and communications before D-Day.",
+      "category": "operations",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [],
+      "review_status": "v1.4.24 conservative audit — accepted",
+      "research_notes": "Date checked against prior research; see audit evidence",
+      "source_status": "previous research review; independently reconfirm before publication",
+      "date_precision": "day",
+      "end_date": "1944-06-05",
+      "display_note": "On This Date",
+      "graphic": "canadian-military-operations"
+    },
+    {
+      "id": "VP-U24-008",
+      "date": "1755-06-05",
+      "month_day": "06-05",
+      "year": "1755",
+      "title": "British Forces Advance on Fort Beauséjour",
+      "fact": "British forces under Robert Monckton establish forward positions near Fort Beauséjour in present-day New Brunswick during the campaign that ends in the French fort’s surrender on June 16.",
+      "category": "heritage",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [],
+      "review_status": "v1.4.24 conservative audit — accepted",
+      "research_notes": "Date checked against prior research; see audit evidence",
+      "source_status": "previous research review; independently reconfirm before publication",
+      "date_precision": "day",
+      "end_date": "1755-06-05",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-U24-009",
+      "date": "1755-06-16",
+      "month_day": "06-16",
+      "year": "1755",
+      "title": "Fort Beauséjour Surrenders to British Forces",
+      "fact": "The French garrison of Fort Beauséjour capitulates to forces under Robert Monckton. Renamed Fort Cumberland, the fort becomes a key British position before the Acadian deportations.",
+      "category": "heritage",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [],
+      "review_status": "v1.4.24 conservative audit — accepted",
+      "research_notes": "Date checked against prior research; see audit evidence",
+      "source_status": "previous research review; independently reconfirm before publication",
+      "date_precision": "day",
+      "end_date": "1755-06-16",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-U24-010",
+      "date": "1970-06-16",
+      "month_day": "06-16",
+      "year": "1970",
+      "title": "Fort Garry Horse Regular Force Component Stood Down",
+      "fact": "The Regular Force component of the Fort Garry Horse is reduced to nil strength and placed on the Supplementary Order of Battle, while the Reserve Force regiment continues serving.",
+      "category": "heritage",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [],
+      "review_status": "v1.4.24 conservative audit — accepted",
+      "research_notes": "Date checked against prior research; see audit evidence",
+      "source_status": "previous research review; independently reconfirm before publication",
+      "date_precision": "day",
+      "end_date": "1970-06-16",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-U24-011",
+      "date": "1915-06-16",
+      "month_day": "06-16",
+      "year": "1915",
+      "title": "Canadian Fighting at Givenchy Comes to an End",
+      "fact": "The Second Action of Givenchy concludes after Canadian troops struggle to hold positions captured during attacks on German lines, amid artillery and ammunition shortages.",
+      "category": "operations",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [],
+      "review_status": "v1.4.24 conservative audit — accepted",
+      "research_notes": "Date checked against prior research; see audit evidence",
+      "source_status": "previous research review; independently reconfirm before publication",
+      "date_precision": "day",
+      "end_date": "1915-06-16",
+      "display_note": "On This Date",
+      "graphic": "canadian-military-operations"
+    },
+    {
+      "id": "VP-U24-012",
+      "date": "1745-06-17",
+      "month_day": "06-17",
+      "year": "1745",
+      "title": "Louisbourg Surrenders to New England and British Forces",
+      "fact": "The French fortress of Louisbourg capitulates to New England troops supported by the Royal Navy. June 17 is the British Julian-calendar date, corresponding to June 28 in the Gregorian calendar.",
+      "category": "heritage",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [],
+      "review_status": "v1.4.24 conservative audit — accepted",
+      "research_notes": "Julian/Gregorian date distinction essential",
+      "source_status": "previous research review; independently reconfirm before publication",
+      "date_precision": "day",
+      "end_date": "1745-06-17",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-U24-013",
+      "date": "1777-06-17",
+      "month_day": "06-17",
+      "year": "1777",
+      "title": "Burgoyne’s Army Departs Canada for Saratoga Campaign",
+      "fact": "British General John Burgoyne advances south from Saint-Jean-sur-Richelieu with British, German, Loyalist, Canadian and Indigenous forces in a campaign that ends in defeat at Saratoga.",
+      "category": "heritage",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [],
+      "review_status": "v1.4.24 conservative audit — accepted",
+      "research_notes": "Date checked against prior research; see audit evidence",
+      "source_status": "previous research review; independently reconfirm before publication",
+      "date_precision": "day",
+      "end_date": "1777-06-17",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-U24-016",
+      "date": "1945-06-17",
+      "month_day": "06-17",
+      "year": "1945",
+      "title": "HMCS Long Branch Pays Off",
+      "fact": "The Flower-class corvette HMCS Long Branch is paid off at Sorel, Quebec, after wartime escort service in the Atlantic.",
+      "category": "ships",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [],
+      "review_status": "v1.4.24 conservative audit — accepted",
+      "research_notes": "Date checked against prior research; see audit evidence",
+      "source_status": "previous research review; independently reconfirm before publication",
+      "date_precision": "day",
+      "end_date": "1945-06-17",
+      "display_note": "On This Date",
+      "graphic": "ships-naval-service"
+    },
+    {
+      "id": "VP-U24-017",
+      "date": "1816-06-19",
+      "month_day": "06-19",
+      "year": "1816",
+      "title": "Battle of Seven Oaks",
+      "fact": "Métis fighters under Cuthbert Grant clash with a Hudson’s Bay Company party led by Governor Robert Semple near the Red River Settlement. Twenty-one HBC men and one Métis fighter die, in an event central to Métis political history.",
+      "category": "heritage",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [],
+      "review_status": "v1.4.24 conservative audit — accepted",
+      "research_notes": "Date checked against prior research; see audit evidence",
+      "source_status": "previous research review; independently reconfirm before publication",
+      "date_precision": "day",
+      "end_date": "1816-06-19",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-U24-018",
+      "date": "1940-06-19",
+      "month_day": "06-19",
+      "year": "1940",
+      "title": "RMS Niagara Sunk by German Mine",
+      "fact": "The liner RMS Niagara, sailing from Auckland toward Vancouver, strikes a German mine off New Zealand. All aboard survive; the ship carries a substantial cargo of gold.",
+      "category": "ships",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [],
+      "review_status": "v1.4.24 conservative audit — accepted",
+      "research_notes": "Date checked against prior research; see audit evidence",
+      "source_status": "previous research review; independently reconfirm before publication",
+      "date_precision": "day",
+      "end_date": "1940-06-19",
+      "display_note": "On This Date",
+      "graphic": "ships-naval-service"
+    },
+    {
+      "id": "VP-U24-019",
+      "date": "1944-06-19",
+      "month_day": "06-19",
+      "year": "1944",
+      "title": "Channel Storm Disrupts Normandy Supply Operations",
+      "fact": "A violent gale beginning June 19 batters the Allied invasion beaches and damages temporary harbours, disrupting supplies for the forces ashore, including Canadians.",
+      "category": "operations",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [],
+      "review_status": "v1.4.24 conservative audit — accepted",
+      "research_notes": "Date checked against prior research; see audit evidence",
+      "source_status": "previous research review; independently reconfirm before publication",
+      "date_precision": "day",
+      "end_date": "1944-06-19",
+      "display_note": "On This Date",
+      "graphic": "canadian-military-operations"
+    },
+    {
+      "id": "VP-U24-020",
+      "date": "1944-06-19",
+      "month_day": "06-19",
+      "year": "1944",
+      "title": "Canadian Nursing Sisters Arrive in Normandy",
+      "fact": "Canadian nursing sisters arrive in Normandy with No. 2 RCAF Mobile Field Hospital, extending Canadian medical support to the newly established Allied bridgehead.",
+      "category": "remembrance",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [],
+      "review_status": "v1.4.24 conservative audit — accepted",
+      "research_notes": "Date checked against prior research; see audit evidence",
+      "source_status": "previous research review; independently reconfirm before publication",
+      "date_precision": "day",
+      "end_date": "1944-06-19",
+      "display_note": "On This Date",
+      "graphic": "personnel-remembrance"
+    },
+    {
+      "id": "VP-U24-021",
+      "date": "2003-06-19",
+      "month_day": "06-19",
+      "year": "2003",
+      "title": "Merchant Navy Veterans Day Act Receives Royal Assent",
+      "fact": "Canada’s Merchant Navy Veterans Day Act receives Royal Assent, establishing September 3 as the annual day to honour Canadian merchant mariners and their wartime service.",
+      "category": "heritage",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [],
+      "review_status": "v1.4.24 conservative audit — accepted",
+      "research_notes": "Date checked against prior research; see audit evidence",
+      "source_status": "previous research review; independently reconfirm before publication",
+      "date_precision": "day",
+      "end_date": "2003-06-19",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-U24-022",
+      "date": "1759-06-27",
+      "month_day": "06-27",
+      "year": "1759",
+      "title": "Wolfe’s Army Lands on Île d’Orléans",
+      "fact": "British forces under Major-General James Wolfe land on Île d’Orléans to begin the siege of Quebec, a decisive campaign in the Seven Years’ War in North America.",
+      "category": "heritage",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [],
+      "review_status": "v1.4.24 conservative audit — accepted",
+      "research_notes": "Date checked against prior research; see audit evidence",
+      "source_status": "previous research review; independently reconfirm before publication",
+      "date_precision": "day",
+      "end_date": "1759-06-27",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-U24-023",
+      "date": "1775-06-27",
+      "month_day": "06-27",
+      "year": "1775",
+      "title": "Continental Congress Prepares for Operations Against Canada",
+      "fact": "The Continental Congress directs General Philip Schuyler to assess military preparations around Lake Champlain as tensions escalate toward an American invasion of British-held Canada.",
+      "category": "heritage",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [],
+      "review_status": "v1.4.24 conservative audit — accepted",
+      "research_notes": "Date checked against prior research; see audit evidence",
+      "source_status": "previous research review; independently reconfirm before publication",
+      "date_precision": "day",
+      "end_date": "1775-06-27",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-U24-024",
+      "date": "1918-06-27",
+      "month_day": "06-27",
+      "year": "1918",
+      "title": "Canadian Hospital Ship Llandovery Castle Torpedoed",
+      "fact": "German submarine U-86 torpedoes the Canadian hospital ship Llandovery Castle southwest of Ireland. Of the 258 people aboard, 234 perish, including fourteen Canadian nursing sisters.",
+      "category": "remembrance",
+      "priority": "1",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [],
+      "review_status": "v1.4.24 conservative audit — accepted",
+      "research_notes": "Date checked against prior research; see audit evidence",
+      "source_status": "previous research review; independently reconfirm before publication",
+      "date_precision": "day",
+      "end_date": "1918-06-27",
+      "display_note": "On This Date",
+      "graphic": "personnel-remembrance"
+    },
+    {
+      "id": "VP-U24-026",
+      "date": "1919-06-28",
+      "month_day": "06-28",
+      "year": "1919",
+      "title": "Canada Signs the Treaty of Versailles",
+      "fact": "Canadian delegates Charles J. Doherty and Arthur L. Sifton sign the Treaty of Versailles as part of the British Empire delegation, marking a significant stage in Canada’s growing international autonomy.",
+      "category": "heritage",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [],
+      "review_status": "v1.4.24 conservative audit — accepted",
+      "research_notes": "Date checked against prior research; see audit evidence",
+      "source_status": "previous research review; independently reconfirm before publication",
+      "date_precision": "day",
+      "end_date": "1919-06-28",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-U24-027",
+      "date": "1950-06-28",
+      "month_day": "06-28",
+      "year": "1950",
+      "title": "Canada Supports United Nations Response to Korea",
+      "fact": "External Affairs Minister Lester B. Pearson addresses the House of Commons as Canada supports United Nations action following North Korea’s invasion of South Korea; Canadian military commitments follow later.",
+      "category": "peacekeeping",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [],
+      "review_status": "v1.4.24 conservative audit — accepted",
+      "research_notes": "Date checked against prior research; see audit evidence",
+      "source_status": "previous research review; independently reconfirm before publication",
+      "date_precision": "day",
+      "end_date": "1950-06-28",
+      "display_note": "On This Date",
+      "graphic": "peacekeeping-international-operations"
+    },
+    {
+      "id": "VP-U24-028",
+      "date": "1998-06-28",
+      "month_day": "06-28",
+      "year": "1998",
+      "title": "Canadian Operation BISON Concludes in Italy",
+      "fact": "The final Canadian personnel depart Rimini, Italy, as Operation BISON concludes after supporting NATO air movement and logistics for operations in the Balkans.",
+      "category": "peacekeeping",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [],
+      "review_status": "v1.4.24 conservative audit — accepted",
+      "research_notes": "Date checked against prior research; see audit evidence",
+      "source_status": "previous research review; independently reconfirm before publication",
+      "date_precision": "day",
+      "end_date": "1998-06-28",
+      "display_note": "On This Date",
+      "graphic": "peacekeeping-international-operations"
+    },
+    {
+      "id": "VP-U24-029",
+      "date": "1941-07-13",
+      "month_day": "07-13",
+      "year": "1941",
+      "title": "Canadian Merchant Ship Collingdoc Strikes Mine",
+      "fact": "The Canadian merchant ship SS Collingdoc strikes a German mine near the Thames Estuary, killing two engineering officers. The damaged vessel is salvaged and later used as a blockship.",
+      "category": "ships",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [],
+      "review_status": "v1.4.24 conservative audit — accepted",
+      "research_notes": "Date checked against prior research; see audit evidence",
+      "source_status": "previous research review; independently reconfirm before publication",
+      "date_precision": "day",
+      "end_date": "1941-07-13",
+      "display_note": "On This Date",
+      "graphic": "ships-naval-service"
+    },
+    {
+      "id": "VP-U24-030",
+      "date": "1943-07-13",
+      "month_day": "07-13",
+      "year": "1943",
+      "title": "Canadian Division Consolidates Its Advance in Sicily",
+      "fact": "After a rapid inland advance from the Sicily invasion beaches, the 1st Canadian Infantry Division consolidates near Giarratana and pauses while supplies and supporting formations catch up.",
+      "category": "operations",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [],
+      "review_status": "v1.4.24 conservative audit — accepted",
+      "research_notes": "Date checked against prior research; see audit evidence",
+      "source_status": "previous research review; independently reconfirm before publication",
+      "date_precision": "day",
+      "end_date": "1943-07-13",
+      "display_note": "On This Date",
+      "graphic": "canadian-military-operations"
+    },
+    {
+      "id": "VP-U24-031",
+      "date": "1945-07-13",
+      "month_day": "07-13",
+      "year": "1945",
+      "title": "Fourteen RCAF Personnel Killed in Liberator Crash",
+      "fact": "An RCAF Liberator aircraft crashes into mountainous terrain near Bamfield on Vancouver Island, killing all fourteen people aboard. A memorial cairn commemorates the victims at the remote crash site.",
+      "category": "remembrance",
+      "priority": "1",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [
+        {
+          "url": "https://www.veterans.gc.ca/en/remembrance/memorials/canada/royal-canadian-air-force-liberator-crash-july-13-1945-memorial-cairn"
+        }
+      ],
+      "review_status": "v1.4.24 conservative audit — accepted",
+      "research_notes": "Date checked against prior research; see audit evidence",
+      "source_status": "officially corroborated",
+      "date_precision": "day",
+      "end_date": "1945-07-13",
+      "display_note": "On This Date",
+      "graphic": "personnel-remembrance"
+    },
+    {
+      "id": "VP-U24-032",
+      "date": "1993-07-13",
+      "month_day": "07-13",
+      "year": "1993",
+      "title": "Canadian Forces Base Lahr Officially Closes",
+      "fact": "Canadian Forces Base Lahr officially closes during Canada’s withdrawal of permanently stationed combat forces from Germany following the Cold War, although some personnel remain to complete the withdrawal.",
+      "category": "heritage",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [],
+      "review_status": "v1.4.24 conservative audit — accepted",
+      "research_notes": "Date checked against prior research; see audit evidence",
+      "source_status": "previous research review; independently reconfirm before publication",
+      "date_precision": "day",
+      "end_date": "1993-07-13",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-U24-033",
+      "date": "1940-08-13",
+      "month_day": "08-13",
+      "year": "1940",
+      "title": "Canadian Armoured Corps Established",
+      "fact": "The Canadian Armoured Corps is authorized for the Canadian Active Service Force, creating an organization for Canadian armoured units during the Second World War. It receives its Royal designation in 1945.",
+      "category": "heritage",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/official-military-history-lineages/lineages/armour-regiments/royal-canadian-armoured-corps.html"
+        }
+      ],
+      "review_status": "v1.4.24 conservative audit — accepted",
+      "research_notes": "Date checked against prior research; see audit evidence",
+      "source_status": "officially corroborated",
+      "date_precision": "day",
+      "end_date": "1940-08-13",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-U24-034",
+      "date": "1941-08-13",
+      "month_day": "08-13",
+      "year": "1941",
+      "title": "Canadian Women’s Army Corps Authorized",
+      "fact": "The Canadian government authorizes the Canadian Women’s Army Corps, creating new uniformed service opportunities in transport, communications, administration and other essential wartime duties.",
+      "category": "heritage",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [],
+      "review_status": "v1.4.24 conservative audit — accepted",
+      "research_notes": "Date checked against prior research; see audit evidence",
+      "source_status": "previous research review; independently reconfirm before publication",
+      "date_precision": "day",
+      "end_date": "1941-08-13",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-U24-035",
+      "date": "1944-08-13",
+      "month_day": "08-13",
+      "year": "1944",
+      "title": "Canadian Army Finalizes Operation TRACTABLE",
+      "fact": "First Canadian Army finalizes its renewed offensive toward Falaise under the codename TRACTABLE, with Canadian infantry and armour scheduled to attack the following morning.",
+      "category": "operations",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [],
+      "review_status": "v1.4.24 conservative audit — accepted",
+      "research_notes": "Date checked against prior research; see audit evidence",
+      "source_status": "previous research review; independently reconfirm before publication",
+      "date_precision": "day",
+      "end_date": "1944-08-13",
+      "display_note": "On This Date",
+      "graphic": "canadian-military-operations"
+    },
+    {
+      "id": "VP-U24-036",
+      "date": "1917-08-17",
+      "month_day": "08-17",
+      "year": "1917",
+      "title": "Mustard Gas Attacks Canadian Troops at Hill 70",
+      "fact": "During the Battle of Hill 70 near Lens, German artillery fires mustard-gas shells into Canadian positions during the night of August 17–18. Canadian troops continue to hold their captured ground.",
+      "category": "operations",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [],
+      "review_status": "v1.4.24 conservative audit — accepted",
+      "research_notes": "Date checked against prior research; see audit evidence",
+      "source_status": "previous research review; independently reconfirm before publication",
+      "date_precision": "day",
+      "end_date": "1917-08-17",
+      "display_note": "On This Date",
+      "graphic": "canadian-military-operations"
+    },
+    {
+      "id": "VP-U24-037",
+      "date": "1943-08-17",
+      "month_day": "08-17",
+      "year": "1943",
+      "title": "Allied Forces Complete the Conquest of Sicily",
+      "fact": "Allied troops enter Messina, ending the Sicily campaign. The 1st Canadian Infantry Division and 1st Canadian Army Tank Brigade had fought through difficult terrain before moving into reserve earlier in August.",
+      "category": "operations",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [],
+      "review_status": "v1.4.24 conservative audit — accepted",
+      "research_notes": "Date checked against prior research; see audit evidence",
+      "source_status": "previous research review; independently reconfirm before publication",
+      "date_precision": "day",
+      "end_date": "1943-08-17",
+      "display_note": "On This Date",
+      "graphic": "canadian-military-operations"
+    },
+    {
+      "id": "VP-U24-038",
+      "date": "1943-08-17",
+      "month_day": "08-17",
+      "year": "1943",
+      "title": "Roosevelt Arrives at the First Quebec Conference",
+      "fact": "President Franklin D. Roosevelt arrives in Quebec to join Winston Churchill during the First Quebec Conference, whose planning meetings had begun earlier in August. Allied leaders discuss strategy for Europe and the Pacific.",
+      "category": "heritage",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [],
+      "review_status": "v1.4.24 conservative audit — accepted",
+      "research_notes": "Date checked against prior research; see audit evidence",
+      "source_status": "previous research review; independently reconfirm before publication",
+      "date_precision": "day",
+      "end_date": "1943-08-17",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-U24-039",
+      "date": "1943-08-17",
+      "month_day": "08-17",
+      "year": "1943",
+      "title": "RCAF Bombers Attack Peenemünde Rocket Centre",
+      "fact": "During the night of August 17–18, No. 6 Group RCAF joins RAF Bomber Command’s Operation HYDRA raid against Germany’s Peenemünde rocket research centre, suffering severe aircraft losses.",
+      "category": "operations",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [],
+      "review_status": "v1.4.24 conservative audit — accepted",
+      "research_notes": "Date checked against prior research; see audit evidence",
+      "source_status": "previous research review; independently reconfirm before publication",
+      "date_precision": "day",
+      "end_date": "1943-08-17",
+      "display_note": "On This Date",
+      "graphic": "canadian-military-operations"
+    },
+    {
+      "id": "VP-U24-040",
+      "date": "1944-08-17",
+      "month_day": "08-17",
+      "year": "1944",
+      "title": "Canadian Soldiers Fight Through Falaise",
+      "fact": "Canadian infantry of the 2nd Canadian Infantry Division fight to clear German resistance from Falaise while Allied forces tighten their encirclement of retreating German armies in Normandy.",
+      "category": "operations",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [],
+      "review_status": "v1.4.24 conservative audit — accepted",
+      "research_notes": "Date checked against prior research; see audit evidence",
+      "source_status": "previous research review; independently reconfirm before publication",
+      "date_precision": "day",
+      "end_date": "1944-08-17",
+      "display_note": "On This Date",
+      "graphic": "canadian-military-operations"
+    },
+    {
+      "id": "VP-U24-041",
+      "date": "1776-09-22",
+      "month_day": "09-22",
+      "year": "1776",
+      "title": "American Naval Raiders Attack Canso",
+      "fact": "Continental Navy commander John Paul Jones raids the fishing community of Canso, Nova Scotia, disrupting British maritime commerce during the American Revolutionary War.",
+      "category": "heritage",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [],
+      "review_status": "v1.4.24 conservative audit — accepted",
+      "research_notes": "Date checked against prior research; see audit evidence",
+      "source_status": "previous research review; independently reconfirm before publication",
+      "date_precision": "day",
+      "end_date": "1776-09-22",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-U24-042",
+      "date": "1916-09-22",
+      "month_day": "09-22",
+      "year": "1916",
+      "title": "Canadian Attack Concludes Flers-Courcelette",
+      "fact": "On the final day of the Battle of Flers-Courcelette, Canadian troops attack German positions near Courcelette after a costly week of fighting on the Somme. The battle had witnessed the first battlefield use of tanks.",
+      "category": "operations",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [],
+      "review_status": "v1.4.24 conservative audit — accepted",
+      "research_notes": "Date checked against prior research; see audit evidence",
+      "source_status": "previous research review; independently reconfirm before publication",
+      "date_precision": "day",
+      "end_date": "1916-09-22",
+      "display_note": "On This Date",
+      "graphic": "canadian-military-operations"
+    },
+    {
+      "id": "VP-U24-043",
+      "date": "1918-09-22",
+      "month_day": "09-22",
+      "year": "1918",
+      "title": "Canadian Corps Receives Expanded Canal du Nord Objectives",
+      "fact": "Lieutenant-General Arthur Currie’s Canadian Corps receives expanded objectives for its planned offensive across the Canal du Nord toward Cambrai, which begins on September 27.",
+      "category": "operations",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [],
+      "review_status": "v1.4.24 conservative audit — accepted",
+      "research_notes": "Date checked against prior research; see audit evidence",
+      "source_status": "previous research review; independently reconfirm before publication",
+      "date_precision": "day",
+      "end_date": "1918-09-22",
+      "display_note": "On This Date",
+      "graphic": "canadian-military-operations"
+    },
+    {
+      "id": "VP-U24-044",
+      "date": "1899-10-03",
+      "month_day": "10-03",
+      "year": "1899",
+      "title": "British Telegram Intensifies Canada’s Boer War Debate",
+      "fact": "Britain’s Colonial Office thanks Canada for an offer of troops for South Africa that Prime Minister Wilfrid Laurier’s government had not formally made, sharpening political debate over participation in the war.",
+      "category": "heritage",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [],
+      "review_status": "v1.4.24 conservative audit — accepted",
+      "research_notes": "Date checked against prior research; see audit evidence",
+      "source_status": "previous research review; independently reconfirm before publication",
+      "date_precision": "day",
+      "end_date": "1899-10-03",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-U24-045",
+      "date": "1914-10-03",
+      "month_day": "10-03",
+      "year": "1914",
+      "title": "First Canadian Expeditionary Force Convoy Sails",
+      "fact": "More than 30,000 troops depart Gaspé Bay aboard a large convoy escorted by Royal Navy warships, beginning Canada’s first great overseas troop deployment of the First World War.",
+      "category": "ships",
+      "priority": "1",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [],
+      "review_status": "v1.4.24 conservative audit — accepted",
+      "research_notes": "Date checked against prior research; see audit evidence",
+      "source_status": "previous research review; independently reconfirm before publication",
+      "date_precision": "day",
+      "end_date": "1914-10-03",
+      "display_note": "On This Date",
+      "graphic": "ships-naval-service"
+    },
+    {
+      "id": "VP-U24-046",
+      "date": "1918-10-03",
+      "month_day": "10-03",
+      "year": "1918",
+      "title": "Currie Commends Canadian Corps After Canal du Nord",
+      "fact": "Lieutenant-General Arthur Currie issues a special order praising the Canadian Corps for its advances following the crossing of the Canal du Nord and the capture of Bourlon Wood.",
+      "category": "operations",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [],
+      "review_status": "v1.4.24 conservative audit — accepted",
+      "research_notes": "Date checked against prior research; see audit evidence",
+      "source_status": "previous research review; independently reconfirm before publication",
+      "date_precision": "day",
+      "end_date": "1918-10-03",
+      "display_note": "On This Date",
+      "graphic": "canadian-military-operations"
+    },
+    {
+      "id": "VP-U24-047",
+      "date": "1940-10-31",
+      "month_day": "10-31",
+      "year": "1940",
+      "title": "Battle of Britain Officially Ends",
+      "fact": "The Battle of Britain officially concludes. More than one hundred Canadians served as fighter pilots in RCAF and RAF squadrons, and twenty-three Canadian pilots lost their lives.",
+      "category": "operations",
+      "priority": "1",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [],
+      "review_status": "v1.4.24 conservative audit — accepted",
+      "research_notes": "Date checked against prior research; see audit evidence",
+      "source_status": "previous research review; independently reconfirm before publication",
+      "date_precision": "day",
+      "end_date": "1940-10-31",
+      "display_note": "On This Date",
+      "graphic": "canadian-military-operations"
+    },
+    {
+      "id": "VP-U24-048",
+      "date": "1944-10-31",
+      "month_day": "10-31",
+      "year": "1944",
+      "title": "Canadian Infantry Assaults Walcheren Causeway",
+      "fact": "The Black Watch of Canada and Calgary Highlanders attack across the exposed Walcheren Causeway during the Battle of the Scheldt, facing fierce German fire as Allied forces seek to reopen Antwerp to shipping.",
+      "category": "operations",
+      "priority": "1",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [],
+      "review_status": "v1.4.24 conservative audit — accepted",
+      "research_notes": "Date checked against prior research; see audit evidence",
+      "source_status": "previous research review; independently reconfirm before publication",
+      "date_precision": "day",
+      "end_date": "1944-10-31",
+      "display_note": "On This Date",
+      "graphic": "canadian-military-operations"
+    },
+    {
+      "id": "VP-U24-049",
+      "date": "1944-10-31",
+      "month_day": "10-31",
+      "year": "1944",
+      "title": "Canadian Engineers Support Porterforce in Italy",
+      "fact": "Engineers of the 12th Field Company, Royal Canadian Engineers, support Porterforce amid flooded terrain, mines and damaged crossings during the advance toward Ravenna.",
+      "category": "operations",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [],
+      "review_status": "v1.4.24 conservative audit — accepted",
+      "research_notes": "Date checked against prior research; see audit evidence",
+      "source_status": "previous research review; independently reconfirm before publication",
+      "date_precision": "day",
+      "end_date": "1944-10-31",
+      "display_note": "On This Date",
+      "graphic": "canadian-military-operations"
+    },
+    {
+      "id": "VP-U24-050",
+      "date": "1979-10-31",
+      "month_day": "10-31",
+      "year": "1979",
+      "title": "Canadian Operation DANACA in Egypt Concludes",
+      "fact": "Canada concludes its Operation DANACA participation in the United Nations Emergency Force II in Egypt. The UN mission had ended in July, but Canadian withdrawal and administrative work continued through October.",
+      "category": "peacekeeping",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/past-operations/middle-east/danaca.html"
+        }
+      ],
+      "review_status": "v1.4.24 conservative audit — accepted",
+      "research_notes": "Specifically UNEF II Egypt; DANACA also designated later UNDOF Golan deployment ending 2006",
+      "source_status": "officially corroborated",
+      "date_precision": "day",
+      "end_date": "1979-10-31",
+      "display_note": "On This Date",
+      "graphic": "peacekeeping-international-operations"
+    },
+    {
+      "id": "VP-U24-051",
+      "date": "1775-11-19",
+      "month_day": "11-19",
+      "year": "1775",
+      "title": "Governor Carleton Reaches Quebec Ahead of Siege",
+      "fact": "Governor Guy Carleton reaches Quebec City after evading American forces on the St. Lawrence and prepares British regulars, militia and sailors to resist the Continental invasion.",
+      "category": "heritage",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [],
+      "review_status": "v1.4.24 conservative audit — accepted",
+      "research_notes": "Date checked against prior research; see audit evidence",
+      "source_status": "previous research review; independently reconfirm before publication",
+      "date_precision": "day",
+      "end_date": "1775-11-19",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-U24-052",
+      "date": "1858-11-19",
+      "month_day": "11-19",
+      "year": "1858",
+      "title": "Royal Engineers Attend Founding of British Columbia",
+      "fact": "Governor James Douglas proclaims the Colony of British Columbia at Fort Langley, where a detachment of Royal Engineers serves as guard of honour. Their commander Richard Moody arrives the following month.",
+      "category": "heritage",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [],
+      "review_status": "v1.4.24 conservative audit — accepted",
+      "research_notes": "Date checked against prior research; see audit evidence",
+      "source_status": "previous research review; independently reconfirm before publication",
+      "date_precision": "day",
+      "end_date": "1858-11-19",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-U24-053",
+      "date": "1945-11-19",
+      "month_day": "11-19",
+      "year": "1945",
+      "title": "HMCS Joliette Paid Off After Atlantic Service",
+      "fact": "The River-class frigate HMCS Joliette is paid off at Sydney, Nova Scotia, after Atlantic escort service during the Second World War.",
+      "category": "ships",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/joliette.html"
+        }
+      ],
+      "review_status": "v1.4.24 conservative audit — accepted",
+      "research_notes": "Date checked against prior research; see audit evidence",
+      "source_status": "officially corroborated",
+      "date_precision": "day",
+      "end_date": "1945-11-19",
+      "display_note": "On This Date",
+      "graphic": "ships-naval-service"
+    },
+    {
+      "id": "VP-U24-054",
+      "date": "2016-11-19",
+      "month_day": "11-19",
+      "year": "2016",
+      "title": "HMCS Vancouver Completes New Zealand Earthquake Relief",
+      "fact": "HMCS Vancouver completes emergency relief operations after the Kaikōura earthquake, assisting a multinational naval response with its embarked Sea King helicopter and shipboard personnel.",
+      "category": "ships",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [],
+      "review_status": "v1.4.24 conservative audit — accepted",
+      "research_notes": "Date checked against prior research; see audit evidence",
+      "source_status": "previous research review; independently reconfirm before publication",
+      "date_precision": "day",
+      "end_date": "2016-11-19",
+      "display_note": "On This Date",
+      "graphic": "ships-naval-service"
+    },
+    {
+      "id": "VP-U24-055",
+      "date": "1837-11-23",
+      "month_day": "11-23",
+      "year": "1837",
+      "title": "Patriotes Defeat British Troops at Saint-Denis",
+      "fact": "Patriote forces under Wolfred Nelson defeat a British column under Charles Gore at Saint-Denis-sur-Richelieu during the Lower Canada Rebellion.",
+      "category": "heritage",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [],
+      "review_status": "v1.4.24 conservative audit — accepted",
+      "research_notes": "Date checked against prior research; see audit evidence",
+      "source_status": "previous research review; independently reconfirm before publication",
+      "date_precision": "day",
+      "end_date": "1837-11-23",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-U24-056",
+      "date": "1942-11-23",
+      "month_day": "11-23",
+      "year": "1942",
+      "title": "Royal Canadian Navy Establishes Coverdale Wireless Station",
+      "fact": "The Royal Canadian Navy establishes a Special Wireless Station near Moncton, New Brunswick. The facility later known as HMCS Coverdale develops into an important wartime high-frequency direction-finding and signals-intelligence station.",
+      "category": "ships",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/coverdale.html"
+        }
+      ],
+      "review_status": "v1.4.24 conservative audit — accepted",
+      "research_notes": "Date checked against prior research; see audit evidence",
+      "source_status": "officially corroborated",
+      "date_precision": "day",
+      "end_date": "1942-11-23",
+      "display_note": "On This Date",
+      "graphic": "ships-naval-service"
+    },
+    {
+      "id": "VP-U24-057",
+      "date": "1951-11-23",
+      "month_day": "11-23",
+      "year": "1951",
+      "title": "Royal 22e Régiment Repels Assault Near Hill 355",
+      "fact": "Chinese forces attack Canadian positions held by the 2nd Battalion, Royal 22e Régiment, near Hill 355 during the Korean War. Canadian troops withstand repeated assaults amid intense fighting.",
+      "category": "operations",
+      "priority": "1",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [],
+      "review_status": "v1.4.24 conservative audit — accepted",
+      "research_notes": "Date checked against prior research; see audit evidence",
+      "source_status": "previous research review; independently reconfirm before publication",
+      "date_precision": "day",
+      "end_date": "1951-11-23",
+      "display_note": "On This Date",
+      "graphic": "canadian-military-operations"
+    },
+    {
+      "id": "VP-U24-058",
+      "date": "2026-11-23",
+      "month_day": "11-23",
+      "year": "2026",
+      "title": "Canadian Armed Forces Lead Exercise ACTIVE SKIES",
+      "fact": "A four-person Canadian Armed Forces team begins leading the multinational Exercise ACTIVE SKIES at Prestwick, Scotland, under the Treaty on Open Skies. The exercise runs through November 27.",
+      "category": "peacekeeping",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/maple-leaf/defence/2026/12/caf-lead-excercise-active-skies-uk.html"
+        }
+      ],
+      "review_status": "v1.4.24 conservative audit — accepted",
+      "research_notes": "Date checked against prior research; see audit evidence",
+      "source_status": "officially corroborated",
+      "date_precision": "day",
+      "end_date": "2026-11-23",
+      "display_note": "On This Date",
+      "graphic": "peacekeeping-international-operations"
+    },
+    {
+      "id": "VP-U24-059",
+      "date": "1984-06-11",
+      "month_day": "06-11",
+      "year": "1984",
+      "title": "Special Service Medal Established",
+      "fact": "Canada establishes the Special Service Medal to recognize members of the Canadian Forces who perform service under exceptional circumstances.",
+      "category": "heritage",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [],
+      "review_status": "v1.4.24 conservative audit — accepted",
+      "research_notes": "Date checked against prior research; see audit evidence",
+      "source_status": "previous research review; independently reconfirm before publication",
+      "date_precision": "day",
+      "end_date": "1984-06-11",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-U24-060",
+      "date": "1970-07-16",
+      "month_day": "07-16",
+      "year": "1970",
+      "title": "4th Regiment Royal Canadian Horse Artillery Stood Down",
+      "fact": "The 4th Regiment, Royal Canadian Horse Artillery, is placed on the Supplementary Order of Battle.",
+      "category": "heritage",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [],
+      "review_status": "v1.4.24 conservative audit — accepted",
+      "research_notes": "Date checked against prior research; see audit evidence",
+      "source_status": "previous research review; independently reconfirm before publication",
+      "date_precision": "day",
+      "end_date": "1970-07-16",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-U24-061",
+      "date": "1917-06-09",
+      "month_day": "06-09",
+      "year": "1917",
+      "title": "Arthur Currie Assumes Command of Canadian Corps",
+      "fact": "Lieutenant-General Arthur Currie assumes command of the Canadian Corps during the First World War, becoming its first Canadian-born commander.",
+      "category": "heritage",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [],
+      "review_status": "v1.4.24 conservative audit — accepted",
+      "research_notes": "Date checked against prior research; see audit evidence",
+      "source_status": "previous research review; independently reconfirm before publication",
+      "date_precision": "day",
+      "end_date": "1917-06-09",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-U24-062",
+      "date": "1942-06-29",
+      "month_day": "06-29",
+      "year": "1942",
+      "title": "Canadian Schooner Mona Marie Attacked by U-boat",
+      "fact": "German submarine U-126 attacks the Canadian schooner Mona Marie by gunfire. The crew survives. Detailed submarine records place the attack shortly after midnight on June 29.",
+      "category": "ships",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [],
+      "review_status": "v1.4.24 conservative audit — accepted",
+      "research_notes": "Some Canadian naval chronology gives June 28; keep June 29 per submarine timing",
+      "source_status": "previous research review; independently reconfirm before publication",
+      "date_precision": "day",
+      "end_date": "1942-06-29",
+      "display_note": "On This Date",
+      "graphic": "ships-naval-service"
+    },
+    {
+      "id": "VP-U24-063",
+      "date": "2006-07-18",
+      "month_day": "07-18",
+      "year": "2006",
+      "title": "Canada Begins Operation LION Evacuation",
+      "fact": "Canada begins Operation LION to assist Canadians escaping the conflict in Lebanon. The evacuation ultimately transports thousands of people to safety through regional ports and airports.",
+      "category": "peacekeeping",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [],
+      "review_status": "v1.4.24 conservative audit — accepted",
+      "research_notes": "Date checked against prior research; see audit evidence",
+      "source_status": "previous research review; independently reconfirm before publication",
+      "date_precision": "day",
+      "end_date": "2006-07-18",
+      "display_note": "On This Date",
+      "graphic": "peacekeeping-international-operations"
+    },
+    {
+      "id": "VP-U24-064",
+      "date": "1914-08-07",
+      "month_day": "08-07",
+      "year": "1914",
+      "title": "Canada’s First Submarines Enter Service",
+      "fact": "The Royal Canadian Navy’s first two submarines, HMCS CC1 and HMCS CC2, enter service on the Pacific coast after their purchase from a Seattle shipyard.",
+      "category": "ships",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [],
+      "review_status": "v1.4.24 conservative audit — accepted",
+      "research_notes": "RCN narratives differ August 6/7; official ship data list August 7",
+      "source_status": "previous research review; independently reconfirm before publication",
+      "date_precision": "day",
+      "end_date": "1914-08-07",
+      "display_note": "On This Date",
+      "graphic": "ships-naval-service"
+    },
+    {
+      "id": "VP-U24-065",
+      "date": "2011-08-16",
+      "month_day": "08-16",
+      "year": "2011",
+      "title": "Royal Canadian Navy Name Restored",
+      "fact": "The Government of Canada restores the historic Royal Canadian Navy designation to Maritime Command.",
+      "category": "heritage",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [],
+      "review_status": "v1.4.24 conservative audit — accepted",
+      "research_notes": "Date checked against prior research; see audit evidence",
+      "source_status": "previous research review; independently reconfirm before publication",
+      "date_precision": "day",
+      "end_date": "2011-08-16",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-U24-066",
+      "date": "1876-06-01",
+      "month_day": "06-01",
+      "year": "1876",
+      "title": "Military College of Canada Welcomes First Cadets",
+      "fact": "The Military College of Canada opens in Kingston, Ontario, with eighteen cadets later known as the Old Eighteen. The institution receives its Royal designation in 1878.",
+      "category": "heritage",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [],
+      "review_status": "v1.4.24 conservative audit — accepted",
+      "research_notes": "Date checked against prior research; see audit evidence",
+      "source_status": "previous research review; independently reconfirm before publication",
+      "date_precision": "day",
+      "end_date": "1876-06-01",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
     }
   ],
-  "editorial_revision": "1.4.23 — orphan date integration and corrected-date additions",
-  "editorial_note": "39 records added, original 829 preserved. February 2 is provisional; uncertain candidates excluded; corrected-date additions include April 4, May 21 and June 10.",
+  "editorial_revision": "1.4.24 — final orphan-date research and conservative integration",
+  "editorial_note": "62 new entries integrated; 4 held for further evidence. No existing records deleted. Date coverage and low-substance audit generated. Removed provisional February 2 GOLDFLAKE planning item because no distinct dated occurrence was established; 365/366 dates covered. Most new entries inherit previous research and require source-by-source release verification.",
   "graphic_revision": "v1.4.11: apply approved chronological cutoff (pre-1900 = maritime heritage), institutional Naval Reserve precursor precedence after 1900, and operations versus ship facts. Robert Hampton Gray VC graphic remains a future optional addition; no facts or dates modified. v1.4.12 classification correction: five Mill Cove and Aldergrove records assigned Ships & Naval Service (naval history / ships-naval-service); historical content unchanged."
 }
