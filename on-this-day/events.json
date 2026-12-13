@@ -1,5 +1,5 @@
 {
-  "version": "1.4.28",
+  "version": "1.4.29",
   "publication_status": "educational editorial edition — all 366 calendar dates covered",
   "days": {
     "01-01": [
@@ -2389,8 +2389,8 @@
       "date": "1957-01-17",
       "month_day": "01-17",
       "year": "1957",
-      "title": "HMCS Bonaventure (22) commissions",
-      "fact": "HMCS Bonaventure (22), Canada’s last carrier commissions into the Royal Canadian Navy. She is paid off 1st July 1970.",
+      "title": "HMCS Bonaventure, Canada’s last aircraft carrier, commissions",
+      "fact": "The Royal Canadian Navy commissions HMCS Bonaventure, its third and last postwar aircraft carrier. Her angled flight deck and steam catapult allow her to operate a mix of aircraft, including Canadian-built Trackers and Banshee jet fighters. In the Cold War Atlantic, Trackers and anti-submarine helicopters give the fleet a way to search for submarines well beyond the immediate reach of its escorts. Canadian sailors call her the Bonnie. When she pays off in 1970, Canada’s era of operating its own aircraft carriers ends.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -2402,11 +2402,20 @@
         {
           "file": "01-Jan-RCN-Historical-Events.pdf",
           "page": 2
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/bonaventure.html"
+        },
+        {
+          "url": "https://www.forposterityssake.ca/RCN-DOCS/CN-48-65/Crowsnest-Jun-1959.pdf#page=5"
+        },
+        {
+          "url": "https://www.warmuseum.ca/cwm/exhibitions/navy/print_description-e.aspx%40source%3Dexplore%26section%3D2-F-4%26h_number%3D4-A-12-s%26img_file%3De-19900076-998.html"
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.29 — expanded historical narrative",
       "research_notes": "",
-      "source_status": "source-derived; review required",
+      "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1957-01-17",
       "display_note": "On This Date",
@@ -3136,7 +3145,7 @@
       "month_day": "01-31",
       "year": "1923",
       "title": "Royal Canadian Naval Volunteer Reserve is established",
-      "fact": "An order-in-council establishes the Royal Canadian Naval Volunteer Reserve, laying the groundwork for a network of local naval divisions. Those divisions later become a major recruiting and training base for the wartime navy.",
+      "fact": "An order-in-council establishes the Royal Canadian Naval Volunteer Reserve. Under Walter Hose’s plan, local companies and half-companies bring naval service within reach of people who live far from a coast. Volunteers can learn the basics in their own cities and go to the coast for training afloat. Calgary’s Half-Company is part of that network and eventually becomes HMCS Tecumseh. When war comes in 1939, the Navy already has local units through which it can mobilize reservists, recruit new sailors and begin training them.",
       "category": "institutional history",
       "priority": "3",
       "collections": [
@@ -3156,9 +3165,15 @@
         {
           "file": "01-Jan-RCN-Historical-Events.pdf",
           "page": 4
+        },
+        {
+          "url": "https://www.cfc.forces.gc.ca/259/290/297/286/mulkins.pdf#page=19"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/official-military-history-lineages/lineages/naval-reserve-divisions.html"
         }
       ],
-      "review_status": "v1.4.28 — duplicate consolidated",
+      "review_status": "v1.4.29 — expanded historical narrative",
       "research_notes": "",
       "source_status": "source documented",
       "date_precision": "day",
@@ -4190,8 +4205,8 @@
       "date": "1909-02-23",
       "month_day": "02-23",
       "year": "1909",
-      "title": "Silver Dart",
-      "fact": "The Silver Dart makes Canada's first powered controlled flight at Baddeck.",
+      "title": "The Silver Dart makes Canada’s first powered flight",
+      "fact": "On the frozen bay at Baddeck, Nova Scotia, more than a hundred people watch J.A.D. McCurdy lift the Silver Dart off the ice and fly about 800 metres. It is Canada’s first powered, controlled flight in a heavier-than-air aircraft. The biplane comes out of the Aerial Experiment Association, the team founded by Mabel and Alexander Graham Bell. That August, the aircraft flies at Camp Petawawa for military observers. There is no immediate military purchase, but the trials show how quickly a local experiment has become a question for Canada’s defence planners.",
       "category": "military history",
       "priority": "5",
       "collections": [
@@ -4202,11 +4217,17 @@
       "sources": [
         {
           "url": "https://www.canada.ca/en/air-force/corporate/reports-publications/on-windswept-heights-2/94-timeline.html"
+        },
+        {
+          "url": "https://parks.canada.ca/culture/designation/evenement-event/premier-vol-first-flying"
+        },
+        {
+          "url": "https://www.canada.ca/content/dam/themes/defence/caf/militaryhistory/dhh/general/book-ww1-diaries-airmen-en.pdf#page=12"
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.29 — expanded historical narrative",
       "research_notes": "",
-      "source_status": "editorial addition; source review required",
+      "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1909-02-23",
       "display_note": "On This Date",
@@ -13193,7 +13214,7 @@
       "month_day": "08-09",
       "year": "1945",
       "title": "Remembering Lieutenant Robert Hampton Gray, VC, DSC",
-      "fact": "Lieutenant Robert Hampton Gray, a Canadian naval aviator who enlisted in Calgary, is killed while attacking Japanese shipping in Onagawa Bay. Flying from HMS Formidable, he hits the escort vessel Amakusa during the attack and is awarded the Victoria Cross posthumously.",
+      "fact": "Five years after enlisting in the Royal Canadian Naval Volunteer Reserve in Calgary, Lieutenant Robert Hampton Gray leads an attack on Japanese shipping in Onagawa Bay. Flying a Corsair from HMS Formidable, he presses home his attack despite heavy fire and hits the escort vessel Amakusa, which sinks. His aircraft crashes into the bay. Gray is awarded the Victoria Cross posthumously. His service links Calgary’s wartime reserve division to the Fleet Air Arm’s final operations in the Pacific, only days before Japan’s surrender is announced.",
       "category": "remembrance",
       "priority": "1",
       "collections": [
@@ -13217,11 +13238,14 @@
         },
         {
           "url": "https://www.canada.ca/en/navy/corporate/history-heritage/canadian-naval-heroes/robert-hampton/graphic-vignette.html"
+        },
+        {
+          "url": "https://veterans.gc.ca/en/remembrance/memorials/canadian-virtual-war-memorial/650456?page=2"
         }
       ],
-      "review_status": "v1.4.28 — duplicate consolidated",
+      "review_status": "v1.4.29 — expanded historical narrative",
       "research_notes": "",
-      "source_status": "profile-derived; editorial review required",
+      "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1945-08-09",
       "display_note": "On This Date",
@@ -17091,8 +17115,8 @@
       "date": "1813-10-05",
       "month_day": "10-05",
       "year": "1813",
-      "title": "Death of Tecumseh",
-      "fact": "The Shawnee leader dies at the Battle of the Thames defending his people’s homeland.",
+      "title": "Tecumseh is killed at the Battle of the Thames",
+      "fact": "The Shawnee leader Tecumseh is killed at the Battle of the Thames, also known as the Battle of Moraviantown, in present-day southwestern Ontario. For years he had worked to unite Indigenous nations to defend their homelands against American expansion. That purpose drew him into an alliance with Britain during the War of 1812. His death is a severe blow to the confederacy and its hope of securing an independent Indigenous homeland. More than a century later, Calgary’s Naval Reserve Division takes his name.",
       "category": "naval history",
       "priority": "2",
       "collections": [
@@ -17103,11 +17127,20 @@
       "sources": [
         {
           "url": "https://www.canada.ca/en/services/defence/caf/militaryhistory/military-history-heritage/timelines-military-history.html"
+        },
+        {
+          "url": "https://www.cirnac.gc.ca/eng/1348771334472/1607906032957"
+        },
+        {
+          "url": "https://home.nps.gov/people/tecumseh.htm"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/official-military-history-lineages/lineages/list-commissioned-ships/tecumseh.html"
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.29 — expanded historical narrative",
       "research_notes": "",
-      "source_status": "editorial addition; source review required",
+      "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1813-10-05",
       "display_note": "On This Date",
@@ -18789,8 +18822,8 @@
       "date": "1941-11-01",
       "month_day": "11-01",
       "year": "1941",
-      "title": "HMCS Tecumseh commissioned",
-      "fact": "Calgary Division is commissioned as HMCS Tecumseh.",
+      "title": "Calgary’s Naval Reserve Division commissions as HMCS Tecumseh",
+      "fact": "Calgary’s wartime Naval Reserve Division commissions as HMCS Tecumseh, initially as a tender to HMCS Naden at Esquimalt. The unit had begun in 1923 as the Calgary Half-Company and had already been recruiting when war broke out. One of those recruits was Robert Hampton Gray, who enlisted in Calgary in 1940 and went on to fly with the Fleet Air Arm. The commissioning gives the division its enduring ship’s name and marks a stage in the growth of an inland unit that brings prairie recruits into a navy fighting overseas.",
       "category": "institutional history",
       "priority": "1",
       "collections": [
@@ -18803,11 +18836,20 @@
         {
           "file": "Calgary’s Stone Frigate (E. Corbet, 1975)",
           "page": 24
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/official-military-history-lineages/lineages/list-commissioned-ships/tecumseh.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/official-military-history-lineages/lineages/naval-reserve-divisions.html"
+        },
+        {
+          "url": "https://veterans.gc.ca/en/remembrance/memorials/canadian-virtual-war-memorial/650456?page=2"
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.29 — expanded historical narrative",
       "research_notes": "",
-      "source_status": "source-derived",
+      "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1941-11-01",
       "display_note": "On This Date",
@@ -27696,7 +27738,7 @@
       "graphic": "personnel-remembrance"
     }
   ],
-  "editorial_revision": "1.4.28 — headline narratives and duplicate consolidation",
-  "editorial_note": "Addressed the 58 records from the headline audit and consolidated ten duplicate pairs across the calendar. Dates supported by existing reasonable historical or project sources were accepted for educational use.",
+  "editorial_revision": "1.4.29 — six expanded historical narratives",
+  "editorial_note": "Addressed the 58 records from the headline audit and consolidated ten duplicate pairs across the calendar. Dates supported by existing reasonable historical or project sources were accepted for educational use. Expanded six significant milestones with Canadian aviation, Naval Reserve and Tecumseh context.",
   "graphic_revision": "v1.4.11: apply approved chronological cutoff (pre-1900 = maritime heritage), institutional Naval Reserve precursor precedence after 1900, and operations versus ship facts. Robert Hampton Gray VC graphic remains a future optional addition; no facts or dates modified. v1.4.12 classification correction: five Mill Cove and Aldergrove records assigned Ships & Naval Service (naval history / ships-naval-service); historical content unchanged."
 }
