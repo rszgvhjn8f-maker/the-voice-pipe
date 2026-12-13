@@ -1,6 +1,6 @@
 {
-  "version": "1.4.24",
-  "publication_status": "research audit candidate — February 2 remains unfilled pending dated evidence",
+  "version": "1.4.25",
+  "publication_status": "research audit candidate — all 366 calendar dates covered; source documentation pending",
   "days": {
     "01-01": [
       "VP-0001",
@@ -131,6 +131,10 @@
     "02-01": [
       "VP-0271",
       "VP-0272"
+    ],
+    "02-02": [
+      "VP-U25-001",
+      "VP-U25-002"
     ],
     "02-03": [
       "VP-0273"
@@ -27568,9 +27572,51 @@
       "end_date": "1876-06-01",
       "display_note": "On This Date",
       "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-U25-001",
+      "date": "2002-02-02",
+      "month_day": "02-02",
+      "year": "2002",
+      "title": "Canadian Army Contingent Begins Arriving in Afghanistan",
+      "fact": "During February 2–3, the first large Canadian regular-force contingent begins arriving in Afghanistan under Operation APOLLO. Centred on the 3rd Battalion, Princess Patricia’s Canadian Light Infantry, the deployment establishes a substantial Canadian ground-force presence ahead of combat operations in March.",
+      "category": "military history",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [],
+      "review_status": "v1.4.25 — accepted from February 2 research",
+      "research_notes": "Date supported by prior research; publication source URL still to be embedded.",
+      "source_status": "previous research review; source URL pending",
+      "date_precision": "range",
+      "end_date": "2002-02-03",
+      "display_note": "2–3 February 2002",
+      "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-U25-002",
+      "date": "1948-02-02",
+      "month_day": "02-02",
+      "year": "1948",
+      "title": "Royal Canadian Navy Begins Full-Scale Operational Flying Course",
+      "fact": "The Royal Canadian Navy begins its first full-scale operational flying course at its Operational Flying School, preparing pilots for service with the 18th and 19th Carrier Air Groups. The course marks an important step in developing Canada’s postwar carrier aviation capability.",
+      "category": "naval aviation",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [],
+      "review_status": "v1.4.25 — accepted from February 2 research",
+      "research_notes": "Date supported by prior research; publication source URL still to be embedded.",
+      "source_status": "previous research review; source URL pending",
+      "date_precision": "day",
+      "end_date": "1948-02-02",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
     }
   ],
-  "editorial_revision": "1.4.24 — final orphan-date research and conservative integration",
-  "editorial_note": "62 new entries integrated; 4 held for further evidence. No existing records deleted. Date coverage and low-substance audit generated. Removed provisional February 2 GOLDFLAKE planning item because no distinct dated occurrence was established; 365/366 dates covered. Most new entries inherit previous research and require source-by-source release verification.",
+  "editorial_revision": "1.4.25 — two February 2 additions",
+  "editorial_note": "62 new entries integrated; 4 held for further evidence. No existing records deleted. Date coverage and low-substance audit generated. Removed provisional February 2 GOLDFLAKE planning item because no distinct dated occurrence was established; 365/366 dates covered. Most new entries inherit previous research and require source-by-source release verification. February 2 now covered by 2002 Afghanistan deployment and 1948 naval flying course.",
   "graphic_revision": "v1.4.11: apply approved chronological cutoff (pre-1900 = maritime heritage), institutional Naval Reserve precursor precedence after 1900, and operations versus ship facts. Robert Hampton Gray VC graphic remains a future optional addition; no facts or dates modified. v1.4.12 classification correction: five Mill Cove and Aldergrove records assigned Ships & Naval Service (naval history / ships-naval-service); historical content unchanged."
 }
