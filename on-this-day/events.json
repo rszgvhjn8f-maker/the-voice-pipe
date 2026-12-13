@@ -1,5 +1,5 @@
 {
-  "version": "1.4.25",
+  "version": "1.4.26",
   "publication_status": "research audit candidate — all 366 calendar dates covered; source documentation pending",
   "days": {
     "01-01": [
@@ -36,14 +36,16 @@
       "VP-0230"
     ],
     "01-09": [
-      "VP-0254"
+      "VP-0254",
+      "VP-U26-001"
     ],
     "01-10": [
       "VP-U21-008",
       "VP-U21-009"
     ],
     "01-11": [
-      "VP-0321"
+      "VP-0321",
+      "VP-U26-002"
     ],
     "01-12": [
       "VP-0232"
@@ -154,7 +156,8 @@
       "VP-0527"
     ],
     "02-07": [
-      "VP-0277"
+      "VP-0277",
+      "VP-U26-003"
     ],
     "02-08": [
       "VP-0279",
@@ -237,7 +240,8 @@
       "VP-0608"
     ],
     "02-28": [
-      "VP-0307"
+      "VP-0307",
+      "VP-U26-004"
     ],
     "02-29": [
       "VP-U22-003"
@@ -348,7 +352,8 @@
       "VP-0340"
     ],
     "03-28": [
-      "VP-0288"
+      "VP-0288",
+      "VP-U26-005"
     ],
     "03-29": [
       "VP-0342",
@@ -27614,9 +27619,156 @@
       "end_date": "1948-02-02",
       "display_note": "On This Date",
       "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-U26-001",
+      "date": "1998-01-09",
+      "month_day": "01-09",
+      "year": "1998",
+      "title": "Canadian troops from Petawawa arrive in Ottawa after the ice storm",
+      "fact": "A convoy of Canadian troops from Petawawa arrives in Ottawa to assist during the ice-storm emergency. The deployment is part of Operation RECUPERATION, launched the previous day to support storm recovery in Ontario, Quebec and New Brunswick.",
+      "category": "operations",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://valourcanada.ca/military-history-library/ice-storm-1998/"
+        },
+        {
+          "url": "https://veterans.gc.ca/en/remembrance/military-history/service-canada/1998-ice-storm"
+        }
+      ],
+      "review_status": "v1.4.26 — approve with correction",
+      "research_notes": "The convoy arrival has its own dated photo caption. Retain January 8 for the start of Operation RECUPERATION (VP-0869).",
+      "source_status": "source documented",
+      "date_precision": "day",
+      "end_date": "1998-01-09",
+      "display_note": "On This Date",
+      "graphic": "canadian-military-operations"
+    },
+    {
+      "id": "VP-U26-002",
+      "date": "1951-01-11",
+      "month_day": "01-11",
+      "year": "1951",
+      "title": "Remembering Ordinary Seaman Leon Armand Gauthier",
+      "fact": "Ordinary Seaman Leon Armand Gauthier, a 19-year-old Royal Canadian Navy sailor serving in HMCS Nootka, dies during the Korean War. He is commemorated at the Commonwealth Memorial in Busan and on the Korean War Memorial at the Naval Museum of Alberta at HMCS Tecumseh.",
+      "category": "remembrance",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.veterans.gc.ca/en/remembrance/memorials/canadian-virtual-war-memorial/708708"
+        },
+        {
+          "url": "https://forposterityssake.ca/CTB-BIO/MEM002597.htm"
+        }
+      ],
+      "review_status": "v1.4.26 — approve",
+      "research_notes": "Veterans Affairs Canada confirms the date, rank and memorials. For Posterity’s Sake gives the ship assignment.",
+      "source_status": "source documented",
+      "date_precision": "day",
+      "end_date": "1951-01-11",
+      "display_note": "On This Date",
+      "graphic": "personnel-remembrance"
+    },
+    {
+      "id": "VP-U26-003",
+      "date": "2004-02-07",
+      "month_day": "02-07",
+      "year": "2004",
+      "title": "Canadian battle group carries out final operations in Bosnia",
+      "fact": "The Royal Canadian Dragoons Battle Group carries out its final operations in Bosnia ahead of the Canadian troop drawdown. In Travnik, Canadian troops secure two buildings with support from NATO’s Stabilization Force. In Sanski Most, Canadian troops and local police search for weapons left over from the war.",
+      "category": "peacekeeping",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://publications.gc.ca/collections/collection_2015/mdn-dnd/D12-7-7-7.pdf#page=2"
+        },
+        {
+          "url": "https://www.canada.ca/en/news/archive/2004/10/seven-helicopter-fly-past-national-peacekeeping-monument.html"
+        }
+      ],
+      "review_status": "v1.4.26 — approve",
+      "research_notes": "The February 25, 2004 issue of The Maple Leaf reports both missions. The date marks the battle group’s final operations. Operation PALLADIUM continued into the fall.",
+      "source_status": "source documented",
+      "date_precision": "day",
+      "end_date": "2004-02-07",
+      "display_note": "On This Date",
+      "graphic": "peacekeeping-international-operations"
+    },
+    {
+      "id": "VP-U26-004",
+      "date": "1991-02-28",
+      "month_day": "02-28",
+      "year": "1991",
+      "title": "Coalition halts combat in the Gulf War",
+      "fact": "Coalition forces halt combat operations after driving Iraqi forces out of Kuwait. During Operation Desert Storm, Canadian CF-18s flew combat missions from Qatar, Canadian warships supported the coalition fleet, and a Canadian field hospital in Saudi Arabia treated coalition and Iraqi wounded.",
+      "category": "operations",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.veterans.gc.ca/en/remembrance/military-history/gulf-war?wbdisable=true"
+        }
+      ],
+      "review_status": "v1.4.26 — approve",
+      "research_notes": "Use the date combat stopped. Iraq accepted the ceasefire terms on March 3.",
+      "source_status": "source documented",
+      "date_precision": "day",
+      "end_date": "1991-02-28",
+      "display_note": "On This Date",
+      "graphic": "canadian-military-operations"
+    },
+    {
+      "id": "VP-U26-005",
+      "date": "1942-03-28",
+      "month_day": "03-28",
+      "year": "1942",
+      "title": "Canadian naval reservist killed in the St. Nazaire raid",
+      "fact": "Lieutenant Graham McNaughton Baker of the Royal Canadian Naval Volunteer Reserve is killed during Operation CHARIOT, a British raid on the dry dock at St. Nazaire in occupied France. Baker is mentioned in dispatches for his actions aboard a motor launch and under fire at the jetty. His name is inscribed on the Halifax Memorial.",
+      "category": "remembrance",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.veterans.gc.ca/en/remembrance/memorials/canadian-virtual-war-memorial/648572"
+        },
+        {
+          "url": "https://memorials.iwm.org.uk/memorial/26100"
+        }
+      ],
+      "review_status": "v1.4.26 — approve",
+      "research_notes": "Canadian participation is documented for Baker. The British operation’s scope and date are corroborated independently.",
+      "source_status": "source documented",
+      "date_precision": "day",
+      "end_date": "1942-03-28",
+      "display_note": "On This Date",
+      "graphic": "personnel-remembrance"
     }
   ],
-  "editorial_revision": "1.4.25 — two February 2 additions",
-  "editorial_note": "62 new entries integrated; 4 held for further evidence. No existing records deleted. Date coverage and low-substance audit generated. Removed provisional February 2 GOLDFLAKE planning item because no distinct dated occurrence was established; 365/366 dates covered. Most new entries inherit previous research and require source-by-source release verification. February 2 now covered by 2002 Afghanistan deployment and 1948 naval flying course.",
+  "editorial_revision": "1.4.26 — five additions to thin dates",
+  "editorial_note": "Added five source-documented events to January 9 and 11, February 7 and 28, and March 28. Retained all v1.4.25 records. Refreshed the thin-date queues with two previously omitted routine ship entries. Source verification remains ongoing for the wider calendar.",
   "graphic_revision": "v1.4.11: apply approved chronological cutoff (pre-1900 = maritime heritage), institutional Naval Reserve precursor precedence after 1900, and operations versus ship facts. Robert Hampton Gray VC graphic remains a future optional addition; no facts or dates modified. v1.4.12 classification correction: five Mill Cove and Aldergrove records assigned Ships & Naval Service (naval history / ships-naval-service); historical content unchanged."
 }
