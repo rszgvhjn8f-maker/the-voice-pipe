@@ -1,5 +1,5 @@
 {
-  "version": "1.4.48",
+  "version": "1.4.49",
   "publication_status": "educational editorial edition — all 366 calendar dates covered",
   "days": {
     "01-01": [
@@ -3303,7 +3303,7 @@
       "id": "VP14-BIO-B054",
       "date": "1900-08-07",
       "title": "Robert Oliver — birth",
-      "fact": "Born on 7 August 1900 in Gateshead, England, Robert Oliver later served as an Engine Room Artificer 3rd Class with HMCS Saskatoon. His shipmates recovered him and attempted to revive him. He was 42 and is commemorated on the Halifax Memorial.",
+      "fact": "Born on 7 August 1900 in Gateshead, England, Robert Oliver later served as an Engine Room Artificer 3rd Class with HMCS Saskatoon. His shipmates recovered him and attempted to revive him. He was 42 and is commemorated on the Halifax Memorial. He went overboard from HMCS Saskatoon; his shipmates recovered him and tried to revive him on 26 February 1943.",
       "category": "birth",
       "priority": "1",
       "collections": [
@@ -3320,8 +3320,8 @@
           "profile": "/book-of-remembrance/profiles/054.html"
         }
       ],
-      "review_status": "Book of Remembrance biography audit",
-      "research_notes": "Birth date and place aligned to the live memorial profile; service context drawn from the corresponding remembrance record.",
+      "review_status": "Book of Remembrance biography audit — death date added",
+      "research_notes": "Birth narrative closes with the death date and circumstances recorded in the linked memorial entry.",
       "source_status": "profile-derived; editorially expanded",
       "date_precision": "day",
       "end_date": "1900-08-07",
@@ -3334,7 +3334,7 @@
       "id": "VP14-BIO-B055",
       "date": "1900-08-14",
       "title": "Hugh John Gunn Sutherland — birth",
-      "fact": "Born on 14 August 1900 in Lancaster, Ontario, Hugh John Gunn Sutherland later served as a Lieutenant (E) with HMCS Skeena / HMCS Avalon. He became seriously ill while serving as engineering officer aboard HMCS Skeena and died after being taken ashore at St. John’s. Veterans Affairs Canada records HMCS Avalon as his division.",
+      "fact": "Born on 14 August 1900 in Lancaster, Ontario, Hugh John Gunn Sutherland later served as a Lieutenant (E) with HMCS Skeena / HMCS Avalon. Veterans Affairs Canada records HMCS Avalon as his division. He died after becoming seriously ill as engineering officer aboard HMCS Skeena and being taken ashore at St. John’s on 29 October 1943.",
       "category": "birth",
       "priority": "1",
       "collections": [
@@ -3351,8 +3351,8 @@
           "profile": "/book-of-remembrance/profiles/055.html"
         }
       ],
-      "review_status": "Book of Remembrance biography audit",
-      "research_notes": "Birth date and place aligned to the live memorial profile; service context drawn from the corresponding remembrance record.",
+      "review_status": "Book of Remembrance biography audit — death date added",
+      "research_notes": "Birth narrative closes with the death date and circumstances recorded in the linked memorial entry.",
       "source_status": "profile-derived; editorially expanded",
       "date_precision": "day",
       "end_date": "1900-08-14",
@@ -3365,7 +3365,7 @@
       "id": "VP14-BIO-B057",
       "date": "1905-03-26",
       "title": "Joseph Sydney Wheatley — birth",
-      "fact": "Born on 26 March 1905 in Horsley, England, Joseph Sydney Wheatley later served as a Petty Officer Patrolman with Naval Shore Patrol. After medical discharge, he returned to the Calgary Police Department and became a patrol sergeant. He died aged 41 of complications from illness attributable to naval service.",
+      "fact": "Born on 26 March 1905 in Horsley, England, Joseph Sydney Wheatley later served as a Petty Officer Patrolman with Naval Shore Patrol. After medical discharge, he returned to the Calgary Police Department and became a patrol sergeant. He died from complications of an illness attributable to naval service on 25 June 1946.",
       "category": "birth",
       "priority": "1",
       "collections": [
@@ -3382,8 +3382,8 @@
           "profile": "/book-of-remembrance/profiles/057.html"
         }
       ],
-      "review_status": "Book of Remembrance biography audit",
-      "research_notes": "Birth date and place aligned to the live memorial profile; service context drawn from the corresponding remembrance record.",
+      "review_status": "Book of Remembrance biography audit — death date added",
+      "research_notes": "Birth narrative closes with the death date and circumstances recorded in the linked memorial entry.",
       "source_status": "profile-derived; editorially expanded",
       "date_precision": "day",
       "end_date": "1905-03-26",
@@ -3426,7 +3426,7 @@
       "month_day": "08-07",
       "year": "1907",
       "title": "Ronald Ewing Dunlop — birth",
-      "fact": "Born on 7 August 1907 in Saint John, New Brunswick, Ronald Ewing Dunlop grew up in Calgary and worked as a machinist at the CPR Ogden Shops before enlisting in the RCNVR at age 35. He became a Motor Mechanic and served aboard HMCS Esquimalt.",
+      "fact": "Born on 7 August 1907 in Saint John, New Brunswick, Ronald Ewing Dunlop grew up in Calgary and worked as a machinist at the CPR Ogden Shops before enlisting in the RCNVR at age 35. He became a Motor Mechanic and served aboard HMCS Esquimalt. He was lost when HMCS Esquimalt was torpedoed off Halifax by U-190 on 16 April 1945.",
       "category": "birth",
       "priority": "1",
       "collections": [
@@ -3443,8 +3443,8 @@
           "profile": "/book-of-remembrance/profiles/010.html"
         }
       ],
-      "review_status": "Book of Remembrance biography audit",
-      "research_notes": "Birth date and biographical context aligned to the live memorial profile.",
+      "review_status": "Book of Remembrance biography audit — death date added",
+      "research_notes": "Birth narrative closes with the death date and circumstances recorded in the linked memorial entry.",
       "source_status": "profile-derived; editorially expanded",
       "date_precision": "day",
       "end_date": "1907-08-07",
@@ -3889,7 +3889,7 @@
       "id": "VP14-BIO-B011",
       "date": "1911-03-09",
       "title": "Cyril Duron — birth",
-      "fact": "Born on 9 March 1911 in Dlhá Lúka, in present-day Slovakia, Cyril Duron later served as a Cook (S) with HMCS Mahone. He is buried in Fox Valley, Saskatchewan. The recorded death date is retained pending reconciliation with the ship history’s collision date.",
+      "fact": "Born on 9 March 1911 in Dlhá Lúka, in present-day Slovakia, Cyril Duron later served as a Cook (S) with HMCS Mahone. He is buried in Fox Valley, Saskatchewan. He died from injuries caused when SS Fort Townshend collided with HMCS Mahone off Nova Scotia; his recorded death date is 28 January 1944.",
       "category": "birth",
       "priority": "1",
       "collections": [
@@ -3906,8 +3906,8 @@
           "profile": "/book-of-remembrance/profiles/011.html"
         }
       ],
-      "review_status": "Book of Remembrance biography audit",
-      "research_notes": "Birth date and place aligned to the live memorial profile; service context drawn from the corresponding remembrance record.",
+      "review_status": "Book of Remembrance biography audit — death date added",
+      "research_notes": "Birth narrative closes with the death date and circumstances recorded in the linked memorial entry.",
       "source_status": "profile-derived; editorially expanded",
       "date_precision": "day",
       "end_date": "1911-03-09",
@@ -3950,7 +3950,7 @@
       "month_day": "01-31",
       "year": "1912",
       "title": "John Ceredig Lloyd Lewis — birth",
-      "fact": "Born on 31 January 1912 in Lampeter, Wales, John Ceredig Lloyd Lewis later served as a Paymaster Lieutenant with HMCS New Waterford. A naval administrative officer aboard the frigate New Waterford. Buried in Londonderry, Northern Ireland.",
+      "fact": "Born on 31 January 1912 in Lampeter, Wales, John Ceredig Lloyd Lewis later served as a Paymaster Lieutenant with HMCS New Waterford. A naval administrative officer aboard the frigate New Waterford. Buried in Londonderry, Northern Ireland. He died while serving aboard HMCS New Waterford and was buried in Londonderry, Northern Ireland; his death is recorded as 22 October 1944.",
       "category": "birth",
       "priority": "1",
       "collections": [
@@ -3967,8 +3967,8 @@
           "profile": "/book-of-remembrance/profiles/028.html"
         }
       ],
-      "review_status": "Book of Remembrance biography audit",
-      "research_notes": "Birth date and place aligned to the live memorial profile; service context drawn from the corresponding remembrance record.",
+      "review_status": "Book of Remembrance biography audit — death date added",
+      "research_notes": "Birth narrative closes with the death date and circumstances recorded in the linked memorial entry.",
       "source_status": "profile-derived; editorially expanded",
       "date_precision": "day",
       "end_date": "1912-01-31",
@@ -3979,7 +3979,7 @@
       "id": "VP14-BIO-B056",
       "date": "1913-09-11",
       "title": "Patrick Joseph Walsh — birth",
-      "fact": "Born on 11 September 1913 in Calgary, Alberta, Patrick Joseph Walsh later served as a Leading Cook (S) with HMCS Prince Robert. He died in an accident while on leave, aged 29, and is buried in Calgary’s Burnsland Cemetery.",
+      "fact": "Born on 11 September 1913 in Calgary, Alberta, Patrick Joseph Walsh later served as a Leading Cook (S) with HMCS Prince Robert. He died in an accident while on leave on 28 January 1943.",
       "category": "birth",
       "priority": "1",
       "collections": [
@@ -3996,8 +3996,8 @@
           "profile": "/book-of-remembrance/profiles/056.html"
         }
       ],
-      "review_status": "Book of Remembrance biography audit",
-      "research_notes": "Birth date and place aligned to the live memorial profile; service context drawn from the corresponding remembrance record.",
+      "review_status": "Book of Remembrance biography audit — death date added",
+      "research_notes": "Birth narrative closes with the death date and circumstances recorded in the linked memorial entry.",
       "source_status": "profile-derived; editorially expanded",
       "date_precision": "day",
       "end_date": "1913-09-11",
@@ -4427,7 +4427,7 @@
       "id": "VP14-BIO-B025",
       "date": "1915",
       "title": "Kenneth Lloyd Keith, DSC — birth",
-      "fact": "Born in Alberta in 1915, Kenneth Lloyd Keith, DSC, became a Fleet Air Arm pilot after earning a private pilot’s licence in Calgary in 1935. He served with the Royal Navy and was captured after operations over Libya; his exact birth day and month are not recorded in the profile.",
+      "fact": "Born in Alberta in 1915, Kenneth Lloyd Keith, DSC, became a Fleet Air Arm pilot after earning a private pilot’s licence in Calgary in 1935. He died in captivity in Libya on 26 June 1941.",
       "category": "birth",
       "priority": "1",
       "collections": [
@@ -4444,8 +4444,8 @@
           "profile": "/book-of-remembrance/profiles/025.html"
         }
       ],
-      "review_status": "Book of Remembrance biography audit",
-      "research_notes": "Birth year only; the live profile gives no day or month.",
+      "review_status": "Book of Remembrance biography audit — death date added",
+      "research_notes": "Birth narrative closes with the death date and circumstances recorded in the linked memorial entry.",
       "source_status": "profile-derived; editorially expanded",
       "date_precision": "year",
       "end_date": "1915",
@@ -4484,7 +4484,7 @@
       "id": "VP14-BIO-B029",
       "date": "1915-05-06",
       "title": "Mekkel George Lind — birth",
-      "fact": "Born on 6 May 1915 in Nordegg, Alberta, Mekkel George Lind later served as a Petty Officer Stoker with HMCS Athabaskan. Son of Jorgen and Helga Lind of Innisfail. Lost when Athabaskan sank in the English Channel.",
+      "fact": "Born on 6 May 1915 in Nordegg, Alberta, Mekkel George Lind later served as a Petty Officer Stoker with HMCS Athabaskan. Son of Jorgen and Helga Lind of Innisfail. He was lost when HMCS Athabaskan sank in the English Channel on 29 April 1944.",
       "category": "birth",
       "priority": "1",
       "collections": [
@@ -4501,8 +4501,8 @@
           "profile": "/book-of-remembrance/profiles/029.html"
         }
       ],
-      "review_status": "Book of Remembrance biography audit",
-      "research_notes": "Birth date and place aligned to the live memorial profile; service context drawn from the corresponding remembrance record.",
+      "review_status": "Book of Remembrance biography audit — death date added",
+      "research_notes": "Birth narrative closes with the death date and circumstances recorded in the linked memorial entry.",
       "source_status": "profile-derived; editorially expanded",
       "date_precision": "day",
       "end_date": "1915-05-06",
@@ -4563,7 +4563,7 @@
       "id": "VP14-BIO-B022",
       "date": "1915-10-26",
       "title": "Albert John Hodgson — birth",
-      "fact": "Born on 26 October 1915 in Kelliher, Saskatchewan, Albert John Hodgson later served as a Petty Officer Stoker with HMCS St. Croix. Son of Richard and Mary Hodgson of Blue Ridge, Alberta. Lost with St. Croix during Atlantic convoy duty.",
+      "fact": "Born on 26 October 1915 in Kelliher, Saskatchewan, Albert John Hodgson later served as a Petty Officer Stoker with HMCS St. Croix. Son of Richard and Mary Hodgson of Blue Ridge, Alberta. He was lost with HMCS St. Croix during Atlantic convoy duty on 20 September 1943.",
       "category": "birth",
       "priority": "1",
       "collections": [
@@ -4580,8 +4580,8 @@
           "profile": "/book-of-remembrance/profiles/022.html"
         }
       ],
-      "review_status": "Book of Remembrance biography audit",
-      "research_notes": "Birth date and place aligned to the live memorial profile; service context drawn from the corresponding remembrance record.",
+      "review_status": "Book of Remembrance biography audit — death date added",
+      "research_notes": "Birth narrative closes with the death date and circumstances recorded in the linked memorial entry.",
       "source_status": "profile-derived; editorially expanded",
       "date_precision": "day",
       "end_date": "1915-10-26",
@@ -4594,7 +4594,7 @@
       "id": "VP14-BIO-B026",
       "date": "1916-02-19",
       "title": "Mike Laak — birth",
-      "fact": "Born on 19 February 1916 in Calgary, Alberta, Mike Laak later served as a Leading Seaman with HMCS Margaree. His family lived in Kelowna. Lost when Margaree collided with Port Fairy during Atlantic convoy operations.",
+      "fact": "Born on 19 February 1916 in Calgary, Alberta, Mike Laak later served as a Leading Seaman with HMCS Margaree. His family lived in Kelowna. He was lost when HMCS Margaree collided with the merchant ship Port Fairy during Atlantic convoy operations on 22 October 1940.",
       "category": "birth",
       "priority": "1",
       "collections": [
@@ -4611,8 +4611,8 @@
           "profile": "/book-of-remembrance/profiles/026.html"
         }
       ],
-      "review_status": "Book of Remembrance biography audit",
-      "research_notes": "Birth date and place aligned to the live memorial profile; service context drawn from the corresponding remembrance record.",
+      "review_status": "Book of Remembrance biography audit — death date added",
+      "research_notes": "Birth narrative closes with the death date and circumstances recorded in the linked memorial entry.",
       "source_status": "profile-derived; editorially expanded",
       "date_precision": "day",
       "end_date": "1916-02-19",
@@ -4627,7 +4627,7 @@
       "month_day": "05-12",
       "year": "1916",
       "title": "John Edmund Diamond — birth",
-      "fact": "Born on 12 May 1916 in Anaconda, Montana, USA, John Edmund Diamond later served as a Lieutenant with HMS Condor (753 Squadron, Fleet Air Arm). Travelled from Trail to Calgary to enlist in 1940. Died during a Fleet Air Arm training flight; the cause of the crash remains undetermined.",
+      "fact": "Born on 12 May 1916 in Anaconda, Montana, USA, John Edmund Diamond later served as a Lieutenant with HMS Condor (753 Squadron, Fleet Air Arm). He travelled from Trail to Calgary to enlist in 1940. The crash’s precise cause remains undetermined; he died following a Fleet Air Arm training flight near Porton on 10 July 1942.",
       "category": "birth",
       "priority": "1",
       "collections": [
@@ -4644,8 +4644,8 @@
           "profile": "/book-of-remembrance/profiles/009.html"
         }
       ],
-      "review_status": "Book of Remembrance biography audit",
-      "research_notes": "Birth date and place aligned to the live memorial profile; service context drawn from the corresponding remembrance record.",
+      "review_status": "Book of Remembrance biography audit — death date added",
+      "research_notes": "Birth narrative closes with the death date and circumstances recorded in the linked memorial entry.",
       "source_status": "profile-derived; editorially expanded",
       "date_precision": "day",
       "end_date": "1916-05-12",
@@ -4787,7 +4787,7 @@
       "month_day": "10-16",
       "year": "1916",
       "title": "Charles Edward Dawson — birth",
-      "fact": "Born on 16 October 1916 in Calgary, Alberta, Charles Edward Dawson later served as a Motor Mechanic with HMC MTB 459. A Calgary automotive electrician who enlisted at Tecumseh in 1942. Died during coastal operations near Le Havre; his motor torpedo boat was damaged but not lost.",
+      "fact": "Born on 16 October 1916 in Calgary, Alberta, Charles Edward Dawson later served as a Motor Mechanic with HMC MTB 459. A Calgary automotive electrician who enlisted at Tecumseh in 1942. He was killed when a shore-battery shell hit MTB 459’s engine room during coastal operations off Le Havre on 16 July 1944.",
       "category": "birth",
       "priority": "1",
       "collections": [
@@ -4804,8 +4804,8 @@
           "profile": "/book-of-remembrance/profiles/007.html"
         }
       ],
-      "review_status": "Book of Remembrance biography audit",
-      "research_notes": "Birth date and place aligned to the live memorial profile; service context drawn from the corresponding remembrance record.",
+      "review_status": "Book of Remembrance biography audit — death date added",
+      "research_notes": "Birth narrative closes with the death date and circumstances recorded in the linked memorial entry.",
       "source_status": "profile-derived; editorially expanded",
       "date_precision": "day",
       "end_date": "1916-10-16",
@@ -4873,7 +4873,7 @@
       "id": "VP14-BIO-B012",
       "date": "1917-02-10",
       "title": "David Mierion Evans — birth",
-      "fact": "Born on 10 February 1917 in Calgary, Alberta, David Mierion Evans later served as a Petty Officer with HMCS Shawinigan. Son of David Pugh and Harriet Evans of Calgary. Lost with Shawinigan in Cabot Strait.",
+      "fact": "Born on 10 February 1917 in Calgary, Alberta, David Mierion Evans later served as a Petty Officer with HMCS Shawinigan. Son of David Pugh and Harriet Evans of Calgary. He was lost with HMCS Shawinigan in Cabot Strait on 24 November 1944.",
       "category": "birth",
       "priority": "1",
       "collections": [
@@ -4890,8 +4890,8 @@
           "profile": "/book-of-remembrance/profiles/012.html"
         }
       ],
-      "review_status": "Book of Remembrance biography audit",
-      "research_notes": "Birth date and place aligned to the live memorial profile; service context drawn from the corresponding remembrance record.",
+      "review_status": "Book of Remembrance biography audit — death date added",
+      "research_notes": "Birth narrative closes with the death date and circumstances recorded in the linked memorial entry.",
       "source_status": "profile-derived; editorially expanded",
       "date_precision": "day",
       "end_date": "1917-02-10",
@@ -5008,7 +5008,7 @@
       "id": "VP14-BIO-B001",
       "date": "1917-05-20",
       "title": "John Anderson — birth",
-      "fact": "Born on 20 May 1917 in Seven Persons, Alberta, John Anderson later served as a Steward with HMCS Spikenard. Worked at Picardy’s in Calgary before joining the RCNVR. Lost when Spikenard was sunk during Atlantic convoy escort.",
+      "fact": "Born on 20 May 1917 in Seven Persons, Alberta, John Anderson later served as a Steward with HMCS Spikenard. Worked at Picardy’s in Calgary before joining the RCNVR. He was lost when HMCS Spikenard was sunk during Atlantic convoy escort on 10 February 1942.",
       "category": "birth",
       "priority": "1",
       "collections": [
@@ -5025,8 +5025,8 @@
           "profile": "/book-of-remembrance/profiles/001.html"
         }
       ],
-      "review_status": "Book of Remembrance biography audit",
-      "research_notes": "Birth date and place aligned to the live memorial profile; service context drawn from the corresponding remembrance record.",
+      "review_status": "Book of Remembrance biography audit — death date added",
+      "research_notes": "Birth narrative closes with the death date and circumstances recorded in the linked memorial entry.",
       "source_status": "profile-derived; editorially expanded",
       "date_precision": "day",
       "end_date": "1917-05-20",
@@ -5088,7 +5088,7 @@
       "id": "VP14-BIO-B024",
       "date": "1917-07-18",
       "title": "Alan Rudolf Johnson — birth",
-      "fact": "Born on 18 July 1917 in Fernie, British Columbia, Alan Rudolf Johnson later served as a Sub-Lieutenant with HMS Heron. The precise cause of the accident remains uncertain.",
+      "fact": "Born on 18 July 1917 in Fernie, British Columbia, Alan Rudolf Johnson later served as a Sub-Lieutenant with HMS Heron. The precise cause of his training accident remains uncertain; he died near Porton, Wiltshire, on 22 May 1942.",
       "category": "birth",
       "priority": "1",
       "collections": [
@@ -5105,8 +5105,8 @@
           "profile": "/book-of-remembrance/profiles/024.html"
         }
       ],
-      "review_status": "Book of Remembrance biography audit",
-      "research_notes": "Birth date and place aligned to the live memorial profile; service context drawn from the corresponding remembrance record.",
+      "review_status": "Book of Remembrance biography audit — death date added",
+      "research_notes": "Birth narrative closes with the death date and circumstances recorded in the linked memorial entry.",
       "source_status": "profile-derived; editorially expanded",
       "date_precision": "day",
       "end_date": "1917-07-18",
@@ -5223,7 +5223,7 @@
       "id": "VP14-BIO-B040",
       "date": "1917-10-01",
       "title": "Albert James Payne — birth",
-      "fact": "Born on 1 October 1917 in Calgary, Alberta, Albert James Payne later served as an Able Seaman with HMCS Raccoon. His parents and wife lived in Calgary. Lost with Raccoon in the Gulf of St. Lawrence.",
+      "fact": "Born on 1 October 1917 in Calgary, Alberta, Albert James Payne later served as an Able Seaman with HMCS Raccoon. His parents and wife lived in Calgary. He was lost when HMCS Raccoon was sunk in the Gulf of St. Lawrence on 7 September 1942.",
       "category": "birth",
       "priority": "1",
       "collections": [
@@ -5240,8 +5240,8 @@
           "profile": "/book-of-remembrance/profiles/040.html"
         }
       ],
-      "review_status": "Book of Remembrance biography audit",
-      "research_notes": "Birth date and place aligned to the live memorial profile; service context drawn from the corresponding remembrance record.",
+      "review_status": "Book of Remembrance biography audit — death date added",
+      "research_notes": "Birth narrative closes with the death date and circumstances recorded in the linked memorial entry.",
       "source_status": "profile-derived; editorially expanded",
       "date_precision": "day",
       "end_date": "1917-10-01",
@@ -5254,7 +5254,7 @@
       "id": "VP14-BIO-B013",
       "date": "1917-10-10",
       "title": "Frank Llewellyn Evans — birth",
-      "fact": "Born on 10 October 1917 in Calgary, Alberta, Frank Llewellyn Evans later served as an Able Seaman with SS Empire Amethyst. He was 24 and had family connections to Calgary.",
+      "fact": "Born on 10 October 1917 in Calgary, Alberta, Frank Llewellyn Evans later served as an Able Seaman with SS Empire Amethyst. He was 24 and had family connections to Calgary. He was lost with all hands when SS Empire Amethyst was torpedoed in the Caribbean on 14 April 1942.",
       "category": "birth",
       "priority": "1",
       "collections": [
@@ -5271,8 +5271,8 @@
           "profile": "/book-of-remembrance/profiles/013.html"
         }
       ],
-      "review_status": "Book of Remembrance biography audit",
-      "research_notes": "Birth date and place aligned to the live memorial profile; service context drawn from the corresponding remembrance record.",
+      "review_status": "Book of Remembrance biography audit — death date added",
+      "research_notes": "Birth narrative closes with the death date and circumstances recorded in the linked memorial entry.",
       "source_status": "profile-derived; editorially expanded",
       "date_precision": "day",
       "end_date": "1917-10-10",
@@ -5345,7 +5345,7 @@
       "month_day": "11-02",
       "year": "1917",
       "title": "Robert Hampton Gray, VC DSC — birth",
-      "fact": "Born on 2 November 1917 in Trail, British Columbia, Robert Hampton Gray grew up in Nelson and studied at the Universities of Alberta and British Columbia. He enlisted in the Calgary Division of the RCNVR in 1940, became a Fleet Air Arm pilot and was posthumously awarded the Victoria Cross for his final attack in Japan in 1945.",
+      "fact": "Born on 2 November 1917 in Trail, British Columbia, Robert Hampton Gray grew up in Nelson and studied at the Universities of Alberta and British Columbia. He died after his Corsair crashed into Onagawa Bay following an attack that sank the Japanese escort Amakusa on 9 August 1945.",
       "category": "birth",
       "priority": "1",
       "collections": [
@@ -5362,8 +5362,8 @@
           "profile": "/book-of-remembrance/profiles/017.html"
         }
       ],
-      "review_status": "Book of Remembrance biography audit",
-      "research_notes": "Birth date and biographical context aligned to the live memorial profile.",
+      "review_status": "Book of Remembrance biography audit — death date added",
+      "research_notes": "Birth narrative closes with the death date and circumstances recorded in the linked memorial entry.",
       "source_status": "profile-derived; editorially expanded",
       "date_precision": "day",
       "end_date": "1917-11-02",
@@ -5461,7 +5461,7 @@
       "month_day": "12-16",
       "year": "1917",
       "title": "Joseph Marcel Bodeux — birth",
-      "fact": "Born on 16 December 1917 in Calgary, Alberta, Joseph Marcel Bodeux was the eldest of four sons of Belgian-born parents. He spoke English and French, served in the militia and worked as a Canadian Pacific Railway boilermaker’s helper before enlisting through HMCS Tecumseh. He later served as a Signalman with HMCS Guysborough.",
+      "fact": "Born on 16 December 1917 in Calgary, Alberta, Joseph Marcel Bodeux was the eldest of four sons of Belgian-born parents. He spoke English and French, served in the militia and worked as a Canadian Pacific Railway boilermaker’s helper before enlisting through HMCS Tecumseh. He later served as a Signalman with HMCS Guysborough. He was lost when HMCS Guysborough was reportedly torpedoed in the Bay of Biscay on 18 March 1945.",
       "category": "birth",
       "priority": "1",
       "collections": [
@@ -5478,8 +5478,8 @@
           "profile": "/book-of-remembrance/profiles/006.html"
         }
       ],
-      "review_status": "Book of Remembrance biography audit",
-      "research_notes": "Birth date and biographical context aligned to the live memorial profile.",
+      "review_status": "Book of Remembrance biography audit — death date added",
+      "research_notes": "Birth narrative closes with the death date and circumstances recorded in the linked memorial entry.",
       "source_status": "profile-derived; editorially expanded",
       "date_precision": "day",
       "end_date": "1917-12-16",
@@ -5614,7 +5614,7 @@
       "id": "VP14-BIO-B003",
       "date": "1918-06-18",
       "title": "Norris Benjamin Bailey — birth",
-      "fact": "Born on 18 June 1918 in Alberta, Norris Benjamin Bailey later served as an Able Seaman with HMCS St. Croix. He was lost aged 25 aboard HMCS St. Croix during Atlantic convoy duty.",
+      "fact": "Born on 18 June 1918 in Alberta, Norris Benjamin Bailey later served as an Able Seaman with HMCS St. Croix. He was lost aboard HMCS St. Croix during Atlantic convoy duty on 20 September 1943.",
       "category": "birth",
       "priority": "1",
       "collections": [
@@ -5631,8 +5631,8 @@
           "profile": "/book-of-remembrance/profiles/003.html"
         }
       ],
-      "review_status": "Book of Remembrance biography audit",
-      "research_notes": "Birth date and place aligned to the live memorial profile; service context drawn from the corresponding remembrance record.",
+      "review_status": "Book of Remembrance biography audit — death date added",
+      "research_notes": "Birth narrative closes with the death date and circumstances recorded in the linked memorial entry.",
       "source_status": "profile-derived; editorially expanded",
       "date_precision": "day",
       "end_date": "1918-06-18",
@@ -5668,7 +5668,7 @@
       "month_day": "08-08",
       "year": "1918",
       "title": "Arthur James Deeves — birth",
-      "fact": "Born on 8 August 1918 in Calgary, Arthur James Deeves began his naval career in the Calgary Division of the RCNVR at age 17 as a bugler. He later joined the permanent Royal Canadian Navy, entered the communications branch and served as a Leading Telegraphist aboard HMCS Ottawa.",
+      "fact": "Born on 8 August 1918 in Calgary, Arthur James Deeves began his naval career in the Calgary Division of the RCNVR at age 17 as a bugler. He later joined the permanent Royal Canadian Navy, entered the communications branch and served as a Leading Telegraphist aboard HMCS Ottawa. He was lost when HMCS Ottawa was torpedoed during Atlantic convoy escort on 13 September 1942.",
       "category": "birth",
       "priority": "1",
       "collections": [
@@ -5685,8 +5685,8 @@
           "profile": "/book-of-remembrance/profiles/008.html"
         }
       ],
-      "review_status": "Book of Remembrance biography audit",
-      "research_notes": "Birth date and biographical context aligned to the live memorial profile.",
+      "review_status": "Book of Remembrance biography audit — death date added",
+      "research_notes": "Birth narrative closes with the death date and circumstances recorded in the linked memorial entry.",
       "source_status": "profile-derived; editorially expanded",
       "date_precision": "day",
       "end_date": "1918-08-08",
@@ -5830,7 +5830,7 @@
       "id": "VP14-BIO-B031",
       "date": "1918-10-03",
       "title": "Allan Robert McCaig — birth",
-      "fact": "Born on 3 October 1918 in Medicine Hat, Alberta, Allan Robert McCaig later served as a Stoker 1st Class with HMCS New Liskeard. His body was recovered from the canal the following April. The precise circumstances of his fall are unknown.",
+      "fact": "Born on 3 October 1918 in Medicine Hat, Alberta, Allan Robert McCaig later served as a Stoker 1st Class with HMCS New Liskeard. His body was recovered from the canal the following April. The precise circumstances of his fall are unknown. He went missing in a blizzard while returning to HMCS New Liskeard; the memorial records his death as 1 December 1944.",
       "category": "birth",
       "priority": "1",
       "collections": [
@@ -5847,8 +5847,8 @@
           "profile": "/book-of-remembrance/profiles/031.html"
         }
       ],
-      "review_status": "Book of Remembrance biography audit",
-      "research_notes": "Birth date and place aligned to the live memorial profile; service context drawn from the corresponding remembrance record.",
+      "review_status": "Book of Remembrance biography audit — death date added",
+      "research_notes": "Birth narrative closes with the death date and circumstances recorded in the linked memorial entry.",
       "source_status": "profile-derived; editorially expanded",
       "date_precision": "day",
       "end_date": "1918-10-03",
@@ -5944,7 +5944,7 @@
       "id": "VP14-BIO-B051",
       "date": "1918-12-08",
       "title": "Gordon Colquhoun Wyckoff — birth",
-      "fact": "Born on 8 December 1918 in Regina, Saskatchewan, Gordon Colquhoun Wyckoff later served as a Leading Seaman with HMCS St. Croix. Attended Calgary schools, delivered the Calgary Herald and served as a naval barracks quartermaster. Lost with St. Croix on Atlantic convoy duty.",
+      "fact": "Born on 8 December 1918 in Regina, Saskatchewan, Gordon Colquhoun Wyckoff later served as a Leading Seaman with HMCS St. Croix. Attended Calgary schools, delivered the Calgary Herald and served as a naval barracks quartermaster. He was lost with HMCS St. Croix during Atlantic convoy duty on 20 September 1943.",
       "category": "birth",
       "priority": "1",
       "collections": [
@@ -5961,8 +5961,8 @@
           "profile": "/book-of-remembrance/profiles/051.html"
         }
       ],
-      "review_status": "Book of Remembrance biography audit",
-      "research_notes": "Birth date and place aligned to the live memorial profile; service context drawn from the corresponding remembrance record.",
+      "review_status": "Book of Remembrance biography audit — death date added",
+      "research_notes": "Birth narrative closes with the death date and circumstances recorded in the linked memorial entry.",
       "source_status": "profile-derived; editorially expanded",
       "date_precision": "day",
       "end_date": "1918-12-08",
@@ -6116,7 +6116,7 @@
       "id": "VP14-BIO-B016",
       "date": "1919-04-06",
       "title": "Charles Stanley Gravett — birth",
-      "fact": "Born on 6 April 1919 in Calgary, Alberta, Charles Stanley Gravett later served as a Leading Stoker at HMCS Tecumseh. Son of Mr. and Mrs. W. E. Gravett of Calgary. Served at Tecumseh and is buried at Burnsland Cemetery.",
+      "fact": "Born on 6 April 1919 in Calgary, Alberta, Charles Stanley Gravett later served as a Leading Stoker at HMCS Tecumseh. Son of Mr. and Mrs. W. E. Gravett of Calgary. Served at Tecumseh and is buried at Burnsland Cemetery. He was buried at Burnsland Cemetery in Calgary after dying while serving at HMCS Tecumseh on 2 November 1943.",
       "category": "birth",
       "priority": "1",
       "collections": [
@@ -6133,8 +6133,8 @@
           "profile": "/book-of-remembrance/profiles/016.html"
         }
       ],
-      "review_status": "Book of Remembrance biography audit",
-      "research_notes": "Birth date and place aligned to the live memorial profile; service context drawn from the corresponding remembrance record.",
+      "review_status": "Book of Remembrance biography audit — death date added",
+      "research_notes": "Birth narrative closes with the death date and circumstances recorded in the linked memorial entry.",
       "source_status": "profile-derived; editorially expanded",
       "date_precision": "day",
       "end_date": "1919-04-06",
@@ -6193,7 +6193,7 @@
       "id": "VP14-BIO-B019",
       "date": "1919-07-04",
       "title": "Ralph Gardiner Hancock — birth",
-      "fact": "Born on 4 July 1919 in Calgary, Alberta, Ralph Gardiner Hancock later served as a Leading Signalman with HMCS Skeena. Leading Signalman Ralph Gardiner Hancock, raised in Calgary, drowned aged 25 while attempting to take a lifeline ashore after HMCS Skeena grounded at Viðey, Iceland.",
+      "fact": "Born on 4 July 1919 in Calgary, Alberta, Ralph Gardiner Hancock later served as a Leading Signalman with HMCS Skeena. He drowned while trying to take a lifeline ashore after HMCS Skeena grounded at Viðey, Iceland on 25 October 1944.",
       "category": "birth",
       "priority": "1",
       "collections": [
@@ -6210,8 +6210,8 @@
           "profile": "/book-of-remembrance/profiles/019.html"
         }
       ],
-      "review_status": "Book of Remembrance biography audit",
-      "research_notes": "Birth date and place aligned to the live memorial profile; service context drawn from the corresponding remembrance record.",
+      "review_status": "Book of Remembrance biography audit — death date added",
+      "research_notes": "Birth narrative closes with the death date and circumstances recorded in the linked memorial entry.",
       "source_status": "profile-derived; editorially expanded",
       "date_precision": "day",
       "end_date": "1919-07-04",
@@ -6224,7 +6224,7 @@
       "id": "VP14-BIO-B045",
       "date": "1919-07-17",
       "title": "Ralph Thomas Shelley — birth",
-      "fact": "Born on 17 July 1919 in Calgary, Alberta, Ralph Thomas Shelley later served as an Able Seaman with HMCS Vison. His brother William Henry Shelley was later lost aboard HMCS Weyburn in 1943.",
+      "fact": "Born on 17 July 1919 in Calgary, Alberta, Ralph Thomas Shelley later served as an Able Seaman with HMCS Vison. He was swept overboard from HMCS Vison on 21 December 1940.",
       "category": "birth",
       "priority": "1",
       "collections": [
@@ -6241,8 +6241,8 @@
           "profile": "/book-of-remembrance/profiles/045.html"
         }
       ],
-      "review_status": "Book of Remembrance biography audit",
-      "research_notes": "Birth date and place aligned to the live memorial profile; service context drawn from the corresponding remembrance record.",
+      "review_status": "Book of Remembrance biography audit — death date added",
+      "research_notes": "Birth narrative closes with the death date and circumstances recorded in the linked memorial entry.",
       "source_status": "profile-derived; editorially expanded",
       "date_precision": "day",
       "end_date": "1919-07-17",
@@ -6255,7 +6255,7 @@
       "id": "VP14-BIO-B053",
       "date": "1919-08-27",
       "title": "Joseph Frank Helis — birth",
-      "fact": "Born on 27 August 1919 in Canmore, Alberta, Joseph Frank Helis worked as a machinist and served in the reserve battalion of the Calgary Highlanders before joining the Navy. He trained as an Engine Room Artificer and served aboard HMCS Regina, including during the Normandy landings.",
+      "fact": "Born on 27 August 1919 in Canmore, Alberta, Joseph Frank Helis worked as a machinist and served in the reserve battalion of the Calgary Highlanders before joining the Navy. He trained as an Engine Room Artificer and served aboard HMCS Regina, including during the Normandy landings. He was lost when HMCS Regina was torpedoed off Cornwall on 8 August 1944.",
       "category": "birth",
       "priority": "1",
       "collections": [
@@ -6272,8 +6272,8 @@
           "profile": "/book-of-remembrance/profiles/053.html"
         }
       ],
-      "review_status": "Book of Remembrance biography audit",
-      "research_notes": "Birth date and place aligned to the live memorial profile; service context drawn from the corresponding remembrance record.",
+      "review_status": "Book of Remembrance biography audit — death date added",
+      "research_notes": "Birth narrative closes with the death date and circumstances recorded in the linked memorial entry.",
       "source_status": "profile-derived; editorially expanded",
       "date_precision": "day",
       "end_date": "1919-08-27",
@@ -6314,7 +6314,7 @@
       "id": "VP14-BIO-B018",
       "date": "1919-12-22",
       "title": "George Richmond Hamilton — birth",
-      "fact": "Born on 22 December 1919 in Red Deer, Alberta, George Richmond Hamilton later served as an Ordinary Signalman with HMCS Captor II. He trained as a visual signalman, served at HMCS Captor II and died aged 22 following illness in hospital.",
+      "fact": "Born on 22 December 1919 in Red Deer, Alberta, George Richmond Hamilton later served as an Ordinary Signalman with HMCS Captor II. He died following illness while hospitalized on 3 May 1942.",
       "category": "birth",
       "priority": "1",
       "collections": [
@@ -6331,8 +6331,8 @@
           "profile": "/book-of-remembrance/profiles/018.html"
         }
       ],
-      "review_status": "Book of Remembrance biography audit",
-      "research_notes": "Birth date and place aligned to the live memorial profile; service context drawn from the corresponding remembrance record.",
+      "review_status": "Book of Remembrance biography audit — death date added",
+      "research_notes": "Birth narrative closes with the death date and circumstances recorded in the linked memorial entry.",
       "source_status": "profile-derived; editorially expanded",
       "date_precision": "day",
       "end_date": "1919-12-22",
@@ -6398,7 +6398,7 @@
       "id": "VP14-BIO-B033",
       "date": "1920-03-03",
       "title": "Archibald Arthur Livingston McNab — birth",
-      "fact": "Born on 3 March 1920 in Calgary, Alberta, Archibald Arthur Livingston McNab later served as an Ordinary Seaman with HMCS Stadacona. Ordinary Seaman Archibald Arthur McNab died aged 21 while serving with HMCS Stadacona. Enlisted in January 1941 and served in Canada. Died from a ruptured appendix at Calgary’s Colonel Belcher Hospital.",
+      "fact": "Born on 3 March 1920 in Calgary, Alberta, Archibald Arthur Livingston McNab later served as an Ordinary Seaman with HMCS Stadacona. Enlisted in January 1941 and served in Canada. He died from a ruptured appendix at Calgary’s Colonel Belcher Hospital on 5 October 1941.",
       "category": "birth",
       "priority": "1",
       "collections": [
@@ -6415,8 +6415,8 @@
           "profile": "/book-of-remembrance/profiles/033.html"
         }
       ],
-      "review_status": "Book of Remembrance biography audit",
-      "research_notes": "Birth date and place aligned to the live memorial profile; service context drawn from the corresponding remembrance record.",
+      "review_status": "Book of Remembrance biography audit — death date added",
+      "research_notes": "Birth narrative closes with the death date and circumstances recorded in the linked memorial entry.",
       "source_status": "profile-derived; editorially expanded",
       "date_precision": "day",
       "end_date": "1920-03-03",
@@ -6485,7 +6485,7 @@
       "id": "VP14-BIO-B035",
       "date": "1920-04-20",
       "title": "Ronald Clyde Miller — birth",
-      "fact": "Born on 20 April 1920 in Calgary, Alberta, Ronald Clyde Miller later served as a Radio Artificer 3rd Class with HMCS Stadacona. His death ashore was separate from the loss of HMCS Esquimalt on the same date.",
+      "fact": "Born on 20 April 1920 in Calgary, Alberta, Ronald Clyde Miller later served as a Radio Artificer 3rd Class with HMCS Stadacona. He died from an electric shock while troubleshooting a transmitter at Newport Corners Naval Radio Station on 16 April 1945.",
       "category": "birth",
       "priority": "1",
       "collections": [
@@ -6502,8 +6502,8 @@
           "profile": "/book-of-remembrance/profiles/035.html"
         }
       ],
-      "review_status": "Book of Remembrance biography audit",
-      "research_notes": "Birth date and place aligned to the live memorial profile; service context drawn from the corresponding remembrance record.",
+      "review_status": "Book of Remembrance biography audit — death date added",
+      "research_notes": "Birth narrative closes with the death date and circumstances recorded in the linked memorial entry.",
       "source_status": "profile-derived; editorially expanded",
       "date_precision": "day",
       "end_date": "1920-04-20",
@@ -6516,7 +6516,7 @@
       "id": "VP14-BIO-B015",
       "date": "1920-05-03",
       "title": "William McCombie Gilbert — birth",
-      "fact": "Born on 3 May 1920 in Calgary, Alberta, William McCombie Gilbert later served as a Telegraphist with HMCS Louisburg. Son of William McCombie and Jean Gilbert of Calgary. Lost with Louisburg in the Mediterranean.",
+      "fact": "Born on 3 May 1920 in Calgary, Alberta, William McCombie Gilbert later served as a Telegraphist with HMCS Louisburg. Son of William McCombie and Jean Gilbert of Calgary. He was lost when HMCS Louisburg was sunk in the Mediterranean on 6 February 1943.",
       "category": "birth",
       "priority": "1",
       "collections": [
@@ -6533,8 +6533,8 @@
           "profile": "/book-of-remembrance/profiles/015.html"
         }
       ],
-      "review_status": "Book of Remembrance biography audit",
-      "research_notes": "Birth date and place aligned to the live memorial profile; service context drawn from the corresponding remembrance record.",
+      "review_status": "Book of Remembrance biography audit — death date added",
+      "research_notes": "Birth narrative closes with the death date and circumstances recorded in the linked memorial entry.",
       "source_status": "profile-derived; editorially expanded",
       "date_precision": "day",
       "end_date": "1920-05-03",
@@ -6613,7 +6613,7 @@
       "id": "VP14-BIO-B050",
       "date": "1920-06-07",
       "title": "Robert Edwin White — birth",
-      "fact": "Born on 7 June 1920 in Youngstown, Alberta, Robert Edwin White later served as an Able Seaman with HMCS St. Croix. Son of George and Elsie White of Calgary. Lost with St. Croix on Atlantic convoy duty.",
+      "fact": "Born on 7 June 1920 in Youngstown, Alberta, Robert Edwin White later served as an Able Seaman with HMCS St. Croix. Son of George and Elsie White of Calgary. He was lost with HMCS St. Croix during Atlantic convoy duty on 20 September 1943.",
       "category": "birth",
       "priority": "1",
       "collections": [
@@ -6630,8 +6630,8 @@
           "profile": "/book-of-remembrance/profiles/050.html"
         }
       ],
-      "review_status": "Book of Remembrance biography audit",
-      "research_notes": "Birth date and place aligned to the live memorial profile; service context drawn from the corresponding remembrance record.",
+      "review_status": "Book of Remembrance biography audit — death date added",
+      "research_notes": "Birth narrative closes with the death date and circumstances recorded in the linked memorial entry.",
       "source_status": "profile-derived; editorially expanded",
       "date_precision": "day",
       "end_date": "1920-06-07",
@@ -6732,7 +6732,7 @@
       "id": "VP14-BIO-B032",
       "date": "1921-02-24",
       "title": "Robert Reynolds McCrindle — birth",
-      "fact": "Born on 24 February 1921 in Warner, Alberta, Robert Reynolds McCrindle later served as an Ordinary Telegraphist with SS Nerissa. His family lived in Calgary. Served in wireless communications aboard the troop transport Nerissa, lost to torpedo attack in the North Atlantic.",
+      "fact": "Born on 24 February 1921 in Warner, Alberta, Robert Reynolds McCrindle later served as an Ordinary Telegraphist with SS Nerissa. His family lived in Calgary. He was lost when SS Nerissa was torpedoed in the North Atlantic on 30 April 1941.",
       "category": "birth",
       "priority": "1",
       "collections": [
@@ -6749,8 +6749,8 @@
           "profile": "/book-of-remembrance/profiles/032.html"
         }
       ],
-      "review_status": "Book of Remembrance biography audit",
-      "research_notes": "Birth date and place aligned to the live memorial profile; service context drawn from the corresponding remembrance record.",
+      "review_status": "Book of Remembrance biography audit — death date added",
+      "research_notes": "Birth narrative closes with the death date and circumstances recorded in the linked memorial entry.",
       "source_status": "profile-derived; editorially expanded",
       "date_precision": "day",
       "end_date": "1921-02-24",
@@ -6765,7 +6765,7 @@
       "month_day": "03-03",
       "year": "1921",
       "title": "Donald Oswald Hill — birth",
-      "fact": "Born on 3 March 1921 in Nanaimo, British Columbia, Donald Oswald Hill later served as an Ordinary Seaman with HMCS Tecumseh. Born in Nanaimo, he enlisted in Calgary in March 1942. Died less than eight months later while serving at Tecumseh.",
+      "fact": "Born on 3 March 1921 in Nanaimo, British Columbia, Donald Oswald Hill later served as an Ordinary Seaman with HMCS Tecumseh. Born in Nanaimo, he enlisted in Calgary in March 1942. He died while serving at HMCS Tecumseh, less than eight months after joining active service on 8 November 1942.",
       "category": "birth",
       "priority": "1",
       "collections": [
@@ -6782,8 +6782,8 @@
           "profile": "/book-of-remembrance/profiles/021.html"
         }
       ],
-      "review_status": "Book of Remembrance biography audit",
-      "research_notes": "Birth date and place aligned to the live memorial profile; service context drawn from the corresponding remembrance record.",
+      "review_status": "Book of Remembrance biography audit — death date added",
+      "research_notes": "Birth narrative closes with the death date and circumstances recorded in the linked memorial entry.",
       "source_status": "profile-derived; editorially expanded",
       "date_precision": "day",
       "end_date": "1921-03-03",
@@ -6831,7 +6831,7 @@
       "id": "VP14-BIO-B039",
       "date": "1921-03-04",
       "title": "Thomas Maxton Ninian — birth",
-      "fact": "Born on 4 March 1921 in Calgary, Alberta, Thomas Maxton Ninian later served as an Ordinary Telegraphist with HMCS Louisburg. Son of William and Elizabeth Ninian of Calgary. Lost with Louisburg in the Mediterranean.",
+      "fact": "Born on 4 March 1921 in Calgary, Alberta, Thomas Maxton Ninian later served as an Ordinary Telegraphist with HMCS Louisburg. Son of William and Elizabeth Ninian of Calgary. He was lost when HMCS Louisburg was sunk in the Mediterranean on 6 February 1943.",
       "category": "birth",
       "priority": "1",
       "collections": [
@@ -6848,8 +6848,8 @@
           "profile": "/book-of-remembrance/profiles/039.html"
         }
       ],
-      "review_status": "Book of Remembrance biography audit",
-      "research_notes": "Birth date and place aligned to the live memorial profile; service context drawn from the corresponding remembrance record.",
+      "review_status": "Book of Remembrance biography audit — death date added",
+      "research_notes": "Birth narrative closes with the death date and circumstances recorded in the linked memorial entry.",
       "source_status": "profile-derived; editorially expanded",
       "date_precision": "day",
       "end_date": "1921-03-04",
@@ -6862,7 +6862,7 @@
       "id": "VP14-BIO-B034",
       "date": "1921-04-29",
       "title": "Glen Eric Reid Miller — birth",
-      "fact": "Born on 29 April 1921 in Calgary, Alberta, Glen Eric Reid Miller later served as an Able Seaman with HMCS Chatham. His mother lived in Calgary.",
+      "fact": "Born on 29 April 1921 in Calgary, Alberta, Glen Eric Reid Miller later served as an Able Seaman with HMCS Chatham. His mother lived in Calgary. He was killed when a falling boom buoy struck him after a derrick failed at Prince Rupert on 6 November 1944.",
       "category": "birth",
       "priority": "1",
       "collections": [
@@ -6879,8 +6879,8 @@
           "profile": "/book-of-remembrance/profiles/034.html"
         }
       ],
-      "review_status": "Book of Remembrance biography audit",
-      "research_notes": "Birth date and place aligned to the live memorial profile; service context drawn from the corresponding remembrance record.",
+      "review_status": "Book of Remembrance biography audit — death date added",
+      "research_notes": "Birth narrative closes with the death date and circumstances recorded in the linked memorial entry.",
       "source_status": "profile-derived; editorially expanded",
       "date_precision": "day",
       "end_date": "1921-04-29",
@@ -6893,7 +6893,7 @@
       "id": "VP14-BIO-B048",
       "date": "1921-05-09",
       "title": "Dirk Cornelius Swart — birth",
-      "fact": "Born on 9 May 1921 in Amsterdam, the Netherlands, Dirk Cornelius Swart later served as a Petty Officer Stoker with HMCS Shawinigan. Son of Dirk and Johanna Swart of Calgary. Lost with Shawinigan in Cabot Strait.",
+      "fact": "Born on 9 May 1921 in Amsterdam, the Netherlands, Dirk Cornelius Swart later served as a Petty Officer Stoker with HMCS Shawinigan. Son of Dirk and Johanna Swart of Calgary. He was lost with HMCS Shawinigan in Cabot Strait on 24 November 1944.",
       "category": "birth",
       "priority": "1",
       "collections": [
@@ -6910,8 +6910,8 @@
           "profile": "/book-of-remembrance/profiles/048.html"
         }
       ],
-      "review_status": "Book of Remembrance biography audit",
-      "research_notes": "Birth date and place aligned to the live memorial profile; service context drawn from the corresponding remembrance record.",
+      "review_status": "Book of Remembrance biography audit — death date added",
+      "research_notes": "Birth narrative closes with the death date and circumstances recorded in the linked memorial entry.",
       "source_status": "profile-derived; editorially expanded",
       "date_precision": "day",
       "end_date": "1921-05-09",
@@ -6924,7 +6924,7 @@
       "id": "VP14-BIO-B049",
       "date": "1921-11-24",
       "title": "William Steven Tupkal — birth",
-      "fact": "Born on 24 November 1921 in Blairmore, Alberta, William Steven Tupkal later served as a Radio Artificer 5th Class with HMCS Tecumseh. Son of Steve and Mary Tupkal of High River. Served at Tecumseh and reportedly died of natural causes in a Calgary hospital.",
+      "fact": "Born on 24 November 1921 in Blairmore, Alberta, William Steven Tupkal later served as a Radio Artificer 5th Class with HMCS Tecumseh. Son of Steve and Mary Tupkal of High River. He died of natural causes in a Calgary hospital on 19 July 1944.",
       "category": "birth",
       "priority": "1",
       "collections": [
@@ -6941,8 +6941,8 @@
           "profile": "/book-of-remembrance/profiles/049.html"
         }
       ],
-      "review_status": "Book of Remembrance biography audit",
-      "research_notes": "Birth date and place aligned to the live memorial profile; service context drawn from the corresponding remembrance record.",
+      "review_status": "Book of Remembrance biography audit — death date added",
+      "research_notes": "Birth narrative closes with the death date and circumstances recorded in the linked memorial entry.",
       "source_status": "profile-derived; editorially expanded",
       "date_precision": "day",
       "end_date": "1921-11-24",
@@ -7084,7 +7084,7 @@
       "id": "VP14-BIO-B044",
       "date": "1923-02-07",
       "title": "John Sydney Rudd — birth",
-      "fact": "Born on 7 February 1923 in Blairmore, Alberta, John Sydney Rudd later served as a Leading Coder with HMCS Valleyfield. Son of John and Doris Rudd of Calgary. Served in naval communications and was lost with Valleyfield off Newfoundland during convoy escort.",
+      "fact": "Born on 7 February 1923 in Blairmore, Alberta, John Sydney Rudd later served as a Leading Coder with HMCS Valleyfield. Son of John and Doris Rudd of Calgary. He was lost when HMCS Valleyfield was torpedoed off Newfoundland during convoy escort on 7 May 1944.",
       "category": "birth",
       "priority": "1",
       "collections": [
@@ -7101,8 +7101,8 @@
           "profile": "/book-of-remembrance/profiles/044.html"
         }
       ],
-      "review_status": "Book of Remembrance biography audit",
-      "research_notes": "Birth date and place aligned to the live memorial profile; service context drawn from the corresponding remembrance record.",
+      "review_status": "Book of Remembrance biography audit — death date added",
+      "research_notes": "Birth narrative closes with the death date and circumstances recorded in the linked memorial entry.",
       "source_status": "profile-derived; editorially expanded",
       "date_precision": "day",
       "end_date": "1923-02-07",
@@ -7115,7 +7115,7 @@
       "id": "VP14-BIO-B020",
       "date": "1923-02-24",
       "title": "Arnold Douglas Hedstrom — birth",
-      "fact": "Born on 24 February 1923 in Calgary, Alberta, Arnold Douglas Hedstrom later served as a Leading Sick Berth Attendant with HMCS Esquimalt. His family lived in Smithers, British Columbia. Lost with Esquimalt off Halifax during the closing weeks of the war in Europe.",
+      "fact": "Born on 24 February 1923 in Calgary, Alberta, Arnold Douglas Hedstrom later served as a Leading Sick Berth Attendant with HMCS Esquimalt. His family lived in Smithers, British Columbia. He was lost when HMCS Esquimalt was torpedoed off Halifax by U-190 on 16 April 1945.",
       "category": "birth",
       "priority": "1",
       "collections": [
@@ -7132,8 +7132,8 @@
           "profile": "/book-of-remembrance/profiles/020.html"
         }
       ],
-      "review_status": "Book of Remembrance biography audit",
-      "research_notes": "Birth date and place aligned to the live memorial profile; service context drawn from the corresponding remembrance record.",
+      "review_status": "Book of Remembrance biography audit — death date added",
+      "research_notes": "Birth narrative closes with the death date and circumstances recorded in the linked memorial entry.",
       "source_status": "profile-derived; editorially expanded",
       "date_precision": "day",
       "end_date": "1923-02-24",
@@ -7355,7 +7355,7 @@
       "id": "VP14-BIO-B046",
       "date": "1923-05-23",
       "title": "William Henry Shelley — birth",
-      "fact": "Born on 23 May 1923 in Calgary, Alberta, William Henry Shelley later served as an Able Seaman with HMCS Weyburn. His brother Ralph Thomas Shelley had been swept overboard from HMCS Vison in 1940. William’s Able Seaman rating was recorded posthumously.",
+      "fact": "Born on 23 May 1923 in Calgary, Alberta, William Henry Shelley later served as an Able Seaman with HMCS Weyburn. He was lost when HMCS Weyburn struck a mine near Gibraltar on 22 February 1943.",
       "category": "birth",
       "priority": "1",
       "collections": [
@@ -7372,8 +7372,8 @@
           "profile": "/book-of-remembrance/profiles/046.html"
         }
       ],
-      "review_status": "Book of Remembrance biography audit",
-      "research_notes": "Birth date and place aligned to the live memorial profile; service context drawn from the corresponding remembrance record.",
+      "review_status": "Book of Remembrance biography audit — death date added",
+      "research_notes": "Birth narrative closes with the death date and circumstances recorded in the linked memorial entry.",
       "source_status": "profile-derived; editorially expanded",
       "date_precision": "day",
       "end_date": "1923-05-23",
@@ -7386,7 +7386,7 @@
       "id": "VP14-BIO-B052",
       "date": "1923-09-30",
       "title": "Walter Frankin — birth",
-      "fact": "Born on 30 September 1923 in Calgary, Alberta, Walter Frankin later served as a Leading Stoker in the Royal Canadian Navy. Leading Stoker Walter Frankin of Calgary served aboard HMCS Courtenay, Ungava, Orkney and Carlplace. He died aged 23 of illness attributable to naval service, one day short of a year after his brother Charles died in Scotland.",
+      "fact": "Born on 30 September 1923 in Calgary, Alberta, Walter Frankin later served as a Leading Stoker in the Royal Canadian Navy. Leading Stoker Walter Frankin of Calgary served aboard HMCS Courtenay, Ungava, Orkney and Carlplace. He died from illness attributable to naval service on 19 December 1946.",
       "category": "birth",
       "priority": "1",
       "collections": [
@@ -7403,8 +7403,8 @@
           "profile": "/book-of-remembrance/profiles/052.html"
         }
       ],
-      "review_status": "Book of Remembrance biography audit",
-      "research_notes": "Birth date and place aligned to the live memorial profile; service context drawn from the corresponding remembrance record.",
+      "review_status": "Book of Remembrance biography audit — death date added",
+      "research_notes": "Birth narrative closes with the death date and circumstances recorded in the linked memorial entry.",
       "source_status": "profile-derived; editorially expanded",
       "date_precision": "day",
       "end_date": "1923-09-30",
@@ -7417,7 +7417,7 @@
       "id": "VP14-BIO-B027",
       "date": "1923-11-23",
       "title": "Dugald Leitch — birth",
-      "fact": "Born on 23 November 1923 in Greenock, Scotland, Dugald Leitch later served as a Leading Seaman with HMCS Saskatchewan. Served aboard Saskatchewan and is buried in Plymouth. The circumstances of his death remain unconfirmed.",
+      "fact": "Born on 23 November 1923 in Greenock, Scotland, Dugald Leitch later served as a Leading Seaman with HMCS Saskatchewan. Served aboard Saskatchewan and is buried in Plymouth. The circumstances of his death remain unconfirmed; he died on 6 July 1944.",
       "category": "birth",
       "priority": "1",
       "collections": [
@@ -7434,8 +7434,8 @@
           "profile": "/book-of-remembrance/profiles/027.html"
         }
       ],
-      "review_status": "Book of Remembrance biography audit",
-      "research_notes": "Birth date and place aligned to the live memorial profile; service context drawn from the corresponding remembrance record.",
+      "review_status": "Book of Remembrance biography audit — death date added",
+      "research_notes": "Birth narrative closes with the death date and circumstances recorded in the linked memorial entry.",
       "source_status": "profile-derived; editorially expanded",
       "date_precision": "day",
       "end_date": "1923-11-23",
@@ -7448,7 +7448,7 @@
       "id": "VP14-BIO-B004",
       "date": "1924-03-28",
       "title": "Robert John Bishop — birth",
-      "fact": "Born on 28 March 1924 in Drumheller, Alberta, Robert John Bishop later served as a Signalman with HMCS Guysborough. Son of Albert and Hannah Bishop of Calgary. Lost when Guysborough was reportedly torpedoed in the Bay of Biscay.",
+      "fact": "Born on 28 March 1924 in Drumheller, Alberta, Robert John Bishop later served as a Signalman with HMCS Guysborough. Son of Albert and Hannah Bishop of Calgary. He was lost when HMCS Guysborough was reportedly torpedoed in the Bay of Biscay on 18 March 1945.",
       "category": "birth",
       "priority": "1",
       "collections": [
@@ -7465,8 +7465,8 @@
           "profile": "/book-of-remembrance/profiles/004.html"
         }
       ],
-      "review_status": "Book of Remembrance biography audit",
-      "research_notes": "Birth date and place aligned to the live memorial profile; service context drawn from the corresponding remembrance record.",
+      "review_status": "Book of Remembrance biography audit — death date added",
+      "research_notes": "Birth narrative closes with the death date and circumstances recorded in the linked memorial entry.",
       "source_status": "profile-derived; editorially expanded",
       "date_precision": "day",
       "end_date": "1924-03-28",
@@ -7535,7 +7535,7 @@
       "id": "VP14-BIO-B037",
       "date": "1924-04-23",
       "title": "William Tudor Mountain — birth",
-      "fact": "Born on 23 April 1924 in Calgary, Alberta, William Tudor Mountain later served as an Able Seaman with HMCS Guysborough. Son of William and Alice Mountain of Calgary. Lost with Guysborough; his record includes a Mention in Despatches.",
+      "fact": "Born on 23 April 1924 in Calgary, Alberta, William Tudor Mountain later served as an Able Seaman with HMCS Guysborough. Son of William and Alice Mountain of Calgary. He was lost with HMCS Guysborough in the Bay of Biscay on 18 March 1945.",
       "category": "birth",
       "priority": "1",
       "collections": [
@@ -7552,8 +7552,8 @@
           "profile": "/book-of-remembrance/profiles/037.html"
         }
       ],
-      "review_status": "Book of Remembrance biography audit",
-      "research_notes": "Birth date and place aligned to the live memorial profile; service context drawn from the corresponding remembrance record.",
+      "review_status": "Book of Remembrance biography audit — death date added",
+      "research_notes": "Birth narrative closes with the death date and circumstances recorded in the linked memorial entry.",
       "source_status": "profile-derived; editorially expanded",
       "date_precision": "day",
       "end_date": "1924-04-23",
@@ -7566,7 +7566,7 @@
       "id": "VP14-BIO-B041",
       "date": "1924-05-03",
       "title": "Robert Redhead Phillips — birth",
-      "fact": "Born on 3 May 1924 in Calgary, Alberta, Robert Redhead Phillips later served as an Ordinary Seaman with HMCS Wentworth. Son of Morris and Mabel Phillips of Calgary. Wentworth survived the war; the circumstances of his death remain unknown.",
+      "fact": "Born on 3 May 1924 in Calgary, Alberta, Robert Redhead Phillips later served as an Ordinary Seaman with HMCS Wentworth. Son of Morris and Mabel Phillips of Calgary. The circumstances of his death remain unknown; he died on 4 January 1944.",
       "category": "birth",
       "priority": "1",
       "collections": [
@@ -7583,8 +7583,8 @@
           "profile": "/book-of-remembrance/profiles/041.html"
         }
       ],
-      "review_status": "Book of Remembrance biography audit",
-      "research_notes": "Birth date and place aligned to the live memorial profile; service context drawn from the corresponding remembrance record.",
+      "review_status": "Book of Remembrance biography audit — death date added",
+      "research_notes": "Birth narrative closes with the death date and circumstances recorded in the linked memorial entry.",
       "source_status": "profile-derived; editorially expanded",
       "date_precision": "day",
       "end_date": "1924-05-03",
@@ -7597,7 +7597,7 @@
       "id": "VP14-BIO-B030",
       "date": "1924-05-09",
       "title": "Donald James Linwood — birth",
-      "fact": "Born on 9 May 1924 in Calgary, Alberta, Donald James Linwood later served as a Signalman with HMCS Niobe. A former Calgary Sea Cadet, known as Jim. Newspaper accounts describe Normandy service. Died from injuries sustained in a bicycle accident.",
+      "fact": "Born on 9 May 1924 in Calgary, Alberta, Donald James Linwood later served as a Signalman with HMCS Niobe. A former Calgary Sea Cadet, known as Jim. Newspaper accounts describe Normandy service. He died from injuries sustained in a bicycle accident on 14 July 1945.",
       "category": "birth",
       "priority": "1",
       "collections": [
@@ -7614,8 +7614,8 @@
           "profile": "/book-of-remembrance/profiles/030.html"
         }
       ],
-      "review_status": "Book of Remembrance biography audit",
-      "research_notes": "Birth date and place aligned to the live memorial profile; service context drawn from the corresponding remembrance record.",
+      "review_status": "Book of Remembrance biography audit — death date added",
+      "research_notes": "Birth narrative closes with the death date and circumstances recorded in the linked memorial entry.",
       "source_status": "profile-derived; editorially expanded",
       "date_precision": "day",
       "end_date": "1924-05-09",
@@ -7630,7 +7630,7 @@
       "month_day": "06-29",
       "year": "1924",
       "title": "Frederick James Moyer — birth",
-      "fact": "Born on 29 June 1924 in Medicine Hat, Alberta, Frederick James Moyer later served as a Stoker 1st Class with HMCS Naden. Born in Medicine Hat and enlisted in Calgary in May 1943. Died at Esquimalt.",
+      "fact": "Born on 29 June 1924 in Medicine Hat, Alberta, Frederick James Moyer later served as a Stoker 1st Class with HMCS Naden. Born in Medicine Hat and enlisted in Calgary in May 1943. He died at Esquimalt on 29 December 1945.",
       "category": "birth",
       "priority": "1",
       "collections": [
@@ -7647,8 +7647,8 @@
           "profile": "/book-of-remembrance/profiles/038.html"
         }
       ],
-      "review_status": "Book of Remembrance biography audit",
-      "research_notes": "Birth date and place aligned to the live memorial profile; service context drawn from the corresponding remembrance record.",
+      "review_status": "Book of Remembrance biography audit — death date added",
+      "research_notes": "Birth narrative closes with the death date and circumstances recorded in the linked memorial entry.",
       "source_status": "profile-derived; editorially expanded",
       "date_precision": "day",
       "end_date": "1924-06-29",
@@ -7659,7 +7659,7 @@
       "id": "VP14-BIO-B002",
       "date": "1924-07-17",
       "title": "Robert Ivan Loucks Annett — birth",
-      "fact": "Born on 17 July 1924 in Edmonton, Alberta, Robert Ivan Loucks Annett later served as a Sub-Lieutenant with HMCS Athabaskan. An honour graduate of Royal Roads in 1943, with family in Consort, Alberta. Lost when Athabaskan sank in the English Channel.",
+      "fact": "Born on 17 July 1924 in Edmonton, Alberta, Robert Ivan Loucks Annett later served as a Sub-Lieutenant with HMCS Athabaskan. An honour graduate of Royal Roads in 1943, with family in Consort, Alberta. He was lost when HMCS Athabaskan sank in the English Channel on 29 April 1944.",
       "category": "birth",
       "priority": "1",
       "collections": [
@@ -7676,8 +7676,8 @@
           "profile": "/book-of-remembrance/profiles/002.html"
         }
       ],
-      "review_status": "Book of Remembrance biography audit",
-      "research_notes": "Birth date and place aligned to the live memorial profile; service context drawn from the corresponding remembrance record.",
+      "review_status": "Book of Remembrance biography audit — death date added",
+      "research_notes": "Birth narrative closes with the death date and circumstances recorded in the linked memorial entry.",
       "source_status": "profile-derived; editorially expanded",
       "date_precision": "day",
       "end_date": "1924-07-17",
@@ -7722,7 +7722,7 @@
       "id": "VP14-BIO-B043",
       "date": "1924-12-11",
       "title": "Frank Norrie Roy — birth",
-      "fact": "Born on 11 December 1924 in Calgary, Alberta, Frank Norrie Roy later served as a Steward with HMCS Shawinigan. Son of Frank and Catherine Roy of Victoria. Lost with Shawinigan in Cabot Strait.",
+      "fact": "Born on 11 December 1924 in Calgary, Alberta, Frank Norrie Roy later served as a Steward with HMCS Shawinigan. Son of Frank and Catherine Roy of Victoria. He was lost with HMCS Shawinigan in Cabot Strait on 24 November 1944.",
       "category": "birth",
       "priority": "1",
       "collections": [
@@ -7739,8 +7739,8 @@
           "profile": "/book-of-remembrance/profiles/043.html"
         }
       ],
-      "review_status": "Book of Remembrance biography audit",
-      "research_notes": "Birth date and place aligned to the live memorial profile; service context drawn from the corresponding remembrance record.",
+      "review_status": "Book of Remembrance biography audit — death date added",
+      "research_notes": "Birth narrative closes with the death date and circumstances recorded in the linked memorial entry.",
       "source_status": "profile-derived; editorially expanded",
       "date_precision": "day",
       "end_date": "1924-12-11",
@@ -7753,7 +7753,7 @@
       "id": "VP14-BIO-B042",
       "date": "1925-03-10",
       "title": "Nickoli Rogers — birth",
-      "fact": "Born on 10 March 1925 in Carbon, Alberta, Nickoli Rogers later served as a Cook with HMCS Alberni. His family lived in East Coulee, Alberta, and his wife in Halifax. Lost with Alberni in the English Channel during the Normandy campaign.",
+      "fact": "Born on 10 March 1925 in Carbon, Alberta, Nickoli Rogers later served as a Cook with HMCS Alberni. His family lived in East Coulee, Alberta, and his wife in Halifax. He was lost when HMCS Alberni was sunk in the English Channel during the Normandy campaign on 21 August 1944.",
       "category": "birth",
       "priority": "1",
       "collections": [
@@ -7770,8 +7770,8 @@
           "profile": "/book-of-remembrance/profiles/042.html"
         }
       ],
-      "review_status": "Book of Remembrance biography audit",
-      "research_notes": "Birth date and place aligned to the live memorial profile; service context drawn from the corresponding remembrance record.",
+      "review_status": "Book of Remembrance biography audit — death date added",
+      "research_notes": "Birth narrative closes with the death date and circumstances recorded in the linked memorial entry.",
       "source_status": "profile-derived; editorially expanded",
       "date_precision": "day",
       "end_date": "1925-03-10",
@@ -7784,7 +7784,7 @@
       "id": "VP14-BIO-B005",
       "date": "1925-07-29",
       "title": "Douglas John Blaylock — birth",
-      "fact": "Born on 29 July 1925 in Calgary, Alberta, Douglas John Blaylock later served as an Able Seaman with HMCS Shawinigan. His father’s grave marker in Calgary commemorates him. Father and son died less than ten months apart. Lost with Shawinigan in Cabot Strait.",
+      "fact": "Born on 29 July 1925 in Calgary, Alberta, Douglas John Blaylock later served as an Able Seaman with HMCS Shawinigan. His father’s grave marker in Calgary commemorates him. He was lost with HMCS Shawinigan in Cabot Strait on 24 November 1944.",
       "category": "birth",
       "priority": "1",
       "collections": [
@@ -7801,8 +7801,8 @@
           "profile": "/book-of-remembrance/profiles/005.html"
         }
       ],
-      "review_status": "Book of Remembrance biography audit",
-      "research_notes": "Birth date and place aligned to the live memorial profile; service context drawn from the corresponding remembrance record.",
+      "review_status": "Book of Remembrance biography audit — death date added",
+      "research_notes": "Birth narrative closes with the death date and circumstances recorded in the linked memorial entry.",
       "source_status": "profile-derived; editorially expanded",
       "date_precision": "day",
       "end_date": "1925-07-29",
@@ -7815,7 +7815,7 @@
       "id": "VP14-BIO-B014",
       "date": "1925-11-18",
       "title": "Charles Nicholas Frankin — birth",
-      "fact": "Born on 18 November 1925 in Calgary, Alberta, Charles Nicholas Frankin later served as an Air Mechanic (E) 2nd Class with HMCS Niobe. His younger brother Walter also died from illness attributable to naval service the following year.",
+      "fact": "Born on 18 November 1925 in Calgary, Alberta, Charles Nicholas Frankin later served as an Air Mechanic (E) 2nd Class with HMCS Niobe. He died in a naval vehicle accident in Scotland on 20 December 1945.",
       "category": "birth",
       "priority": "1",
       "collections": [
@@ -7832,8 +7832,8 @@
           "profile": "/book-of-remembrance/profiles/014.html"
         }
       ],
-      "review_status": "Book of Remembrance biography audit",
-      "research_notes": "Birth date and place aligned to the live memorial profile; service context drawn from the corresponding remembrance record.",
+      "review_status": "Book of Remembrance biography audit — death date added",
+      "research_notes": "Birth narrative closes with the death date and circumstances recorded in the linked memorial entry.",
       "source_status": "profile-derived; editorially expanded",
       "date_precision": "day",
       "end_date": "1925-11-18",
@@ -7846,7 +7846,7 @@
       "id": "VP14-BIO-B036",
       "date": "1925-12-18",
       "title": "Cecil Richard Moss — birth",
-      "fact": "Born on 18 December 1925 in Hanna, Alberta, Cecil Richard Moss later served as an Ordinary Seaman with HMCS Shawinigan. Son of John Bailey and Emma Blanche Moss of Calgary. Lost with Shawinigan in Cabot Strait.",
+      "fact": "Born on 18 December 1925 in Hanna, Alberta, Cecil Richard Moss later served as an Ordinary Seaman with HMCS Shawinigan. Son of John Bailey and Emma Blanche Moss of Calgary. He was lost with HMCS Shawinigan in Cabot Strait on 24 November 1944.",
       "category": "birth",
       "priority": "1",
       "collections": [
@@ -7863,8 +7863,8 @@
           "profile": "/book-of-remembrance/profiles/036.html"
         }
       ],
-      "review_status": "Book of Remembrance biography audit",
-      "research_notes": "Birth date and place aligned to the live memorial profile; service context drawn from the corresponding remembrance record.",
+      "review_status": "Book of Remembrance biography audit — death date added",
+      "research_notes": "Birth narrative closes with the death date and circumstances recorded in the linked memorial entry.",
       "source_status": "profile-derived; editorially expanded",
       "date_precision": "day",
       "end_date": "1925-12-18",
@@ -7877,7 +7877,7 @@
       "id": "VP14-BIO-B023",
       "date": "1926-10-19",
       "title": "John Moshein Irvine — birth",
-      "fact": "Born on 19 October 1926 in Bassano, Alberta, John Moshein Irvine later served as an Able Seaman with HMCS Stadacona. A former Calgary Sea Cadet known as Scotty, he served overseas and died after illness in the naval hospital at Halifax shortly after returning to Canada.",
+      "fact": "Born on 19 October 1926 in Bassano, Alberta, John Moshein Irvine later served as an Able Seaman with HMCS Stadacona. He died after illness in the naval hospital at Halifax, shortly after returning to Canada on 21 February 1946.",
       "category": "birth",
       "priority": "1",
       "collections": [
@@ -7894,8 +7894,8 @@
           "profile": "/book-of-remembrance/profiles/023.html"
         }
       ],
-      "review_status": "Book of Remembrance biography audit",
-      "research_notes": "Birth date and place aligned to the live memorial profile; service context drawn from the corresponding remembrance record.",
+      "review_status": "Book of Remembrance biography audit — death date added",
+      "research_notes": "Birth narrative closes with the death date and circumstances recorded in the linked memorial entry.",
       "source_status": "profile-derived; editorially expanded",
       "date_precision": "day",
       "end_date": "1926-10-19",
@@ -8099,7 +8099,7 @@
       "month_day": "06-09",
       "year": "1931",
       "title": "Robin Jensen Skavberg — birth",
-      "fact": "Born on 9 June 1931 in Calgary, Robin Jensen Skavberg joined the RCN in 1949 and served as an Able Seaman aboard HMCS Athabaskan during the Korean War. He was reported missing at sea in November 1951 and is commemorated at Busan.",
+      "fact": "Born on 9 June 1931 in Calgary, Robin Jensen Skavberg joined the RCN in 1949 and served as an Able Seaman aboard HMCS Athabaskan during the Korean War. He was swept overboard from HMCS Athabaskan during a snow squall off Korea on 27 November 1951.",
       "category": "birth",
       "priority": "1",
       "collections": [
@@ -8116,8 +8116,8 @@
           "profile": "/book-of-remembrance/profiles/047.html"
         }
       ],
-      "review_status": "Book of Remembrance biography audit",
-      "research_notes": "Birth date and biographical context aligned to the live memorial profile.",
+      "review_status": "Book of Remembrance biography audit — death date added",
+      "research_notes": "Birth narrative closes with the death date and circumstances recorded in the linked memorial entry.",
       "source_status": "profile-derived; editorially expanded",
       "date_precision": "day",
       "end_date": "1931-06-09",
@@ -10059,7 +10059,7 @@
       "id": "VP14-BIO-BIM003",
       "date": "1940-10-09",
       "title": "Mark Charles Anderson, MMM CD — birth",
-      "fact": "Born on 9 October 1940, Mark Charles Anderson, MMM CD, served as a Writer and became Coxswain of HMCS Tecumseh from 1979 to 1981. He received the Member of the Order of Military Merit and the Canadian Forces Decoration.",
+      "fact": "Born on 9 October 1940, Mark Charles Anderson, MMM CD, served as a Writer and became Coxswain of HMCS Tecumseh from 1979 to 1981. He received the Member of the Order of Military Merit and the Canadian Forces Decoration. He died on Christmas Day, aged 50 on 25 December 1990.",
       "category": "birth",
       "priority": "1",
       "collections": [
@@ -10077,8 +10077,8 @@
           "profile": "/book-of-remembrance/profiles/IM-003.html"
         }
       ],
-      "review_status": "Book of Remembrance biography audit",
-      "research_notes": "Birth date and biographical context taken from the live memorial profile.",
+      "review_status": "Book of Remembrance biography audit — death date added",
+      "research_notes": "Birth narrative closes with the death date and circumstances recorded in the linked memorial entry.",
       "source_status": "profile-derived; editorially expanded",
       "date_precision": "day",
       "end_date": "1940-10-09",
@@ -32922,7 +32922,7 @@
       "id": "VP14-BIO-BIM004",
       "date": "1957-01-13",
       "title": "Alan Robert Brunt, CD — birth",
-      "fact": "Born on 13 January 1957 in Prince George, Alan Robert Brunt, CD, joined the Navy as a Sonarman and Naval Acoustic Operator. During roughly 20 years of service he sailed in five HMC ships and later coached junior football in Calgary.",
+      "fact": "Born on 13 January 1957 in Prince George, Alan Robert Brunt, CD, joined the Navy as a Sonarman and Naval Acoustic Operator. During roughly 20 years of service he sailed in five HMC ships and later coached junior football in Calgary. He died following a battle with leukemia, aged 43 on 30 August 2000.",
       "category": "birth",
       "priority": "1",
       "collections": [
@@ -32940,8 +32940,8 @@
           "profile": "/book-of-remembrance/profiles/IM-004.html"
         }
       ],
-      "review_status": "Book of Remembrance biography audit",
-      "research_notes": "Birth date and biographical context taken from the live memorial profile.",
+      "review_status": "Book of Remembrance biography audit — death date added",
+      "research_notes": "Birth narrative closes with the death date and circumstances recorded in the linked memorial entry.",
       "source_status": "profile-derived; editorially expanded",
       "date_precision": "day",
       "end_date": "1957-01-13",
@@ -33502,7 +33502,7 @@
       "id": "VP14-BIO-BIM001",
       "date": "1958-07-12",
       "title": "Karen Leslie Wellis, CD — birth",
-      "fact": "Born on 12 July 1958, Karen Leslie Wellis, CD, served as a Petty Officer First Class with HMCS Tecumseh and received the Canadian Forces Decoration. Her profile records her family and Calgary commemoration.",
+      "fact": "Born on 12 July 1958, Karen Leslie Wellis, CD, served as a Petty Officer First Class with HMCS Tecumseh and received the Canadian Forces Decoration. Her profile records her family and Calgary commemoration. She died aged 37 on 2 October 1995.",
       "category": "birth",
       "priority": "1",
       "collections": [
@@ -33520,8 +33520,8 @@
           "profile": "/book-of-remembrance/profiles/IM-001.html"
         }
       ],
-      "review_status": "Book of Remembrance biography audit",
-      "research_notes": "Birth date and biographical context taken from the live memorial profile.",
+      "review_status": "Book of Remembrance biography audit — death date added",
+      "research_notes": "Birth narrative closes with the death date and circumstances recorded in the linked memorial entry.",
       "source_status": "profile-derived; editorially expanded",
       "date_precision": "day",
       "end_date": "1958-07-12",
@@ -36481,7 +36481,7 @@
       "id": "VP14-BIO-BIM005",
       "date": "1982-10-28",
       "title": "Athanasios Vassilios (Thano) Tsivos — birth",
-      "fact": "Born on 28 October 1982 in Calgary, Athanasios Vassilios (Thano) Tsivos attended local schools and joined HMCS Tecumseh’s ship’s company in 2000 at age 17. He was remembered for his love of sport, honesty and happiness.",
+      "fact": "Born on 28 October 1982 in Calgary, Athanasios Vassilios (Thano) Tsivos attended local schools and joined HMCS Tecumseh’s ship’s company in 2000 at age 17. He was remembered for his love of sport, honesty and happiness. He died following a motor-vehicle collision in Victoria, aged 19 on 27 September 2002.",
       "category": "birth",
       "priority": "1",
       "collections": [
@@ -36499,8 +36499,8 @@
           "profile": "/book-of-remembrance/profiles/IM-005.html"
         }
       ],
-      "review_status": "Book of Remembrance biography audit",
-      "research_notes": "Birth date and biographical context taken from the live memorial profile.",
+      "review_status": "Book of Remembrance biography audit — death date added",
+      "research_notes": "Birth narrative closes with the death date and circumstances recorded in the linked memorial entry.",
       "source_status": "profile-derived; editorially expanded",
       "date_precision": "day",
       "end_date": "1982-10-28",
@@ -36999,7 +36999,7 @@
       "id": "VP14-BIO-BIM002",
       "date": "1991-11-11",
       "title": "Joseph Allan (Joey) Wills — birth",
-      "fact": "Born on 11 November 1991 in Revelstoke, Joseph Allan (Joey) Wills attended Jolliet High School and McGill University. He served with HMCS Tecumseh and later worked as a water-treatment engineer.",
+      "fact": "Born on 11 November 1991 in Revelstoke, Joseph Allan (Joey) Wills attended Jolliet High School and McGill University. He served with HMCS Tecumseh and later worked as a water-treatment engineer. He died in Calgary, aged 31 on 5 November 2023.",
       "category": "birth",
       "priority": "1",
       "collections": [
@@ -37017,8 +37017,8 @@
           "profile": "/book-of-remembrance/profiles/IM-002.html"
         }
       ],
-      "review_status": "Book of Remembrance biography audit",
-      "research_notes": "Birth date and biographical context taken from the live memorial profile.",
+      "review_status": "Book of Remembrance biography audit — death date added",
+      "research_notes": "Birth narrative closes with the death date and circumstances recorded in the linked memorial entry.",
       "source_status": "profile-derived; editorially expanded",
       "date_precision": "day",
       "end_date": "1991-11-11",
@@ -39510,7 +39510,7 @@
       "graphic": "tecumseh"
     }
   ],
-  "editorial_revision": "v1.4.48: Audited birth and death coverage against all 57 Roll of Honour and related memorial profiles and five In Memoriam profiles. Added missing birth records, expanded bare birth notices with personal and service context, recorded year-only birth precision where the exact day/month is unavailable, and strengthened the five later In Memoriam death entries.",
-  "editorial_note": "September–November commissioning, recommissioning and paying-off records standardized to the established lifecycle format, including hull or unit designations, short service context, known commission/final paying-off dates, and Battle Honours in braces where applicable. Corrected HMCS Cormorant’s commission date to 10 November 1978 (1989 was a deployment date), corrected HMCS Comox’s commission date to 23 November 1938, and reclassified the erroneous HMCS Fraser 1945 paying-off entry as the ship’s loss in 1940, moving it to 28 June. Added HMCS Kingston’s final paying-off date of 3 October 2025. v1.4.44: Added 309 lifecycle records from the full named HMC ships audit, covering distinct hulls, commissioning, recommissioning and paying-off milestones, submarines, newer commissioned ships, sail training ships, the 2025 paying off of HMCS Summerside (711), and year-precision Algerine service where the official source gives no exact day. v1.4.45: Added 14 January 1943 Casablanca Conference opening and 14 January 1784 Treaty of Paris ratification with Canadian military context. Added the loss of Panamanian-flagged SS Friar Rock to 13 January 1942, correcting the proposed 14 January date based on Veterans Affairs Canada and the U-130 patrol log. v1.4.46: Expanded W. H. Mitchell’s Calgary Naval Reserve biography and HMS Foxhound/HMCS Qu’Appelle’s launch entry. Added the Queen’s Own Rifles’ 22 March preparations for Operation PLUNDER, date-specific events at Ortona, Convoy ONS-154, and the Battle of North Cape on 26 December. Corrected the 27 April 1940 HMCS Chaleur entry to describe the commissioned former RCMP patrol vessel and reclassified 21 October 1945 as the paying off of the separate Quebec NOIC shore establishment; the vessel’s tender paid off in June 1945. v1.4.47: Expanded Charles Edward Dawson’s 8 December 1943 entry with his motor-mechanic role aboard MTB 459, the boat’s operations with the 29th MTB Flotilla, its D-Day assignment, the fatal shell hit off Le Havre on 16 July 1944, and its loss in the Ostend harbour fire on 14 February 1945. Clarified that MTB 459 was a tender to HMCS Stadacona, not a commissioned RCN ship. v1.4.48: Added and expanded Book of Remembrance biographical birth/death entries for all 62 named profiles. Birth dates retain the precision recorded in the profiles; Kenneth Lloyd Keith is recorded at year precision because no exact day or month is available.",
+  "editorial_revision": "v1.4.49: Revised all 62 Book of Remembrance birth entries to conclude with the individual’s death date and known circumstances, using the linked remembrance record. Unknown or uncertain circumstances remain identified as such.",
+  "editorial_note": "September–November commissioning, recommissioning and paying-off records standardized to the established lifecycle format, including hull or unit designations, short service context, known commission/final paying-off dates, and Battle Honours in braces where applicable. Corrected HMCS Cormorant’s commission date to 10 November 1978 (1989 was a deployment date), corrected HMCS Comox’s commission date to 23 November 1938, and reclassified the erroneous HMCS Fraser 1945 paying-off entry as the ship’s loss in 1940, moving it to 28 June. Added HMCS Kingston’s final paying-off date of 3 October 2025. v1.4.44: Added 309 lifecycle records from the full named HMC ships audit, covering distinct hulls, commissioning, recommissioning and paying-off milestones, submarines, newer commissioned ships, sail training ships, the 2025 paying off of HMCS Summerside (711), and year-precision Algerine service where the official source gives no exact day. v1.4.45: Added 14 January 1943 Casablanca Conference opening and 14 January 1784 Treaty of Paris ratification with Canadian military context. Added the loss of Panamanian-flagged SS Friar Rock to 13 January 1942, correcting the proposed 14 January date based on Veterans Affairs Canada and the U-130 patrol log. v1.4.46: Expanded W. H. Mitchell’s Calgary Naval Reserve biography and HMS Foxhound/HMCS Qu’Appelle’s launch entry. Added the Queen’s Own Rifles’ 22 March preparations for Operation PLUNDER, date-specific events at Ortona, Convoy ONS-154, and the Battle of North Cape on 26 December. Corrected the 27 April 1940 HMCS Chaleur entry to describe the commissioned former RCMP patrol vessel and reclassified 21 October 1945 as the paying off of the separate Quebec NOIC shore establishment; the vessel’s tender paid off in June 1945. v1.4.47: Expanded Charles Edward Dawson’s 8 December 1943 entry with his motor-mechanic role aboard MTB 459, the boat’s operations with the 29th MTB Flotilla, its D-Day assignment, the fatal shell hit off Le Havre on 16 July 1944, and its loss in the Ostend harbour fire on 14 February 1945. Clarified that MTB 459 was a tender to HMCS Stadacona, not a commissioned RCN ship. v1.4.48: Added and expanded Book of Remembrance biographical birth/death entries for all 62 named profiles. Birth dates retain the precision recorded in the profiles; Kenneth Lloyd Keith is recorded at year precision because no exact day or month is available. v1.4.49: Revised the 62 birth-event narratives for the 57 Roll of Honour and related memorial profiles and five In Memoriam profiles so each closes with the recorded death date and known context; uncertain or unknown circumstances are stated accordingly.",
   "graphic_revision": "v1.4.11: apply approved chronological cutoff (pre-1900 = maritime heritage), institutional Naval Reserve precursor precedence after 1900, and operations versus ship facts. Robert Hampton Gray VC graphic remains a future optional addition; no facts or dates modified. v1.4.12 classification correction: five Mill Cove and Aldergrove records assigned Ships & Naval Service (naval history / ships-naval-service); historical content unchanged. v1.4.34 consolidates operations under military-operations, including Canadian-connected combat, peacekeeping, deployments and domestic operations."
 }
