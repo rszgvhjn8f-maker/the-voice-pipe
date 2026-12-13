@@ -1,5 +1,5 @@
 {
-  "version": "1.4.49",
+  "version": "1.4.50",
   "publication_status": "educational editorial edition — all 366 calendar dates covered",
   "days": {
     "01-01": [
@@ -2307,8 +2307,8 @@
       "date": "1805-10-26",
       "month_day": "10-26",
       "year": "1805",
-      "title": "Pickle carries the dispatches",
-      "fact": "Collingwood entrusts Lieutenant Lapenotière with news of Trafalgar and Nelson’s death.",
+      "title": "HMS Pickle carries the dispatches",
+      "fact": "Vice-Admiral Collingwood entrusts Lieutenant John Richards Lapenotière, commanding HMS Pickle, with the dispatches announcing victory at Trafalgar and the death of Admiral Lord Nelson. The small schooner must carry the news to Britain, a voyage commemorated in the Royal Navy tradition of Pickle Night.",
       "category": "historical feature",
       "priority": "6",
       "collections": [
@@ -2332,8 +2332,8 @@
       "date": "1805-10-28",
       "month_day": "10-28",
       "year": "1805",
-      "title": "Pickle encounters heavy seas",
-      "fact": "The schooner sacrifices armament to improve seaworthiness during the dispatch voyage.",
+      "title": "HMS Pickle encounters heavy seas",
+      "fact": "HMS Pickle encounters heavy seas while carrying the news of Trafalgar to Britain. Her crew sacrifices armament to improve seaworthiness. The episode illustrates the seamanship required to bring the dispatches home in a small sailing vessel.",
       "category": "historical feature",
       "priority": "6",
       "collections": [
@@ -2357,8 +2357,8 @@
       "date": "1805-11-02",
       "month_day": "11-02",
       "year": "1805",
-      "title": "Pickle’s crew takes to the oars",
-      "fact": "Calm conditions impede the urgent voyage to England.",
+      "title": "HMS Pickle’s crew takes to the oars",
+      "fact": "With the wind failing during the urgent voyage from Trafalgar, the crew of HMS Pickle takes to the oars. Their efforts to keep the schooner moving are part of the story commemorated at Pickle Night, a Royal Navy tradition associated with senior rates.",
       "category": "historical feature",
       "priority": "6",
       "collections": [
@@ -2382,8 +2382,8 @@
       "date": "1805-11-04",
       "month_day": "11-04",
       "year": "1805",
-      "title": "Pickle reaches Falmouth",
-      "fact": "Lapenotière begins the overland journey to London with the Trafalgar dispatches.",
+      "title": "HMS Pickle reaches Falmouth",
+      "fact": "HMS Pickle reaches Falmouth carrying news of the victory at Trafalgar and Nelson’s death. Lieutenant John Richards Lapenotière leaves the schooner and begins the urgent overland journey to the Admiralty in London, now commemorated by the Trafalgar Way.",
       "category": "historical feature",
       "priority": "6",
       "collections": [
@@ -2408,7 +2408,7 @@
       "month_day": "11-05",
       "year": "1805",
       "title": "The Trafalgar Way",
-      "fact": "Lapenotière travels across southern England carrying the official dispatches.",
+      "fact": "Lieutenant John Richards Lapenotière travels across southern England carrying the dispatches brought to Falmouth by HMS Pickle. Before electronic communications, the news of a decisive naval victory depended on a small ship, its crew and a messenger travelling by road.",
       "category": "historical feature",
       "priority": "6",
       "collections": [
@@ -2433,7 +2433,7 @@
       "month_day": "11-06",
       "year": "1805",
       "title": "News of Trafalgar reaches London",
-      "fact": "Lapenotière delivers the dispatches to the Admiralty after an urgent overland journey.",
+      "fact": "Lieutenant John Richards Lapenotière delivers the Trafalgar dispatches to the Admiralty in London. HMS Pickle has brought Britain news of both a decisive victory and the death of Nelson. The voyage is remembered at Pickle Night, traditionally associated with Royal Navy senior rates.",
       "category": "historical feature",
       "priority": "6",
       "collections": [
@@ -4012,7 +4012,7 @@
       "month_day": "05-18",
       "year": "1914",
       "title": "Royal Naval Canadian Volunteer Reserve established",
-      "fact": "The Royal Naval Canadian Volunteer Reserve (RNCVR) is established.",
+      "fact": "The Royal Naval Canadian Volunteer Reserve (RNCVR) is established during the First World War, providing a means for Canadian volunteers to serve at sea and supplement the small permanent naval service.",
       "category": "institutional history",
       "priority": "3",
       "collections": [
@@ -4906,7 +4906,7 @@
       "month_day": "04-09",
       "year": "1917",
       "title": "Vimy Ridge",
-      "fact": "All four Canadian divisions fight together to capture Vimy Ridge.",
+      "fact": "All four divisions of the Canadian Corps fight together at Vimy Ridge in France. The capture of the heavily defended ridge becomes a defining event in Canadian military history and is commemorated by the Canadian National Vimy Memorial.",
       "category": "military history",
       "priority": "5",
       "collections": [
@@ -4958,7 +4958,7 @@
       "month_day": "04-12",
       "year": "1917",
       "title": "Vimy Ridge secured",
-      "fact": "Canadian forces complete the capture of the ridge.",
+      "fact": "Canadian forces complete the capture of Vimy Ridge after the offensive that began on 9 April. The battle brought all four Canadian divisions together and the ridge later became the site of Canada’s national memorial to its First World War dead in France.",
       "category": "military history",
       "priority": "5",
       "collections": [
@@ -5461,7 +5461,7 @@
       "month_day": "12-16",
       "year": "1917",
       "title": "Joseph Marcel Bodeux — birth",
-      "fact": "Born on 16 December 1917 in Calgary, Alberta, Joseph Marcel Bodeux was the eldest of four sons of Belgian-born parents. He spoke English and French, served in the militia and worked as a Canadian Pacific Railway boilermaker’s helper before enlisting through HMCS Tecumseh. He later served as a Signalman with HMCS Guysborough. He was lost when HMCS Guysborough was reportedly torpedoed in the Bay of Biscay on 18 March 1945.",
+      "fact": "Born on 16 December 1917 in Calgary, Alberta, Joseph Marcel Bodeux was the eldest of four sons of Belgian-born parents. He spoke English and French, served in the militia and worked as a Canadian Pacific Railway boilermaker’s helper before enlisting through HMCS Tecumseh. He later served as a Signalman with HMCS Guysborough. He was lost when HMCS Guysborough was torpedoed in the Bay of Biscay on 18 March 1945.",
       "category": "birth",
       "priority": "1",
       "collections": [
@@ -5919,7 +5919,7 @@
       "month_day": "11-11",
       "year": "1918",
       "title": "Armistice",
-      "fact": "The armistice ends fighting on the Western Front.",
+      "fact": "The armistice ends fighting on the Western Front. The date becomes the foundation of Remembrance Day in Canada, an annual occasion to remember those who died in military service.",
       "category": "military history",
       "priority": "5",
       "collections": [
@@ -6957,7 +6957,7 @@
       "month_day": "04-19",
       "year": "1922",
       "title": "Walter Hose proposes a reserve-based navy",
-      "fact": "Commodore Walter Hose submits a plan to sustain Canada’s naval service through a reserve force.",
+      "fact": "Commodore Walter Hose proposes sustaining Canada’s naval service through a reserve force. His approach helps lay the foundation for a nationwide Naval Reserve, bringing naval training to inland communities such as Calgary.",
       "category": "naval history",
       "priority": "3",
       "collections": [
@@ -7448,7 +7448,7 @@
       "id": "VP14-BIO-B004",
       "date": "1924-03-28",
       "title": "Robert John Bishop — birth",
-      "fact": "Born on 28 March 1924 in Drumheller, Alberta, Robert John Bishop later served as a Signalman with HMCS Guysborough. Son of Albert and Hannah Bishop of Calgary. He was lost when HMCS Guysborough was reportedly torpedoed in the Bay of Biscay on 18 March 1945.",
+      "fact": "Born on 28 March 1924 in Drumheller, Alberta, Robert John Bishop later served as a Signalman with HMCS Guysborough. Son of Albert and Hannah Bishop of Calgary. He was lost when HMCS Guysborough was torpedoed in the Bay of Biscay on 18 March 1945.",
       "category": "birth",
       "priority": "1",
       "collections": [
@@ -8012,7 +8012,7 @@
       "month_day": "07-11",
       "year": "1930",
       "title": "HMCS Saguenay launches at Portsmouth",
-      "fact": "The destroyer HMCS Saguenay (D59, later I79) launches at Portsmouth.",
+      "fact": "The destroyer HMCS Saguenay (D59, later I79) launches at Portsmouth. This marks a stage in the construction of a warship intended for fleet escort duties.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -8040,7 +8040,7 @@
       "month_day": "10-10",
       "year": "1930",
       "title": "HMCS Skeena (D59 later I59) is launched",
-      "fact": "The destroyer HMCS Skeena (D59 later I59) is launched in Portsmouth, Great Britain.",
+      "fact": "The destroyer HMCS Skeena (D59 later I59) is launched in Portsmouth, Great Britain. This marks a stage in the construction of a warship intended for fleet escort duties.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -8239,7 +8239,7 @@
       "month_day": "08-21",
       "year": "1933",
       "title": "HMS Foxhound (later HMCS Qu’Appelle) is laid down",
-      "fact": "The River-class destroyer HMS Foxhound, later transferred to Canada as HMCS Qu’Appelle (H69), is laid down.",
+      "fact": "The River-class destroyer HMS Foxhound, later transferred to Canada as HMCS Qu’Appelle (H69), is laid down. This marks a stage in the construction of a warship intended for fleet escort duties.",
       "category": "ship lifecycle",
       "priority": "3",
       "collections": [
@@ -8387,7 +8387,7 @@
       "month_day": "11-18",
       "year": "1935",
       "title": "Arthur James Deeves joins Calgary Division",
-      "fact": "Arthur James Deeves joins Calgary Division. Arthur Deeves enlisted as a bugler.",
+      "fact": "Arthur James Deeves joins Calgary Division. Arthur Deeves enlisted as a bugler. He was lost when HMCS Ottawa was torpedoed during Atlantic convoy escort on 13 September 1942.",
       "category": "service",
       "priority": "1",
       "collections": [
@@ -8418,7 +8418,7 @@
       "month_day": "07-26",
       "year": "1936",
       "title": "Vimy Memorial unveiled",
-      "fact": "The Canadian National Vimy Memorial is unveiled in France.",
+      "fact": "The Canadian National Vimy Memorial is unveiled in France. Built on the ridge captured by the Canadian Corps in April 1917, it commemorates Canadians who served in the First World War and bears the names of those who died in France without a known grave.",
       "category": "military history",
       "priority": "5",
       "collections": [
@@ -8473,7 +8473,7 @@
       "month_day": "01-05",
       "year": "1937",
       "title": "Arthur James Deeves enters continuous RCN service",
-      "fact": "Arthur James Deeves enters continuous RCN service. Began a seven-year engagement.",
+      "fact": "Arthur James Deeves enters continuous RCN service. Began a seven-year engagement. He was lost when HMCS Ottawa was torpedoed during Atlantic convoy escort on 13 September 1942.",
       "category": "service",
       "priority": "1",
       "collections": [
@@ -9787,7 +9787,7 @@
       "month_day": "08-03",
       "year": "1940",
       "title": "John Edmund Diamond called to active service",
-      "fact": "John Edmund Diamond called to active service. Proceeded to Stadacona.",
+      "fact": "John Edmund Diamond called to active service. Proceeded to Stadacona. The crash’s precise cause remains undetermined; he died following a Fleet Air Arm training flight near Porton on 10 July 1942.",
       "category": "service",
       "priority": "1",
       "collections": [
@@ -10149,7 +10149,7 @@
       "month_day": "10-19",
       "year": "1940",
       "title": "HMCS Bras D'or",
-      "fact": "The auxiliary minesweeper HMCS Bras D'or ((J06) disappears in the Gulf of St. Lawrence.",
+      "fact": "The auxiliary minesweeper HMCS Bras D'or (J06) disappears in the Gulf of St. Lawrence.",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -10177,7 +10177,7 @@
       "month_day": "10-22",
       "year": "1940",
       "title": "Remembering Mike Laak",
-      "fact": "Leading Seaman Mike Laak died aged 24 while serving with HMCS Margaree. His family lived in Kelowna. Lost when Margaree collided with Port Fairy during Atlantic convoy operations.",
+      "fact": "Leading Seaman Mike Laak died aged 24 while serving with HMCS Margaree. His family lived in Kelowna. Lost when HMCS Margaree collided with Port Fairy during Atlantic convoy operations.",
       "category": "remembrance",
       "priority": "1",
       "collections": [
@@ -12669,7 +12669,7 @@
       "month_day": "11-30",
       "year": "1941",
       "title": "Arthur James Deeves recommended for warrant rank",
-      "fact": "Arthur James Deeves recommended for warrant rank. Recommendation, not appointment.",
+      "fact": "Arthur James Deeves is recommended for warrant rank, a milestone in his naval career after joining the Calgary Division as a bugler and entering continuous Royal Canadian Navy service.",
       "category": "service",
       "priority": "1",
       "collections": [
@@ -12700,7 +12700,7 @@
       "month_day": "12-01",
       "year": "1941",
       "title": "John Edmund Diamond graduates flying training",
-      "fact": "John Edmund Diamond graduates flying training. Graduated and commissioned as Sub-Lieutenant.",
+      "fact": "John Edmund Diamond graduates flying training. Graduated and commissioned as Sub-Lieutenant. The crash’s precise cause remains undetermined; he died following a Fleet Air Arm training flight near Porton on 10 July 1942.",
       "category": "service",
       "priority": "1",
       "collections": [
@@ -13040,7 +13040,7 @@
       "month_day": "02-10",
       "year": "1942",
       "title": "Remembering John Anderson",
-      "fact": "Steward John Anderson died aged 24 while serving with HMCS Spikenard. Worked at Picardy’s in Calgary before joining the RCNVR. Lost when Spikenard was sunk during Atlantic convoy escort.",
+      "fact": "Steward John Anderson died aged 24 while serving with HMCS Spikenard. Worked at Picardy’s in Calgary before joining the RCNVR. Lost when HMCS Spikenard was sunk during Atlantic convoy escort.",
       "category": "remembrance",
       "priority": "1",
       "collections": [
@@ -13212,7 +13212,7 @@
       "month_day": "03-25",
       "year": "1942",
       "title": "Donald Oswald Hill enlists in Calgary",
-      "fact": "Donald Oswald Hill enlists in Calgary. Donald Hill joined the Navy.",
+      "fact": "Donald Oswald Hill enlists in Calgary, beginning his naval service during the Second World War. His service is commemorated in the HMCS Tecumseh Book of Remembrance.",
       "category": "service",
       "priority": "1",
       "collections": [
@@ -13558,7 +13558,7 @@
       "month_day": "05-12",
       "year": "1942",
       "title": "John Edmund Diamond promoted Lieutenant",
-      "fact": "John Edmund Diamond promoted Lieutenant. Transferred to 753 Squadron.",
+      "fact": "John Edmund Diamond promoted Lieutenant. Transferred to 753 Squadron. The crash’s precise cause remains undetermined; he died following a Fleet Air Arm training flight near Porton on 10 July 1942.",
       "category": "service",
       "priority": "1",
       "collections": [
@@ -13780,7 +13780,7 @@
       "month_day": "07-20",
       "year": "1942",
       "title": "Charles Edward Dawson enlists at Tecumseh",
-      "fact": "Charles Edward Dawson enlists at Tecumseh. Charles Dawson entered naval service.",
+      "fact": "Charles Edward Dawson enlists at Tecumseh. Charles Dawson entered naval service. He was killed when a shore-battery shell hit MTB 459’s engine room during coastal operations off Le Havre on 16 July 1944.",
       "category": "service",
       "priority": "1",
       "collections": [
@@ -14360,7 +14360,7 @@
       "month_day": "09-13",
       "year": "1942",
       "title": "Remembering Arthur James Deeves",
-      "fact": "Leading Telegraphist Arthur James Deeves died aged 24 while serving with HMCS Ottawa. Joined Calgary’s RCNVR as a bugler in 1935 and later became a regular Navy telegraphist. Lost when Ottawa was torpedoed on Atlantic convoy duty.",
+      "fact": "Leading Telegraphist Arthur James Deeves died aged 24 while serving with HMCS Ottawa. Joined Calgary’s RCNVR as a bugler in 1935 and later became a regular Navy telegraphist. Lost when HMCS Ottawa was torpedoed on Atlantic convoy duty.",
       "category": "remembrance",
       "priority": "1",
       "collections": [
@@ -14558,7 +14558,7 @@
       "month_day": "11-15",
       "year": "1942",
       "title": "Charles Edward Dawson rated Motor Mechanic",
-      "fact": "Charles Edward Dawson rated Motor Mechanic. Qualified in the electrical trade.",
+      "fact": "Charles Edward Dawson rated Motor Mechanic. Qualified in the electrical trade. He was killed when a shore-battery shell hit MTB 459’s engine room during coastal operations off Le Havre on 16 July 1944.",
       "category": "service",
       "priority": "1",
       "collections": [
@@ -15306,7 +15306,7 @@
       "month_day": "03-22",
       "year": "1943",
       "title": "Ronald Ewing Dunlop enlists in Calgary",
-      "fact": "Ronald Ewing Dunlop enlists in Calgary. Joined the Calgary Division RCNVR.",
+      "fact": "Ronald Ewing Dunlop enlists in Calgary. Joined the Calgary Division RCNVR. He was lost when HMCS Esquimalt was torpedoed off Halifax by U-190 on 16 April 1945.",
       "category": "service",
       "priority": "1",
       "collections": [
@@ -15377,7 +15377,7 @@
       "month_day": "04-01",
       "year": "1943",
       "title": "Ronald Ewing Dunlop begins active service",
-      "fact": "Ronald Ewing Dunlop begins active service. Entered active naval service.",
+      "fact": "Ronald Ewing Dunlop begins active service. Entered active naval service. He was lost when HMCS Esquimalt was torpedoed off Halifax by U-190 on 16 April 1945.",
       "category": "service",
       "priority": "1",
       "collections": [
@@ -15588,7 +15588,7 @@
       "month_day": "05-25",
       "year": "1943",
       "title": "Frederick James Moyer enlists in Calgary",
-      "fact": "Frederick James Moyer enlists in Calgary. Frederick Moyer joined the Navy.",
+      "fact": "Frederick James Moyer enlists in Calgary. Frederick Moyer joined the Navy. He died at Esquimalt on 29 December 1945.",
       "category": "service",
       "priority": "1",
       "collections": [
@@ -17840,7 +17840,7 @@
       "month_day": "04-01",
       "year": "1944",
       "title": "Ronald Ewing Dunlop confirmed Motor Mechanic",
-      "fact": "Ronald Ewing Dunlop confirmed Motor Mechanic. Confirmed in his trade.",
+      "fact": "Ronald Ewing Dunlop confirmed Motor Mechanic. Confirmed in his trade. He was lost when HMCS Esquimalt was torpedoed off Halifax by U-190 on 16 April 1945.",
       "category": "service",
       "priority": "1",
       "collections": [
@@ -18065,7 +18065,7 @@
       "month_day": "04-29",
       "year": "1944",
       "title": "Remembering Robert Ivan Loucks Annett",
-      "fact": "Sub-Lieutenant Robert Ivan Loucks Annett died aged 19 while serving with HMCS Athabaskan. An honour graduate of Royal Roads in 1943, with family in Consort, Alberta. Lost when Athabaskan sank in the English Channel.",
+      "fact": "Sub-Lieutenant Robert Ivan Loucks Annett died aged 19 while serving with HMCS Athabaskan. An honour graduate of Royal Roads in 1943, with family in Consort, Alberta. Lost when HMCS Athabaskan sank in the English Channel.",
       "category": "remembrance",
       "priority": "1",
       "collections": [
@@ -18096,7 +18096,7 @@
       "month_day": "04-29",
       "year": "1944",
       "title": "Remembering Mekkel George Lind",
-      "fact": "Petty Officer Stoker Mekkel George Lind died aged 28 while serving with HMCS Athabaskan. Son of Jorgen and Helga Lind of Innisfail. Lost when Athabaskan sank in the English Channel.",
+      "fact": "Petty Officer Stoker Mekkel George Lind died aged 28 while serving with HMCS Athabaskan. Son of Jorgen and Helga Lind of Innisfail. Lost when HMCS Athabaskan sank in the English Channel.",
       "category": "remembrance",
       "priority": "1",
       "collections": [
@@ -18795,7 +18795,7 @@
       "month_day": "06-06",
       "year": "1944",
       "title": "D-Day — Canadian coastal forces",
-      "fact": "The 29th MTB Flotilla supported the Normandy landings.",
+      "fact": "The 29th Motor Torpedo Boat Flotilla supports the Normandy landings. These small, fast coastal craft contribute to the naval effort protecting the invasion and its supply routes, a role that links Canadian coastal forces to the liberation of occupied Europe.",
       "category": "operations",
       "priority": "1",
       "collections": [
@@ -18836,7 +18836,7 @@
       "month_day": "06-06",
       "year": "1944",
       "title": "D-Day",
-      "fact": "Canadian sailors, soldiers and aircrew participate in the Normandy landings.",
+      "fact": "Canadian sailors, soldiers and aircrew participate in the Normandy landings, the Allied operation to establish a foothold in occupied France. Canadian naval forces help escort the invasion fleet and support the landings, while Canadian troops assault Juno Beach.",
       "category": "military history",
       "priority": "5",
       "collections": [
@@ -19548,7 +19548,7 @@
       "month_day": "07-19",
       "year": "1944",
       "title": "Remembering William Steven Tupkal",
-      "fact": "Radio Artificer 5th Class William Steven Tupkal died aged 22 while serving with HMCS Tecumseh. Son of Steve and Mary Tupkal of High River. Served at Tecumseh and reportedly died of natural causes in a Calgary hospital.",
+      "fact": "Radio Artificer 5th Class William Steven Tupkal died aged 22 while serving with HMCS Tecumseh. Son of Steve and Mary Tupkal of High River. Served at Tecumseh and died of natural causes in a Calgary hospital.",
       "category": "remembrance",
       "priority": "1",
       "collections": [
@@ -21865,7 +21865,7 @@
       "month_day": "12-04",
       "year": "1944",
       "title": "Ronald Ewing Dunlop joins Esquimalt",
-      "fact": "Ronald Ewing Dunlop joins Esquimalt. Joined during refit.",
+      "fact": "Ronald Ewing Dunlop joins Esquimalt. Joined during refit. He was lost when HMCS Esquimalt was torpedoed off Halifax by U-190 on 16 April 1945.",
       "category": "service",
       "priority": "1",
       "collections": [
@@ -22378,7 +22378,7 @@
       "month_day": "03-18",
       "year": "1945",
       "title": "Remembering Robert John Bishop",
-      "fact": "Signalman Robert John Bishop died aged 20 while serving with HMCS Guysborough. Son of Albert and Hannah Bishop of Calgary. Lost when Guysborough was reportedly torpedoed in the Bay of Biscay.",
+      "fact": "Signalman Robert John Bishop died aged 20 while serving with HMCS Guysborough. Son of Albert and Hannah Bishop of Calgary. Lost when HMCS Guysborough was torpedoed in the Bay of Biscay.",
       "category": "remembrance",
       "priority": "1",
       "collections": [
@@ -22409,7 +22409,7 @@
       "month_day": "03-18",
       "year": "1945",
       "title": "Remembering Joseph Marcel Bodeux",
-      "fact": "Signalman Joseph Marcel Bodeux died aged 27 while serving with HMCS Guysborough. Born and enlisted in Calgary. Lost when Guysborough was reportedly torpedoed in the Bay of Biscay.",
+      "fact": "Signalman Joseph Marcel Bodeux died aged 27 while serving with HMCS Guysborough. Born and enlisted in Calgary. Lost when HMCS Guysborough was torpedoed in the Bay of Biscay.",
       "category": "remembrance",
       "priority": "1",
       "collections": [
@@ -30317,7 +30317,7 @@
       "month_day": "07-05",
       "year": "1950",
       "title": "HMCS Athabaskan — deployment",
-      "fact": "The destroyers HMCS Athabaskan (219), HMCS Cayuga (218) and HMCS Sioux (225) sail for their first tour of duty in United Nations Korean operations.",
+      "fact": "The destroyers HMCS Athabaskan (219), HMCS Cayuga (218) and HMCS Sioux (225) sail for their first tour of duty in United Nations Korean operations. Canadian destroyers contributed to the United Nations naval effort through patrols, blockade duties and support to forces ashore.",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -30426,7 +30426,7 @@
       "month_day": "11-25",
       "year": "1950",
       "title": "HMCS Nootka (213) sails for Korean service",
-      "fact": "The destroyer HMCS Nootka (213) sails for her first tour of duty in United Nations Korean operations.",
+      "fact": "The destroyer HMCS Nootka (213) sails for her first tour of duty in United Nations Korean operations. Canadian destroyers contributed to the United Nations naval effort through patrols, blockade duties and support to forces ashore.",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -30512,7 +30512,7 @@
       "month_day": "01-22",
       "year": "1951",
       "title": "HMCS Huron — deployment",
-      "fact": "The Tribal class destroyer HMCS Huron (G24 and later 216) sails for her first of two tours of duty in United Nations Korean operations.",
+      "fact": "The Tribal class destroyer HMCS Huron (G24 and later 216) sails for her first of two tours of duty in United Nations Korean operations. Canadian destroyers contributed to the United Nations naval effort through patrols, blockade duties and support to forces ashore.",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -30567,7 +30567,7 @@
       "month_day": "04-08",
       "year": "1951",
       "title": "HMCS Sioux — deployment",
-      "fact": "The “V” Class destroyer HMCS Sioux (225) sails for her second tour of duty in the United Nations Korean operations.",
+      "fact": "The “V” Class destroyer HMCS Sioux (225) sails for her second tour of duty in the United Nations Korean operations. Canadian destroyers contributed to the United Nations naval effort through patrols, blockade duties and support to forces ashore.",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -30622,7 +30622,7 @@
       "month_day": "04-22",
       "year": "1951",
       "title": "Kapyong",
-      "fact": "The Battle of Kapyong begins during the Korean War.",
+      "fact": "The Battle of Kapyong begins during the Korean War. Canadian infantry of the 2nd Battalion, Princess Patricia’s Canadian Light Infantry, helps defend a key position against a Chinese offensive, becoming one of Canada’s best-known actions of the war.",
       "category": "military history",
       "priority": "5",
       "collections": [
@@ -30676,7 +30676,7 @@
       "month_day": "08-02",
       "year": "1951",
       "title": "HMCS Athabaskan (219) sails for second Korean tour",
-      "fact": "The destroyer HMCS Athabaskan (219) sails for her second tour of duty in United Nations Korean operations.",
+      "fact": "The destroyer HMCS Athabaskan (219) sails for her second tour of duty in United Nations Korean operations. Canadian destroyers contributed to the United Nations naval effort through patrols, blockade duties and support to forces ashore.",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -30791,7 +30791,7 @@
       "month_day": "12-30",
       "year": "1951",
       "title": "HMCS Nootka — deployment",
-      "fact": "The Tribal class destroyer HMCS Nootka (213) sails for her second and final tour of duty in United Nations Korean operations.",
+      "fact": "The Tribal class destroyer HMCS Nootka (213) sails for her second and final tour of duty in United Nations Korean operations. Canadian destroyers contributed to the United Nations naval effort through patrols, blockade duties and support to forces ashore.",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -30819,7 +30819,7 @@
       "month_day": "04-21",
       "year": "1952",
       "title": "HMCS Iroquois — deployment",
-      "fact": "The Tribal class destroyer HMCS Iroquois (217) sails for her first tour of duty in United Nations Korean operations.",
+      "fact": "The Tribal class destroyer HMCS Iroquois (217) sails for her first tour of duty in United Nations Korean operations. Canadian destroyers contributed to the United Nations naval effort through patrols, blockade duties and support to forces ashore.",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -30847,7 +30847,7 @@
       "month_day": "05-25",
       "year": "1952",
       "title": "HMCS Crusader (228) sails for Korean service",
-      "fact": "The destroyer HMCS Crusader (228) sails for her first tour of duty in United Nations Korean operations.",
+      "fact": "The destroyer HMCS Crusader (228) sails for her first tour of duty in United Nations Korean operations. Canadian destroyers contributed to the United Nations naval effort through patrols, blockade duties and support to forces ashore.",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -31078,7 +31078,7 @@
       "month_day": "10-29",
       "year": "1952",
       "title": "HMCS Athabaskan — deployment",
-      "fact": "The destroyer HMCS Athabaskan (219) sails for her third and final tour of duty in United Nations Korean operations.",
+      "fact": "The destroyer HMCS Athabaskan (219) sails for her third and final tour of duty in United Nations Korean operations. Canadian destroyers contributed to the United Nations naval effort through patrols, blockade duties and support to forces ashore.",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -31169,7 +31169,7 @@
       "month_day": "04-29",
       "year": "1953",
       "title": "HMCS Huron — deployment",
-      "fact": "The Tribal class destroyer HMCS Huron (224) sails for her second tour of duty in United Nations Korean operations.",
+      "fact": "The Tribal class destroyer HMCS Huron (224) sails for her second tour of duty in United Nations Korean operations. Canadian destroyers contributed to the United Nations naval effort through patrols, blockade duties and support to forces ashore.",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -31315,7 +31315,7 @@
       "month_day": "09-27",
       "year": "1953",
       "title": "HMCS Labrador completes Northwest Passage voyage",
-      "fact": "HMCS Labrador reportedly completes its Northwest Passage voyage at Esquimalt.",
+      "fact": "HMCS Labrador completes its Northwest Passage voyage at Esquimalt.",
       "category": "historical event",
       "priority": "4",
       "collections": [
@@ -31343,7 +31343,7 @@
       "month_day": "10-18",
       "year": "1953",
       "title": "HMCS Crusader — deployment",
-      "fact": "The destroyer HMCS Crusader ((228) sails for her second and final tour of duty in United Nations Korean operations.",
+      "fact": "The destroyer HMCS Crusader (228) sails for her second and final tour of duty in United Nations Korean operations. Canadian destroyers contributed to the United Nations naval effort through patrols, blockade duties and support to forces ashore.",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -31371,7 +31371,7 @@
       "month_day": "11-25",
       "year": "1953",
       "title": "HMCS Cayuga (218) sails for final Korean tour",
-      "fact": "The destroyer HMCS Cayuga (218) sails for her third and final tour of duty in United Nations Korean operations.",
+      "fact": "The destroyer HMCS Cayuga (218) sails for her third and final tour of duty in United Nations Korean operations. Canadian destroyers contributed to the United Nations naval effort through patrols, blockade duties and support to forces ashore.",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -31519,7 +31519,7 @@
       "month_day": "12-14",
       "year": "1953",
       "title": "HMCS Athabaskan",
-      "fact": "The Tribal class destroyer HMCS Athabaskan (219) returns from her third and final tour of duty in United Nations Korean operations.",
+      "fact": "The Tribal class destroyer HMCS Athabaskan (219) returns from her third and final tour of duty in United Nations Korean operations. Canadian destroyers contributed to the United Nations naval effort through patrols, blockade duties and support to forces ashore.",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -31836,7 +31836,7 @@
       "month_day": "07-01",
       "year": "1954",
       "title": "HMCS Iroquois — deployment",
-      "fact": "The destroyer HMCS Iroquois (217) sails for her third and final tour of duty in United Nations Korean operations.",
+      "fact": "The destroyer HMCS Iroquois (217) sails for her third and final tour of duty in United Nations Korean operations. Canadian destroyers contributed to the United Nations naval effort through patrols, blockade duties and support to forces ashore.",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -31864,7 +31864,7 @@
       "month_day": "08-01",
       "year": "1954",
       "title": "HMCS Huron (216) sails for final Korean tour",
-      "fact": "The destroyer HMCS Huron (216) sails for her third and final tour of duty in United Nations Korean operations.",
+      "fact": "The destroyer HMCS Huron (216) sails for her third and final tour of duty in United Nations Korean operations. Canadian destroyers contributed to the United Nations naval effort through patrols, blockade duties and support to forces ashore.",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -32062,7 +32062,7 @@
       "month_day": "11-07",
       "year": "1954",
       "title": "HMCS Sioux — deployment",
-      "fact": "The destroyer HMCS Sioux (R64 later 225) sails for her third and final tour of duty in United Nations Korean operations.",
+      "fact": "The destroyer HMCS Sioux (R64 later 225) sails for her third and final tour of duty in United Nations Korean operations. Canadian destroyers contributed to the United Nations naval effort through patrols, blockade duties and support to forces ashore.",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -32180,7 +32180,7 @@
       "month_day": "12-26",
       "year": "1954",
       "title": "HMCS Huron and Iroquois begin homeward voyage",
-      "fact": "The Canadian destroyers HMCS Huron and HMCS Iroquois are reported departing for Halifax following Far East service.",
+      "fact": "The Canadian destroyers HMCS Huron and HMCS Iroquois depart for Halifax following Far East service.",
       "category": "ship history",
       "priority": "2",
       "collections": [
@@ -33116,7 +33116,7 @@
       "month_day": "08-22",
       "year": "1957",
       "title": "First CS2F Tracker joins the fleet",
-      "fact": "The first CS2F Tracker anti-submarine warfare aircraft joins the fleet.",
+      "fact": "The first CS2F Tracker joins the Royal Canadian Navy fleet. Built in Canada, the twin-engine aircraft provides carrier-based anti-submarine search capability, combining sensors and endurance to locate submarines beyond the reach of a ship’s own sensors.",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -33961,7 +33961,7 @@
       "month_day": "01-14",
       "year": "1960",
       "title": "HMCS Qu’Appelle (DDE 264) is laid down",
-      "fact": "The Mackenzie-class destroyer escort HMCS Qu’Appelle (DDE 264) is laid down.",
+      "fact": "The Mackenzie-class destroyer escort HMCS Qu’Appelle (DDE 264) is laid down. This marks a stage in the construction of a warship intended for fleet escort duties.",
       "category": "ship lifecycle",
       "priority": "3",
       "collections": [
@@ -34106,7 +34106,7 @@
       "month_day": "05-02",
       "year": "1962",
       "title": "HMCS Qu’Appelle (DDE 264) is launched",
-      "fact": "The Mackenzie-class destroyer escort HMCS Qu’Appelle (DDE 264) is launched.",
+      "fact": "The Mackenzie-class destroyer escort HMCS Qu’Appelle (DDE 264) is launched. This marks a stage in the construction of a warship intended for fleet escort duties.",
       "category": "ship lifecycle",
       "priority": "3",
       "collections": [
@@ -34899,7 +34899,7 @@
       "month_day": "02-15",
       "year": "1965",
       "title": "Canada’s new flag replaces naval ensigns",
-      "fact": "The new Canadian flag replaces the previous naval ensigns at RCN ships and establishments.",
+      "fact": "The new Canadian maple leaf flag replaces the previous naval ensigns aboard Royal Canadian Navy ships and at shore establishments. Until this transition, the RCN had flown the British White Ensign, reflecting its Royal Navy heritage. The change gives Canadian warships a distinctly Canadian national flag.",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -36311,7 +36311,7 @@
       "month_day": "01-21",
       "year": "1975",
       "title": "HMCS Assiniboine — rescue operation",
-      "fact": "The St. Laurent class destroyer HMCS Assiniboine (234) rescues eight crewmembers from the merchant ship Barman 100 miles southeast of Yarmouth, Nova Scotia. Flag of the Canadian Naval Board.",
+      "fact": "The St. Laurent-class destroyer HMCS Assiniboine (234) rescues eight crew members from the merchant ship Barman 100 miles southeast of Yarmouth, Nova Scotia. The rescue illustrates the peacetime role of naval vessels in assisting mariners in distress.",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -36590,7 +36590,7 @@
       "month_day": "09-28",
       "year": "1985",
       "title": "Sod-turning for the new Tecumseh",
-      "fact": "The official sod-turning ceremony takes place for the new 66,000-square-foot building, reported to cost $5.2 million.",
+      "fact": "The official sod-turning ceremony takes place for the new 66,000-square-foot building, costing $5.2 million.",
       "category": "institutional history",
       "priority": "1",
       "collections": [
@@ -36651,7 +36651,7 @@
       "month_day": "03-01",
       "year": "1987",
       "title": "New HMCS Tecumseh building commissioned",
-      "fact": "HMCS Tecumseh’s replacement building is officially commissioned.",
+      "fact": "HMCS Tecumseh’s replacement building is officially commissioned in Calgary. The new shore establishment provides a permanent home for the city’s Naval Reserve, supporting training, administration and the preparation of sailors for service with the fleet.",
       "category": "institutional history",
       "priority": "1",
       "collections": [
@@ -39510,7 +39510,7 @@
       "graphic": "tecumseh"
     }
   ],
-  "editorial_revision": "v1.4.49: Revised all 62 Book of Remembrance birth entries to conclude with the individual’s death date and known circumstances, using the linked remembrance record. Unknown or uncertain circumstances remain identified as such.",
+  "editorial_revision": "v1.4.50: targeted narrative expansion, HMS Pickle series, unnecessary qualifier cleanup, and selected ship nomenclature and extraction corrections. Calendar index retained.",
   "editorial_note": "September–November commissioning, recommissioning and paying-off records standardized to the established lifecycle format, including hull or unit designations, short service context, known commission/final paying-off dates, and Battle Honours in braces where applicable. Corrected HMCS Cormorant’s commission date to 10 November 1978 (1989 was a deployment date), corrected HMCS Comox’s commission date to 23 November 1938, and reclassified the erroneous HMCS Fraser 1945 paying-off entry as the ship’s loss in 1940, moving it to 28 June. Added HMCS Kingston’s final paying-off date of 3 October 2025. v1.4.44: Added 309 lifecycle records from the full named HMC ships audit, covering distinct hulls, commissioning, recommissioning and paying-off milestones, submarines, newer commissioned ships, sail training ships, the 2025 paying off of HMCS Summerside (711), and year-precision Algerine service where the official source gives no exact day. v1.4.45: Added 14 January 1943 Casablanca Conference opening and 14 January 1784 Treaty of Paris ratification with Canadian military context. Added the loss of Panamanian-flagged SS Friar Rock to 13 January 1942, correcting the proposed 14 January date based on Veterans Affairs Canada and the U-130 patrol log. v1.4.46: Expanded W. H. Mitchell’s Calgary Naval Reserve biography and HMS Foxhound/HMCS Qu’Appelle’s launch entry. Added the Queen’s Own Rifles’ 22 March preparations for Operation PLUNDER, date-specific events at Ortona, Convoy ONS-154, and the Battle of North Cape on 26 December. Corrected the 27 April 1940 HMCS Chaleur entry to describe the commissioned former RCMP patrol vessel and reclassified 21 October 1945 as the paying off of the separate Quebec NOIC shore establishment; the vessel’s tender paid off in June 1945. v1.4.47: Expanded Charles Edward Dawson’s 8 December 1943 entry with his motor-mechanic role aboard MTB 459, the boat’s operations with the 29th MTB Flotilla, its D-Day assignment, the fatal shell hit off Le Havre on 16 July 1944, and its loss in the Ostend harbour fire on 14 February 1945. Clarified that MTB 459 was a tender to HMCS Stadacona, not a commissioned RCN ship. v1.4.48: Added and expanded Book of Remembrance biographical birth/death entries for all 62 named profiles. Birth dates retain the precision recorded in the profiles; Kenneth Lloyd Keith is recorded at year precision because no exact day or month is available. v1.4.49: Revised the 62 birth-event narratives for the 57 Roll of Honour and related memorial profiles and five In Memoriam profiles so each closes with the recorded death date and known context; uncertain or unknown circumstances are stated accordingly.",
   "graphic_revision": "v1.4.11: apply approved chronological cutoff (pre-1900 = maritime heritage), institutional Naval Reserve precursor precedence after 1900, and operations versus ship facts. Robert Hampton Gray VC graphic remains a future optional addition; no facts or dates modified. v1.4.12 classification correction: five Mill Cove and Aldergrove records assigned Ships & Naval Service (naval history / ships-naval-service); historical content unchanged. v1.4.34 consolidates operations under military-operations, including Canadian-connected combat, peacekeeping, deployments and domestic operations."
 }
