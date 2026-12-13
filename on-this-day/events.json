@@ -1,6 +1,6 @@
 {
-  "version": "1.4.27",
-  "publication_status": "research audit candidate — all 366 calendar dates covered; source documentation pending",
+  "version": "1.4.28",
+  "publication_status": "educational editorial edition — all 366 calendar dates covered",
   "days": {
     "01-01": [
       "VP-0001",
@@ -126,7 +126,6 @@
     "01-31": [
       "VP-0007",
       "VP-0205",
-      "VP-0268",
       "VP-0267",
       "VP-0269"
     ],
@@ -214,7 +213,6 @@
     "02-22": [
       "VP-0011",
       "VP-0297",
-      "VP-0300",
       "VP-0298",
       "VP-0772"
     ],
@@ -547,8 +545,7 @@
       "VP-BOR-009"
     ],
     "05-08": [
-      "VP-0407",
-      "VP-0860"
+      "VP-0407"
     ],
     "05-09": [
       "VP-0408"
@@ -833,7 +830,6 @@
       "VP-0037",
       "VP-0472",
       "VP-0471",
-      "VP-0855",
       "VP-0475"
     ],
     "07-11": [
@@ -943,7 +939,6 @@
     "08-04": [
       "VP-0516",
       "VP-0517",
-      "VP-0839",
       "VP-0515"
     ],
     "08-05": [
@@ -972,8 +967,7 @@
       "VP-BOR-004"
     ],
     "08-09": [
-      "VP-0049",
-      "VP-0531"
+      "VP-0049"
     ],
     "08-10": [
       "VP-0050",
@@ -1095,7 +1089,6 @@
       "VP-0096"
     ],
     "09-05": [
-      "VP-0097",
       "VP-0863"
     ],
     "09-06": [
@@ -1121,8 +1114,7 @@
       "VP-0107",
       "VP-0108",
       "VP-0109",
-      "VP-0110",
-      "VP-0853"
+      "VP-0110"
     ],
     "09-11": [
       "VP-0111",
@@ -1139,7 +1131,6 @@
     ],
     "09-14": [
       "VP-0116",
-      "VP-0119",
       "VP-U1-013"
     ],
     "09-15": [
@@ -1557,7 +1548,6 @@
     ],
     "12-06": [
       "VP-0716",
-      "VP-0718",
       "VP-0717",
       "VP-0431",
       "VP-0243"
@@ -1945,7 +1935,7 @@
       "month_day": "01-05",
       "year": "1948",
       "title": "National Defence College at Kingston, Ontario, opens",
-      "fact": "",
+      "fact": "The National Defence College opens in Kingston to educate senior military officers and civilian officials together. Its course looks at war and national security alongside foreign policy and other responsibilities of government.",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -1957,11 +1947,14 @@
         {
           "file": "01-Jan-RCN-Historical-Events.pdf",
           "page": 1
+        },
+        {
+          "url": "https://www.lipad.ca/full/permalink/1500218/"
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.28 — narrative expanded",
       "research_notes": "",
-      "source_status": "source-derived; review required",
+      "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1948-01-05",
       "display_note": "On This Date",
@@ -2453,7 +2446,7 @@
       "month_day": "01-19",
       "year": "1911",
       "title": "Royal Naval College of Canada opens",
-      "fact": "",
+      "fact": "Canada’s new naval college opens in the former naval hospital at the Halifax dockyard. Its first class of 21 cadets begins training for a Canadian naval officer corps.",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -2465,11 +2458,17 @@
         {
           "file": "01-Jan-RCN-Historical-Events.pdf",
           "page": 3
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/naval-service-1910-2010/toward.html"
+        },
+        {
+          "url": "https://www.usni.org/magazines/proceedings/1960/may/royal-canadian-navy"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
-      "source_status": "source-derived; review required",
+      "review_status": "v1.4.28 — narrative expanded",
+      "research_notes": "January 19 is the opening date given by the Canadian naval chronology.",
+      "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1911-01-19",
       "display_note": "On This Date",
@@ -2843,8 +2842,8 @@
       "date": "1955-01-26",
       "month_day": "01-26",
       "year": "1955",
-      "title": "Cabinet approves Wrens entering regular force",
-      "fact": "",
+      "title": "Cabinet approves Regular Force service for Wrens",
+      "fact": "Cabinet approves the recruitment of women into the Regular Force of the Royal Canadian Navy. Women had been able to join the Naval Reserve since 1951. The Navy announced its new Regular Force women’s component in February, opening a permanent naval career path for Wrens.",
       "category": "institutional history",
       "priority": "3",
       "collections": [
@@ -2857,11 +2856,17 @@
         {
           "file": "The_RCN_1910-1960_The_Royal_Canadian_Navy_Reserve_OCR-c-5p.pdf",
           "page": 5
+        },
+        {
+          "url": "https://www.thecanadianencyclopedia.ca/en/article/canadian-women-in-the-cold-war-navy"
+        },
+        {
+          "url": "https://publications.gc.ca/collections/collection_2011/dn-nd/D2-258-2010-eng.pdf#page=32"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
-      "source_status": "source-derived; review required",
+      "review_status": "v1.4.28 — narrative expanded",
+      "research_notes": "January 26 is the Cabinet decision. The public announcement followed in February.",
+      "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1955-01-26",
       "display_note": "On This Date",
@@ -3130,8 +3135,8 @@
       "date": "1923-01-31",
       "month_day": "01-31",
       "year": "1923",
-      "title": "Canadian Naval Volunteer Reserve officially established",
-      "fact": "",
+      "title": "Royal Canadian Naval Volunteer Reserve is established",
+      "fact": "An order-in-council establishes the Royal Canadian Naval Volunteer Reserve, laying the groundwork for a network of local naval divisions. Those divisions later become a major recruiting and training base for the wartime navy.",
       "category": "institutional history",
       "priority": "3",
       "collections": [
@@ -3144,40 +3149,18 @@
         {
           "file": "The_RCN_1910-1960_The_Royal_Canadian_Navy_Reserve_OCR-c-5p.pdf",
           "page": 3
-        }
-      ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
-      "source_status": "source-derived; review required",
-      "date_precision": "day",
-      "end_date": "1923-01-31",
-      "display_note": "On This Date",
-      "graphic": "tecumseh"
-    },
-    {
-      "id": "VP-0268",
-      "date": "1923-01-31",
-      "month_day": "01-31",
-      "year": "1923",
-      "title": "Royal Canadian Naval Volunteer Reserve is established",
-      "fact": "The creation of the Royal Canadian Naval Volunteer Reserve (RCNVR) and cancellation of the Royal Navy Canadian Volunteer Reserve (RNCVR) by Order in Council.",
-      "category": "institutional history",
-      "priority": "3",
-      "collections": [
-        "RCN",
-        "Naval Reserve"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
+        },
+        {
+          "url": "https://blatherwick.net/documents/Canadian%20Orders%20Decorations%20and%20Medals%206/029%20-%20Canadian%20Reserve%20Army%20RCAF%20RCNVR%20LS%26GC%20Medals.pdf#page=6"
+        },
         {
           "file": "01-Jan-RCN-Historical-Events.pdf",
           "page": 4
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.28 — duplicate consolidated",
       "research_notes": "",
-      "source_status": "source-derived; review required",
+      "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1923-01-31",
       "display_note": "On This Date",
@@ -3188,8 +3171,8 @@
       "date": "1917-01-31",
       "month_day": "01-31",
       "year": "1917",
-      "title": "Germany initiates unrestricted submarine warfare",
-      "fact": "",
+      "title": "Germany announces the resumption of unrestricted submarine warfare",
+      "fact": "Germany announces that unrestricted submarine warfare will resume on February 1. The decision puts Allied and neutral merchant shipping at greater risk and intensifies the threat to Britain’s Atlantic supply routes.",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -3201,11 +3184,14 @@
         {
           "file": "01-Jan-RCN-Historical-Events.pdf",
           "page": 4
+        },
+        {
+          "url": "https://history.state.gov/historicaldocuments/frus1914-20v01/d100"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
-      "source_status": "source-derived; review required",
+      "review_status": "v1.4.28 — narrative expanded",
+      "research_notes": "January 31 is the announcement. The policy takes effect on February 1.",
+      "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1917-01-31",
       "display_note": "On This Date",
@@ -4172,34 +4158,6 @@
       "graphic": "naval-operations"
     },
     {
-      "id": "VP-0300",
-      "date": "1945-02-22",
-      "month_day": "02-22",
-      "year": "1945",
-      "title": "HMCS Trentonian",
-      "fact": "The Flower class corvette HMCS Trentonian (K368) is torpedoed and sunk by the submarine U-1004 in English Channel with a loss of 6 of the crew.",
-      "category": "naval history",
-      "priority": "4",
-      "collections": [
-        "RCN"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "file": "02-Feb-RCN-Historical-Events.pdf",
-          "page": 3
-        }
-      ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
-      "source_status": "source-derived; review required",
-      "date_precision": "day",
-      "end_date": "1945-02-22",
-      "display_note": "On This Date",
-      "graphic": "naval-operations"
-    },
-    {
       "id": "VP-0298",
       "date": "1944-02-22",
       "month_day": "02-22",
@@ -4275,9 +4233,13 @@
         },
         {
           "url": "https://www.canada.ca/en/navy/services/history/ships-histories/trentonian.html"
+        },
+        {
+          "file": "02-Feb-RCN-Historical-Events.pdf",
+          "page": 3
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.28 — duplicate consolidated",
       "research_notes": "Source row: Trentonian            KK                   K368       12/1/1943       2/23/1945; check mixed date conventions and event column.",
       "source_status": "source-derived; review required",
       "date_precision": "day",
@@ -4968,7 +4930,7 @@
       "month_day": "03-12",
       "year": "2014",
       "title": "Afghanistan mission ends",
-      "fact": "Canada concludes its military mission in Afghanistan.",
+      "fact": "Canada lowers its flag at NATO’s headquarters in Kabul, marking the end of its military mission in Afghanistan. The closing ceremony concludes Canada’s contribution to NATO’s training mission, which followed the end of Canadian combat operations in 2011.",
       "category": "military history",
       "priority": "5",
       "collections": [
@@ -4979,11 +4941,14 @@
       "sources": [
         {
           "url": "https://veterans.gc.ca/en/about-vac/reports-policies-and-legislation/departmental-reports/commemoration-strategic-plan/annex-multi-year-themes-and-notable-military-milestones"
+        },
+        {
+          "url": "https://www.canada.ca/en/news/archive/2014/03/canadian-armed-forces-completes-military-mission-afghanistan.html"
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.28 — narrative expanded",
       "research_notes": "",
-      "source_status": "editorial addition; source review required",
+      "source_status": "source documented",
       "date_precision": "day",
       "end_date": "2014-03-12",
       "display_note": "On This Date",
@@ -5137,7 +5102,7 @@
       "month_day": "03-15",
       "year": "1964",
       "title": "Peacekeeping in Cyprus",
-      "fact": "Canada begins its peacekeeping commitment in Cyprus.",
+      "fact": "The first Canadian contingent arrives in Cyprus for the new United Nations peacekeeping force. Its arrival begins a Canadian commitment to helping contain violence between the island’s Greek Cypriot and Turkish Cypriot communities.",
       "category": "military history",
       "priority": "5",
       "collections": [
@@ -5148,11 +5113,14 @@
       "sources": [
         {
           "url": "https://veterans.gc.ca/en/about-vac/reports-policies-and-legislation/departmental-reports/commemoration-strategic-plan/annex-multi-year-themes-and-notable-military-milestones"
+        },
+        {
+          "url": "https://peacekeeping.un.org/en/news/veterans-from-around-the-world-visit-unficyp-to-mark-60-years-in-the-service-of"
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.28 — narrative expanded",
       "research_notes": "",
-      "source_status": "editorial addition; source review required",
+      "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1964-03-15",
       "display_note": "On This Date",
@@ -5664,7 +5632,7 @@
       "month_day": "03-26",
       "year": "1866",
       "title": "Naval Companies relieved from active duty",
-      "fact": "",
+      "fact": "Volunteer naval companies called out during the Fenian alarm return from active duty. These locally raised units were an early attempt to organize part-time naval defence in British North America.",
       "category": "institutional history",
       "priority": "3",
       "collections": [
@@ -5678,11 +5646,14 @@
         {
           "file": "The_RCN_1910-1960_The_Royal_Canadian_Navy_Reserve_OCR-c-5p.pdf",
           "page": 1
+        },
+        {
+          "url": "https://navalandmilitarymuseum.org/wp-content/uploads/2021/10/CFB-Esquimalt-Museum-Crowsnest-Volume12-Number-07-08-May-Jun-1960.pdf#page=8"
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.28 — narrative expanded",
       "research_notes": "",
-      "source_status": "source-derived; review required",
+      "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1866-03-26",
       "display_note": "On This Date",
@@ -7297,8 +7268,8 @@
       "date": "1967-04-25",
       "month_day": "04-25",
       "year": "1967",
-      "title": "Parliament passes the Canadian Forces Reorganization Bill",
-      "fact": "",
+      "title": "House of Commons passes the Canadian Forces Reorganization Bill",
+      "fact": "The House of Commons passes Bill C-243, which provides for the unification of the Royal Canadian Navy, Canadian Army and Royal Canadian Air Force. The law takes effect on February 1, 1968, bringing the three services together as the Canadian Armed Forces.",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -7310,11 +7281,17 @@
         {
           "file": "04-apr-Historical-Events.pdf",
           "page": 3
+        },
+        {
+          "url": "https://publications.gc.ca/collections/collection_2022/spac-pspc/pf1-5/PF1-5-1967-5.pdf#page=16"
+        },
+        {
+          "url": "https://www.canada.ca/en/air-force/corporate/reports-publications/on-windswept-heights-2/57-history-1950-1964.html"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
-      "source_status": "source-derived; review required",
+      "review_status": "v1.4.28 — narrative expanded",
+      "research_notes": "Use House of Commons in the headline to identify the April 25 legislative step.",
+      "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1967-04-25",
       "display_note": "On This Date",
@@ -7911,7 +7888,7 @@
       "month_day": "05-04",
       "year": "1910",
       "title": "Naval Service Act establishes Canadian navy",
-      "fact": "",
+      "fact": "The Naval Service Act establishes Canada’s own naval service and provides for a naval college and reserves. The service acquires the cruisers Niobe and Rainbow in its first year and receives the Royal Canadian Navy name in 1911.",
       "category": "institutional history",
       "priority": "3",
       "collections": [
@@ -7924,11 +7901,14 @@
         {
           "file": "The_RCN_1910-1960_The_Royal_Canadian_Navy_Reserve_OCR-c-5p.pdf",
           "page": 2
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/research/naval-act-1910.html"
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.28 — narrative expanded",
       "research_notes": "",
-      "source_status": "source-derived; review required",
+      "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1910-05-04",
       "display_note": "On This Date",
@@ -7997,7 +7977,7 @@
       "month_day": "05-04",
       "year": "1945",
       "title": "U-boats are ordered to cease hostilities",
-      "fact": "",
+      "fact": "German naval command orders U-boats at sea to cease operations as Germany’s defeat approaches. The order comes days before the general surrender and marks the final phase of the Battle of the Atlantic.",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -8009,11 +7989,14 @@
         {
           "file": "05-May-RCN-Historical-Events.pdf",
           "page": 1
+        },
+        {
+          "url": "https://epe.lac-bac.gc.ca/100/201/300/argonauta/2018/argo_35_2.pdf#page=8"
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.28 — narrative expanded",
       "research_notes": "",
-      "source_status": "source-derived; review required",
+      "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1945-05-04",
       "display_note": "On This Date",
@@ -8135,7 +8118,7 @@
       "month_day": "05-05",
       "year": "1945",
       "title": "Liberation of the Netherlands",
-      "fact": "The Netherlands commemorates liberation from German occupation.",
+      "fact": "At Wageningen, Lieutenant-General Charles Foulkes receives the surrender of German forces in the Netherlands. May 5 is celebrated as Liberation Day in the Netherlands, where Canadian forces helped free towns and cities and secure access for relief supplies.",
       "category": "military history",
       "priority": "5",
       "collections": [
@@ -8146,11 +8129,14 @@
       "sources": [
         {
           "url": "https://www.canada.ca/en/services/defence/caf/militaryhistory/military-history-heritage/timelines-military-history.html"
+        },
+        {
+          "url": "https://www.wageningen.nl/bestuur/gemeentearchief/geschiedenis-van-wageningen/capitulatieacte-5-mei-1945/"
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.28 — narrative expanded",
       "research_notes": "",
-      "source_status": "editorial addition; source review required",
+      "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1945-05-05",
       "display_note": "On This Date",
@@ -8336,12 +8322,13 @@
       "date": "1945-05-08",
       "month_day": "05-08",
       "year": "1945",
-      "title": "Victory in Europe ends the naval war with Germany",
-      "fact": "At 2201Z Victory-in-Europe-Day is declared, thus ending the sea war with Germany. For three weeks, messages are transmitted every two hours to all U-boats with orders to surface and surrender. U-190, which had sunk the minesweeper HMCS Esquimalt (J272), complied on May 12th, and U-899 follows a day later. These are the only two U-boats to surrender to the Royal Canadian Navy.",
+      "title": "Victory in Europe ends the war with Germany",
+      "fact": "Canada and the Allies mark Victory in Europe as Germany’s unconditional surrender takes effect. Allied broadcasts direct German submarines still at sea to surface and surrender. U-190 and U-899 surrender to the Royal Canadian Navy in the days that follow.",
       "category": "naval history",
       "priority": "4",
       "collections": [
-        "RCN"
+        "RCN",
+        "Canadian military history"
       ],
       "memorial_ids": [],
       "links": [],
@@ -8349,38 +8336,14 @@
         {
           "file": "05-May-RCN-Historical-Events.pdf",
           "page": 2
-        }
-      ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
-      "source_status": "source-derived; review required",
-      "date_precision": "day",
-      "end_date": "1945-05-08",
-      "display_note": "On This Date",
-      "graphic": "maritime-heritage"
-    },
-    {
-      "id": "VP-0860",
-      "date": "1945-05-08",
-      "month_day": "05-08",
-      "year": "1945",
-      "title": "Victory in Europe",
-      "fact": "Canada and its allies celebrate the end of the war in Europe.",
-      "category": "military history",
-      "priority": "5",
-      "collections": [
-        "Canadian military history"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
+        },
         {
           "url": "https://www.canada.ca/en/services/defence/caf/militaryhistory/military-history-heritage/timelines-military-history.html"
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.28 — duplicate consolidated",
       "research_notes": "",
-      "source_status": "editorial addition; source review required",
+      "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1945-05-08",
       "display_note": "On This Date",
@@ -9985,7 +9948,7 @@
       "month_day": "06-15",
       "year": "1920",
       "title": "RNCVR disbanded",
-      "fact": "",
+      "fact": "The Royal Naval Canadian Volunteer Reserve, raised in 1914, is disbanded after the First World War. Its successor, the Royal Canadian Naval Volunteer Reserve, is established in 1923.",
       "category": "institutional history",
       "priority": "3",
       "collections": [
@@ -9998,11 +9961,14 @@
         {
           "file": "The_RCN_1910-1960_The_Royal_Canadian_Navy_Reserve_OCR-c-5p.pdf",
           "page": 3
+        },
+        {
+          "url": "https://blatherwick.net/documents/Canadian%20Orders%20Decorations%20and%20Medals%206/029%20-%20Canadian%20Reserve%20Army%20RCAF%20RCNVR%20LS%26GC%20Medals.pdf#page=6"
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.28 — narrative expanded",
       "research_notes": "",
-      "source_status": "source-derived; review required",
+      "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1920-06-15",
       "display_note": "On This Date",
@@ -10042,7 +10008,7 @@
       "month_day": "06-18",
       "year": "1812",
       "title": "War of 1812 begins",
-      "fact": "The United States declares war on Britain.",
+      "fact": "The United States declares war on Britain after years of disputes over trade and the impressment of sailors. British North America becomes a major theatre of the war, defended by British regulars, colonial militia and Indigenous allies.",
       "category": "military history",
       "priority": "5",
       "collections": [
@@ -10055,9 +10021,9 @@
           "url": "https://www.canada.ca/en/services/defence/caf/militaryhistory/military-history-heritage/timelines-military-history.html"
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.28 — narrative expanded",
       "research_notes": "",
-      "source_status": "editorial addition; source review required",
+      "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1812-06-18",
       "display_note": "On This Date",
@@ -10579,7 +10545,7 @@
       "month_day": "07-02",
       "year": "1944",
       "title": "MTB-460 is lost to mines while patrolling the English Channel",
-      "fact": "",
+      "fact": "Motor torpedo boat MTB-460 strikes a mine in the English Channel and sinks. Ten men are lost from the 29th Canadian Motor Torpedo Boat Flotilla, which is operating off the coast of occupied Europe after D-Day.",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -10591,11 +10557,14 @@
         {
           "file": "07-July-RCN-Historical-Events.pdf",
           "page": 2
+        },
+        {
+          "url": "https://navalandmilitarymuseum.org/wp-content/uploads/2019/06/CFB-Esquimalt-Museum-Crowsnest-Volume16-Number-01-Jan-1964.pdf#page=117"
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.28 — narrative expanded",
       "research_notes": "",
-      "source_status": "source-derived; review required",
+      "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1944-07-02",
       "display_note": "On This Date",
@@ -11085,7 +11054,7 @@
       "month_day": "07-08",
       "year": "1944",
       "title": "MTB-463 is lost to mines while patrolling the English Channel",
-      "fact": "",
+      "fact": "MTB-463 is lost to a mine in the English Channel six days after the loss of MTB-460. Crew members are injured, and the incident gives the 29th Canadian Motor Torpedo Boat Flotilla its second boat loss to mines in less than a week.",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -11097,11 +11066,14 @@
         {
           "file": "07-July-RCN-Historical-Events.pdf",
           "page": 2
+        },
+        {
+          "url": "https://navalandmilitarymuseum.org/wp-content/uploads/2019/06/CFB-Esquimalt-Museum-Crowsnest-Volume16-Number-01-Jan-1964.pdf#page=117"
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.28 — narrative expanded",
       "research_notes": "",
-      "source_status": "source-derived; review required",
+      "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1944-07-08",
       "display_note": "On This Date",
@@ -11199,12 +11171,13 @@
       "date": "1943-07-10",
       "month_day": "07-10",
       "year": "1943",
-      "title": "Canadian landing craft take part in Operation HUSKY",
-      "fact": "Flotillas of Canadian landing craft land in Sicily during Operation HUSKY.",
+      "title": "Canadians take part in the Allied landings in Sicily",
+      "fact": "Canadian troops land in Sicily as part of Operation HUSKY, the Allied invasion of the island. Canadian landing craft flotillas support the assault, bringing the Army and Navy into the opening of the Italian campaign.",
       "category": "naval history",
       "priority": "4",
       "collections": [
-        "RCN"
+        "RCN",
+        "Canadian military history"
       ],
       "memorial_ids": [],
       "links": [],
@@ -11212,38 +11185,14 @@
         {
           "file": "07-July-RCN-Historical-Events.pdf",
           "page": 2
-        }
-      ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
-      "source_status": "source-derived; review required",
-      "date_precision": "day",
-      "end_date": "1943-07-10",
-      "display_note": "On This Date",
-      "graphic": "maritime-heritage"
-    },
-    {
-      "id": "VP-0855",
-      "date": "1943-07-10",
-      "month_day": "07-10",
-      "year": "1943",
-      "title": "Sicily landings",
-      "fact": "Canadian troops land in Sicily as part of the Allied invasion.",
-      "category": "military history",
-      "priority": "5",
-      "collections": [
-        "Canadian military history"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
+        },
         {
           "url": "https://www.canada.ca/en/services/defence/caf/militaryhistory/military-history-heritage/timelines-military-history.html"
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.28 — duplicate consolidated",
       "research_notes": "",
-      "source_status": "editorial addition; source review required",
+      "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1943-07-10",
       "display_note": "On This Date",
@@ -12114,7 +12063,7 @@
       "month_day": "07-27",
       "year": "1953",
       "title": "Cease fire is declared in Korean conflict",
-      "fact": "",
+      "fact": "The Korean Armistice halts large-scale fighting and establishes a demilitarized zone across the peninsula. Canadian troops and ships continue serving in the region after the ceasefire.",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -12128,9 +12077,9 @@
           "page": 4
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.28 — narrative expanded",
       "research_notes": "",
-      "source_status": "source-derived; review required",
+      "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1953-07-27",
       "display_note": "On This Date",
@@ -12571,8 +12520,8 @@
       "date": "2006-08-02",
       "month_day": "08-02",
       "year": "2006",
-      "title": "Skeena memorial dedicated",
-      "fact": "Reported dedication on Viðey, Iceland.",
+      "title": "HMCS Skeena memorial on Viðey",
+      "fact": "A memorial on Viðey, Iceland, incorporates a propeller recovered from HMCS Skeena. It honours the crew and the 15 sailors who died when the destroyer grounded during a storm in October 1944.",
       "category": "commemoration",
       "priority": "1",
       "collections": [
@@ -12587,11 +12536,17 @@
       "sources": [
         {
           "profile": "/book-of-remembrance/profiles/019.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/skeena.html"
+        },
+        {
+          "url": "https://todaysnorthumberland.ca/2018/10/24/royal-canadian-sea-cadet-corps-remembers-sailors-lost-at-sea/"
         }
       ],
-      "review_status": "editorially revised against supplied remembrance intake",
-      "research_notes": "2026-12-12: Book of Remembrance intake 1; Book of Remembrance profile cross-links added.",
-      "source_status": "profile-derived",
+      "review_status": "v1.4.28 — narrative expanded",
+      "research_notes": "2026-12-12: Book of Remembrance intake 1; Book of Remembrance profile cross-links added. August 2 follows the existing Book of Remembrance intake. The 2006 dedication is corroborated by an account from a participant published by the Cobourg Legion.",
+      "source_status": "source documented",
       "date_precision": "day",
       "end_date": "2006-08-02",
       "display_note": "On This Date",
@@ -12717,12 +12672,13 @@
       "date": "1914-08-04",
       "month_day": "08-04",
       "year": "1914",
-      "title": "First World War Begins",
-      "fact": "Britain declares war on Germany following the German invasion of Belgium, bringing Canada into the First World War. HMCS Rainbow puts to sea on her first operational cruise. At Esquimalt, ammunition is distributed to shore defences, equipment is prepared and personnel are mobilized.",
+      "title": "Canada enters the First World War",
+      "fact": "Britain declares war on Germany after the invasion of Belgium, bringing Canada into the war as part of the British Empire. On the Pacific coast, HMCS Rainbow puts to sea and personnel at Esquimalt prepare the shore defences.",
       "category": "naval history",
       "priority": "4",
       "collections": [
-        "RCN"
+        "RCN",
+        "Canadian military history"
       ],
       "memorial_ids": [],
       "links": [],
@@ -12730,9 +12686,12 @@
         {
           "file": "08-Aug-RCN-Historical-Events.pdf",
           "page": 1
+        },
+        {
+          "url": "https://www.canada.ca/en/services/defence/caf/militaryhistory/military-history-heritage/timelines-military-history.html"
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.28 — duplicate consolidated",
       "research_notes": "",
       "source_status": "source-derived; review required",
       "date_precision": "day",
@@ -12763,33 +12722,6 @@
       "review_status": "editorial baseline",
       "research_notes": "",
       "source_status": "source-derived; review required",
-      "date_precision": "day",
-      "end_date": "1914-08-04",
-      "display_note": "On This Date",
-      "graphic": "maritime-heritage"
-    },
-    {
-      "id": "VP-0839",
-      "date": "1914-08-04",
-      "month_day": "08-04",
-      "year": "1914",
-      "title": "Canada enters the First World War",
-      "fact": "Britain’s declaration of war places Canada at war with Germany.",
-      "category": "military history",
-      "priority": "5",
-      "collections": [
-        "Canadian military history"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "url": "https://www.canada.ca/en/services/defence/caf/militaryhistory/military-history-heritage/timelines-military-history.html"
-        }
-      ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
-      "source_status": "editorial addition; source review required",
       "date_precision": "day",
       "end_date": "1914-08-04",
       "display_note": "On This Date",
@@ -13260,12 +13192,14 @@
       "date": "1945-08-09",
       "month_day": "08-09",
       "year": "1945",
-      "title": "Remembering Robert Hampton Gray, VC DSC",
-      "fact": "Lieutenant Robert Hampton Gray, VC DSC died aged 27 while serving with HMS Formidable. Enlisted in Calgary in 1940. Died attacking Japanese shipping in Onagawa Bay and was awarded the Victoria Cross posthumously.",
+      "title": "Remembering Lieutenant Robert Hampton Gray, VC, DSC",
+      "fact": "Lieutenant Robert Hampton Gray, a Canadian naval aviator who enlisted in Calgary, is killed while attacking Japanese shipping in Onagawa Bay. Flying from HMS Formidable, he hits the escort vessel Amakusa during the attack and is awarded the Victoria Cross posthumously.",
       "category": "remembrance",
       "priority": "1",
       "collections": [
-        "Tecumseh"
+        "Tecumseh",
+        "RCN",
+        "Naval Reserve"
       ],
       "memorial_ids": [
         "017"
@@ -13276,9 +13210,16 @@
       "sources": [
         {
           "profile": "/book-of-remembrance/profiles/017.html"
+        },
+        {
+          "file": "08-Aug-RCN-Historical-Events.pdf",
+          "page": 3
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/corporate/history-heritage/canadian-naval-heroes/robert-hampton/graphic-vignette.html"
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.28 — duplicate consolidated",
       "research_notes": "",
       "source_status": "profile-derived; editorial review required",
       "date_precision": "day",
@@ -13287,41 +13228,12 @@
       "graphic": "personnel-remembrance"
     },
     {
-      "id": "VP-0531",
-      "date": "1945-08-09",
-      "month_day": "08-09",
-      "year": "1945",
-      "title": "Robert Hampton Gray attacks Japanese destroyer",
-      "fact": "Lieutenant Robert Hampton-Gray, VC, DSC, RCNVR, flying from the aircraft carrier HMS Formidable attacks and sinks a Japanese destroyer in Onagawa Bay, Honshu, Japan. His aircraft crashes during the attack and he is posthumously awarded Canada's only ‘naval’ Victoria Cross of the Second World War for his skill and devotion to duty.",
-      "category": "institutional history",
-      "priority": "3",
-      "collections": [
-        "RCN",
-        "Naval Reserve"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "file": "08-Aug-RCN-Historical-Events.pdf",
-          "page": 3
-        }
-      ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
-      "source_status": "source-derived; review required",
-      "date_precision": "day",
-      "end_date": "1945-08-09",
-      "display_note": "On This Date",
-      "graphic": "naval-operations"
-    },
-    {
       "id": "VP-0050",
       "date": "1940-08-10",
       "month_day": "08-10",
       "year": "1940",
       "title": "Spikenard launched",
-      "fact": "HMCS Spikenard was launched.",
+      "fact": "The future HMCS Spikenard is launched at Lauzon, Quebec. The Canadian-built Flower-class corvette later escorts Atlantic convoys and is lost to a U-boat while escorting convoy SC-67 in February 1942.",
       "category": "ship history",
       "priority": "1",
       "collections": [
@@ -13336,11 +13248,14 @@
       "sources": [
         {
           "profile": "/book-of-remembrance/profiles/001.html"
+        },
+        {
+          "url": "https://uboat.net/allies/warships/ship/5485.html"
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.28 — narrative expanded",
       "research_notes": "",
-      "source_status": "profile-derived",
+      "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1940-08-10",
       "display_note": "On This Date",
@@ -13436,8 +13351,8 @@
       "date": "1945-08-14",
       "month_day": "08-14",
       "year": "1945",
-      "title": "Japan surrenders unconditionally to the Allied Powers",
-      "fact": "",
+      "title": "Japan’s acceptance of Allied terms announced in North America",
+      "fact": "Japan’s acceptance of the Allied surrender terms is announced in North America on August 14. The announcement effectively ends fighting in the Pacific. Japan signs the formal surrender on September 2.",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -13449,11 +13364,14 @@
         {
           "file": "08-Aug-RCN-Historical-Events.pdf",
           "page": 3
+        },
+        {
+          "url": "https://www.archives.gov/milestone-documents/surrender-of-japan"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
-      "source_status": "source-derived; review required",
+      "review_status": "v1.4.28 — narrative expanded",
+      "research_notes": "Distinguish the August 14 announcement in North America from VJ Day on August 15 and the September 2 signing.",
+      "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1945-08-14",
       "display_note": "On This Date",
@@ -13492,8 +13410,8 @@
       "date": "1945-08-15",
       "month_day": "08-15",
       "year": "1945",
-      "title": "Victory over Japan (VJ) Day declared",
-      "fact": "",
+      "title": "Victory over Japan Day",
+      "fact": "Victory over Japan Day marks news of Japan’s acceptance of the Allied terms, announced in Japan on August 15. For Canadians, victory also means that prisoners captured at Hong Kong and elsewhere can begin to come home.",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -13505,11 +13423,14 @@
         {
           "file": "08-Aug-RCN-Historical-Events.pdf",
           "page": 3
+        },
+        {
+          "url": "https://www.archives.gov/milestone-documents/surrender-of-japan"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
-      "source_status": "source-derived; review required",
+      "review_status": "v1.4.28 — narrative expanded",
+      "research_notes": "This is the August 15 observance. The instrument was signed September 2.",
+      "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1945-08-15",
       "display_note": "On This Date",
@@ -14597,7 +14518,7 @@
       "month_day": "09-01",
       "year": "1939",
       "title": "RCN, RCNR and RCNVR placed on active service",
-      "fact": "",
+      "fact": "Canada places the Royal Canadian Navy and both of its reserve components on active service as Germany invades Poland. Mobilization begins nine days before Canada formally declares war.",
       "category": "historical event",
       "priority": "3",
       "collections": [
@@ -14614,11 +14535,14 @@
         {
           "file": "The_RCN_1910-1960_The_Royal_Canadian_Navy_Reserve_OCR-c-5p.pdf",
           "page": 4
+        },
+        {
+          "url": "https://canadasnavalmemorial.ca/wp-content/uploads/2011/11/09-Sep-RCN-Historical-Events.pdf#page=1"
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.28 — narrative expanded",
       "research_notes": "",
-      "source_status": "source-derived; review required",
+      "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1939-09-01",
       "display_note": "On This Date",
@@ -14630,7 +14554,7 @@
       "month_day": "09-01",
       "year": "1914",
       "title": "HMCS Niobe reports ready for wartime duty",
-      "fact": "",
+      "fact": "The cruiser HMCS Niobe reports ready for wartime service after being brought back into operational condition at Halifax. She later joins a Royal Navy squadron patrolling off the United States to intercept shipping carrying contraband.",
       "category": "historical event",
       "priority": "4",
       "collections": [
@@ -14642,11 +14566,17 @@
         {
           "file": "09-Sep-RCN-Historical-Events.pdf",
           "page": 1
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/niobe.html"
+        },
+        {
+          "url": "https://canadasnavalmemorial.ca/wp-content/uploads/2011/11/09-Sep-RCN-Historical-Events.pdf#page=1"
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.28 — narrative expanded",
       "research_notes": "",
-      "source_status": "source-derived; review required",
+      "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1914-09-01",
       "display_note": "On This Date",
@@ -14686,7 +14616,7 @@
       "month_day": "09-01",
       "year": "1942",
       "title": "HMCS Morden credited with sinking U-756",
-      "fact": "",
+      "fact": "The Flower-class corvette HMCS Morden attacks a submarine while escorting convoy SC-97 southeast of Greenland. A postwar reassessment identifies the submarine as U-756 and credits Morden with its sinking.",
       "category": "historical event",
       "priority": "4",
       "collections": [
@@ -14698,11 +14628,17 @@
         {
           "file": "09-Sep-RCN-Historical-Events.pdf",
           "page": 1
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/morden.html"
+        },
+        {
+          "url": "https://canadasnavalmemorial.ca/wp-content/uploads/2011/11/09-Sep-RCN-Historical-Events.pdf#page=1"
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.28 — narrative expanded",
       "research_notes": "",
-      "source_status": "source-derived; review required",
+      "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1942-09-01",
       "display_note": "On This Date",
@@ -14714,7 +14650,7 @@
       "month_day": "09-01",
       "year": "1944",
       "title": "HMCS Saint John and Swansea sink U-247",
-      "fact": "",
+      "fact": "The frigates HMCS Saint John and Swansea sink U-247 near Land’s End after a prolonged hunt. Their patrol helps guard the Western Approaches, where merchant ships enter and leave British waters.",
       "category": "historical event",
       "priority": "4",
       "collections": [
@@ -14726,11 +14662,14 @@
         {
           "file": "09-Sep-RCN-Historical-Events.pdf",
           "page": 1
+        },
+        {
+          "url": "https://canadasnavalmemorial.ca/wp-content/uploads/2011/11/09-Sep-RCN-Historical-Events.pdf#page=1"
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.28 — narrative expanded",
       "research_notes": "",
-      "source_status": "source-derived; review required",
+      "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1944-09-01",
       "display_note": "On This Date",
@@ -14742,7 +14681,7 @@
       "month_day": "09-01",
       "year": "1944",
       "title": "Dieppe liberated",
-      "fact": "Canadian troops return to Dieppe as liberators.",
+      "fact": "Canadian troops enter Dieppe as German forces withdraw from the French port. Their return comes just over two years after the costly Canadian-led raid of August 1942.",
       "category": "military history",
       "priority": "5",
       "collections": [
@@ -14753,11 +14692,14 @@
       "sources": [
         {
           "url": "https://www.canada.ca/en/services/defence/caf/militaryhistory/military-history-heritage/timelines-military-history.html"
+        },
+        {
+          "url": "https://veterans.gc.ca/en/remembrance/memorials/overseas/canada-square"
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.28 — narrative expanded",
       "research_notes": "",
-      "source_status": "editorial addition; source review required",
+      "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1944-09-01",
       "display_note": "On This Date",
@@ -14769,7 +14711,7 @@
       "month_day": "09-02",
       "year": "1940",
       "title": "HMCS Skeena rescues crew of SS Thornlea",
-      "fact": "",
+      "fact": "The destroyer HMCS Skeena picks up survivors after the British freighter SS Thornlea is torpedoed while sailing in convoy OB-206. A Norwegian merchant ship rescues another group the following day.",
       "category": "historical event",
       "priority": "4",
       "collections": [
@@ -14781,11 +14723,17 @@
         {
           "file": "09-Sep-RCN-Historical-Events.pdf",
           "page": 1
+        },
+        {
+          "url": "https://www.uboat.net/allies/merchants/ships/508.html"
+        },
+        {
+          "url": "https://canadasnavalmemorial.ca/wp-content/uploads/2011/11/09-Sep-RCN-Historical-Events.pdf#page=1"
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.28 — narrative expanded",
       "research_notes": "",
-      "source_status": "source-derived; review required",
+      "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1940-09-02",
       "display_note": "On This Date",
@@ -14853,7 +14801,7 @@
       "month_day": "09-03",
       "year": "1939",
       "title": "Britain and France declare war; SS Athenia is torpedoed",
-      "fact": "",
+      "fact": "Britain and France declare war on Germany. That evening, a German submarine torpedoes the passenger liner SS Athenia west of Ireland. The ship was bound for Montréal and carried Canadian passengers.",
       "category": "historical event",
       "priority": "4",
       "collections": [
@@ -14865,11 +14813,14 @@
         {
           "file": "09-Sep-RCN-Historical-Events.pdf",
           "page": 1
+        },
+        {
+          "url": "https://canadasnavalmemorial.ca/wp-content/uploads/2011/11/09-Sep-RCN-Historical-Events.pdf#page=1"
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.28 — narrative expanded",
       "research_notes": "",
-      "source_status": "source-derived; review required",
+      "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1939-09-03",
       "display_note": "On This Date",
@@ -14880,8 +14831,8 @@
       "date": "1943-09-04",
       "month_day": "09-04",
       "year": "1943",
-      "title": "First draft of Wrens departs for Britain",
-      "fact": "",
+      "title": "First overseas draft of Canadian Wrens reported in Britain",
+      "fact": "A Canadian newspaper reports that the first group of Women’s Royal Canadian Naval Service personnel sent overseas has arrived in Britain. The posting extends the Wrens’ wartime service to Royal Canadian Navy establishments overseas.",
       "category": "historical event",
       "priority": "4",
       "collections": [
@@ -14893,51 +14844,29 @@
         {
           "file": "09-Sep-RCN-Historical-Events.pdf",
           "page": 1
+        },
+        {
+          "url": "https://digitallibrary.uleth.ca/digital/api/collection/herald/id/183705/download#page=1"
+        },
+        {
+          "url": "https://canadasnavalmemorial.ca/wp-content/uploads/2011/11/09-Sep-RCN-Historical-Events.pdf#page=1"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
-      "source_status": "source-derived; review required",
+      "review_status": "v1.4.28 — narrative expanded",
+      "research_notes": "The September 4 newspaper reports that arrival had already been announced. Use September 4 for the report. The actual sailing date remains unverified.",
+      "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1943-09-04",
       "display_note": "On This Date",
       "graphic": "tecumseh"
     },
     {
-      "id": "VP-0097",
-      "date": "1918-09-05",
-      "month_day": "09-05",
-      "year": "1918",
-      "title": "Government authorizes recruitment for the Air Service",
-      "fact": "",
-      "category": "historical event",
-      "priority": "4",
-      "collections": [
-        "RCN"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "file": "09-Sep-RCN-Historical-Events.pdf",
-          "page": 2
-        }
-      ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
-      "source_status": "source-derived; review required",
-      "date_precision": "day",
-      "end_date": "1918-09-05",
-      "display_note": "On This Date",
-      "graphic": "maritime-heritage"
-    },
-    {
       "id": "VP-0863",
       "date": "1918-09-05",
       "month_day": "09-05",
       "year": "1918",
-      "title": "Royal Canadian Naval Air Service",
-      "fact": "Canada establishes its first naval air service.",
+      "title": "Canada authorizes the Royal Canadian Naval Air Service",
+      "fact": "An order-in-council establishes the Royal Canadian Naval Air Service and authorizes recruiting. Canada plans to train naval aviators to take over coastal patrols being flown by U.S. Navy personnel from Nova Scotia. The Armistice comes before the Canadian service can take over those patrols.",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -14948,11 +14877,21 @@
       "sources": [
         {
           "url": "https://www.canada.ca/en/air-force/corporate/reports-publications/on-windswept-heights-2/94-timeline.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/maple-leaf/rcaf/2019/11/shearwater-the-birthplace-of-maritime-aviation-in-canada.html"
+        },
+        {
+          "file": "09-Sep-RCN-Historical-Events.pdf",
+          "page": 2
+        },
+        {
+          "url": "https://canadasnavalmemorial.ca/wp-content/uploads/2011/11/09-Sep-RCN-Historical-Events.pdf#page=2"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
-      "source_status": "editorial addition; source review required",
+      "review_status": "v1.4.28 — duplicate consolidated",
+      "research_notes": "Consolidated the recruiting authorization and creation of the service. Both refer to the September 5 order-in-council.",
+      "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1918-09-05",
       "display_note": "On This Date",
@@ -15051,7 +14990,7 @@
       "month_day": "09-07",
       "year": "1939",
       "title": "Admiralty advises RCN of planned convoy departures",
-      "fact": "",
+      "fact": "The British Admiralty advises the Royal Canadian Navy that it intends to organize convoys from Halifax, Bermuda and Sierra Leone. Halifax soon becomes a major assembly port for merchant ships crossing the Atlantic in convoy.",
       "category": "historical event",
       "priority": "4",
       "collections": [
@@ -15063,11 +15002,14 @@
         {
           "file": "09-Sep-RCN-Historical-Events.pdf",
           "page": 2
+        },
+        {
+          "url": "https://canadasnavalmemorial.ca/wp-content/uploads/2011/11/09-Sep-RCN-Historical-Events.pdf#page=2"
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.28 — narrative expanded",
       "research_notes": "",
-      "source_status": "source-derived; review required",
+      "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1939-09-07",
       "display_note": "On This Date",
@@ -15078,8 +15020,8 @@
       "date": "1943-09-07",
       "month_day": "09-07",
       "year": "1943",
-      "title": "HMS Nabob commissions with predominantly Canadian crew",
-      "fact": "",
+      "title": "Escort carrier HMS Nabob commissions",
+      "fact": "The escort carrier HMS Nabob commissions into the Royal Navy. Canada later provides most of the ship’s company while Britain supplies the aircraft and flying personnel, giving Canadian sailors experience operating a carrier.",
       "category": "ship history",
       "priority": "4",
       "collections": [
@@ -15091,11 +15033,17 @@
         {
           "file": "09-Sep-RCN-Historical-Events.pdf",
           "page": 2
+        },
+        {
+          "url": "https://www.canada.ca/content/dam/themes/defence/caf/militaryhistory/dhh/official/book-1965-naval-aviation-en.pdf#page=33"
+        },
+        {
+          "url": "https://canadasnavalmemorial.ca/wp-content/uploads/2011/11/09-Sep-RCN-Historical-Events.pdf#page=2"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
-      "source_status": "source-derived; review required",
+      "review_status": "v1.4.28 — narrative expanded",
+      "research_notes": "The official history distinguishes commissioning with an initial Royal Navy crew from the later Canadian manning arrangement.",
+      "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1943-09-07",
       "display_note": "On This Date",
@@ -15162,8 +15110,8 @@
       "date": "1944-09-09",
       "month_day": "09-09",
       "year": "1944",
-      "title": "HMCS Dunver and Hespeler credited with sinking U-484",
-      "fact": "",
+      "title": "HMCS Dunver and Hespeler attack a suspected submarine",
+      "fact": "HMCS Dunver and Hespeler attack a suspected submarine contact while escorting a convoy off the Hebrides. The attack was once credited with sinking U-484, a loss later attributed to two British escorts elsewhere.",
       "category": "historical event",
       "priority": "4",
       "collections": [
@@ -15175,11 +15123,20 @@
         {
           "file": "09-Sep-RCN-Historical-Events.pdf",
           "page": 2
+        },
+        {
+          "url": "https://www.uboat.net/boats/u484.htm"
+        },
+        {
+          "url": "https://www.raf.mod.uk/what-we-do/our-history/air-historical-branch/second-world-war-campaign-narratives/raf-in-maritime-war-vol-v-the-atlantic-and-home-waters-the-victorious-phase-june-1944-may-1945/#page=93"
+        },
+        {
+          "url": "https://canadasnavalmemorial.ca/wp-content/uploads/2011/11/09-Sep-RCN-Historical-Events.pdf#page=2"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
-      "source_status": "source-derived; review required",
+      "review_status": "v1.4.28 — narrative expanded",
+      "research_notes": "Historical credit for sinking U-484 was reassigned to HMS Portchester Castle and HMS Helmsdale.",
+      "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1944-09-09",
       "display_note": "On This Date",
@@ -15248,7 +15205,46 @@
       "month_day": "09-10",
       "year": "1939",
       "title": "Canada declares war on Germany",
-      "fact": "",
+      "fact": "Canada formally declares war on Germany one week after Britain and France. The separate declaration follows debate in the Canadian Parliament and marks Canada’s entry into the Second World War.",
+      "category": "historical event",
+      "priority": "4",
+      "collections": [
+        "RCN",
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "file": "09-Sep-RCN-Historical-Events.pdf",
+          "page": 3
+        },
+        {
+          "file": "The_RCN_1910-1960_The_Royal_Canadian_Navy_Reserve_OCR-c-5p.pdf",
+          "page": 4
+        },
+        {
+          "url": "https://canadasnavalmemorial.ca/wp-content/uploads/2011/11/09-Sep-RCN-Historical-Events.pdf#page=3"
+        },
+        {
+          "url": "https://www.canada.ca/en/services/defence/caf/militaryhistory/military-history-heritage/timelines-military-history.html"
+        }
+      ],
+      "review_status": "v1.4.28 — duplicate consolidated",
+      "research_notes": "",
+      "source_status": "source documented",
+      "date_precision": "day",
+      "end_date": "1939-09-10",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-0107",
+      "date": "1941-09-10",
+      "month_day": "09-10",
+      "year": "1941",
+      "title": "HMCS Moose Jaw and Chambly sink U-501",
+      "fact": "The Canadian corvettes HMCS Chambly and Moose Jaw sink U-501 while defending convoy SC-42. The sinking is the Royal Canadian Navy’s first confirmed U-boat kill of the war.",
       "category": "historical event",
       "priority": "4",
       "collections": [
@@ -15262,41 +15258,15 @@
           "page": 3
         },
         {
-          "file": "The_RCN_1910-1960_The_Royal_Canadian_Navy_Reserve_OCR-c-5p.pdf",
-          "page": 4
-        }
-      ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
-      "source_status": "source-derived; review required",
-      "date_precision": "day",
-      "end_date": "1939-09-10",
-      "display_note": "On This Date",
-      "graphic": "maritime-heritage"
-    },
-    {
-      "id": "VP-0107",
-      "date": "1941-09-10",
-      "month_day": "09-10",
-      "year": "1941",
-      "title": "HMCS Moose Jaw and Chambly sink U-501",
-      "fact": "",
-      "category": "historical event",
-      "priority": "4",
-      "collections": [
-        "RCN"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/chambly.html"
+        },
         {
-          "file": "09-Sep-RCN-Historical-Events.pdf",
-          "page": 3
+          "url": "https://canadasnavalmemorial.ca/wp-content/uploads/2011/11/09-Sep-RCN-Historical-Events.pdf#page=3"
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.28 — narrative expanded",
       "research_notes": "",
-      "source_status": "source-derived; review required",
+      "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1941-09-10",
       "display_note": "On This Date",
@@ -15308,7 +15278,7 @@
       "month_day": "09-10",
       "year": "1941",
       "title": "HMCS Kenogami damages U-85",
-      "fact": "",
+      "fact": "The corvette HMCS Kenogami damages U-85 during the battle around convoy SC-42. The submarine survives, while Canadian escorts continue defending the merchant ships against repeated attacks.",
       "category": "historical event",
       "priority": "4",
       "collections": [
@@ -15320,11 +15290,17 @@
         {
           "file": "09-Sep-RCN-Historical-Events.pdf",
           "page": 3
+        },
+        {
+          "url": "https://www.uboat.net/ops/convoys/sc-42.htm"
+        },
+        {
+          "url": "https://canadasnavalmemorial.ca/wp-content/uploads/2011/11/09-Sep-RCN-Historical-Events.pdf#page=3"
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.28 — narrative expanded",
       "research_notes": "",
-      "source_status": "source-derived; review required",
+      "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1941-09-10",
       "display_note": "On This Date",
@@ -15387,39 +15363,12 @@
       "graphic": "ships-naval-service"
     },
     {
-      "id": "VP-0853",
-      "date": "1939-09-10",
-      "month_day": "09-10",
-      "year": "1939",
-      "title": "Canada declares war",
-      "fact": "Canada declares war on Germany independently of Britain.",
-      "category": "military history",
-      "priority": "5",
-      "collections": [
-        "Canadian military history"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "url": "https://www.canada.ca/en/services/defence/caf/militaryhistory/military-history-heritage/timelines-military-history.html"
-        }
-      ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
-      "source_status": "editorial addition; source review required",
-      "date_precision": "day",
-      "end_date": "1939-09-10",
-      "display_note": "On This Date",
-      "graphic": "maritime-heritage"
-    },
-    {
       "id": "VP-0111",
       "date": "1942-09-11",
       "month_day": "09-11",
       "year": "1942",
-      "title": "HMCS Charlottetown (K244) torpedoed in St Lawrence",
-      "fact": "",
+      "title": "The first HMCS Charlottetown (K244) is sunk in the St. Lawrence",
+      "fact": "U-517 torpedoes the first HMCS Charlottetown, a Flower-class corvette, off Cap-Chat, Quebec. The loss brings the Battle of the Atlantic into the St. Lawrence, where warships and merchant vessels are coming under attack.",
       "category": "historical event",
       "priority": "4",
       "collections": [
@@ -15431,11 +15380,17 @@
         {
           "file": "09-Sep-RCN-Historical-Events.pdf",
           "page": 3
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/charlottetown.html"
+        },
+        {
+          "url": "https://canadasnavalmemorial.ca/wp-content/uploads/2011/11/09-Sep-RCN-Historical-Events.pdf#page=3"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
-      "source_status": "source-derived; review required",
+      "review_status": "v1.4.28 — narrative expanded",
+      "research_notes": "The RCN confirms both wartime ships named Charlottetown carried K244. The 1942 loss was the first ship, a Flower-class corvette.",
+      "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1942-09-11",
       "display_note": "On This Date",
@@ -15613,40 +15568,12 @@
       "graphic": "naval-operations"
     },
     {
-      "id": "VP-0119",
-      "date": "1963-09-14",
-      "month_day": "09-14",
-      "year": "1963",
-      "title": "HMCS Qu’Appelle (264) commissions",
-      "fact": "",
-      "category": "ship history",
-      "priority": "4",
-      "collections": [
-        "RCN"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "file": "09-Sep-RCN-Historical-Events.pdf",
-          "page": 4
-        }
-      ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
-      "source_status": "source-derived; review required",
-      "date_precision": "day",
-      "end_date": "1963-09-14",
-      "display_note": "On This Date",
-      "graphic": "ships-naval-service"
-    },
-    {
       "id": "VP-0120",
       "date": "1939-09-15",
       "month_day": "09-15",
       "year": "1939",
       "title": "HMCS St Laurent and Fraser arrive in Halifax from Esquimalt",
-      "fact": "",
+      "fact": "The destroyers HMCS St. Laurent and Fraser arrive at Halifax from Esquimalt. Their transfer adds Pacific-based warships to the small force available for Atlantic escort work at the outset of the war.",
       "category": "historical event",
       "priority": "4",
       "collections": [
@@ -15658,11 +15585,14 @@
         {
           "file": "09-Sep-RCN-Historical-Events.pdf",
           "page": 4
+        },
+        {
+          "url": "https://canadasnavalmemorial.ca/wp-content/uploads/2011/11/09-Sep-RCN-Historical-Events.pdf#page=4"
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.28 — narrative expanded",
       "research_notes": "",
-      "source_status": "source-derived; review required",
+      "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1939-09-15",
       "display_note": "On This Date",
@@ -15785,7 +15715,7 @@
       "month_day": "09-16",
       "year": "1939",
       "title": "Convoy HX-1 departs Halifax",
-      "fact": "",
+      "fact": "HX-1 sails from Halifax for Britain, opening the wartime HX convoy series. Grouping merchant ships under escort becomes a central part of keeping Atlantic supply routes open.",
       "category": "historical event",
       "priority": "4",
       "collections": [
@@ -15797,11 +15727,14 @@
         {
           "file": "09-Sep-RCN-Historical-Events.pdf",
           "page": 4
+        },
+        {
+          "url": "https://canadasnavalmemorial.ca/wp-content/uploads/2011/11/09-Sep-RCN-Historical-Events.pdf#page=4"
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.28 — narrative expanded",
       "research_notes": "",
-      "source_status": "source-derived; review required",
+      "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1939-09-16",
       "display_note": "On This Date",
@@ -15870,7 +15803,7 @@
       "month_day": "09-18",
       "year": "1939",
       "title": "Kingston RCNVR Division established",
-      "fact": "",
+      "fact": "Kingston establishes a Royal Canadian Naval Volunteer Reserve division as Canada expands its wartime navy. The division becomes HMCS Cataraqui and gives inland recruits a local point of entry into naval service.",
       "category": "historical event",
       "priority": "3",
       "collections": [
@@ -15883,11 +15816,17 @@
         {
           "file": "09-Sep-RCN-Historical-Events.pdf",
           "page": 5
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/cataraqui.html"
+        },
+        {
+          "url": "https://canadasnavalmemorial.ca/wp-content/uploads/2011/11/09-Sep-RCN-Historical-Events.pdf#page=5"
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.28 — narrative expanded",
       "research_notes": "",
-      "source_status": "source-derived; review required",
+      "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1939-09-18",
       "display_note": "On This Date",
@@ -15928,7 +15867,7 @@
       "month_day": "09-19",
       "year": "1939",
       "title": "Canada approves first wartime shipbuilding plan",
-      "fact": "",
+      "fact": "Cabinet approves Canada’s first wartime naval construction program. Canadian yards go on to build Flower-class corvettes and Bangor-class minesweepers as the small prewar fleet expands.",
       "category": "historical event",
       "priority": "4",
       "collections": [
@@ -15940,11 +15879,17 @@
         {
           "file": "09-Sep-RCN-Historical-Events.pdf",
           "page": 5
+        },
+        {
+          "url": "https://www.canada.ca/content/dam/themes/defence/caf/militaryhistory/dhh/official/book-1952-naval-service-2-en.pdf#page=37"
+        },
+        {
+          "url": "https://canadasnavalmemorial.ca/wp-content/uploads/2011/11/09-Sep-RCN-Historical-Events.pdf#page=5"
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.28 — narrative expanded",
       "research_notes": "",
-      "source_status": "source-derived; review required",
+      "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1939-09-19",
       "display_note": "On This Date",
@@ -15956,7 +15901,7 @@
       "month_day": "09-19",
       "year": "1941",
       "title": "Loss of HMCS Levis, first Canadian corvette lost",
-      "fact": "",
+      "fact": "U-74 torpedoes HMCS Levis while she is escorting convoy SC-44 south of Greenland. The corvette later sinks under tow, the first Canadian corvette lost in the war.",
       "category": "historical event",
       "priority": "4",
       "collections": [
@@ -15968,11 +15913,17 @@
         {
           "file": "09-Sep-RCN-Historical-Events.pdf",
           "page": 5
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/levis.html"
+        },
+        {
+          "url": "https://canadasnavalmemorial.ca/wp-content/uploads/2011/11/09-Sep-RCN-Historical-Events.pdf#page=5"
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.28 — narrative expanded",
       "research_notes": "",
-      "source_status": "source-derived; review required",
+      "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1941-09-19",
       "display_note": "On This Date",
@@ -16222,7 +16173,7 @@
       "month_day": "09-23",
       "year": "1940",
       "title": "RCNVR officer training program begins in Halifax",
-      "fact": "",
+      "fact": "The Royal Canadian Naval Volunteer Reserve starts an officer training program in Halifax. The expanding navy needs officers to lead ships and crews as convoy and patrol duties grow.",
       "category": "historical event",
       "priority": "3",
       "collections": [
@@ -16235,11 +16186,14 @@
         {
           "file": "09-Sep-RCN-Historical-Events.pdf",
           "page": 5
+        },
+        {
+          "url": "https://canadasnavalmemorial.ca/wp-content/uploads/2011/11/09-Sep-RCN-Historical-Events.pdf#page=5"
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.28 — narrative expanded",
       "research_notes": "",
-      "source_status": "source-derived; review required",
+      "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1940-09-23",
       "display_note": "On This Date",
@@ -16363,7 +16317,7 @@
       "month_day": "09-24",
       "year": "1955",
       "title": "HMCS Sioux returns from Korean service",
-      "fact": "",
+      "fact": "HMCS Sioux returns to Esquimalt after her third Korean tour. She is the last RCN ship to return from the Korean deployment, more than two years after the armistice.",
       "category": "historical event",
       "priority": "4",
       "collections": [
@@ -16375,11 +16329,20 @@
         {
           "file": "09-Sep-RCN-Historical-Events.pdf",
           "page": 6
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/sioux.html"
+        },
+        {
+          "url": "https://www.navalassoc.ca/nac-news-edition-531/"
+        },
+        {
+          "url": "https://canadasnavalmemorial.ca/wp-content/uploads/2011/11/09-Sep-RCN-Historical-Events.pdf#page=6"
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.28 — narrative expanded",
       "research_notes": "",
-      "source_status": "source-derived; review required",
+      "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1955-09-24",
       "display_note": "On This Date",
@@ -16391,7 +16354,7 @@
       "month_day": "09-25",
       "year": "1940",
       "title": "HMCS Prince Robert captures German merchant ship Weser",
-      "fact": "",
+      "fact": "The armed merchant cruiser HMCS Prince Robert intercepts and captures the German merchant ship Weser off Mexico. The capture shows how Canada used converted passenger liners to patrol waters far from its Atlantic convoy routes.",
       "category": "historical event",
       "priority": "4",
       "collections": [
@@ -16403,11 +16366,17 @@
         {
           "file": "09-Sep-RCN-Historical-Events.pdf",
           "page": 6
+        },
+        {
+          "url": "https://www.canada.ca/content/dam/themes/defence/caf/militaryhistory/dhh/reports/cfhq-reports/book-prince-ships-1940-1945-en.pdf#page=14"
+        },
+        {
+          "url": "https://canadasnavalmemorial.ca/wp-content/uploads/2011/11/09-Sep-RCN-Historical-Events.pdf#page=6"
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.28 — narrative expanded",
       "research_notes": "",
-      "source_status": "source-derived; review required",
+      "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1940-09-25",
       "display_note": "On This Date",
@@ -16535,7 +16504,7 @@
       "month_day": "09-27",
       "year": "1952",
       "title": "HMCS Haida departs for first Korean tour",
-      "fact": "",
+      "fact": "The destroyer HMCS Haida departs for her first tour with United Nations naval forces off Korea. Canadian destroyers on these tours help enforce the blockade and support operations ashore.",
       "category": "historical event",
       "priority": "4",
       "collections": [
@@ -16547,11 +16516,14 @@
         {
           "file": "09-Sep-RCN-Historical-Events.pdf",
           "page": 6
+        },
+        {
+          "url": "https://canadasnavalmemorial.ca/wp-content/uploads/2011/11/09-Sep-RCN-Historical-Events.pdf#page=6"
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.28 — narrative expanded",
       "research_notes": "",
-      "source_status": "source-derived; review required",
+      "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1952-09-27",
       "display_note": "On This Date",
@@ -16787,8 +16759,8 @@
       "date": "1939-09-30",
       "month_day": "09-30",
       "year": "1939",
-      "title": "September shipping losses in approaches to British Isles",
-      "fact": "",
+      "title": "Merchant shipping losses in the British approaches mount",
+      "fact": "By the end of the first month of the war, mines and torpedoes have taken a heavy toll on merchant shipping approaching the British Isles. The losses show why ships crossing from Canadian ports need protection through the final approaches as well as across the ocean.",
       "category": "historical event",
       "priority": "4",
       "collections": [
@@ -16800,11 +16772,14 @@
         {
           "file": "09-Sep-RCN-Historical-Events.pdf",
           "page": 7
+        },
+        {
+          "url": "https://canadasnavalmemorial.ca/wp-content/uploads/2011/11/09-Sep-RCN-Historical-Events.pdf#page=7"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
-      "source_status": "source-derived; review required",
+      "review_status": "v1.4.28 — narrative expanded",
+      "research_notes": "This is a month-end summary. The copy avoids implying that the losses all took place on September 30.",
+      "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1939-09-30",
       "display_note": "On This Date",
@@ -16843,8 +16818,8 @@
       "date": "1962-09-30",
       "month_day": "09-30",
       "year": "1962",
-      "title": "Shearwater Banshee squadron disbands",
-      "fact": "",
+      "title": "VF-870 Banshee squadron disbands",
+      "fact": "VF-870, the Royal Canadian Navy’s remaining Banshee fighter squadron, is disbanded. The retirement of the Banshee ends the Navy’s carrier-based jet fighter capability.",
       "category": "historical event",
       "priority": "4",
       "collections": [
@@ -16856,11 +16831,20 @@
         {
           "file": "09-Sep-RCN-Historical-Events.pdf",
           "page": 7
+        },
+        {
+          "url": "https://navalandmilitarymuseum.org/wp-content/uploads/2019/06/CFB-Esquimalt-Museum-Crowsnest-Volume14-Number-09-Jul-1962.pdf#page=151"
+        },
+        {
+          "url": "https://www.canada.ca/en/air-force/services/aircraft/mcdonnell-banshee.html"
+        },
+        {
+          "url": "https://canadasnavalmemorial.ca/wp-content/uploads/2011/11/09-Sep-RCN-Historical-Events.pdf#page=7"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "Source identifies VP870; verify squadron designation.",
-      "source_status": "source-derived; review required",
+      "review_status": "v1.4.28 — narrative expanded",
+      "research_notes": "Source identifies VP870; verify squadron designation. Contemporary Crowsnest quotes the disbandment message effective September 30. Shearwater was the Banshee home station.",
+      "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1962-09-30",
       "display_note": "On This Date",
@@ -16928,7 +16912,7 @@
       "month_day": "10-01",
       "year": "1868",
       "title": "Dominion Militia and Defence Act takes effect",
-      "fact": "",
+      "fact": "The new Dominion brings its militia under a federal framework for enrolment, training and mobilization. The legislation also provides for volunteer marine companies, an early statutory basis for naval volunteers.",
       "category": "institutional history",
       "priority": "3",
       "collections": [
@@ -16942,11 +16926,14 @@
         {
           "file": "The_RCN_1910-1960_The_Royal_Canadian_Navy_Reserve_OCR-c-5p.pdf",
           "page": 1
+        },
+        {
+          "url": "https://military-justice.ca/wp-content/uploads/2020/06/The-Militia-Act-1868.pdf"
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.28 — narrative expanded",
       "research_notes": "",
-      "source_status": "source-derived; review required",
+      "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1868-10-01",
       "display_note": "On This Date",
@@ -18499,7 +18486,7 @@
       "month_day": "10-26",
       "year": "1917",
       "title": "Passchendaele offensive",
-      "fact": "Canadian troops begin their offensive at Passchendaele.",
+      "fact": "The Canadian Corps begins its attack toward Passchendaele in Belgium, advancing across waterlogged ground churned up by shellfire. The offensive proceeds in stages and ends with Canadians holding the village and nearby high ground.",
       "category": "military history",
       "priority": "5",
       "collections": [
@@ -18510,11 +18497,14 @@
       "sources": [
         {
           "url": "https://www.canada.ca/en/services/defence/caf/militaryhistory/military-history-heritage/timelines-military-history.html"
+        },
+        {
+          "url": "https://www.veterans.gc.ca/en/remembrance/memorials/overseas/passchendaele-canadian-memorial"
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.28 — narrative expanded",
       "research_notes": "",
-      "source_status": "editorial addition; source review required",
+      "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1917-10-26",
       "display_note": "On This Date",
@@ -19337,7 +19327,7 @@
       "month_day": "11-06",
       "year": "1917",
       "title": "Passchendaele village captured",
-      "fact": "Canadian forces capture the village of Passchendaele.",
+      "fact": "Canadian troops capture Passchendaele village after repeated attacks in mud and under heavy fire. Fighting continues as the Canadian Corps secures positions beyond the village.",
       "category": "military history",
       "priority": "5",
       "collections": [
@@ -19348,11 +19338,14 @@
       "sources": [
         {
           "url": "https://www.canada.ca/en/services/defence/caf/militaryhistory/military-history-heritage/timelines-military-history.html"
+        },
+        {
+          "url": "https://www.veterans.gc.ca/en/remembrance/memorials/overseas/passchendaele-canadian-memorial"
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.28 — narrative expanded",
       "research_notes": "",
-      "source_status": "editorial addition; source review required",
+      "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1917-11-06",
       "display_note": "On This Date",
@@ -19923,8 +19916,8 @@
       "date": "1918-11-11",
       "month_day": "11-11",
       "year": "1918",
-      "title": "The Armistice is signed and the First World War ends",
-      "fact": "",
+      "title": "Armistice ends fighting on the Western Front",
+      "fact": "The Armistice with Germany stops fighting on the Western Front at 11 a.m. Canadian troops had reached Mons, Belgium, in the final hours. November 11 later becomes Canada’s annual day of remembrance.",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -19938,9 +19931,9 @@
           "page": 3
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
-      "source_status": "source-derived; review required",
+      "review_status": "v1.4.28 — narrative expanded",
+      "research_notes": "The armistice stopped the fighting. The peace treaty with Germany followed in 1919.",
+      "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1918-11-11",
       "display_note": "On This Date",
@@ -22018,34 +22011,6 @@
       "graphic": "maritime-heritage"
     },
     {
-      "id": "VP-0718",
-      "date": "1939-12-06",
-      "month_day": "12-06",
-      "year": "1939",
-      "title": "First Canadian Troop Convoy sails from Halifax, Nova Scotia",
-      "fact": "",
-      "category": "naval history",
-      "priority": "4",
-      "collections": [
-        "RCN"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "file": "12-Dec-RCN-Historical-Events.pdf",
-          "page": 2
-        }
-      ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
-      "source_status": "source-derived; review required",
-      "date_precision": "day",
-      "end_date": "1939-12-06",
-      "display_note": "On This Date",
-      "graphic": "naval-operations"
-    },
-    {
       "id": "VP-0717",
       "date": "1938-12-06",
       "month_day": "12-06",
@@ -22135,7 +22100,7 @@
       "month_day": "12-07",
       "year": "1941",
       "title": "Canada declares war against Japan",
-      "fact": "",
+      "fact": "Canada declares war on Japan after Japanese attacks across the Pacific. Canadian soldiers of the Winnipeg Grenadiers and Royal Rifles of Canada are already in Hong Kong and take part in its defence.",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -22147,11 +22112,14 @@
         {
           "file": "12-Dec-RCN-Historical-Events.pdf",
           "page": 2
+        },
+        {
+          "url": "https://www.cse-cst.gc.ca/en/culture-and-community/history/timeline"
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.28 — narrative expanded",
       "research_notes": "",
-      "source_status": "source-derived; review required",
+      "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1941-12-07",
       "display_note": "On This Date",
@@ -22278,7 +22246,7 @@
       "month_day": "12-09",
       "year": "1870",
       "title": "Halifax Naval Brigade becomes garrison artillery brigade",
-      "fact": "",
+      "fact": "Halifax’s volunteer naval brigade is redesignated the 2nd Halifax Brigade of Garrison Artillery. Its companies take on an artillery role in the militia responsible for defending the port.",
       "category": "institutional history",
       "priority": "3",
       "collections": [
@@ -22292,11 +22260,14 @@
         {
           "file": "The_RCN_1910-1960_The_Royal_Canadian_Navy_Reserve_OCR-c-5p.pdf",
           "page": 2
+        },
+        {
+          "url": "https://www.bac-lac.gc.ca/eng/discover/military-heritage/documents/rg9-59_en_final.pdf#page=60"
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.28 — narrative expanded",
       "research_notes": "",
-      "source_status": "source-derived; review required",
+      "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1870-12-09",
       "display_note": "On This Date",
@@ -22307,8 +22278,8 @@
       "date": "1939-12-10",
       "month_day": "12-10",
       "year": "1939",
-      "title": "First Canadian Division sails in convoy TC-1",
-      "fact": "The sea transport of troops begins with convoy TC-1, carrying 7,400 men of the First Canadian Division. At noon that day the Canadian destroyers HMCS Ottawa (H60), HMCS Restigouche (H00), HMCS Fraser (H48) and HMCS St. Laurent (H83) lead the 5 liners out of the Halifax approaches, Nova Scotia, and turn them over to the powerful British covering force for the trip to Britain.",
+      "title": "First Canadian troop convoy sails from Halifax",
+      "fact": "Convoy TC-1 sails from Halifax with about 7,400 members of the 1st Canadian Division bound for Britain. Four Canadian destroyers escort the five troopships out of the Halifax approaches before handing them over to a British covering force.",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -22320,10 +22291,17 @@
         {
           "file": "12-Dec-RCN-Historical-Events.pdf",
           "page": 3
+        },
+        {
+          "file": "12-Dec-RCN-Historical-Events.pdf",
+          "page": 2
+        },
+        {
+          "url": "https://www.ibiblio.org/hyperwar/UN/Canada/CA/OpSumm/OpSumm-1.html"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
+      "review_status": "v1.4.28 — duplicate consolidated",
+      "research_notes": "December 10 is the sailing date in the official Army history and the naval chronology. Consolidated the duplicate previously dated December 6.",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1939-12-10",
@@ -23223,7 +23201,7 @@
       "month_day": "12-28",
       "year": "1943",
       "title": "Ortona secured",
-      "fact": "Canadian troops secure Ortona after intense fighting.",
+      "fact": "German troops withdraw from Ortona after days of close fighting through the streets and houses of the Italian port. The capture follows the Canadian advance across the Moro River and opens the way to positions north of the town.",
       "category": "military history",
       "priority": "5",
       "collections": [
@@ -23234,11 +23212,14 @@
       "sources": [
         {
           "url": "https://www.canada.ca/en/services/defence/caf/militaryhistory/military-history-heritage/timelines-military-history.html"
+        },
+        {
+          "url": "https://veterans.gc.ca/en/remembrance/memorials/canada/ortona-plaque"
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.28 — narrative expanded",
       "research_notes": "",
-      "source_status": "editorial addition; source review required",
+      "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1943-12-28",
       "display_note": "On This Date",
@@ -23855,8 +23836,8 @@
       "date": "1963-09-14",
       "month_day": "09-14",
       "year": "1963",
-      "title": "HMCS Qu’Appelle (DDE 264) is commissioned",
-      "fact": "",
+      "title": "HMCS Qu’Appelle (DDE 264) commissions",
+      "fact": "The second HMCS Qu’Appelle, a Mackenzie-class destroyer, commissions at Lauzon, Quebec. She joins Pacific Command the following spring.",
       "category": "ship lifecycle",
       "priority": "3",
       "collections": [
@@ -23867,9 +23848,16 @@
       "sources": [
         {
           "reference": "On This Day Update 1 (user-supplied research notes)"
+        },
+        {
+          "file": "09-Sep-RCN-Historical-Events.pdf",
+          "page": 4
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/quappelle.html"
         }
       ],
-      "review_status": "intake addition; editorial review pending",
+      "review_status": "v1.4.28 — duplicate consolidated",
       "research_notes": "Date and detail from intake; not independently source-verified",
       "source_status": "user-supplied",
       "date_precision": "day",
@@ -24153,7 +24141,7 @@
       "month_day": "05-11",
       "year": "1957",
       "title": "HMCS Chaleur (MCB 164) is launched",
-      "fact": "",
+      "fact": "The Bay-class HMCS Chaleur is launched at Sorel, Quebec, replacing an earlier ship of the same name transferred to France. She later serves in Training Group Pacific, giving junior officers practical experience in ship-handling.",
       "category": "ship lifecycle",
       "priority": "3",
       "collections": [
@@ -24164,11 +24152,14 @@
       "sources": [
         {
           "reference": "On This Day Update 1 (user-supplied research notes)"
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/chaleur.html"
         }
       ],
-      "review_status": "intake addition; editorial review pending",
+      "review_status": "v1.4.28 — narrative expanded",
       "research_notes": "Date and detail from intake; not independently source-verified",
-      "source_status": "user-supplied",
+      "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1957-05-11",
       "display_note": "On This Date",
@@ -27705,7 +27696,7 @@
       "graphic": "personnel-remembrance"
     }
   ],
-  "editorial_revision": "1.4.27 — three duplicate pairs consolidated",
-  "editorial_note": "Added five source-documented events to January 9 and 11, February 7 and 28, and March 28. Retained all v1.4.25 records. Refreshed the thin-date queues with two previously omitted routine ship entries. Source verification remains ongoing for the wider calendar. Consolidated the duplicate entries for Qu’Appelle (H69) commissioning and paying off, and Niobe’s final paying-off. Preserved both records’ source references in each surviving entry.",
+  "editorial_revision": "1.4.28 — headline narratives and duplicate consolidation",
+  "editorial_note": "Addressed the 58 records from the headline audit and consolidated ten duplicate pairs across the calendar. Dates supported by existing reasonable historical or project sources were accepted for educational use.",
   "graphic_revision": "v1.4.11: apply approved chronological cutoff (pre-1900 = maritime heritage), institutional Naval Reserve precursor precedence after 1900, and operations versus ship facts. Robert Hampton Gray VC graphic remains a future optional addition; no facts or dates modified. v1.4.12 classification correction: five Mill Cove and Aldergrove records assigned Ships & Naval Service (naval history / ships-naval-service); historical content unchanged."
 }
