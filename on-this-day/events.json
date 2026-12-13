@@ -1,5 +1,5 @@
 {
-  "version": "1.4.61",
+  "version": "1.4.62",
   "publication_status": "educational editorial edition — all 366 calendar dates covered",
   "days": {
     "01-01": [
@@ -126,7 +126,8 @@
     ],
     "01-29": [
       "VP-0263",
-      "VP-0261"
+      "VP-0261",
+      "VP-U62-004"
     ],
     "01-30": [
       "VP-0265",
@@ -314,7 +315,8 @@
       "VP14-BIO-B042"
     ],
     "03-11": [
-      "VP-U22-007"
+      "VP-U22-007",
+      "VP-U62-003"
     ],
     "03-12": [
       "VP-0867",
@@ -519,7 +521,8 @@
       "VP14-BIO-B035"
     ],
     "04-21": [
-      "VP-0375"
+      "VP-0375",
+      "VP-U62-001"
     ],
     "04-22": [
       "VP-0840",
@@ -619,7 +622,6 @@
       "VP-0995"
     ],
     "05-09": [
-      "VP-0408",
       "VP-0981",
       "VP-1025",
       "VP14-BIO-B048",
@@ -718,6 +720,7 @@
     ],
     "05-26": [
       "VP14-004",
+      "VP-U62-007",
       "VP-0444"
     ],
     "05-27": [
@@ -796,7 +799,8 @@
     ],
     "06-09": [
       "VP-0033",
-      "VP-U24-061"
+      "VP-U24-061",
+      "VP-0408"
     ],
     "06-10": [
       "VP-U23-039",
@@ -884,7 +888,8 @@
       "VP-0175",
       "VP-0423",
       "VP-0435",
-      "VP-1112"
+      "VP-1112",
+      "VP-U62-002"
     ],
     "06-25": [
       "VP-BOR-003",
@@ -1271,7 +1276,8 @@
       "VP-0557"
     ],
     "08-25": [
-      "VP-0558"
+      "VP-0558",
+      "VP-U62-005"
     ],
     "08-26": [
       "VP-0559",
@@ -1301,7 +1307,8 @@
       "VP-0567",
       "VP-0569",
       "VP-1061",
-      "VP-1073"
+      "VP-1073",
+      "VP-U62-006"
     ],
     "08-31": [
       "VP-0573",
@@ -4535,10 +4542,10 @@
       "date": "1915-04-22",
       "month_day": "04-22",
       "year": "1915",
-      "title": "Second Ypres",
-      "fact": "Canadian troops face a major German offensive at Ypres, including poison gas attacks.",
+      "title": "Second Battle of Ypres",
+      "fact": "The 1st Canadian Division under Major-General Edwin Alderson faces its first major battle near Ypres, Belgium. Many of its soldiers had volunteered only months earlier. The exposed Allied salient is vulnerable to German attack.\n\nOn 22 April, a large-scale chlorine gas attack devastates neighbouring French colonial formations and opens a gap in the Allied line. Canadian troops fight to prevent a breakthrough, including a costly counterattack at Kitcheners’ Wood by the 10th and 16th Canadian Infantry Battalions. The 10th Battalion, with recruits from Calgary and Winnipeg, forms part of the heritage of The Calgary Highlanders.\n\nOn 24 April, another gas attack strikes Canadian positions. Without effective protective equipment, the Canadians continue fighting under exceptionally difficult conditions. Approximately 6,000 become casualties, including more than 2,000 dead. Their resistance helps prevent a major breakthrough.\n\nCanadian medical officer John McCrae serves at Ypres and writes In Flanders Fields following the death of his friend Lieutenant Alexis Helmer on 2 May. The poem becomes central to the tradition of remembrance. The Saint Julien Memorial, known as the Brooding Soldier, commemorates the Canadians who endured the gas attacks.\n\nThe battle establishes an early reputation for Canadian fighting ability and remains a reminder of the horrors of chemical warfare and the sacrifices of the Canadian Expeditionary Force.",
       "category": "military history",
-      "priority": "5",
+      "priority": "1",
       "collections": [
         "Canadian military history"
       ],
@@ -4549,7 +4556,7 @@
           "url": "https://www.canada.ca/en/services/defence/caf/militaryhistory/military-history-heritage/timelines-military-history.html"
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.62 editorial revision",
       "research_notes": "",
       "source_status": "editorial addition; source review required",
       "date_precision": "day",
@@ -7006,9 +7013,9 @@
       "month_day": "04-19",
       "year": "1922",
       "title": "Walter Hose proposes a reserve-based navy",
-      "fact": "Commodore Walter Hose proposes sustaining Canada’s naval service through a reserve force. His approach helps lay the foundation for a nationwide Naval Reserve, bringing naval training to inland communities such as Calgary.",
+      "fact": "Commodore Walter Hose, Director of the Naval Service, proposes reorganizing the Royal Canadian Navy around a nationwide reserve supported by a small permanent force. Postwar budget reductions threaten the survival of the service, forcing the withdrawal of HMCS Aurora and a reassessment of the fleet.\n\nHose recognizes that a navy confined to the coasts cannot readily build public support throughout Canada. His plan, approved on 24 April, leads to the establishment of the Royal Canadian Naval Reserve and Royal Canadian Naval Volunteer Reserve in January 1923. The former draws on experienced mariners; the latter opens naval service to citizens across the country.\n\nAmong the new units is the Calgary Half-Company, predecessor of HMCS Tecumseh. The reserve network subsequently provides a foundation for wartime expansion. Hose, later a rear-admiral, is remembered as the father of the modern Naval Reserve. His vision continues to shape the service of Calgary sailors today.\n\nSee also 24 March 1920 (fleet renewal), 15 January 1923 (RCNR) and 31 January 1923 (RCNVR).",
       "category": "naval history",
-      "priority": "3",
+      "priority": "1",
       "collections": [
         "Naval Reserve"
       ],
@@ -7019,7 +7026,7 @@
           "url": "https://www.canada.ca/en/navy/services/history/naval-service-1910-2010/interwar.html"
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.62 editorial revision",
       "research_notes": "Previously proposed or gap-filling candidate; verify exact date and source.",
       "source_status": "editorial addition; source review required",
       "date_precision": "day",
@@ -15947,8 +15954,8 @@
       "date": "1943-08-30",
       "month_day": "08-30",
       "year": "1943",
-      "title": "HMCS Haida (G63, later 215) commissions",
-      "fact": "HMCS Haida (G63, later 215), a Tribal-class destroyer, commissions at Newcastle upon Tyne on 30 August 1943. She serves in the Battle of the Atlantic, the Normandy campaign and the Korean War, then returns to service after the Second World War. She finally pays off at Sydney on 11 October 1963. Battle Honours: {Atlantic 1943–45} {Biscay 1944} {Normandy 1944} {English Channel 1944–45} {Korea 1950–53}.",
+      "title": "HMCS Haida (G63) commissions",
+      "fact": "The Tribal-class destroyer HMCS Haida commissions at Newcastle upon Tyne under Commander Harry DeWolf. Named for the Haida Nation, she joins the British Home Fleet and escorts Arctic convoys before transferring to the 10th Destroyer Flotilla in January 1944. Her subsequent Channel and Biscay operations establish an exceptional combat record. After modernization she serves two Korean tours and remains in service until 11 October 1963. See 26 May 2018 for her career retrospective.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -15958,14 +15965,13 @@
       "links": [],
       "sources": [
         {
-          "file": "08-Aug-RCN-Historical-Events.pdf",
-          "page": 5
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/haida.html"
         },
         {
-          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/haida.html"
+          "url": "https://parks.canada.ca/lhn-nhs/on/haida/culture/histoire-history"
         }
       ],
-      "review_status": "editorially revised",
+      "review_status": "v1.4.62 editorial revision",
       "research_notes": "Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material.",
       "source_status": "source documented",
       "date_precision": "day",
@@ -17073,8 +17079,8 @@
       "date": "1943-12-26",
       "month_day": "12-26",
       "year": "1943",
-      "title": "RCN destroyers cover Convoy JW 55B at the Battle of North Cape",
-      "fact": "HMCS Haida, Huron and Iroquois form part of the covering force for Arctic convoy JW 55B when German battleship Scharnhorst is intercepted and sunk by a Royal Navy force off Norway on Boxing Day. The Canadian destroyers are not directly involved in the action, but help protect the convoy Scharnhorst had put to sea to attack.",
+      "title": "Canadian destroyers support Arctic convoy JW 55B",
+      "fact": "HMCS Haida, HMCS Huron and HMCS Iroquois help protect Arctic convoy JW 55B during the operation that culminates in the defeat of the German battleship Scharnhorst at North Cape. The Canadian ships contribute to convoy protection rather than the final gun action. For Haida, these demanding northern operations precede her transfer to the English Channel in January 1944. See 26 April 1944 and 26 May 2018.",
       "category": "naval history",
       "priority": "2",
       "collections": [
@@ -17087,9 +17093,15 @@
       "sources": [
         {
           "url": "https://www.canada.ca/en/navy/services/history/naval-service-1910-2010/stepping.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/haida.html"
+        },
+        {
+          "url": "https://parks.canada.ca/lhn-nhs/on/haida/culture/histoire-history"
         }
       ],
-      "review_status": "added after date audit; factual detail checked",
+      "review_status": "v1.4.62 editorial revision",
       "research_notes": "The RCN history confirms the three Tribal-class destroyers were part of the covering force for JW 55B, but explicitly states they were not directly involved in the action against Scharnhorst.",
       "source_status": "source documented",
       "date_precision": "day",
@@ -18019,10 +18031,10 @@
       "date": "1944-04-26",
       "month_day": "04-26",
       "year": "1944",
-      "title": "HMCS Haida",
-      "fact": "The Tribal class destroyers HMCS Haida (G63 later 215), HMCS Athabaskan (G07) and HMCS Huron (G24 later 224) sink German torpedo boat T-29 in the Bay of Biscay.",
+      "title": "Canadian destroyers help sink German torpedo boat T-29",
+      "fact": "HMCS Haida, HMCS Athabaskan and HMCS Huron operate with HMS Black Prince and HMS Ashanti against German torpedo boats off Brittany. The Allied force is part of the Plymouth-based 10th Destroyer Flotilla, tasked with reducing German naval strength before the Normandy invasion. T-29 is destroyed, while T-24 and T-27 escape.\n\nThe success demonstrates the growing effectiveness of Canadian destroyer crews in surface warfare. Three days later, HMCS Haida and HMCS Athabaskan encounter the surviving vessels, with tragic consequences for Athabaskan. Haida continues operations in support of the Normandy campaign and against German coastal shipping. See 29 April, 9 June and 26 May 2018.",
       "category": "naval history",
-      "priority": "4",
+      "priority": "2",
       "collections": [
         "RCN"
       ],
@@ -18030,17 +18042,19 @@
       "links": [],
       "sources": [
         {
-          "file": "04-apr-Historical-Events.pdf",
-          "page": 3
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/haida.html"
+        },
+        {
+          "url": "https://parks.canada.ca/lhn-nhs/on/haida/culture/histoire-history"
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.62 editorial revision",
       "research_notes": "",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1944-04-26",
       "display_note": "On This Date",
-      "graphic": "ships-naval-service"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0386",
@@ -18143,8 +18157,8 @@
       "date": "1944-04-29",
       "month_day": "04-29",
       "year": "1944",
-      "title": "HMCS Haida (G63) sinks German torpedo boat T-27",
-      "fact": "The Tribal class destroyer HMCS Haida (G63 later 215) sinks German torpedo boat T-27 in the Bay of Biscay.",
+      "title": "HMCS Haida drives German torpedo boat T-27 ashore",
+      "fact": "Three days after the destruction of T-29, HMCS Haida and HMCS Athabaskan encounter German torpedo boats off Brittany. Athabaskan is sunk, while Haida pursues T-27, which is driven ashore and lost. Commander Harry DeWolf returns to rescue survivors of the Canadian destroyer. Haida takes 47 men aboard and her motor cutter rescues six more. See the companion Athabaskan entry on this date and 26 April 1944.",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -18154,11 +18168,13 @@
       "links": [],
       "sources": [
         {
-          "file": "04-apr-Historical-Events.pdf",
-          "page": 4
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/haida.html"
+        },
+        {
+          "url": "https://parks.canada.ca/lhn-nhs/on/haida/culture/histoire-history"
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.62 editorial revision",
       "research_notes": "",
       "source_status": "source-derived; review required",
       "date_precision": "day",
@@ -18172,7 +18188,7 @@
       "month_day": "04-29",
       "year": "1944",
       "title": "HMCS Athabaskan",
-      "fact": "The Tribal class destroyer HMCS Athabaskan (G07) is torpedoed and sunk by German torpedo boat T-24 in Bay of Biscay with the loss of 128; 83 crew members are captured and 44 members are rescued.",
+      "fact": "The Tribal class destroyer HMCS Athabaskan (G07) is torpedoed and sunk by German torpedo boat T-24 in Bay of Biscay with the loss of 128; 83 crew members are captured and 44 members are rescued.\n\nSee the companion HMCS Haida entry on this date and the 26 April engagement against T-29 for the preceding operations.",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -18188,11 +18204,10 @@
       ],
       "sources": [
         {
-          "file": "04-apr-Historical-Events.pdf",
-          "page": 4
+          "url": "https://parks.canada.ca/lhn-nhs/on/haida/culture/histoire-history"
         }
       ],
-      "review_status": "editorially revised against supplied remembrance intake",
+      "review_status": "v1.4.62 editorial revision",
       "research_notes": "2026-12-12: Book of Remembrance intake 1; Book of Remembrance profile cross-links added.",
       "source_status": "source-derived; review required",
       "date_precision": "day",
@@ -18327,11 +18342,11 @@
     },
     {
       "id": "VP-0408",
-      "date": "1944-05-09",
-      "month_day": "05-09",
+      "date": "1944-06-09",
+      "month_day": "06-09",
       "year": "1944",
-      "title": "HMCS Haida",
-      "fact": "The destroyers HMCS Haida (G63) and HMCS Huron (G24) destroy a German Narvik Class destroyer by gunfire near Ile de Bas Brittany.",
+      "title": "Battle of Ushant — Canadian destroyers defeat Z-32",
+      "fact": "HMCS Haida and HMCS Huron participate in the Battle of Ushant as Allied destroyers intercept German warships threatening the Normandy invasion fleet. The German destroyer Z-32 is driven ashore off Île de Batz and lost. The engagement forms part of the 10th Destroyer Flotilla’s efforts to prevent German surface forces from interfering with Allied operations in France. See 26 April and 29 April 1944, and 26 May 2018.",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -18341,17 +18356,19 @@
       "links": [],
       "sources": [
         {
-          "file": "05-May-RCN-Historical-Events.pdf",
-          "page": 2
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/haida.html"
+        },
+        {
+          "url": "https://parks.canada.ca/lhn-nhs/on/haida/culture/histoire-history"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
+      "review_status": "v1.4.62 editorial revision",
+      "research_notes": "Moved from erroneous May 9 date to June 9 per official RCN ship history.",
       "source_status": "source-derived; review required",
       "date_precision": "day",
-      "end_date": "1944-05-09",
+      "end_date": "1944-06-09",
       "display_note": "On This Date",
-      "graphic": "ships-naval-service"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0981",
@@ -18853,7 +18870,7 @@
       "month_day": "06-06",
       "year": "1944",
       "title": "D-Day",
-      "fact": "Canadian sailors, soldiers and aircrew participate in the Normandy landings, the Allied operation to establish a foothold in occupied France. Canadian naval forces help escort the invasion fleet and support the landings, while Canadian troops assault Juno Beach.",
+      "fact": "Canadian sailors, soldiers and aircrew participate in the Normandy landings, the Allied operation to establish a foothold in occupied France. Canadian naval forces help escort the invasion fleet and support the landings, while Canadian troops assault Juno Beach.\n\nHMCS Haida also participates in the Normandy campaign as part of Allied naval operations. See 9 June 1944 (Battle of Ushant).",
       "category": "military history",
       "priority": "5",
       "collections": [
@@ -18876,9 +18893,12 @@
       "sources": [
         {
           "url": "https://www.canada.ca/en/services/defence/caf/militaryhistory/military-history-heritage/timelines-military-history.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/haida.html"
         }
       ],
-      "review_status": "editorially revised against supplied remembrance intake",
+      "review_status": "v1.4.62 editorial revision",
       "research_notes": "2026-12-12: Book of Remembrance intake 1; Links to Calgary sailors at Normandy; Regina convoy arrival early 7 June not assigned to 6 June.",
       "source_status": "editorial addition; source review required",
       "date_precision": "day",
@@ -19777,8 +19797,8 @@
       "date": "1944-08-06",
       "month_day": "08-06",
       "year": "1944",
-      "title": "HMCS Haida (G63) sinks German minesweeper M-486",
-      "fact": "The destroyer HMCS Haida (G63 later 215) sinks German minesweeper M-486 in the Bay of Biscay.",
+      "title": "HMCS Haida helps destroy German minesweeper M-486",
+      "fact": "HMCS Haida participates in the destruction of German minesweeper M-486 off Île d’Yeu, France, during operations against enemy coastal shipping. These patrols follow the Normandy landings and help restrict German naval activity along the French Atlantic coast. Haida returns to Halifax for refit in September before resuming operations in European waters. See 24 June 1944 and 26 May 2018.",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -19788,11 +19808,10 @@
       "links": [],
       "sources": [
         {
-          "file": "08-Aug-RCN-Historical-Events.pdf",
-          "page": 2
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/haida.html"
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.62 editorial revision",
       "research_notes": "",
       "source_status": "source-derived; review required",
       "date_precision": "day",
@@ -31033,7 +31052,7 @@
       "month_day": "09-27",
       "year": "1952",
       "title": "HMCS Haida departs for first Korean tour",
-      "fact": "The destroyer HMCS Haida departs for her first tour with United Nations naval forces off Korea. Canadian destroyers on these tours help enforce the blockade and support operations ashore.",
+      "fact": "HMCS Haida departs for her first tour with United Nations naval forces off Korea. Her duties include blockade patrols, carrier protection and attacks against enemy supply routes. She completes two tours between 1952 and 1954 before returning to training and NATO duties. See 29 January 1953 and 26 May 2018.",
       "category": "historical event",
       "priority": "4",
       "collections": [
@@ -31043,20 +31062,22 @@
       "links": [],
       "sources": [
         {
-          "file": "09-Sep-RCN-Historical-Events.pdf",
-          "page": 6
+          "url": "https://canadasnavalmemorial.ca/wp-content/uploads/2011/11/09-Sep-RCN-Historical-Events.pdf#page=6"
         },
         {
-          "url": "https://canadasnavalmemorial.ca/wp-content/uploads/2011/11/09-Sep-RCN-Historical-Events.pdf#page=6"
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/haida.html"
+        },
+        {
+          "url": "https://parks.canada.ca/lhn-nhs/on/haida/culture/histoire-history"
         }
       ],
-      "review_status": "v1.4.28 — narrative expanded",
+      "review_status": "v1.4.62 editorial revision",
       "research_notes": "",
       "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1952-09-27",
       "display_note": "On This Date",
-      "graphic": "ships-naval-service"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0586",
@@ -34435,8 +34456,8 @@
       "date": "1963-10-11",
       "month_day": "10-11",
       "year": "1963",
-      "title": "HMCS Haida (215) is paid off",
-      "fact": "HMCS Haida (215), a Tribal-class destroyer, pays off for the last time at Sydney on 11 October 1963. First commissioned as G63 on 30 August 1943, she serves in the Atlantic, English Channel, Arctic and Korean waters. Battle Honours: {Arctic 1943–45} {Biscay 1944} {English Channel 1944–45} {Normandy 1944} {Korea 1950–53}.",
+      "title": "HMCS Haida (215) pays off for the last time",
+      "fact": "HMCS Haida pays off at Sydney, Nova Scotia, after twenty years of service encompassing the Second World War, Korean War and Cold War. Rather than being scrapped, she is purchased by private citizens determined to preserve her as a memorial. She arrives in Toronto in 1964 and later becomes a national historic site in Hamilton. See 25 August 1964, 30 August 2003 and 26 May 2018.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -34446,14 +34467,13 @@
       "links": [],
       "sources": [
         {
-          "file": "08-Aug-RCN-Historical-Events.pdf",
-          "page": 5
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/haida.html"
         },
         {
-          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/haida.html"
+          "url": "https://parks.canada.ca/lhn-nhs/on/haida/culture/histoire-history"
         }
       ],
-      "review_status": "editorially revised to lifecycle format",
+      "review_status": "v1.4.62 editorial revision",
       "research_notes": "Secondary date extracted from primary entry; verify vessel and date.; September–November lifecycle entry standardized to the established format; narrative retained or expanded from the project’s existing source material.",
       "source_status": "source documented",
       "date_precision": "day",
@@ -35361,33 +35381,33 @@
       "month_day": "04-25",
       "year": "1967",
       "title": "House of Commons passes the Canadian Forces Reorganization Bill",
-      "fact": "The House of Commons passes Bill C-243, which provides for the unification of the Royal Canadian Navy, Canadian Army and Royal Canadian Air Force. The law takes effect on February 1, 1968, bringing the three services together as the Canadian Armed Forces.",
-      "category": "naval history",
-      "priority": "4",
+      "fact": "The House of Commons passes Bill C-243, providing for the unification of the Royal Canadian Navy, Canadian Army and Royal Canadian Air Force. Defence Minister Paul Hellyer’s reorganization seeks to reduce duplication and improve coordination, following the 1964 White Paper on Defence.\n\nInitial integration establishes a common headquarters and shared support functions. Full unification is more controversial, particularly among naval personnel concerned about losing distinctive ranks, uniforms and traditions. Rear-Admiral William Landymore publicly opposes the changes and is relieved of his appointment in 1966. Several senior officers leave the service. Reactions among junior personnel are less consistently documented.\n\nThe legislation receives Royal Assent on 8 May 1967 and takes effect on 1 February 1968. A common uniform and standardized ranks are introduced progressively, and functional commands replace the former separate services.\n\nDistinctive environmental uniforms return in the mid-1980s, and the historic service names are restored on 16 August 2011. These changes preserve the unified Canadian Armed Forces while recognizing the value of service identity. The experience illustrates the challenge of balancing efficiency, operational effectiveness, tradition and morale.",
+      "category": "military history",
+      "priority": "1",
       "collections": [
-        "RCN"
+        "RCN",
+        "Canadian military history"
       ],
       "memorial_ids": [],
       "links": [],
       "sources": [
         {
-          "file": "04-apr-Historical-Events.pdf",
-          "page": 3
-        },
-        {
           "url": "https://publications.gc.ca/collections/collection_2022/spac-pspc/pf1-5/PF1-5-1967-5.pdf#page=16"
         },
         {
           "url": "https://www.canada.ca/en/air-force/corporate/reports-publications/on-windswept-heights-2/57-history-1950-1964.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/corporate/history-heritage.html"
         }
       ],
-      "review_status": "v1.4.28 — narrative expanded",
+      "review_status": "v1.4.62 editorial revision",
       "research_notes": "Use House of Commons in the headline to identify the April 25 legislative step.",
       "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1967-04-25",
       "display_note": "On This Date",
-      "graphic": "tecumseh"
+      "graphic": "maritime-heritage"
     },
     {
       "id": "VP-1182",
@@ -39256,7 +39276,7 @@
       "month_day": "06-26",
       "year": "2021",
       "title": "HMCS Harry DeWolf (430) commissions",
-      "fact": "HMCS Harry DeWolf (430) commissions on 26 June 2021. The lead ship of the Harry DeWolf class introduced a new Arctic and offshore patrol capability, supporting Canadian sovereignty, surveillance and operations in northern waters.",
+      "fact": "HMCS Harry DeWolf (430) commissions on 26 June 2021. The lead ship of the Harry DeWolf class introduced a new Arctic and offshore patrol capability, supporting Canadian sovereignty, surveillance and operations in northern waters.\n\nThe ship and class honour Vice-Admiral Harry DeWolf, first commanding officer of HMCS Haida. See 30 August 1943 and 26 May 2018.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -39267,9 +39287,12 @@
       "sources": [
         {
           "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/official-military-history-lineages/lineages/list-commissioned-ships/harry-dewolf.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/corporate/history-heritage/haida/flagship-designation-ceremony.html"
         }
       ],
-      "review_status": "added from named-ship lifecycle audit",
+      "review_status": "v1.4.62 editorial revision",
       "research_notes": "Added in the full named HMC ships lifecycle audit. Separate same-name hulls and documented recommissionings are recorded independently; earlier Royal Navy service dates are excluded when they precede RCN service.",
       "source_status": "source documented",
       "date_precision": "day",
@@ -40010,9 +40033,215 @@
       "display_note": "On This Date",
       "memorial_ids": [],
       "links": []
+    },
+    {
+      "id": "VP-U62-001",
+      "date": "1918-04-21",
+      "month_day": "04-21",
+      "year": "1918",
+      "title": "Roy Brown, Wop May and the death of the Red Baron",
+      "fact": "Canadian pilots Captain Arthur Roy Brown and Second Lieutenant Wilfrid Reid “Wop” May of No. 209 Squadron, Royal Air Force, become involved in an aerial engagement over northern France. Brown, from Carleton Place, Ontario, previously served in the Royal Naval Air Service. May, raised in Edmonton, is a comparatively inexperienced combat pilot.\n\nBrown intervenes when May is pursued by Manfred von Richthofen, Germany’s leading fighter ace. Richthofen is fatally wounded and his aircraft comes down behind Australian lines. The RAF credits Brown with the victory, although subsequent forensic and historical research favours Australian ground fire as the source of the fatal shot.\n\nMay survives the war and becomes a pioneer of Canadian northern and commercial aviation, later contributing to wartime aircrew training. Brown’s intervention illustrates the importance of mutual support in combat.",
+      "category": "military history",
+      "priority": "3",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [],
+      "review_status": "v1.4.62 editorial addition",
+      "research_notes": "",
+      "source_status": "editorial review; see sources",
+      "date_precision": "day",
+      "end_date": "1918-04-21",
+      "display_note": "On This Date",
+      "graphic": "military-operations"
+    },
+    {
+      "id": "VP-U62-002",
+      "date": "1944-06-24",
+      "month_day": "06-24",
+      "year": "1944",
+      "title": "HMCS Haida participates in destruction of U-971",
+      "fact": "HMCS Haida participates in the destruction of German submarine U-971 off Land’s End during operations protecting the maritime approaches to Normandy. The engagement demonstrates the range of duties performed by the Tribal-class destroyer, whose earlier Channel operations included surface actions against German torpedo boats. See 9 June and 6 August 1944, and 26 May 2018.",
+      "category": "naval history",
+      "priority": "3",
+      "collections": [
+        "RCN"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/haida.html"
+        }
+      ],
+      "review_status": "v1.4.62 editorial addition",
+      "research_notes": "",
+      "source_status": "editorial review; see sources",
+      "date_precision": "day",
+      "end_date": "1944-06-24",
+      "display_note": "On This Date",
+      "graphic": "military-operations"
+    },
+    {
+      "id": "VP-U62-003",
+      "date": "1952-03-11",
+      "month_day": "03-11",
+      "year": "1952",
+      "title": "HMCS Haida recommissions after modernization",
+      "fact": "HMCS Haida recommissions following an extensive modernization that began in July 1950. Now bearing pennant number 215, the former wartime Tribal-class destroyer is prepared for service in Korean waters. Her new role reflects the RCN’s increasing emphasis on anti-submarine warfare and Cold War escort duties. See 27 September 1952 and 29 January 1953.",
+      "category": "naval history",
+      "priority": "3",
+      "collections": [
+        "RCN"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/haida.html"
+        },
+        {
+          "url": "https://parks.canada.ca/lhn-nhs/on/haida/culture/histoire-history"
+        }
+      ],
+      "review_status": "v1.4.62 editorial addition",
+      "research_notes": "",
+      "source_status": "editorial review; see sources",
+      "date_precision": "day",
+      "end_date": "1952-03-11",
+      "display_note": "On This Date",
+      "graphic": "ships-naval-service"
+    },
+    {
+      "id": "VP-U62-004",
+      "date": "1953-01-29",
+      "month_day": "01-29",
+      "year": "1953",
+      "title": "HMCS Haida joins the Trainbusters Club",
+      "fact": "During Korean War service, HMCS Haida joins the informal Trainbusters Club, recognizing United Nations warships that destroy enemy supply trains. The achievement reflects the destroyer’s role in disrupting coastal transportation and supporting the maritime blockade. Haida completes two Korean tours and earns the Korea battle honour. See 27 September 1952 and 26 May 2018.",
+      "category": "naval history",
+      "priority": "3",
+      "collections": [
+        "RCN"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/parks-canada/news/2018/05/hmcs-haida-officially-designated-as-the-flagship-of-the-royal-canadian-navy.html"
+        },
+        {
+          "url": "https://parks.canada.ca/lhn-nhs/on/haida/culture/histoire-history"
+        }
+      ],
+      "review_status": "v1.4.62 editorial addition",
+      "research_notes": "",
+      "source_status": "editorial review; see sources",
+      "date_precision": "day",
+      "end_date": "1953-01-29",
+      "display_note": "On This Date",
+      "graphic": "military-operations"
+    },
+    {
+      "id": "VP-U62-005",
+      "date": "1964-08-25",
+      "month_day": "08-25",
+      "year": "1964",
+      "title": "HMCS Haida arrives in Toronto for preservation",
+      "fact": "The retired destroyer HMCS Haida arrives in Toronto under tow after being saved from disposal by HAIDA Inc., a group of private citizens. Her preservation allows visitors to experience the living and working conditions of Canadian sailors. She later moves to Ontario Place before transfer to Parks Canada and relocation to Hamilton. See 11 October 1963 and 30 August 2003.",
+      "category": "naval history",
+      "priority": "3",
+      "collections": [
+        "RCN"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/haida.html"
+        },
+        {
+          "url": "https://parks.canada.ca/lhn-nhs/on/haida/culture/histoire-history"
+        }
+      ],
+      "review_status": "v1.4.62 editorial addition",
+      "research_notes": "",
+      "source_status": "editorial review; see sources",
+      "date_precision": "day",
+      "end_date": "1964-08-25",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-U62-006",
+      "date": "2003-08-30",
+      "month_day": "08-30",
+      "year": "2003",
+      "title": "HMCS Haida reaches permanent berth in Hamilton",
+      "fact": "Sixty years after commissioning, HMCS Haida reaches her permanent berth in Hamilton Harbour near HMCS Star following preservation work. The last surviving Tribal-class destroyer opens as a Parks Canada national historic site in June 2004. Her proximity to a Naval Reserve division provides a living connection between naval heritage and contemporary service. See 26 May 2018.",
+      "category": "naval history",
+      "priority": "3",
+      "collections": [
+        "RCN"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/haida.html"
+        },
+        {
+          "url": "https://parks.canada.ca/lhn-nhs/on/haida/culture/histoire-history"
+        }
+      ],
+      "review_status": "v1.4.62 editorial addition",
+      "research_notes": "",
+      "source_status": "editorial review; see sources",
+      "date_precision": "day",
+      "end_date": "2003-08-30",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-U62-007",
+      "date": "2018-05-26",
+      "month_day": "05-26",
+      "year": "2018",
+      "title": "HMCS Haida becomes ceremonial flagship of the RCN",
+      "fact": "At Hamilton, Ontario, HMCS Haida is designated the ceremonial flagship of the Royal Canadian Navy, honouring generations of Canadian sailors. Commissioned on 30 August 1943 under Commander Harry DeWolf, the Tribal-class destroyer served in Arctic convoy operations, the English Channel, the Normandy campaign and the Bay of Biscay. Her record of enemy surface tonnage destroyed earned her a distinctive place in Canadian naval history.\n\nHer wartime career included the destruction of T-29 on 26 April 1944, the rescue of survivors from HMCS Athabaskan on 29 April, and the Battle of Ushant on 9 June. After modernization she completed two Korean tours and continued Cold War duties until paying off in 1963.\n\nPrivate citizens saved the ship from disposal, and she eventually became a national historic site in Hamilton. As the sole surviving Tribal-class destroyer, she preserves the experience of naval service for future generations.\n\nThe ceremony also brings representatives of the Haida Nation aboard their namesake ship and sees the presentation of the Nation’s flag. The modern naval ensign is raised, linking the historic vessel with the serving fleet. DeWolf’s legacy continues in the Arctic and Offshore Patrol Ship class bearing his name.\n\nToday the Haida Sentry Program enables Naval Reservists to share naval history with visitors, linking the wartime ship’s company with the sailors of today. See also 30 August 1943, 27 September 1952, 11 October 1963 and 26 June 2021.",
+      "category": "naval history",
+      "priority": "1",
+      "collections": [
+        "RCN"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/navy/corporate/history-heritage/haida/flagship-designation-ceremony.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/corporate/history-heritage/haida/haida-sentry-program.html"
+        },
+        {
+          "url": "https://parks.canada.ca/lhn-nhs/on/haida/culture/histoire-history"
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/haida.html"
+        }
+      ],
+      "review_status": "v1.4.62 editorial addition",
+      "research_notes": "",
+      "source_status": "editorial review; see sources",
+      "date_precision": "day",
+      "end_date": "2018-05-26",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
     }
   ],
-  "editorial_revision": "v1.4.61: queued March–April narrative revisions, four additions, one removal, cross-references and headline priorities.",
-  "editorial_note": "Historical source verification remains ongoing; cross-references are textual pending confirmation of live deep-link format.",
+  "editorial_revision": "1.4.62",
+  "editorial_note": "Expanded Hose, Ypres, unification and Haida chronology; added Brown and May. Textual cross-references. Historical source review remains open for non-Haida additions.",
   "graphic_revision": "v1.4.11: apply approved chronological cutoff (pre-1900 = maritime heritage), institutional Naval Reserve precursor precedence after 1900, and operations versus ship facts. Robert Hampton Gray VC graphic remains a future optional addition; no facts or dates modified. v1.4.12 classification correction: five Mill Cove and Aldergrove records assigned Ships & Naval Service (naval history / ships-naval-service); historical content unchanged. v1.4.34 consolidates operations under military-operations, including Canadian-connected combat, peacekeeping, deployments and domestic operations."
 }
