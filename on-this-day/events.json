@@ -1,5 +1,5 @@
 {
-  "version": "1.4.46",
+  "version": "1.4.47",
   "publication_status": "educational editorial edition — all 366 calendar dates covered",
   "days": {
     "01-01": [
@@ -23574,7 +23574,7 @@
       "month_day": "12-08",
       "year": "1943",
       "title": "Charles Edward Dawson joins MTB 459",
-      "fact": "Charles Edward Dawson joins MTB 459. Joined the coastal forces boat.",
+      "fact": "Calgary-born Charles Edward Dawson is drafted from HMS Attack to MTB 459 as a Petty Officer Motor Mechanic, RCNVR. The British-built Type G boat serves with the 29th MTB Flotilla, whose fast crews patrol the Channel, engage German coastal forces, and guard the invasion fleet’s eastern flank on D-Day. On 16 July 1944, a German shore-battery shell explodes in MTB 459’s engine room off Le Havre, killing Dawson and Stoker Jack McMahon. MTB 466 tows the badly damaged boat to safety; after repairs, it returns to service before being destroyed in the Ostend harbour fire on 14 February 1945.",
       "category": "service",
       "priority": "1",
       "collections": [
@@ -23589,11 +23589,23 @@
       "sources": [
         {
           "profile": "/book-of-remembrance/profiles/007.html"
+        },
+        {
+          "url": "https://mail.forposterityssake.ca/CTB-BIO/MEM004201.htm",
+          "note": "Service record, casualty details and MTB 459 action off Le Havre"
+        },
+        {
+          "url": "https://forposterityssake.ca/Navy/MTB459.htm",
+          "note": "Type G boat, RCN tender status, 29th Flotilla, D-Day and final loss"
+        },
+        {
+          "url": "https://naval-museum.mb.ca/mtbs/29th-mtb-flotilla/brief-history-part-2-march-to-june-1944/",
+          "note": "29th Flotilla operations and MTB 459 shelling and tow off Le Havre"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
-      "source_status": "profile-derived",
+      "review_status": "expanded with service, operational and casualty context",
+      "research_notes": "Dawson’s service record gives 8 December 1943 as his draft date to MTB 459. The boat was listed as a tender to HMCS Stadacona, not formally commissioned into the RCN. Context distinguishes the 29th Flotilla’s later D-Day service and MTB 459’s July 1944 loss and recovery from Dawson’s joining date.",
+      "source_status": "profile and ship-history documented",
       "date_precision": "day",
       "end_date": "1943-12-08",
       "display_note": "On This Date",
@@ -37831,7 +37843,7 @@
       "graphic": "military-operations"
     }
   ],
-  "editorial_revision": "Expanded W. H. Mitchell and HMS Foxhound/HMCS Qu’Appelle entries; added date-specific March 22 and December 26 events; corrected HMCS Chaleur vessel versus Quebec NOIC establishment records; carried forward January 14 additions from v1.4.45.",
-  "editorial_note": "September–November commissioning, recommissioning and paying-off records standardized to the established lifecycle format, including hull or unit designations, short service context, known commission/final paying-off dates, and Battle Honours in braces where applicable. Corrected HMCS Cormorant’s commission date to 10 November 1978 (1989 was a deployment date), corrected HMCS Comox’s commission date to 23 November 1938, and reclassified the erroneous HMCS Fraser 1945 paying-off entry as the ship’s loss in 1940, moving it to 28 June. Added HMCS Kingston’s final paying-off date of 3 October 2025. v1.4.44: Added 309 lifecycle records from the full named HMC ships audit, covering distinct hulls, commissioning, recommissioning and paying-off milestones, submarines, newer commissioned ships, sail training ships, the 2025 paying off of HMCS Summerside (711), and year-precision Algerine service where the official source gives no exact day. v1.4.45: Added 14 January 1943 Casablanca Conference opening and 14 January 1784 Treaty of Paris ratification with Canadian military context. Added the loss of Panamanian-flagged SS Friar Rock to 13 January 1942, correcting the proposed 14 January date based on Veterans Affairs Canada and the U-130 patrol log. v1.4.46: Expanded W. H. Mitchell’s Calgary Naval Reserve biography and HMS Foxhound/HMCS Qu’Appelle’s launch entry. Added the Queen’s Own Rifles’ 22 March preparations for Operation PLUNDER, date-specific events at Ortona, Convoy ONS-154, and the Battle of North Cape on 26 December. Corrected the 27 April 1940 HMCS Chaleur entry to describe the commissioned former RCMP patrol vessel and reclassified 21 October 1945 as the paying off of the separate Quebec NOIC shore establishment; the vessel’s tender paid off in June 1945.",
+  "editorial_revision": "Expanded the December 8 Charles Edward Dawson entry with MTB 459’s flotilla role, Channel operations, D-Day task, his death off Le Havre, and the boat’s later loss at Ostend.",
+  "editorial_note": "September–November commissioning, recommissioning and paying-off records standardized to the established lifecycle format, including hull or unit designations, short service context, known commission/final paying-off dates, and Battle Honours in braces where applicable. Corrected HMCS Cormorant’s commission date to 10 November 1978 (1989 was a deployment date), corrected HMCS Comox’s commission date to 23 November 1938, and reclassified the erroneous HMCS Fraser 1945 paying-off entry as the ship’s loss in 1940, moving it to 28 June. Added HMCS Kingston’s final paying-off date of 3 October 2025. v1.4.44: Added 309 lifecycle records from the full named HMC ships audit, covering distinct hulls, commissioning, recommissioning and paying-off milestones, submarines, newer commissioned ships, sail training ships, the 2025 paying off of HMCS Summerside (711), and year-precision Algerine service where the official source gives no exact day. v1.4.45: Added 14 January 1943 Casablanca Conference opening and 14 January 1784 Treaty of Paris ratification with Canadian military context. Added the loss of Panamanian-flagged SS Friar Rock to 13 January 1942, correcting the proposed 14 January date based on Veterans Affairs Canada and the U-130 patrol log. v1.4.46: Expanded W. H. Mitchell’s Calgary Naval Reserve biography and HMS Foxhound/HMCS Qu’Appelle’s launch entry. Added the Queen’s Own Rifles’ 22 March preparations for Operation PLUNDER, date-specific events at Ortona, Convoy ONS-154, and the Battle of North Cape on 26 December. Corrected the 27 April 1940 HMCS Chaleur entry to describe the commissioned former RCMP patrol vessel and reclassified 21 October 1945 as the paying off of the separate Quebec NOIC shore establishment; the vessel’s tender paid off in June 1945. v1.4.47: Expanded Charles Edward Dawson’s 8 December 1943 entry with his motor-mechanic role aboard MTB 459, the boat’s operations with the 29th MTB Flotilla, its D-Day assignment, the fatal shell hit off Le Havre on 16 July 1944, and its loss in the Ostend harbour fire on 14 February 1945. Clarified that MTB 459 was a tender to HMCS Stadacona, not a commissioned RCN ship.",
   "graphic_revision": "v1.4.11: apply approved chronological cutoff (pre-1900 = maritime heritage), institutional Naval Reserve precursor precedence after 1900, and operations versus ship facts. Robert Hampton Gray VC graphic remains a future optional addition; no facts or dates modified. v1.4.12 classification correction: five Mill Cove and Aldergrove records assigned Ships & Naval Service (naval history / ships-naval-service); historical content unchanged. v1.4.34 consolidates operations under military-operations, including Canadian-connected combat, peacekeeping, deployments and domestic operations."
 }
