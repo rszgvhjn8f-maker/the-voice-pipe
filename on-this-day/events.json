@@ -1,5 +1,5 @@
 {
-  "version": "1.4.70",
+  "version": "1.4.71",
   "publication_status": "educational editorial edition — all 366 calendar dates covered",
   "days": {
     "01-01": [
@@ -42337,5 +42337,5 @@
   ],
   "editorial_revision": "v1.4.69 Victoria Cross roster coverage",
   "editorial_note": "All 81 official Canadian military VC recipients represented; grouped supplemental cards and selected features. Individual citation verification remains outstanding. Existing graphics retained.",
-  "graphic_revision": "v1.4.70: Victoria Cross graphic assigned only to dedicated action records; other graphics retained."
+  "graphic_revision": "v1.4.70: Victoria Cross graphic assigned only to dedicated action records; other graphics retained. v1.4.71: grouped VC recipient paragraphs rendered separately with bold names."
 }
