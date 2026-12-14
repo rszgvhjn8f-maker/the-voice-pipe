@@ -1,5 +1,5 @@
 {
-  "version": "1.4.74",
+  "version": "1.4.76",
   "publication_status": "educational editorial edition — all 366 calendar dates covered",
   "days": {
     "01-01": [
@@ -30,6 +30,7 @@
       "VP-U21-007"
     ],
     "01-08": [
+      "VP14-BIO-B025",
       "VP-0231",
       "VP-0869",
       "VP-0230"
@@ -312,7 +313,8 @@
     ],
     "03-10": [
       "VP14-BIO-B042",
-      "VP-0322"
+      "VP-0322",
+      "VP-1205"
     ],
     "03-11": [
       "VP-U22-007",
@@ -764,6 +766,7 @@
     ],
     "06-01": [
       "VP-U24-066",
+      "VP-U63-015",
       "VP-U1-003",
       "VP-U66-001",
       "VP-1063"
@@ -795,6 +798,7 @@
       "VP-0857",
       "VP-0032",
       "VP-U1-008",
+      "VP-1204",
       "VP-0991",
       "VP-1009",
       "VP-1166",
@@ -2107,6 +2111,7 @@
     ],
     "12-31": [
       "VP-0086",
+      "VP14-009",
       "VP-0756",
       "VP-0173",
       "VP-0429",
@@ -4556,10 +4561,10 @@
     },
     {
       "id": "VP14-BIO-B025",
-      "date": "1915",
-      "title": "Kenneth Lloyd Keith, DSC — birth",
-      "fact": "Born in Alberta in 1915, Kenneth Lloyd Keith, DSC, became a Fleet Air Arm pilot after earning a private pilot’s licence in Calgary in 1935. He died in captivity in Libya on 26 June 1941.",
-      "category": "birth",
+      "date": "1942-01-08",
+      "title": "Lieutenant Kenneth Lloyd Keith — Distinguished Service Cross",
+      "fact": "The posthumous award of the Distinguished Service Cross to Kenneth Lloyd Keith is announced. Born in Alberta in 1915, Keith earned a private pilot’s licence in Calgary in 1935 and became a Fleet Air Arm pilot. He died in captivity in Libya on 26 June 1941.",
+      "category": "personnel history",
       "priority": "1",
       "collections": [
         "Tecumseh"
@@ -4575,14 +4580,15 @@
           "profile": "/book-of-remembrance/profiles/025.html"
         }
       ],
-      "review_status": "Book of Remembrance biography audit — death date added",
-      "research_notes": "Birth narrative closes with the death date and circumstances recorded in the linked memorial entry.",
+      "review_status": "v1.4.76 calendar placement",
+      "research_notes": "Award announcement date from preceding editorial research; original birth year retained in narrative. Exact birth date unknown.",
       "source_status": "profile-derived; editorially expanded",
-      "date_precision": "year",
-      "end_date": "1915",
-      "display_note": "On This Year",
+      "date_precision": "day",
+      "end_date": "1942-01-08",
+      "display_note": "On This Date",
       "graphic": "personnel-remembrance",
-      "year": "1915"
+      "year": "1942",
+      "month_day": "01-08"
     },
     {
       "id": "VP-0840",
@@ -4952,14 +4958,14 @@
       "date_precision": "day",
       "end_date": "1916-10-16",
       "display_note": "On This Date",
-      "graphic": "tecumseh"
+      "graphic": "personnel-remembrance"
     },
     {
       "id": "VP-1204",
-      "date": "1917",
+      "date": "1917-06-06",
       "year": "1917",
-      "title": "HMCS Algerine enters RCN service",
-      "fact": "HMCS Algerine was lent to the RCN in 1917 to serve as a depot ship at Esquimalt. The official ship history gives the year but no exact day; she supported the Pacific naval establishment during the First World War.",
+      "title": "HMCS Algerine enters Canadian naval service",
+      "fact": "Launched at Devonport on 6 June 1895, Algerine was lent to the RCN in 1917 to serve as a depot ship at Esquimalt, supporting the Pacific naval establishment during the First World War.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -4972,13 +4978,14 @@
           "url": "https://www.canada.ca/en/navy/services/history/ships-histories/algerine.html"
         }
       ],
-      "review_status": "added from named-ship lifecycle audit",
-      "research_notes": "The official RCN ship history gives only the year; no day or month has been inferred.",
+      "review_status": "v1.4.76 calendar placement",
+      "research_notes": "Calendar placement on launch anniversary; actual transfer day unknown.",
       "source_status": "source documented",
       "date_precision": "year",
-      "end_date": "1917",
-      "display_note": "On This Date",
-      "graphic": "ships-naval-service"
+      "end_date": "1917-06-06",
+      "display_note": "Launch anniversary",
+      "graphic": "ships-naval-service",
+      "month_day": "06-06"
     },
     {
       "id": "VP-0267",
@@ -5648,7 +5655,7 @@
       "date_precision": "day",
       "end_date": "1917-12-16",
       "display_note": "On This Date",
-      "graphic": "tecumseh"
+      "graphic": "personnel-remembrance"
     },
     {
       "id": "VP-0361",
@@ -6190,10 +6197,10 @@
     },
     {
       "id": "VP-1205",
-      "date": "1919",
+      "date": "1919-03-10",
       "year": "1919",
-      "title": "HMCS Algerine is paid off",
-      "fact": "HMCS Algerine was paid off and sold in 1919 after serving as an RCN depot ship at Esquimalt. The official ship history gives the year but no exact day.",
+      "title": "HMCS Algerine sold out of naval service",
+      "fact": "After serving as a depot ship at Esquimalt, Algerine is sold out of naval service. She subsequently becomes a commercial salvage vessel and is wrecked in 1923. Her surviving mast stands in Victoria’s Bastion Square.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -6206,13 +6213,14 @@
           "url": "https://www.canada.ca/en/navy/services/history/ships-histories/algerine.html"
         }
       ],
-      "review_status": "added from named-ship lifecycle audit",
-      "research_notes": "The official RCN ship history gives only the year; no day or month has been inferred.",
+      "review_status": "v1.4.76 calendar placement",
+      "research_notes": "Sale date attributed to F. V. Longstaff, Esquimalt Naval Base, in preceding editorial research; not independently rechecked in this build.",
       "source_status": "source documented",
-      "date_precision": "year",
-      "end_date": "1919",
+      "date_precision": "day",
+      "end_date": "1919-03-10",
       "display_note": "On This Date",
-      "graphic": "ships-naval-service"
+      "graphic": "ships-naval-service",
+      "month_day": "03-10"
     },
     {
       "id": "VP-U22-005",
@@ -6295,7 +6303,7 @@
       "date_precision": "day",
       "end_date": "1919-04-06",
       "display_note": "On This Date",
-      "graphic": "tecumseh",
+      "graphic": "personnel-remembrance",
       "month_day": "04-06",
       "year": "1919"
     },
@@ -6919,7 +6927,7 @@
       "date_precision": "day",
       "end_date": "1921-03-03",
       "display_note": "On This Date",
-      "graphic": "tecumseh"
+      "graphic": "personnel-remembrance"
     },
     {
       "id": "VP-0313",
@@ -7078,7 +7086,7 @@
       "date_precision": "day",
       "end_date": "1921-11-24",
       "display_note": "On This Date",
-      "graphic": "tecumseh",
+      "graphic": "personnel-remembrance",
       "month_day": "11-24",
       "year": "1921"
     },
@@ -13832,7 +13840,7 @@
       "date_precision": "day",
       "end_date": "1942-07-20",
       "display_note": "On This Date",
-      "graphic": "tecumseh"
+      "graphic": "personnel-remembrance"
     },
     {
       "id": "VP-0490",
@@ -16154,7 +16162,7 @@
       "date_precision": "day",
       "end_date": "1943-09-20",
       "display_note": "On This Date",
-      "graphic": "tecumseh"
+      "graphic": "personnel-remembrance"
     },
     {
       "id": "VP-0055-022",
@@ -16554,7 +16562,7 @@
       "date_precision": "day",
       "end_date": "1943-11-02",
       "display_note": "On This Date",
-      "graphic": "tecumseh"
+      "graphic": "personnel-remembrance"
     },
     {
       "id": "VP-0640",
@@ -19622,7 +19630,7 @@
       "date_precision": "day",
       "end_date": "1944-07-16",
       "display_note": "On This Date",
-      "graphic": "tecumseh"
+      "graphic": "personnel-remembrance"
     },
     {
       "id": "VP-0042",
@@ -19653,7 +19661,7 @@
       "date_precision": "day",
       "end_date": "1944-07-19",
       "display_note": "On This Date",
-      "graphic": "tecumseh"
+      "graphic": "personnel-remembrance"
     },
     {
       "id": "VP-0484",
@@ -28600,7 +28608,7 @@
       "date_precision": "day",
       "end_date": "1945-12-29",
       "display_note": "On This Date",
-      "graphic": "tecumseh"
+      "graphic": "personnel-remembrance"
     },
     {
       "id": "VP-0429",
@@ -33892,7 +33900,7 @@
     },
     {
       "id": "VP14-009",
-      "date": "1961",
+      "date": "1961-12-31",
       "year": "1961",
       "title": "Naval Reserve designation changes",
       "fact": "In the closing days of 1961, on the authority of the Minister of National Defence, the Royal Canadian Navy (Reserve) is renamed the Royal Canadian Naval Reserve (RCNR). The change restores the name of the professional seafarers’ reserve established on 15 January 1923. That organization and the volunteer reserve established on 31 January 1923 had amalgamated on 1 January 1946. The new designation applies to the unified reserve, not a revival of the separate professional reserve.",
@@ -33912,13 +33920,14 @@
           "url": "https://publications.gc.ca/collections/collection_2015/mdn-dnd/D12-19-14-3-eng.pdf#page=18"
         }
       ],
-      "review_status": "v1.4.56 — editorial review",
-      "research_notes": "Corbet gives 1 January 1961; contemporary Crowsnest places the change in the closing days of 1961. Exact day not established.",
+      "review_status": "v1.4.76 calendar placement",
+      "research_notes": "Corbet gives 1 January 1961; contemporary Crowsnest places the change in the closing days of 1961. Exact day not established. Calendar placement 31 December is editorial, not an established effective date.",
       "source_status": "source-derived",
       "date_precision": "year",
-      "end_date": "1961",
+      "end_date": "1961-12-31",
       "display_note": "Late 1961",
-      "graphic": "naval-service"
+      "graphic": "naval-service",
+      "month_day": "12-31"
     },
     {
       "id": "VP-0779",
@@ -37427,7 +37436,7 @@
       "date_precision": "day",
       "end_date": "1995-10-02",
       "display_note": "On This Date",
-      "graphic": "tecumseh"
+      "graphic": "personnel-remembrance"
     },
     {
       "id": "VP-0726",
@@ -38462,7 +38471,7 @@
       "date_precision": "day",
       "end_date": "2002-09-27",
       "display_note": "On This Date",
-      "graphic": "tecumseh"
+      "graphic": "personnel-remembrance"
     },
     {
       "id": "VP-U23-021",
@@ -39070,7 +39079,7 @@
       "date_precision": "day",
       "end_date": "2023-11-05",
       "display_note": "On This Date",
-      "graphic": "tecumseh"
+      "graphic": "personnel-remembrance"
     },
     {
       "id": "VP-1199",
@@ -40271,9 +40280,9 @@
     },
     {
       "id": "VP-U63-015",
-      "date": "1920",
+      "date": "1920-06-01",
       "year": "1920",
-      "title": "HMCS Rainbow concludes her naval service",
+      "title": "HMCS Rainbow pays off for the final time",
       "fact": "HMCS Rainbow concludes her career as a depot ship at Esquimalt. Commissioned on 4 August 1910, she establishes Canada’s Pacific naval presence. Commander Walter Hose encourages volunteer naval training, helping lay the foundations of the RNCVR in 1914. In July 1914 Rainbow is involved in enforcing the departure of the Komagata Maru from Vancouver under discriminatory immigration regulations. During the First World War she patrols the Pacific and captures German merchant vessels. Withdrawn from seagoing service in 1917, she serves as a depot ship until 1920. Her enduring legacy includes the development of Canada’s citizen navy. See 4 August 1910, 7 November 1910 and 18 May 1914.",
       "category": "ship lifecycle",
       "priority": "2",
@@ -40287,13 +40296,14 @@
           "url": "https://www.canada.ca/en/navy/services/history/ships-histories/rainbow.html"
         }
       ],
-      "review_status": "v1.4.63 editorial addition",
-      "research_notes": "Final retirement exact date not established; year precision.",
+      "review_status": "v1.4.76 calendar placement",
+      "research_notes": "Final paying-off date from preceding editorial research; not independently rechecked in this build.",
       "source_status": "source-derived; review required",
-      "date_precision": "year",
-      "end_date": "1920",
-      "display_note": "On This Year",
-      "graphic": "ships-naval-service"
+      "date_precision": "day",
+      "end_date": "1920-06-01",
+      "display_note": "On This Date",
+      "graphic": "ships-naval-service",
+      "month_day": "06-01"
     },
     {
       "id": "VP-U64-001",
@@ -42629,7 +42639,7 @@
       "graphic": "maritime-heritage"
     }
   ],
-  "editorial_revision": "v1.4.74 dedicated Pickle graphic",
-  "editorial_note": "Consolidated Armistice; expanded and added historical features; corrected Algonquin honours and Bruse date; retained Cape Scott baseline date pending verification. Dedicated Pickle graphic assigned to six dispatch voyage and Trafalgar Way records.",
-  "graphic_revision": "Seven-category graphic audit; Naval Service separated from Ships; Tecumseh restricted to unit-specific history. Pickle is a special-purpose graphic, not a browse category."
+  "editorial_revision": "v1.4.76 — calendar placement of five year-only records",
+  "editorial_note": "Consolidated Armistice; expanded and added historical features; corrected Algonquin honours and Bruse date; retained Cape Scott baseline date pending verification. Dedicated Pickle graphic assigned to six dispatch voyage and Trafalgar Way records. Five previously unindexed records assigned calendar dates; two placements are editorial approximations.",
+  "graphic_revision": "Seven-category graphic audit; Naval Service separated from Ships; Tecumseh restricted to unit-specific history. Pickle is a special-purpose graphic, not a browse category. Personnel birth, service and remembrance records restored to personnel-remembrance where previously assigned Tecumseh."
 }
