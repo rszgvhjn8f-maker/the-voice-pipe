@@ -1,13 +1,13 @@
 {
-  "version": "1.4.66",
+  "version": "1.4.67",
   "publication_status": "educational editorial edition — all 366 calendar dates covered",
   "days": {
     "01-01": [
-      "VP-0225",
-      "VP-0226",
-      "VP-0228",
       "VP-0001",
-      "VP14-008"
+      "VP14-008",
+      "VP-0226",
+      "VP-0225",
+      "VP-0228"
     ],
     "01-02": [
       "VP-U21-005"
@@ -30,26 +30,26 @@
       "VP-U21-007"
     ],
     "01-08": [
-      "VP-0230",
       "VP-0231",
-      "VP-0869"
+      "VP-0869",
+      "VP-0230"
     ],
     "01-09": [
-      "VP14-JAN09-03",
       "VP14-JAN09-01",
+      "VP14-JAN09-04",
       "VP14-JAN09-02",
-      "VP-U26-001",
       "VP-U63-008",
-      "VP14-JAN09-04"
+      "VP14-JAN09-03",
+      "VP-U26-001"
     ],
     "01-10": [
       "VP-U21-008",
       "VP-U21-009"
     ],
     "01-11": [
-      "VP-1195",
       "VP-U26-002",
-      "VP-0283"
+      "VP-0283",
+      "VP-1195"
     ],
     "01-12": [
       "VP-0232",
@@ -60,8 +60,8 @@
       "VP-0233"
     ],
     "01-14": [
-      "VP-1212",
-      "VP-1211"
+      "VP-1211",
+      "VP-1212"
     ],
     "01-15": [
       "VP-0236",
@@ -90,18 +90,18 @@
     ],
     "01-21": [
       "VP-1458-01",
-      "VP-0248",
-      "VP-0250"
+      "VP-0250",
+      "VP-0248"
     ],
     "01-22": [
       "VP-0251",
-      "VP-0373",
       "VP-0252",
+      "VP-0373",
       "VP-1108"
     ],
     "01-23": [
-      "VP-0253",
-      "VP-0159"
+      "VP-0159",
+      "VP-0253"
     ],
     "01-24": [
       "VP-0258",
@@ -114,8 +114,8 @@
       "VP-0218"
     ],
     "01-27": [
-      "VP-1458-02",
       "VP-U21-010",
+      "VP-1458-02",
       "VP-1173"
     ],
     "01-28": [
@@ -124,9 +124,9 @@
       "VP-0348"
     ],
     "01-29": [
-      "VP-0261",
       "VP-U62-004",
-      "VP-0263"
+      "VP-0263",
+      "VP-0261"
     ],
     "01-30": [
       "VP-0265",
@@ -134,8 +134,8 @@
     ],
     "01-31": [
       "VP-0007",
-      "VP-0267",
       "VP-0205",
+      "VP-0267",
       "VP-1043",
       "VP-0269"
     ],
@@ -167,12 +167,12 @@
     "02-07": [
       "VP14-BIO-B044",
       "VP-U60-001",
-      "VP-0277",
-      "VP-U26-003"
+      "VP-U26-003",
+      "VP-0277"
     ],
     "02-08": [
-      "VP-0279",
       "VP-U1-009",
+      "VP-0279",
       "VP-1035"
     ],
     "02-09": [
@@ -197,11 +197,11 @@
       "VP-0284"
     ],
     "02-15": [
+      "VP-0285",
       "VP-0485",
       "VP-0924",
       "VP-0992",
-      "VP-1143",
-      "VP-0285"
+      "VP-1143"
     ],
     "02-16": [
       "VP-0286",
@@ -221,13 +221,12 @@
       "VP-U21-013"
     ],
     "02-20": [
-      "VP-U1-023",
       "VP-U21-014"
     ],
     "02-21": [
+      "VP-0010",
       "VP-1458-03",
-      "VP-0295",
-      "VP-0010"
+      "VP-0295"
     ],
     "02-22": [
       "VP-0011",
@@ -244,12 +243,12 @@
       "VP-0301"
     ],
     "02-25": [
-      "VP-0713",
-      "VP-0303"
+      "VP-0303",
+      "VP-0713"
     ],
     "02-26": [
-      "VP-0907",
       "VP-BOR-002",
+      "VP-0907",
       "VP-1058",
       "VP-1076"
     ],
@@ -260,18 +259,18 @@
       "VP-0608"
     ],
     "02-28": [
+      "VP-U26-004",
       "VP-0307",
-      "VP-0987",
-      "VP-U26-004"
+      "VP-0987"
     ],
     "02-29": [
       "VP-U22-003"
     ],
     "03-01": [
-      "VP-0310",
+      "VP14-012",
       "VP-0311",
       "VP-0312",
-      "VP14-012"
+      "VP-0310"
     ],
     "03-02": [
       "VP-U22-004"
@@ -291,8 +290,8 @@
       "VP-U22-005"
     ],
     "03-06": [
-      "VP-0935",
-      "VP-0315"
+      "VP-0315",
+      "VP-0935"
     ],
     "03-07": [
       "VP-0316",
@@ -314,12 +313,12 @@
       "VP-0322"
     ],
     "03-11": [
-      "VP-U62-003",
-      "VP-U22-007"
+      "VP-U22-007",
+      "VP-U62-003"
     ],
     "03-12": [
-      "VP-0779",
-      "VP-0867"
+      "VP-0867",
+      "VP-0779"
     ],
     "03-13": [
       "VP-0323",
@@ -331,8 +330,8 @@
     ],
     "03-15": [
       "VP-0326",
-      "VP-1041",
-      "VP-0868"
+      "VP-0868",
+      "VP-1041"
     ],
     "03-16": [
       "VP-U22-008",
@@ -341,30 +340,30 @@
       "VP-U22-011"
     ],
     "03-17": [
-      "VP-0327",
       "VP-0169",
-      "VP-0329"
+      "VP-0329",
+      "VP-0327"
     ],
     "03-18": [
       "VP-0013-004",
       "VP-0013-006",
       "VP-0013-037",
+      "VP-0330",
       "VP-1175",
-      "VP-0242",
-      "VP-0330"
+      "VP-0242"
     ],
     "03-19": [
       "VP-U60-004",
       "VP-0331"
     ],
     "03-20": [
+      "VP-U60-007",
       "VP-U60-006",
-      "VP-0332",
-      "VP-U60-007"
+      "VP-0332"
     ],
     "03-21": [
-      "VP-0334",
-      "VP-0336"
+      "VP-0336",
+      "VP-0334"
     ],
     "03-22": [
       "VP-0014",
@@ -378,12 +377,12 @@
     ],
     "03-25": [
       "VP-0015",
-      "VP-0387",
-      "VP-U21-012"
+      "VP-U21-012",
+      "VP-0387"
     ],
     "03-26": [
-      "VP-0184",
       "VP14-BIO-B057",
+      "VP-0184",
       "VP-0339",
       "VP-0370"
     ],
@@ -397,38 +396,38 @@
       "VP-0288"
     ],
     "03-29": [
-      "VP-0341",
-      "VP-0342"
+      "VP-0342",
+      "VP-0341"
     ],
     "03-30": [
-      "VP-U61-002",
       "VP-U61-003",
+      "VP-U61-002",
       "VP-U61-004",
       "VP-0343"
     ],
     "03-31": [
       "VP14-003",
+      "VP-U1-005",
       "VP-0346",
-      "VP-0347",
       "VP-0349",
+      "VP-0160",
+      "VP-0347",
       "VP-0706",
       "VP-0944",
       "VP-1139",
-      "VP-0160",
-      "VP-0565",
-      "VP-U1-005"
+      "VP-0565"
     ],
     "04-01": [
       "VP14-002",
       "VP-0861",
-      "VP-0351",
-      "VP-0911",
-      "VP-0953",
       "VP-0016",
       "VP-0017",
+      "VP-U1-002",
+      "VP-0351",
       "VP-0158",
-      "VP-0292",
-      "VP-U1-002"
+      "VP-0911",
+      "VP-0953",
+      "VP-0292"
     ],
     "04-02": [
       "VP-U22-012"
@@ -442,8 +441,8 @@
       "VP-0163"
     ],
     "04-05": [
-      "VP-0929",
-      "VP-0353"
+      "VP-0353",
+      "VP-0929"
     ],
     "04-06": [
       "VP14-BIO-B016",
@@ -453,24 +452,24 @@
       "VP-0356"
     ],
     "04-08": [
+      "VP-0360",
       "VP-0358",
-      "VP-1098",
-      "VP-0360"
+      "VP-1098"
     ],
     "04-09": [
       "VP-0844"
     ],
     "04-10": [
-      "VP-0361",
-      "VP-0362"
+      "VP-0362",
+      "VP-0361"
     ],
     "04-11": [
       "VP-U23-002",
       "VP-U23-003",
       "VP-U23-004",
-      "VP-1059",
       "VP-U23-005",
-      "VP-U23-006"
+      "VP-U23-006",
+      "VP-1059"
     ],
     "04-12": [
       "VP-0845",
@@ -484,8 +483,8 @@
     ],
     "04-14": [
       "VP-0018",
-      "VP-0365",
       "VP-0019",
+      "VP-0365",
       "VP-0688",
       "VP-0366"
     ],
@@ -512,16 +511,16 @@
       "VP-0827"
     ],
     "04-20": [
-      "VP-U23-010",
       "VP-U23-011",
-      "VP-U23-012",
       "VP14-BIO-B035",
+      "VP-U23-010",
+      "VP-U23-012",
       "VP-U23-013"
     ],
     "04-21": [
       "VP-U62-001",
-      "VP-0375",
-      "VP-U63-004"
+      "VP-U63-004",
+      "VP-0375"
     ],
     "04-22": [
       "VP-0840",
@@ -538,12 +537,12 @@
       "VP-0551"
     ],
     "04-25": [
-      "VP-0379",
-      "VP-0381"
+      "VP-0381",
+      "VP-0379"
     ],
     "04-26": [
-      "VP-1081",
       "VP-0382",
+      "VP-1081",
       "VP-0383",
       "VP-0385"
     ],
@@ -556,20 +555,20 @@
     ],
     "04-29": [
       "VP14-BIO-B034",
-      "VP-0388",
       "VP-0022-002",
       "VP-0022-029",
       "VP-0389",
       "VP-0390",
       "VP-0391",
-      "VP-0949",
-      "VP-0392"
+      "VP-0392",
+      "VP-0388",
+      "VP-0949"
     ],
     "04-30": [
       "VP-0023",
-      "VP-1146",
+      "VP14-010",
       "VP-0393",
-      "VP14-010"
+      "VP-1146"
     ],
     "05-01": [
       "VP-1172",
@@ -582,8 +581,8 @@
     "05-03": [
       "VP14-BIO-B015",
       "VP14-BIO-B041",
-      "VP-0395",
       "VP-0024",
+      "VP-0395",
       "VP-1199"
     ],
     "05-04": [
@@ -591,8 +590,8 @@
       "VP-0397",
       "VP-0398",
       "VP-0399",
-      "VP-0308",
-      "VP-0870"
+      "VP-0870",
+      "VP-0308"
     ],
     "05-05": [
       "VP-0835",
@@ -601,22 +600,22 @@
     "05-06": [
       "VP14-BIO-B029",
       "VP-U23-014",
-      "VP-1169",
-      "VP-U23-016"
+      "VP-U23-016",
+      "VP-1169"
     ],
     "05-07": [
-      "VP-BOR-009",
-      "VP-0400",
       "VP-0025",
+      "VP-BOR-009",
       "VP-0402",
-      "VP-0403",
       "VP-0405",
+      "VP-0400",
+      "VP-0403",
       "VP-1114",
       "VP-0406"
     ],
     "05-08": [
-      "VP-0995",
-      "VP-0407"
+      "VP-0407",
+      "VP-0995"
     ],
     "05-09": [
       "VP14-BIO-B048",
@@ -629,23 +628,23 @@
       "VP-0411"
     ],
     "05-11": [
+      "VP-U1-024",
       "VP-0412",
       "VP-0937",
-      "VP-U1-024",
       "VP-1178"
     ],
     "05-12": [
       "VP-0026",
-      "VP-0413",
       "VP-0027",
       "VP-0416",
+      "VP-0413",
       "VP-0417"
     ],
     "05-13": [
       "VP-U63-001",
       "VP-U63-002",
-      "VP-0418",
-      "VP-U63-003"
+      "VP-U63-003",
+      "VP-0418"
     ],
     "05-14": [
       "VP-U23-017",
@@ -655,8 +654,8 @@
       "VP-U23-021"
     ],
     "05-15": [
-      "VP-0237",
       "VP-0028",
+      "VP-0237",
       "VP-0959",
       "VP-0985",
       "VP-1150",
@@ -669,9 +668,9 @@
       "VP-1200"
     ],
     "05-17": [
+      "VP-0424",
       "VP-0422",
-      "VP-1174",
-      "VP-0424"
+      "VP-1174"
     ],
     "05-18": [
       "VP-0425",
@@ -695,14 +694,14 @@
       "VP-0167"
     ],
     "05-22": [
-      "VP-0432",
-      "VP-0434",
       "VP-0029",
-      "VP-0436"
+      "VP-0436",
+      "VP-0432",
+      "VP-0434"
     ],
     "05-23": [
-      "VP-BOR-008",
       "VP14-BIO-B046",
+      "VP-BOR-008",
       "VP-1071",
       "VP-0665"
     ],
@@ -712,15 +711,15 @@
       "VP-0730"
     ],
     "05-25": [
-      "VP-0440",
       "VP-0030",
+      "VP-0440",
       "VP-0441",
       "VP-0442"
     ],
     "05-26": [
-      "VP-0444",
       "VP14-004",
-      "VP-U62-007"
+      "VP-U62-007",
+      "VP-0444"
     ],
     "05-27": [
       "VP-U23-026",
@@ -729,11 +728,11 @@
       "VP-1102"
     ],
     "05-28": [
+      "VP-U23-032",
       "VP-U23-029",
       "VP-U23-030",
-      "VP-1106",
       "VP-U23-031",
-      "VP-U23-032"
+      "VP-1106"
     ],
     "05-29": [
       "VP-U23-033",
@@ -752,9 +751,9 @@
     ],
     "06-01": [
       "VP-U24-066",
-      "VP-1063",
       "VP-U1-003",
-      "VP-U66-001"
+      "VP-U66-001",
+      "VP-1063"
     ],
     "06-02": [
       "VP-0841",
@@ -762,8 +761,8 @@
     ],
     "06-03": [
       "VP-U24-003",
-      "VP-0955",
-      "VP-U24-002"
+      "VP-U24-002",
+      "VP-0955"
     ],
     "06-04": [
       "VP-0168",
@@ -771,17 +770,17 @@
     ],
     "06-05": [
       "VP-U24-008",
-      "VP-0931",
-      "VP-1116",
       "VP-U24-004",
       "VP-U24-005",
       "VP-U24-006",
-      "VP-U24-007"
+      "VP-U24-007",
+      "VP-0931",
+      "VP-1116"
     ],
     "06-06": [
-      "VP-U1-008",
-      "VP-0032",
       "VP-0857",
+      "VP-0032",
+      "VP-U1-008",
       "VP-0991",
       "VP-1009",
       "VP-1166",
@@ -807,16 +806,16 @@
       "VP-U61-001"
     ],
     "06-11": [
-      "VP-0321",
       "VP-0172",
+      "VP-0321",
       "VP-0355",
       "VP-0492",
       "VP-0754"
     ],
     "06-12": [
       "VP-U64-004",
-      "VP-0238",
-      "VP-U64-005"
+      "VP-U64-005",
+      "VP-0238"
     ],
     "06-13": [
       "VP-U64-001",
@@ -845,25 +844,25 @@
     "06-17": [
       "VP-U24-012",
       "VP-U24-013",
+      "VP-U24-016",
       "VP-1091",
       "VP-0684",
-      "VP-U24-016",
       "VP-0960"
     ],
     "06-18": [
-      "VP-0832",
       "VP14-BIO-B003",
-      "VP-U1-020"
+      "VP-U1-020",
+      "VP-0832"
     ],
     "06-19": [
       "VP-U24-017",
       "VP-U24-018",
       "VP-U24-019",
       "VP-U24-020",
+      "VP-U24-021",
       "VP-1005",
       "VP-0583",
-      "VP-1203",
-      "VP-U24-021"
+      "VP-1203"
     ],
     "06-20": [
       "VP-1013",
@@ -871,8 +870,8 @@
       "VP-0743"
     ],
     "06-21": [
-      "VP-1044",
-      "VP-U65-001"
+      "VP-U65-001",
+      "VP-1044"
     ],
     "06-22": [
       "VP-0489",
@@ -886,25 +885,25 @@
       "VP-1196"
     ],
     "06-24": [
-      "VP-1112",
       "VP-U62-002",
+      "VP-0175",
+      "VP-1112",
       "VP-0423",
-      "VP-0435",
-      "VP-0175"
+      "VP-0435"
     ],
     "06-25": [
+      "VP-BOR-003",
       "VP-1019",
-      "VP-1048",
-      "VP-BOR-003"
+      "VP-1048"
     ],
     "06-26": [
       "VP-0034",
       "VP-1197"
     ],
     "06-27": [
+      "VP-U24-024",
       "VP-U24-022",
       "VP-U24-023",
-      "VP-U24-024",
       "VP-0328",
       "VP-0679",
       "VP-0982",
@@ -913,12 +912,12 @@
     ],
     "06-28": [
       "VP-U24-026",
+      "VP-U24-027",
+      "VP-U24-028",
       "VP-0290",
       "VP-1007",
       "VP-1012",
-      "VP-1117",
-      "VP-U24-027",
-      "VP-U24-028"
+      "VP-1117"
     ],
     "06-29": [
       "VP-0035",
@@ -930,16 +929,16 @@
       "VP-1186"
     ],
     "06-30": [
-      "VP-1160",
-      "VP-U65-002"
+      "VP-U65-002",
+      "VP-1160"
     ],
     "07-01": [
+      "VP-0454",
+      "VP-0455",
       "VP-0842",
       "VP-0453",
-      "VP-0454",
       "VP-1050",
       "VP-1123",
-      "VP-0455",
       "VP-0294",
       "VP-0447",
       "VP-0745"
@@ -961,30 +960,30 @@
     ],
     "07-04": [
       "VP14-BIO-B019",
-      "VP-0941",
       "VP-0459",
-      "VP-0460",
-      "VP-0462"
+      "VP-0462",
+      "VP-0941",
+      "VP-0460"
     ],
     "07-05": [
       "VP-0866",
+      "VP-0463",
       "VP-0918",
-      "VP-0976",
-      "VP-0463"
+      "VP-0976"
     ],
     "07-06": [
-      "VP-0464",
       "VP-0036",
       "VP-0466",
       "VP-0467",
+      "VP-0464",
       "VP-0468",
       "VP-1055",
       "VP-0475",
       "VP-1191"
     ],
     "07-07": [
-      "VP-0427",
-      "VP-U65-003"
+      "VP-U65-003",
+      "VP-0427"
     ],
     "07-08": [
       "VP-0470",
@@ -996,17 +995,17 @@
       "VP-1163"
     ],
     "07-10": [
-      "VP-0472",
       "VP-0037",
+      "VP-0472",
       "VP-0471",
       "VP-0984",
       "VP-1016",
       "VP-1062"
     ],
     "07-11": [
+      "VP-0161",
       "VP-0473",
       "VP-0474",
-      "VP-0161",
       "VP-0520",
       "VP-0533",
       "VP-1008"
@@ -1018,15 +1017,15 @@
       "VP-0476"
     ],
     "07-13": [
+      "VP-U24-031",
       "VP-U24-029",
       "VP-U24-030",
-      "VP-U24-031",
       "VP-U24-032"
     ],
     "07-14": [
-      "VP-0359",
       "VP-0039",
       "VP-0477",
+      "VP-0359",
       "VP-0962",
       "VP-0478"
     ],
@@ -1052,14 +1051,14 @@
     "07-18": [
       "VP14-BIO-B024",
       "VP-0041",
+      "VP-U24-063",
       "VP-1036",
       "VP-1022",
-      "VP-1192",
-      "VP-U24-063"
+      "VP-1192"
     ],
     "07-19": [
-      "VP-0481",
       "VP-0042",
+      "VP-0481",
       "VP-1064",
       "VP-1092",
       "VP-0482"
@@ -1103,9 +1102,9 @@
       "VP-0496"
     ],
     "07-27": [
+      "VP-0497",
       "VP-0152",
-      "VP-0677",
-      "VP-0497"
+      "VP-0677"
     ],
     "07-28": [
       "VP-0913",
@@ -1126,10 +1125,10 @@
       "VP-0914"
     ],
     "07-31": [
-      "VP-0502",
-      "VP-0504",
       "VP14-007",
       "VP-0506",
+      "VP-0502",
+      "VP-0504",
       "VP-0508",
       "VP-0948",
       "VP-1014",
@@ -1144,10 +1143,10 @@
       "VP-0512"
     ],
     "08-02": [
+      "VP-0044",
       "VP-0513",
-      "VP-1039",
       "VP-0514",
-      "VP-0044"
+      "VP-1039"
     ],
     "08-03": [
       "VP-0045",
@@ -1156,9 +1155,9 @@
       "VP-0585"
     ],
     "08-04": [
-      "VP-0515",
       "VP-0516",
       "VP-0517",
+      "VP-0515",
       "VP-1023",
       "VP-1099"
     ],
@@ -1167,27 +1166,26 @@
       "VP-0519"
     ],
     "08-06": [
-      "VP-0521",
       "VP-U63-010",
+      "VP-0521",
       "VP-0522",
-      "VP-1001",
-      "VP-0046",
-      "VP-0523"
+      "VP-0523",
+      "VP-1001"
     ],
     "08-07": [
       "VP14-BIO-B054",
       "VP-0047",
-      "VP-0524",
       "VP-U24-064",
+      "VP-0524",
       "VP-0525",
       "VP-0526"
     ],
     "08-08": [
       "VP-0048",
       "VP-0850",
+      "VP-BOR-004",
       "VP-0530",
       "VP-0528",
-      "VP-BOR-004",
       "VP-0603"
     ],
     "08-09": [
@@ -1195,10 +1193,11 @@
     ],
     "08-10": [
       "VP-0050",
-      "VP-0532",
-      "VP-U1-004"
+      "VP-U1-004",
+      "VP-0532"
     ],
     "08-11": [
+      "VP-U67-001",
       "VP-0534"
     ],
     "08-12": [
@@ -1208,50 +1207,51 @@
     "08-13": [
       "VP-U24-033",
       "VP-U24-034",
-      "VP-1110",
-      "VP-U24-035"
+      "VP-U24-035",
+      "VP-1110"
     ],
     "08-14": [
       "VP14-BIO-B055",
+      "VP-0046",
       "VP-0536"
     ],
     "08-15": [
       "VP-0846",
       "VP-0537",
       "VP-0538",
-      "VP-1090",
       "VP-0539",
+      "VP-1090",
       "VP-0540"
     ],
     "08-16": [
       "VP-0833",
-      "VP-0541",
-      "VP-U24-065"
+      "VP-U24-065",
+      "VP-0541"
     ],
     "08-17": [
-      "VP-U24-036",
       "VP-U24-037",
       "VP-U24-038",
       "VP-U24-039",
       "VP-U24-040",
+      "VP-U24-036",
       "VP-0999",
       "VP-0926"
     ],
     "08-18": [
       "VP-0543",
-      "VP-1030",
-      "VP-U60-002"
+      "VP-U60-002",
+      "VP-1030"
     ],
     "08-19": [
-      "VP-1120",
-      "VP-0854"
+      "VP-0854",
+      "VP-1120"
     ],
     "08-20": [
-      "VP-0544",
-      "VP-0545"
+      "VP-U67-002",
+      "VP-U67-003",
+      "VP-0544"
     ],
     "08-21": [
-      "VP-U1-006",
       "VP-0051",
       "VP-0546",
       "VP-0547",
@@ -1259,9 +1259,9 @@
     ],
     "08-22": [
       "VP-0549",
+      "VP-0552",
       "VP-1104",
       "VP-0550",
-      "VP-0552",
       "VP-0946",
       "VP-1141"
     ],
@@ -1277,11 +1277,11 @@
       "VP-0557"
     ],
     "08-25": [
-      "VP-0558",
-      "VP-U62-005"
+      "VP-U62-005",
+      "VP-0558"
     ],
     "08-26": [
-      "VP-0559",
+      "VP-U67-004",
       "VP-0697"
     ],
     "08-27": [
@@ -1290,26 +1290,26 @@
       "VP-1152"
     ],
     "08-28": [
-      "VP-0561",
       "VP-0562",
       "VP-0563",
+      "VP-0561",
       "VP-0928",
       "VP-1046",
       "VP-1129"
     ],
     "08-29": [
       "VP-0264",
+      "VP-0566",
       "VP-1124",
-      "VP-0564",
-      "VP-0566"
+      "VP-0564"
     ],
     "08-30": [
+      "VP14-016",
+      "VP-U62-006",
       "VP-1073",
       "VP-0567",
       "VP-0569",
-      "VP-1061",
-      "VP14-016",
-      "VP-U62-006"
+      "VP-1061"
     ],
     "08-31": [
       "VP-0573",
@@ -1318,9 +1318,9 @@
       "VP-0738"
     ],
     "09-01": [
+      "VP-0089",
       "VP-0087",
       "VP-0088",
-      "VP-0089",
       "VP-0090",
       "VP-0091",
       "VP-0858"
@@ -1347,8 +1347,8 @@
       "VP-0989"
     ],
     "09-07": [
-      "VP-0100",
       "VP-0053",
+      "VP-0100",
       "VP-0101"
     ],
     "09-08": [
@@ -1364,54 +1364,54 @@
       "VP-0106",
       "VP-0107",
       "VP-0108",
-      "VP-1100",
       "VP-0109",
-      "VP-0110"
+      "VP-0110",
+      "VP-1100"
     ],
     "09-11": [
       "VP14-BIO-B056",
-      "VP-1190",
       "VP-0111",
-      "VP-0112"
+      "VP-0112",
+      "VP-1190"
     ],
     "09-12": [
-      "VP-0113",
-      "VP-U1-025"
+      "VP-U1-025",
+      "VP-0113"
     ],
     "09-13": [
-      "VP-0114",
       "VP-0054",
+      "VP-0114",
       "VP-0115"
     ],
     "09-14": [
-      "VP-0116",
       "VP-U1-013",
+      "VP-0116",
       "VP-1181"
     ],
     "09-15": [
-      "VP-0843",
       "VP-0120",
-      "VP-1164",
       "VP-0170",
+      "VP-0843",
+      "VP-1164",
       "VP-0747"
     ],
     "09-16": [
       "VP-0123"
     ],
     "09-17": [
-      "VP-0124",
-      "VP-0125"
+      "VP-0125",
+      "VP-0124"
     ],
     "09-18": [
       "VP-0126",
       "VP-1037"
     ],
     "09-19": [
+      "VP-0129",
       "VP-0127",
       "VP-0128",
       "VP-0927",
-      "VP-0414",
-      "VP-0129"
+      "VP-0414"
     ],
     "09-20": [
       "VP-0055-003",
@@ -1433,87 +1433,87 @@
     ],
     "09-23": [
       "VP-0133",
-      "VP-0973",
       "VP-0134",
-      "VP-0166"
+      "VP-0166",
+      "VP-0973"
     ],
     "09-24": [
       "VP-0135",
       "VP-0136",
-      "VP-0936",
       "VP-0137",
+      "VP-0936",
       "VP-1159"
     ],
     "09-25": [
       "VP-0138",
+      "VP-0139",
       "VP-0909",
       "VP-0299",
-      "VP-1101",
-      "VP-0139"
+      "VP-1101"
     ],
     "09-26": [
       "VP-0140"
     ],
     "09-27": [
-      "VP-0851",
-      "VP-0380",
+      "VP14-017",
       "VP-0141",
       "VP-0142",
-      "VP14-017"
+      "VP-0851",
+      "VP-0380"
     ],
     "09-28": [
-      "VP-0923",
-      "VP-0143",
       "VP14-011",
-      "VP-0144"
+      "VP-0143",
+      "VP-0144",
+      "VP-0923"
     ],
     "09-29": [
+      "VP-0150",
       "VP-0145",
-      "VP-1122",
-      "VP-0150"
+      "VP-1122"
     ],
     "09-30": [
       "VP14-BIO-B052",
+      "VP-U1-021",
       "VP-0146",
       "VP-0147",
-      "VP-1085",
-      "VP-U1-021",
-      "VP-1171",
       "VP-0148",
       "VP-0149",
-      "VP-0151"
+      "VP-0151",
+      "VP-1085",
+      "VP-1171"
     ],
     "10-01": [
-      "VP-0190",
       "VP14-BIO-B040",
+      "VP-0190",
       "VP-1115"
     ],
     "10-02": [
-      "VP-1179",
-      "VP14-013"
+      "VP14-013",
+      "VP-1179"
     ],
     "10-03": [
-      "VP-U24-044",
       "VP-U24-045",
-      "VP-U24-046",
       "VP14-BIO-B031",
+      "VP-U24-044",
+      "VP-U24-046",
       "VP-1140",
       "VP-1210"
     ],
     "10-04": [
+      "VP-U21-011",
+      "VP-0577",
       "VP-0997",
       "VP-0575",
-      "VP-0577",
       "VP-1137",
-      "VP-U21-011",
       "VP-0578",
       "VP-1185"
     ],
     "10-05": [
-      "VP-0836",
       "VP-0058",
-      "VP-0579",
-      "VP-0581"
+      "VP-0836",
+      "VP-0581",
+      "VP-0579"
     ],
     "10-06": [
       "VP-0582",
@@ -1530,20 +1530,20 @@
       "VP-0589"
     ],
     "10-08": [
-      "VP-0590",
-      "VP-0591"
+      "VP-0591",
+      "VP-0590"
     ],
     "10-09": [
+      "VP-U1-022",
       "VP-0942",
       "VP-1024",
-      "VP-U1-022",
       "VP-0592"
     ],
     "10-10": [
       "VP14-BIO-B013",
+      "VP-0156",
       "VP-0594",
       "VP-1003",
-      "VP-0156",
       "VP-0256"
     ],
     "10-11": [
@@ -1560,12 +1560,12 @@
       "VP-1165"
     ],
     "10-14": [
+      "VP-U63-009",
       "VP-0595",
       "VP-0596",
-      "VP-1136",
-      "VP-U63-009",
-      "VP-0905",
       "VP-0597",
+      "VP-1136",
+      "VP-0905",
       "VP-0663"
     ],
     "10-15": [
@@ -1590,69 +1590,69 @@
     ],
     "10-19": [
       "VP14-BIO-B023",
-      "VP-0602",
       "VP-0604",
+      "VP-0602",
       "VP-0605",
       "VP-0917"
     ],
     "10-20": [
-      "VP-0607",
-      "VP-U63-006"
+      "VP-U63-006",
+      "VP-0607"
     ],
     "10-21": [
+      "VP-U1-017",
       "VP-0609",
+      "VP-0613",
       "VP-0610",
       "VP-0611",
       "VP-0957",
       "VP-1132",
-      "VP-0613",
-      "VP-0614",
-      "VP-U1-017"
+      "VP-0614"
     ],
     "10-22": [
-      "VP-0616",
       "VP-0061",
+      "VP-0062",
+      "VP-U63-005",
+      "VP-0616",
       "VP-0617",
       "VP-0618",
-      "VP-1069",
-      "VP-0062",
-      "VP-U63-005"
+      "VP-1069"
     ],
     "10-23": [
+      "VP-0620",
       "VP-0968",
       "VP-0974",
       "VP-0980",
-      "VP-1131",
-      "VP-0620"
+      "VP-1131"
     ],
     "10-24": [
-      "VP-1057",
       "VP-0621",
+      "VP-1057",
       "VP-0699"
     ],
     "10-25": [
-      "VP-0622",
-      "VP-1049",
       "VP-0063",
       "VP-0623",
+      "VP-0622",
+      "VP-1049",
       "VP-0624",
       "VP-1074"
     ],
     "10-26": [
-      "VP12-0833",
       "VP14-BIO-B022",
       "VP-0847",
+      "VP12-0833",
       "VP-0969",
       "VP-1015",
       "VP-0364"
     ],
     "10-27": [
-      "VP-0626",
-      "VP-0628"
+      "VP-0628",
+      "VP-0626"
     ],
     "10-28": [
-      "VP12-0834",
       "VP-0629",
+      "VP12-0834",
       "VP-0965",
       "VP-1004",
       "VP-1111",
@@ -1660,8 +1660,8 @@
     ],
     "10-29": [
       "VP-BOR-005",
-      "VP-0952",
       "VP-0630",
+      "VP-0952",
       "VP-0631"
     ],
     "10-30": [
@@ -1675,21 +1675,21 @@
       "VP-U24-047",
       "VP-U24-048",
       "VP-U24-049",
-      "VP-0930",
-      "VP-U24-050"
+      "VP-U24-050",
+      "VP-0930"
     ],
     "11-01": [
+      "VP14-006",
       "VP-0633",
       "VP-0634",
-      "VP14-006",
       "VP-0333",
       "VP-1158",
       "VP-0344"
     ],
     "11-02": [
-      "VP12-0835",
       "VP-0065",
       "VP-0066",
+      "VP12-0835",
       "VP-0636",
       "VP-0576",
       "VP-1107"
@@ -1703,44 +1703,44 @@
       "VP-0640"
     ],
     "11-05": [
+      "VP14-014",
       "VP12-0837",
-      "VP-0749",
-      "VP14-014"
+      "VP-0749"
     ],
     "11-06": [
-      "VP12-0838",
-      "VP-0848",
-      "VP-0642",
       "VP-0068",
+      "VP-0642",
+      "VP-0848",
+      "VP12-0838",
       "VP-0978",
       "VP-1028"
     ],
     "11-07": [
       "VP-0643",
       "VP-0176",
-      "VP-0529",
       "VP-0644",
+      "VP-0529",
       "VP-1042",
       "VP-1060",
       "VP-0645"
     ],
     "11-08": [
-      "VP-0647",
-      "VP-0648",
-      "VP-0971",
       "VP-0069",
-      "VP-0649"
+      "VP-0648",
+      "VP-0647",
+      "VP-0649",
+      "VP-0971"
     ],
     "11-09": [
       "VP-0650",
-      "VP-0651",
       "VP-0162",
+      "VP-0651",
       "VP-0404"
     ],
     "11-10": [
+      "VP-0652",
       "VP-0849",
       "VP-0975",
-      "VP-0652",
       "VP-0606",
       "VP-0653",
       "VP-0655"
@@ -1761,10 +1761,10 @@
       "VP-0916"
     ],
     "11-14": [
+      "VP-0666",
       "VP-0950",
       "VP-0662",
       "VP-0664",
-      "VP-0666",
       "VP-0667"
     ],
     "11-15": [
@@ -1783,10 +1783,10 @@
       "VP-1202"
     ],
     "11-17": [
+      "VP-0153",
       "VP-1033",
       "VP-0919",
       "VP-0967",
-      "VP-0153",
       "VP-0659",
       "VP-0990",
       "VP-1094"
@@ -1811,10 +1811,10 @@
       "VP-1126"
     ],
     "11-21": [
+      "VP-0680",
       "VP-0678",
       "VP-1083",
-      "VP-0940",
-      "VP-0680"
+      "VP-0940"
     ],
     "11-22": [
       "VP-0627",
@@ -1823,32 +1823,32 @@
       "VP-1109"
     ],
     "11-23": [
-      "VP-U24-055",
       "VP14-BIO-B027",
-      "VP-0676",
-      "VP-0977",
-      "VP-U24-056",
       "VP-U24-057",
-      "VP-U24-058"
+      "VP-U24-055",
+      "VP-U24-056",
+      "VP-U24-058",
+      "VP-0676",
+      "VP-0977"
     ],
     "11-24": [
       "VP14-BIO-B049",
-      "VP-1077",
       "VP-0073-005",
       "VP-0073-012",
       "VP-0073-036",
       "VP-0073-043",
       "VP-0073-048",
-      "VP-0681"
+      "VP-0681",
+      "VP-1077"
     ],
     "11-25": [
       "VP-0682",
-      "VP-0683",
-      "VP-1053",
       "VP-0164",
       "VP-0177",
       "VP-0685",
       "VP-0686",
+      "VP-0683",
+      "VP-1053",
       "VP-0687"
     ],
     "11-26": [
@@ -1857,17 +1857,17 @@
       "VP-0415"
     ],
     "11-27": [
-      "VP-0690",
-      "VP-0733",
       "VP-0074",
-      "VP-0692"
+      "VP-0692",
+      "VP-0690",
+      "VP-0733"
     ],
     "11-28": [
-      "VP-1118",
       "VP-0174",
+      "VP-0693",
+      "VP-1118",
       "VP-0469",
-      "VP-0674",
-      "VP-0693"
+      "VP-0674"
     ],
     "11-29": [
       "VP-0694",
@@ -1875,18 +1875,18 @@
       "VP-0696"
     ],
     "11-30": [
-      "VP-U64-003",
       "VP-0075",
+      "VP-U64-003",
       "VP-0698",
       "VP-0700",
       "VP-0701",
       "VP-0243"
     ],
     "12-01": [
-      "VP-0703",
       "VP-0076",
-      "VP-0963",
       "VP-0077",
+      "VP-0703",
+      "VP-0963",
       "VP-0335",
       "VP-0704",
       "VP-0705",
@@ -1901,15 +1901,15 @@
       "VP-0443"
     ],
     "12-04": [
+      "VP-0078",
+      "VP-U60-003",
+      "VP-0714",
       "VP-0710",
       "VP-1027",
       "VP-1029",
       "VP-1206",
       "VP-0712",
-      "VP-0078",
-      "VP-0410",
-      "VP-0714",
-      "VP-U60-003"
+      "VP-0410"
     ],
     "12-05": [
       "VP-U64-002",
@@ -1936,23 +1936,23 @@
       "VP-0195"
     ],
     "12-10": [
-      "VP-1177",
       "VP-0724",
+      "VP-0727",
+      "VP-1177",
       "VP-1154",
       "VP-0503",
       "VP-0725",
-      "VP-0943",
-      "VP-0727"
+      "VP-0943"
     ],
     "12-11": [
       "VP14-BIO-B043",
-      "VP-0979",
-      "VP-0900"
+      "VP-0900",
+      "VP-0979"
     ],
     "12-12": [
+      "VP-0731",
       "VP-0378",
       "VP-0729",
-      "VP-0731",
       "VP-0945"
     ],
     "12-13": [
@@ -1961,8 +1961,8 @@
       "VP-0734"
     ],
     "12-14": [
-      "VP-0548",
       "VP-0736",
+      "VP-0548",
       "VP-0542"
     ],
     "12-15": [
@@ -1982,21 +1982,21 @@
     ],
     "12-18": [
       "VP14-BIO-B036",
-      "VP-0742",
-      "VP-0318",
       "VP-U1-026",
-      "VP-U63-007"
+      "VP-U63-007",
+      "VP-0742",
+      "VP-0318"
     ],
     "12-19": [
       "VP-BOR-006",
-      "VP-0744",
       "VP-U1-001",
       "VP-0165",
+      "VP-0744",
       "VP-0587"
     ],
     "12-20": [
-      "VP-0401",
-      "VP-0082"
+      "VP-0082",
+      "VP-0401"
     ],
     "12-21": [
       "VP-0083",
@@ -2031,22 +2031,22 @@
       "VP-0752"
     ],
     "12-28": [
-      "VP-0753",
-      "VP-0856"
+      "VP-0856",
+      "VP-0753"
     ],
     "12-29": [
       "VP-0085"
     ],
     "12-30": [
-      "VP-1097",
-      "VP-0755"
+      "VP-0755",
+      "VP-1097"
     ],
     "12-31": [
-      "VP-0756",
       "VP-0086",
+      "VP-0756",
+      "VP-0173",
       "VP-0429",
       "VP-1032",
-      "VP-0173",
       "VP-0708"
     ]
   },
@@ -3343,7 +3343,7 @@
       "date": "1900-04-20",
       "month_day": "04-20",
       "year": "1900",
-      "title": "William Henry Snyder Nickerson performs Victoria Cross action",
+      "title": "Lieutenant William Henry Snyder Nickerson — Victoria Cross action",
       "fact": "Canadian-born Royal Army Medical Corps officer William Henry Snyder Nickerson tends a wounded soldier under fire at Wakkerstroom during the South African War. His courage earns him the Victoria Cross.",
       "category": "military history",
       "priority": "1",
@@ -4206,7 +4206,7 @@
       "month_day": "08-05",
       "year": "1914",
       "title": "British Columbia purchases submarines CC-1 and CC-2",
-      "fact": "The province of British Columbia purchases submarines CC-1 and CC-2 from a Seattle shipyard for Western defence. The Canadian Government provisionally grants 10 days grace for German merchantmen to leave Canadian ports. This is later extended to include Austro-Hungarian ships as well.",
+      "fact": "On 5 August 1914, two submarines arrive off Victoria following an extraordinary purchase arranged by British Columbia Premier Sir Richard McBride. Reports of German cruisers in the Pacific had raised alarm about the vulnerability of the coast, defended principally by the ageing cruiser HMCS Rainbow.\n\nThe submarines had been built in Seattle for Chile as Iquique and Antofagasta, but a contractual dispute had prevented delivery. McBride committed $1.15 million in provincial funds to acquire them. They departed Seattle on the evening of 4 August and were transferred to Canadian control the following morning. Ottawa subsequently assumed responsibility for the purchase.\n\nThe vessels entered Canadian naval service as CC-1 and CC-2. After coastal patrols and training, they departed Esquimalt in June 1917 with HMCS Shearwater for Halifax, becoming the first warships to transit the Panama Canal flying the White Ensign. Both were paid off in December 1918. The acquisition established Canada's submarine service.",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -4220,13 +4220,18 @@
           "page": 2
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.67 editorial revision",
       "research_notes": "",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1914-08-05",
       "display_note": "On This Date",
-      "graphic": "maritime-heritage"
+      "graphic": "ships-naval-service",
+      "related_records": [
+        "VP-0516",
+        "VP-U24-064",
+        "VP-0535"
+      ]
     },
     {
       "id": "VP-0521",
@@ -5197,10 +5202,10 @@
       "date": "1917-08-15",
       "month_day": "08-15",
       "year": "1917",
-      "title": "Hill 70",
-      "fact": "The Canadian Corps begins its attack on Hill 70 near Lens.",
+      "title": "Battle of Hill 70",
+      "fact": "On 15 August 1917, the Canadian Corps launches an offensive against Hill 70 overlooking Lens, France. It is the first major battle under its newly appointed commander, Lieutenant-General Sir Arthur Currie.\n\nBritish commanders had ordered an attack on Lens to draw German forces away from the offensive in Belgium. Currie persuaded his superiors to authorize the capture of the commanding high ground instead, forcing German troops to fight for its recovery. Extensive preparation and coordination between infantry, artillery and engineers helped the Canadians secure the heights. They resisted 21 German counterattacks over the following days.\n\nSubsequent attacks on Lens achieved limited gains. When operations ended on 25 August, much of the city remained under German control, but Hill 70 remained in Allied hands. Approximately 9,200 Canadian casualties were sustained during the fighting.\n\nSix Canadians earned the Victoria Cross: Harry Brown, Robert Hill Hanna, Frederick Hobson, Filip Konowal, Okill Massey Learmonth and Michael James O'Rourke. Brown, Hobson and Learmonth did not survive the battle.\n\nThe 10th Canadian Infantry Battalion, whose service is perpetuated by the Calgary Highlanders, participated in the battle. Hill 70 demonstrated the growing operational maturity of the Canadian Corps and Currie's independent professional judgment. Today the Hill 70 Memorial in France commemorates those who fought there.",
       "category": "military history",
-      "priority": "5",
+      "priority": "1",
       "collections": [
         "Canadian military history"
       ],
@@ -5211,34 +5216,40 @@
           "url": "https://www.canada.ca/en/services/defence/caf/militaryhistory/military-history-heritage/timelines-military-history.html"
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.67 editorial revision",
       "research_notes": "",
       "source_status": "editorial addition; source review required",
       "date_precision": "day",
       "end_date": "1917-08-15",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "military-operations",
+      "related_records": [
+        "VP-U24-036"
+      ]
     },
     {
       "id": "VP-U24-036",
       "date": "1917-08-17",
       "month_day": "08-17",
       "year": "1917",
-      "title": "Mustard Gas Attacks Canadian Troops at Hill 70",
-      "fact": "During the Battle of Hill 70 near Lens, German artillery fires mustard-gas shells into Canadian positions during the night of August 17–18. Canadian troops continue to hold their captured ground.",
+      "title": "German forces use mustard gas at Hill 70",
+      "fact": "During the night of 17–18 August 1917, German artillery bombards Canadian positions near Lens with mustard gas. First employed in Flanders the previous month, the chemical agent caused severe skin blistering, eye injuries and respiratory damage. Symptoms could be delayed, and respirators alone provided insufficient protection.\n\nCanadian artillery personnel suffered particularly heavily. Despite chemical attacks, exhaustion and repeated counterattacks, the Canadian Corps retained Hill 70. The experience illustrated the increasingly horrific nature of chemical warfare, which international efforts subsequently sought to prohibit through the Geneva Protocol of 1925.",
       "category": "operations",
-      "priority": "2",
+      "priority": "3",
       "collections": [
         "Canadian military history"
       ],
       "sources": [],
-      "review_status": "v1.4.24 conservative audit — accepted",
+      "review_status": "v1.4.67 editorial revision",
       "research_notes": "Date checked against prior research; see audit evidence",
       "source_status": "previous research review; independently reconfirm before publication",
       "date_precision": "day",
       "end_date": "1917-08-17",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "military-operations",
+      "related_records": [
+        "VP-0846"
+      ]
     },
     {
       "id": "VP-0098",
@@ -5754,10 +5765,10 @@
       "date": "1918-08-08",
       "month_day": "08-08",
       "year": "1918",
-      "title": "Amiens and the Hundred Days",
-      "fact": "The Canadian Corps takes part in the Allied offensive at Amiens.",
+      "title": "Canada's Hundred Days — Battle of Amiens",
+      "fact": "On 8 August 1918, the Canadian Corps under Lieutenant-General Sir Arthur Currie spearheads a major Allied offensive alongside Australian, British and French forces near Amiens. The battle opens the Hundred Days campaign that will bring the First World War to an end.\n\nGermany's spring offensives had failed to defeat the Allies and left its army weakened. The Canadians, experienced in major operations at Vimy Ridge, Hill 70 and Passchendaele, were moved in secrecy to the Amiens sector. Coordinated infantry, artillery, armour and aircraft helped break the German defences. Canadian troops advanced approximately 13 kilometres on the opening day, which German General Erich Ludendorff described as a black day for his army.\n\nThe victory came at considerable cost. More than 11,800 Canadian casualties were recorded during the battle. Yet the Allies had regained the initiative.\n\nThe Canadian Corps subsequently fought east of Arras, broke the Drocourt-Quéant Line, crossed the Canal du Nord and captured Cambrai. Further advances brought Canadians to Valenciennes and Mons, Belgium, where the war ended on 11 November.\n\nThe campaign demonstrated the Corps' maturity as a fighting formation, reflecting years of experience in planning, engineering, logistics and cooperation between military branches. Its achievements helped secure Allied victory and strengthened Canada's international standing. The cost of those achievements remains commemorated in Canadian regimental histories, battle honours and memorials.",
       "category": "military history",
-      "priority": "5",
+      "priority": "1",
       "collections": [
         "Canadian military history"
       ],
@@ -5768,13 +5779,17 @@
           "url": "https://www.canada.ca/en/services/defence/caf/militaryhistory/military-history-heritage/timelines-military-history.html"
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.67 editorial revision",
       "research_notes": "",
       "source_status": "editorial addition; source review required",
       "date_precision": "day",
       "end_date": "1918-08-08",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "military-operations",
+      "related_records": [
+        "VP-U67-001",
+        "VP-U67-004"
+      ]
     },
     {
       "id": "VP-0863",
@@ -8283,33 +8298,6 @@
       "graphic": "ships-naval-service"
     },
     {
-      "id": "VP-U1-006",
-      "date": "1933-08-21",
-      "month_day": "08-21",
-      "year": "1933",
-      "title": "HMS Foxhound (later HMCS Qu’Appelle) is laid down",
-      "fact": "The River-class destroyer HMS Foxhound, later transferred to Canada as HMCS Qu’Appelle (H69), is laid down. This marks a stage in the construction of a warship intended for fleet escort duties.",
-      "category": "ship lifecycle",
-      "priority": "3",
-      "collections": [
-        "RCN"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "reference": "On This Day Update 1 (user-supplied research notes)"
-        }
-      ],
-      "review_status": "intake addition; editorial review pending",
-      "research_notes": "Date and detail from intake; not independently source-verified",
-      "source_status": "user-supplied",
-      "date_precision": "day",
-      "end_date": "1933-08-21",
-      "display_note": "On This Date",
-      "graphic": "ships-naval-service"
-    },
-    {
       "id": "VP-0454",
       "date": "1934-07-01",
       "month_day": "07-01",
@@ -8877,34 +8865,6 @@
       "graphic": "maritime-heritage"
     },
     {
-      "id": "VP-0559",
-      "date": "1939-08-26",
-      "month_day": "08-26",
-      "year": "1939",
-      "title": "Admiralty signals “FUNNEL”",
-      "fact": "Admiralty signals ‘FUNNEL’ to the various Commonwealth and British Empire navies. All British merchant ships are placed under naval control.",
-      "category": "naval history",
-      "priority": "4",
-      "collections": [
-        "RCN"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "file": "08-Aug-RCN-Historical-Events.pdf",
-          "page": 5
-        }
-      ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
-      "source_status": "source-derived; review required",
-      "date_precision": "day",
-      "end_date": "1939-08-26",
-      "display_note": "On This Date",
-      "graphic": "maritime-heritage"
-    },
-    {
       "id": "VP-0573",
       "date": "1939-08-31",
       "month_day": "08-31",
@@ -8938,7 +8898,7 @@
       "month_day": "09-01",
       "year": "1939",
       "title": "RCN, RCNR and RCNVR placed on active service",
-      "fact": "Canada places the Royal Canadian Navy and both of its reserve components on active service as Germany invades Poland. Mobilization begins nine days before Canada formally declares war.",
+      "fact": "On 1 September 1939, as Germany invades Poland, Canada places the Royal Canadian Navy, Royal Canadian Naval Reserve and Royal Canadian Naval Volunteer Reserve on active service, nine days before Canada formally declares war.\n\nThe Navy had already prepared warships for operational service, strengthened coastal defences and established naval control of merchant shipping. Its permanent force numbered 1,986 personnel, while the two reserve components together numbered 1,929.\n\nThe RCNR provided experienced merchant mariners, while the RCNVR drew volunteers from communities across Canada, including Calgary. For members of the Calgary Division, mobilization marked the transition from part-time training to full-time wartime service.\n\nThe RCN would expand into a major Allied naval force. The nationwide reserve organization established in 1923 provided an essential foundation for that expansion.",
       "category": "historical event",
       "priority": "3",
       "collections": [
@@ -8960,7 +8920,7 @@
           "url": "https://canadasnavalmemorial.ca/wp-content/uploads/2011/11/09-Sep-RCN-Historical-Events.pdf#page=1"
         }
       ],
-      "review_status": "v1.4.28 — narrative expanded",
+      "review_status": "v1.4.67 editorial revision",
       "research_notes": "",
       "source_status": "source documented",
       "date_precision": "day",
@@ -14034,10 +13994,10 @@
       "date": "1942-08-19",
       "month_day": "08-19",
       "year": "1942",
-      "title": "Dieppe Raid",
-      "fact": "Canadian forces participate in the Allied raid on Dieppe.",
+      "title": "The Dieppe Raid — Operation JUBILEE",
+      "fact": "On 19 August 1942, Canadian troops lead a major Allied amphibious raid against the German-occupied French port of Dieppe. Intended to gain experience for future operations in Western Europe, it becomes one of the darkest days in Canadian military history.\n\nTwo years after Dunkirk, Germany occupied much of continental Europe and the Western Allies were not ready for a full-scale invasion. A large raid offered an opportunity to gather intelligence and test amphibious capabilities. Originally planned for July as Operation RUTTER, it had been cancelled because of poor weather and revived as JUBILEE.\n\nNearly 5,000 Canadians, principally from the 2nd Canadian Infantry Division under Major-General John Hamilton Roberts, formed the majority of the assault force. British commandos and American Rangers also participated.\n\nThe assault encountered serious difficulties, including inadequate supporting bombardment, communications failures and formidable German defences. Canadian infantry suffered devastating losses. Tanks of the 14th Army Tank Regiment (The Calgary Regiment (Tank)), today's King's Own Calgary Regiment, encountered obstacles and difficult beach conditions. Despite individual courage, most objectives remained unachieved and the force withdrew.\n\nHundreds of naval vessels supported the operation. Canadian naval personnel served alongside Royal Navy counterparts, including in the dangerous evacuation of surviving soldiers. Eight RCAF squadrons participated in Allied air operations protecting ships and supporting troops ashore.\n\nOf nearly 5,000 Canadian soldiers who embarked, more than 900 died and nearly 2,000 were taken prisoner. Lieutenant-Colonel Charles Cecil Ingersoll Merritt and Honorary Captain John Weir Foote earned the Victoria Cross. Both survived and spent the remainder of the war in captivity.\n\nThe military justification for Dieppe remains debated. The experience influenced subsequent amphibious planning, particularly fire support, communications, specialized equipment and coordination between services. Many lessons informed the Normandy landings of June 1944.\n\nOn 1 September 1944, the 2nd Canadian Infantry Division returned to Dieppe as liberators. The Canadian War Cemetery and memorials in the town preserve the memory of those who fought there. Dieppe, New Brunswick, also bears its name in their honour.\n\nThe raid remains a reminder that courage and dedication cannot always overcome deficiencies in planning and preparation.",
       "category": "military history",
-      "priority": "5",
+      "priority": "1",
       "collections": [
         "Canadian military history"
       ],
@@ -14046,15 +14006,21 @@
       "sources": [
         {
           "url": "https://www.canada.ca/en/services/defence/caf/militaryhistory/military-history-heritage/timelines-military-history.html"
+        },
+        {
+          "url": "https://www.veterans.gc.ca/en/remembrance/military-history/second-world-war/dieppe-raid"
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.67 editorial revision",
       "research_notes": "",
       "source_status": "editorial addition; source review required",
       "date_precision": "day",
       "end_date": "1942-08-19",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "military-operations",
+      "related_records": [
+        "VP-0858"
+      ]
     },
     {
       "id": "VP-0544",
@@ -19724,13 +19690,13 @@
     },
     {
       "id": "VP-0046",
-      "date": "1944-08-06",
-      "month_day": "08-06",
+      "date": "1944-08-14",
+      "month_day": "08-14",
       "year": "1944",
-      "title": "Robert Hampton Gray joins 1841 Squadron",
-      "fact": "Robert Hampton Gray joins 1841 Squadron. Joined aboard HMS Formidable.",
+      "title": "Lieutenant Robert Hampton Gray joins 1841 Naval Air Squadron",
+      "fact": "On 14 August 1944, Lieutenant Robert Hampton Gray, RCNVR, joins 1841 Naval Air Squadron as senior pilot aboard HMS Formidable. He had enlisted with the Calgary Division RCNVR in July 1940 and trained as a naval aviator before serving with shore-based Fleet Air Arm squadrons in Africa.\n\nFlying Corsairs, Gray participated in operations against the German battleship Tirpitz and earned a Mention in Despatches. Formidable joined the British Pacific Fleet in April 1945. Gray subsequently earned the Distinguished Service Cross and, posthumously, the Victoria Cross for his final action at Onagawa Bay on 9 August 1945. His name appears on Tecumseh's Roll of Honour.",
       "category": "service",
-      "priority": "1",
+      "priority": "3",
       "collections": [
         "Tecumseh"
       ],
@@ -19743,15 +19709,21 @@
       "sources": [
         {
           "profile": "/book-of-remembrance/profiles/017.html"
+        },
+        {
+          "url": "https://navalandmilitarymuseum.org/archives/articles/local-heroes/lieutenant-hampton-gray/"
         }
       ],
-      "review_status": "v1.4.65 editorial revision",
+      "review_status": "v1.4.67 editorial revision",
       "research_notes": "",
       "source_status": "profile-derived",
       "date_precision": "day",
-      "end_date": "1944-08-06",
+      "end_date": "1944-08-14",
       "display_note": "On This Date",
-      "graphic": "personnel-remembrance"
+      "graphic": "tecumseh",
+      "related_records": [
+        "VP-0049"
+      ]
     },
     {
       "id": "VP-0523",
@@ -20010,10 +19982,10 @@
       "date": "1944-08-18",
       "month_day": "08-18",
       "year": "1944",
-      "title": "HMCS Kootenay",
-      "fact": "The destroyers HMCS Kootenay (H75), HMCS Chaudiere (H99) and HMCS Ottawa (H31) take part in sinking the submarine U-621 off the coast of France.",
+      "title": "Canadian destroyers hunt U-boats in the Bay of Biscay",
+      "fact": "On 18 August 1944, HMCS Kootenay (H75), HMCS Chaudière (H99) and HMCS Ottawa (H31) destroy the German submarine U-621 off the French Atlantic coast.\n\nFollowing the fall of France in 1940, Germany had established major submarine bases along the Atlantic coast. The Normandy landings renewed the importance of protecting Allied maritime supply routes and restricting submarine operations in European waters.\n\nThe three Canadian destroyers served with Escort Group 11 under Commander James Douglas Prentice, an experienced anti-submarine warfare officer who had helped develop Canadian escort capabilities earlier in the Battle of the Atlantic. The engagement demonstrated the growing proficiency of Canadian escort crews and their ability to cooperate in demanding operations.\n\nAs Allied armies advanced through France, German submarines increasingly withdrew from French bases. Canadian warships continued to patrol the approaches to the English Channel and Bay of Biscay, helping secure the movement of troops and supplies. The destroyers' contribution is commemorated by the battle honour Biscay 1944.",
       "category": "naval history",
-      "priority": "4",
+      "priority": "1",
       "collections": [
         "RCN"
       ],
@@ -20025,41 +19997,13 @@
           "page": 4
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.67 editorial revision",
       "research_notes": "",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1944-08-18",
       "display_note": "On This Date",
-      "graphic": "ships-naval-service"
-    },
-    {
-      "id": "VP-0545",
-      "date": "1944-08-20",
-      "month_day": "08-20",
-      "year": "1944",
-      "title": "HMCS Kootenay",
-      "fact": "The destroyers HMCS Kootenay (H75), HMCS Chaudiere (H99) and HMCS Ottawa (H31) take part in sinking submarine U-984 off the coast of France.",
-      "category": "naval history",
-      "priority": "4",
-      "collections": [
-        "RCN"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "file": "08-Aug-RCN-Historical-Events.pdf",
-          "page": 4
-        }
-      ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
-      "source_status": "source-derived; review required",
-      "date_precision": "day",
-      "end_date": "1944-08-20",
-      "display_note": "On This Date",
-      "graphic": "ships-naval-service"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0051",
@@ -25967,8 +25911,8 @@
       "date": "1945-08-09",
       "month_day": "08-09",
       "year": "1945",
-      "title": "Remembering Lieutenant Robert Hampton Gray, VC, DSC",
-      "fact": "Born on 2 November 1917 in Trail, British Columbia, Gray grew up in Nelson and studied at the Universities of Alberta and British Columbia. Five years after enlisting in the Royal Canadian Naval Volunteer Reserve in Calgary, Lieutenant Robert Hampton Gray leads an attack on Japanese shipping in Onagawa Bay. Flying a Corsair from HMS Formidable, he presses home his attack despite heavy fire and hits the escort vessel Amakusa, which sinks. His aircraft crashes into the bay. Gray is awarded the Victoria Cross posthumously. His service links Calgary’s wartime reserve division to the Fleet Air Arm’s final operations in the Pacific, only days before Japan’s surrender is announced.\n\nHis legacy is commemorated by HMCS Robert Hampton Gray (435).",
+      "title": "Lieutenant Robert Hampton Gray — Victoria Cross action",
+      "fact": "On 9 August 1945, six days before Japan announces its surrender, Lieutenant Robert Hampton Gray leads an attack on Japanese shipping in Onagawa Bay. His courage earns him the Victoria Cross posthumously. He is 27 years old.\n\nRobert Hampton Gray was born in Trail, British Columbia, on 2 November 1917 and grew up in Nelson. He attended the Universities of Alberta and British Columbia before enlisting with the Calgary Division of the Royal Canadian Naval Volunteer Reserve on 18 July 1940. His younger brother John died while serving with the RCAF in 1942.\n\nGray volunteered for naval aviation, trained in Canada and Britain and served with Royal Navy shore-based squadrons in Africa. In August 1944 he joined 1841 Naval Air Squadron aboard HMS Formidable as senior pilot. His operations against German naval forces in Norwegian waters earned him a Mention in Despatches.\n\nFormidable joined the British Pacific Fleet in April 1945, supporting operations around Okinawa and later against the Japanese home islands. Gray's leadership during operations in July earned him the Distinguished Service Cross.\n\nOn his final mission, Gray led an attack on Japanese vessels at Onagawa Bay. Despite intense enemy fire and severe damage to his aircraft, he continued the attack and sank the escort vessel Amakusa. His aircraft crashed into the bay and his remains were never recovered.\n\nThe Victoria Cross award was announced on 13 November 1945, recognizing his extraordinary bravery. Gray was the only RCN member awarded the Victoria Cross during the Second World War and remains its most recent Canadian recipient.\n\nGray's Peak in British Columbia commemorates Hampton and his brother John. Their mother Wilhelmina was Canada's National Memorial Cross Mother in 1969. A memorial was erected at Onagawa in 1989, and Gray is also commemorated at the Valiants Memorial in Ottawa, the Halifax Memorial and HMCS Tecumseh's Roll of Honour.\n\nThe sixth Harry DeWolf-class Arctic and Offshore Patrol Ship, HMCS Robert Hampton Gray (435), carries his name into a new generation of naval service. For Tecumseh, his story has particular significance: a young volunteer from Calgary's naval reserve division became a distinguished naval aviator within five years. His service and sacrifice remain an enduring part of the unit's heritage.",
       "category": "remembrance",
       "priority": "1",
       "collections": [
@@ -25995,18 +25939,22 @@
         },
         {
           "url": "https://veterans.gc.ca/en/remembrance/memorials/canadian-virtual-war-memorial/650456?page=2"
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/corporate/history-heritage/canadian-naval-heroes/robert-hampton.html"
         }
       ],
-      "review_status": "v1.4.63 editorial revision",
+      "review_status": "v1.4.67 editorial revision",
       "research_notes": "",
       "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1945-08-09",
       "display_note": "On This Date",
-      "graphic": "personnel-remembrance",
+      "graphic": "tecumseh",
       "related_records": [
         "VP-0065",
-        "VP-1202"
+        "VP-1202",
+        "VP-0046"
       ]
     },
     {
@@ -32540,33 +32488,6 @@
       "graphic": "tecumseh"
     },
     {
-      "id": "VP-U1-023",
-      "date": "1956-02-20",
-      "month_day": "02-20",
-      "year": "1956",
-      "title": "HMCS Chaleur (MCB 164) is laid down",
-      "fact": "The Bay-class minesweeper and patrol vessel HMCS Chaleur (MCB 164) is laid down.",
-      "category": "ship lifecycle",
-      "priority": "3",
-      "collections": [
-        "RCN"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "reference": "On This Day Update 1 (user-supplied research notes)"
-        }
-      ],
-      "review_status": "intake addition; editorial review pending",
-      "research_notes": "Date and detail from intake; not independently source-verified",
-      "source_status": "user-supplied",
-      "date_precision": "day",
-      "end_date": "1956-02-20",
-      "display_note": "On This Date",
-      "graphic": "ships-naval-service"
-    },
-    {
       "id": "VP-1059",
       "date": "1956-04-11",
       "month_day": "04-11",
@@ -36543,10 +36464,10 @@
       "date": "1990-08-24",
       "month_day": "08-24",
       "year": "1990",
-      "title": "HMCS Athabaskan — deployment",
-      "fact": "The destroyers HMCS Athabaskan (282) and Terra Nova (259) and the replenishment ship HMCS Protecteur (509) sail from Halifax, Nova Scotia to participate in ‘Operation Friction’, the Canadian contribution to the United Nations action in the First Gulf War.",
+      "title": "Canadian Naval Task Group deploys to the Persian Gulf — Operation FRICTION",
+      "fact": "On 24 August 1990, HMCS Athabaskan (282), HMCS Terra Nova (259) and HMCS Protecteur (509) depart Halifax for the Persian Gulf. The deployment marks the Navy's first major commitment to an international war zone since the Korean War.\n\nIraq had invaded Kuwait on 2 August, prompting United Nations sanctions and the formation of a multinational coalition. Canada's initial military contribution was announced on 10 August. After decades of Cold War anti-submarine operations and NATO exercises, Canadian sailors faced a very different operational environment.\n\nThe ships underwent extensive modifications before departure. Equipment intended for new Halifax-class frigates and the modernization of Iroquois-class destroyers was redirected to the task group. Dockyard personnel and civilian contractors worked around the clock to install modern weapons, sensors, electronic warfare and communications equipment. Sea King helicopters and Army air defence detachments made the deployment a joint undertaking.\n\nThe ships arrived in Bahrain in late September and began maritime interdiction operations in October, enforcing UN sanctions through the inspection of merchant shipping. Canada subsequently expanded its commitment to include CF-18 fighters, a field hospital and a joint headquarters.\n\nWhen coalition combat operations began in January 1991, the task group assumed additional responsibilities for protecting and sustaining coalition forces. Captain(N) Duncan Miller coordinated coalition maritime logistics. Athabaskan escorted the mine-damaged USS Princeton to safety, Terra Nova undertook escort missions, and Protecteur replenished coalition warships.\n\nFollowing the liberation of Kuwait, the three ships returned to Halifax on 7 April 1991. HMCS Huron subsequently continued Canada's naval presence in the region.\n\nOperation FRICTION demonstrated the value of a self-sustaining Canadian naval task group able to integrate into multinational operations. Its lessons influenced naval doctrine, training, equipment and readiness. For a generation of sailors trained during the Cold War, it marked the transition from preparing for possible conflict to sustained operations in a war zone.",
       "category": "naval history",
-      "priority": "4",
+      "priority": "1",
       "collections": [
         "RCN"
       ],
@@ -36558,7 +36479,7 @@
           "page": 4
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.67 editorial revision",
       "research_notes": "",
       "source_status": "source-derived; review required",
       "date_precision": "day",
@@ -39538,7 +39459,7 @@
       "date": "1918-06-08",
       "month_day": "06-08",
       "year": "1918",
-      "title": "Joseph Thomas Kaeble — Victoria Cross action",
+      "title": "Corporal Joseph Thomas Kaeble — Victoria Cross action",
       "fact": "Born on 5 May 1892 in Saint-Moïse, Quebec, Joseph Thomas Kaeble works as a mechanic before enlisting in the Canadian Expeditionary Force on 20 March 1916. He serves with the 22nd Infantry Battalion (Canadien-Français), predecessor of the Royal 22e Régiment, and earns the Military Medal. On 8 June 1918 near Neuville-Vitasse, he repels a German raid despite mortal wounds. He dies the following day and becomes the first French Canadian recipient of the Victoria Cross. His service is commemorated by the Canadian Coast Guard patrol vessel CCGS Caporal Kaeble V.C.",
       "graphic": "military-operations",
       "category": "military history",
@@ -40158,7 +40079,7 @@
       "date": "1857-11-16",
       "month_day": "11-16",
       "year": "1857",
-      "title": "William Hall — Victoria Cross action at Lucknow",
+      "title": "Able Seaman William Hall — Victoria Cross action",
       "fact": "Able Seaman William Hall of HMS Shannon and Lieutenant Thomas James Young continue serving their gun under intense fire during the Relief of Lucknow. Hall is awarded the Victoria Cross, becoming the first Black recipient and first Canadian sailor to receive it. See 16 May 2024, commissioning of HMCS William Hall. Born in Nova Scotia in 1829 to formerly enslaved African American parents, Hall joins the Royal Navy in 1852 and serves in the Crimean War. He receives his Victoria Cross on 28 October 1859, retires in 1876 and dies on 25 August 1904. His legacy is commemorated by HMCS William Hall (433).",
       "category": "naval history",
       "priority": "1",
@@ -40318,7 +40239,7 @@
       "date": "1944-06-12",
       "month_day": "06-12",
       "year": "1944",
-      "title": "Andrew Mynarski — Victoria Cross action",
+      "title": "Pilot Officer Andrew Charles Mynarski — Victoria Cross action",
       "fact": "Pilot Officer Andrew Charles Mynarski of No. 419 (Moose) Squadron RCAF attempts to rescue a trapped fellow air gunner during a bombing mission over Cambrai, France, on the night of 12–13 June 1944. Born in Winnipeg on 14 October 1916 to Polish immigrant parents, he enlists in the RCAF in 1941 and trains as an air gunner.\n\nWhen his Lancaster catches fire, Mynarski tries to free rear gunner Pat Brophy from his jammed turret. Unable to release him, Mynarski salutes his crewmate before abandoning the aircraft. Brophy survives the crash; Mynarski dies of his burns on 13 June 1944, aged 27. He is buried at Méharicourt Communal Cemetery. His posthumous Victoria Cross is announced on 11 October 1946. The Canadian Warplane Heritage Museum’s flying Lancaster is dedicated to his memory.",
       "category": "military history",
       "priority": "1",
@@ -40456,9 +40377,110 @@
       "end_date": "1943-06-01",
       "display_note": "On This Date",
       "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-U67-001",
+      "date": "1918-08-11",
+      "month_day": "08-11",
+      "year": "1918",
+      "title": "Canada's Hundred Days — Battle of Amiens concludes",
+      "fact": "The Battle of Amiens concludes after four days of fighting. The Canadian Corps had made substantial gains, capturing thousands of prisoners and large quantities of equipment. Coordinated infantry, artillery, armour and aircraft had helped overcome German defences and restore Allied initiative. The Canadians subsequently prepared for further offensives east of Arras, continuing the campaign that would end at Mons in November.",
+      "category": "operations",
+      "priority": "3",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [],
+      "review_status": "v1.4.67 editorial addition",
+      "source_status": "editorial research; source review required",
+      "date_precision": "day",
+      "end_date": "1918-08-11",
+      "display_note": "On This Date",
+      "graphic": "military-operations",
+      "related_records": [
+        "VP-0850",
+        "VP-U67-004"
+      ]
+    },
+    {
+      "id": "VP-U67-002",
+      "date": "1944-08-20",
+      "month_day": "08-20",
+      "year": "1944",
+      "title": "Battle of the Falaise Pocket",
+      "fact": "On 20 August 1944, Canadian and Polish forces fight to contain German armies trapped in the Falaise Pocket, bringing the Battle of Normandy towards its decisive conclusion.\n\nAfter the Normandy landings, Allied forces had broken through German defensive positions. American forces advancing from the south and British and Canadian forces from the north threatened to encircle two German armies. The First Canadian Army under Lieutenant-General Harry Crerar included the 1st Polish Armoured Division commanded by Major-General Stanisław Maczek.\n\nPolish and American troops linked up at Chambois on 19 August, but German forces continued attempting to escape. At Saint-Lambert-sur-Dives, Major David Vivian Currie of the South Alberta Regiment led a force including infantry from the Argyll and Sutherland Highlanders of Canada. His leadership during the fighting earned the Victoria Cross. Polish troops endured determined attacks until relieved by Canadian forces on 21 August.\n\nAlthough many German soldiers escaped, much of their heavy equipment was abandoned. The defeat of German forces in Normandy opened the way for the liberation of Paris and the subsequent Canadian advance towards Belgium and the Netherlands. The Montormel Memorial commemorates the multinational effort.",
+      "category": "operations",
+      "priority": "1",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [],
+      "review_status": "v1.4.67 editorial addition",
+      "source_status": "editorial research; source review required",
+      "date_precision": "day",
+      "end_date": "1944-08-20",
+      "display_note": "On This Date",
+      "graphic": "military-operations",
+      "related_records": [
+        "VP-U24-040",
+        "VP-U24-035"
+      ]
+    },
+    {
+      "id": "VP-U67-003",
+      "date": "1990-08-20",
+      "month_day": "08-20",
+      "year": "1990",
+      "title": "Operation SALON — Canadian Forces assume duties during the Oka Crisis",
+      "fact": "On 20 August 1990, Canadian Forces personnel assume duties at barricades near Kanesatake as part of Operation SALON, undertaken in aid of the civil power following a request from Quebec.\n\nThe crisis had developed over plans to expand a golf course onto land claimed by the Mohawk community, including an ancestral burial ground. A confrontation on 11 July resulted in the death of Sûreté du Québec Corporal Marcel Lemay. Mohawk protesters at Kahnawake blocked the Mercier Bridge in solidarity.\n\nApproximately 4,500 military personnel participated in the operation, principally from 5 Canadian Mechanized Brigade Group. Their responsibilities included security and supporting the resolution of the standoff.\n\nOn 1 September, Canadian Press photographer Shaney Komulainen photographed Private Patrick Cloutier of the Royal 22e Régiment face-to-face with Ojibwe activist Brad Larocque. The image became an enduring symbol of the crisis.\n\nThe standoff ended on 26 September, although the underlying land dispute remained unresolved. Operation SALON remains a case study in aid to the civil power, restraint and the complexities of domestic military operations.",
+      "category": "operations",
+      "priority": "3",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [],
+      "review_status": "v1.4.67 editorial addition",
+      "source_status": "editorial research; source review required",
+      "date_precision": "day",
+      "end_date": "1990-08-20",
+      "display_note": "On This Date",
+      "graphic": "military-operations",
+      "related_records": []
+    },
+    {
+      "id": "VP-U67-004",
+      "date": "1918-08-26",
+      "month_day": "08-26",
+      "year": "1918",
+      "title": "Canada's Hundred Days — Battle of the Scarpe",
+      "fact": "On 26 August 1918, the Canadian Corps launches an offensive east of Arras, opening the next phase of Canada's Hundred Days. Its objective is to penetrate German defensive positions and prepare for an assault on the Drocourt-Quéant Line.\n\nAfter Amiens, the Canadians had moved north to rejoin the British First Army. The 2nd and 3rd Canadian Infantry Divisions, supported by the British 51st (Highland) Division, captured Monchy-le-Preux, Guémappe and Wancourt on the opening day. Heavy rain and determined resistance slowed subsequent progress, but the Canadians penetrated the Fresnes-Rouvroy defensive system.\n\nLieutenant Charles Smith Rutherford of the 5th Canadian Mounted Rifles earned the Victoria Cross for his initiative and courage during the opening day's fighting. Lieutenant-Colonel William Hew Clark-Kennedy also earned the decoration during the offensive.\n\nBy 30 August, the Canadians had captured approximately 3,300 prisoners at considerable cost. More than 5,500 Canadian casualties were sustained. The advance brought the Corps within striking distance of the Drocourt-Quéant Line, the objective of its next offensive on 2 September.\n\nCalgary commemorates the battle through Scarpe Drive and a memorial plaque in Garrison Woods. The street names of this former military establishment preserve the memory of Canadian service and sacrifice.",
+      "category": "operations",
+      "priority": "1",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [],
+      "review_status": "v1.4.67 editorial addition",
+      "source_status": "editorial research; source review required",
+      "date_precision": "day",
+      "end_date": "1918-08-26",
+      "display_note": "On This Date",
+      "graphic": "military-operations",
+      "related_records": [
+        "VP-0850",
+        "VP-U67-001"
+      ]
     }
   ],
-  "editorial_revision": "1.4.66",
-  "editorial_note": "July–August editorial updates and database-wide automated readability and integrity screening. Historical source and manual narrative verification remain ongoing.",
+  "editorial_revision": "1.4.67",
+  "editorial_note": "August review and 1 September mobilization; structural audit and editorial screening. Full individual source and battle honour verification remains outstanding.",
   "graphic_revision": "v1.4.11: apply approved chronological cutoff (pre-1900 = maritime heritage), institutional Naval Reserve precursor precedence after 1900, and operations versus ship facts. Robert Hampton Gray VC graphic remains a future optional addition; no facts or dates modified. v1.4.12 classification correction: five Mill Cove and Aldergrove records assigned Ships & Naval Service (naval history / ships-naval-service); historical content unchanged. v1.4.34 consolidates operations under military-operations, including Canadian-connected combat, peacekeeping, deployments and domestic operations."
 }
