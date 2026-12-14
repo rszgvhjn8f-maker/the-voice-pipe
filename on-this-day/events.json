@@ -1,5 +1,5 @@
 {
-  "version": "1.4.64",
+  "version": "1.4.65",
   "publication_status": "educational editorial edition — all 366 calendar dates covered",
   "days": {
     "01-01": [
@@ -57,8 +57,7 @@
     ],
     "01-13": [
       "VP-1213",
-      "VP-0233",
-      "VP14-BIO-BIM004"
+      "VP-0233"
     ],
     "01-14": [
       "VP-1212",
@@ -840,8 +839,7 @@
       "VP-U24-011",
       "VP-0903",
       "VP-0958",
-      "VP-1026",
-      "VP-U24-010"
+      "VP-1026"
     ],
     "06-17": [
       "VP-U24-012",
@@ -873,7 +871,7 @@
     ],
     "06-21": [
       "VP-1044",
-      "VP-U1-019"
+      "VP-U65-001"
     ],
     "06-22": [
       "VP-0489",
@@ -931,7 +929,8 @@
       "VP-1186"
     ],
     "06-30": [
-      "VP-1160"
+      "VP-1160",
+      "VP-U65-002"
     ],
     "07-01": [
       "VP-0842",
@@ -983,7 +982,8 @@
       "VP-1191"
     ],
     "07-07": [
-      "VP-0427"
+      "VP-0427",
+      "VP-U65-003"
     ],
     "07-08": [
       "VP-0470",
@@ -1014,7 +1014,6 @@
       "VP-0910",
       "VP-1127",
       "VP-1188",
-      "VP14-BIO-BIM001",
       "VP-0476"
     ],
     "07-13": [
@@ -1034,14 +1033,12 @@
       "VP-1176",
       "VP-1034",
       "VP-1135",
-      "VP-1145",
-      "VP-0479"
+      "VP-1145"
     ],
     "07-16": [
       "VP-0040",
       "VP-1167",
-      "VP-0593",
-      "VP-U24-060"
+      "VP-0593"
     ],
     "07-17": [
       "VP14-BIO-B045",
@@ -1537,7 +1534,6 @@
       "VP-0591"
     ],
     "10-09": [
-      "VP14-BIO-BIM003",
       "VP-0942",
       "VP-1024",
       "VP-U1-022",
@@ -1660,7 +1656,6 @@
       "VP-0965",
       "VP-1004",
       "VP-1111",
-      "VP14-BIO-BIM005",
       "VP-1198"
     ],
     "10-29": [
@@ -1754,8 +1749,7 @@
       "VP-0657",
       "VP-0852",
       "VP-1130",
-      "VP-0658",
-      "VP14-BIO-BIM002"
+      "VP-0658"
     ],
     "11-12": [
       "VP-0660"
@@ -2063,14 +2057,14 @@
       "month_day": "06-17",
       "year": "1745",
       "title": "Louisbourg Surrenders to New England and British Forces",
-      "fact": "The French fortress of Louisbourg capitulates to New England troops supported by the Royal Navy. June 17 is the British Julian-calendar date, corresponding to June 28 in the Gregorian calendar.",
+      "fact": "After a siege lasting approximately six weeks, the French fortress of Louisbourg surrenders to New England colonial troops commanded by William Pepperrell, supported by a Royal Navy squadron under Commodore Peter Warren.\n\nFrance had established Louisbourg following the Treaty of Utrecht in 1713. Construction of the fortified town began in 1719. Its harbour supported the North Atlantic cod fishery and guarded the approaches to the Gulf of St. Lawrence. It was both a military stronghold and a thriving commercial community.\n\nWar between Britain and France in 1744 prompted Massachusetts Governor William Shirley to organize an expedition against the fortress. Naval blockade and sustained siege operations forced the French to capitulate. Britain returned Louisbourg to France under the Treaty of Aix-la-Chapelle in 1748, frustrating the New England colonists who had captured it.\n\nBritish forces captured the fortress again in 1758, opening the maritime approaches to Québec. Demolition of its fortifications began in 1760. In 1961 Canada began a major archaeological and reconstruction project that also provided employment for workers affected by the decline of Cape Breton’s coal industry. Approximately one-quarter of the fortified town was reconstructed. Today the Fortress of Louisbourg National Historic Site preserves the military, maritime and civilian history of eighteenth-century New France.\n\nThe surrender date of 17 June follows the British Julian calendar, corresponding to 28 June in the Gregorian calendar.",
       "category": "heritage",
-      "priority": "2",
+      "priority": "1",
       "collections": [
         "Canadian military history"
       ],
       "sources": [],
-      "review_status": "v1.4.24 conservative audit — accepted",
+      "review_status": "v1.4.65 editorial revision",
       "research_notes": "Julian/Gregorian date distinction essential",
       "source_status": "previous research review; independently reconfirm before publication",
       "date_precision": "day",
@@ -2497,7 +2491,7 @@
       "month_day": "06-18",
       "year": "1812",
       "title": "War of 1812 begins",
-      "fact": "The United States declares war on Britain after years of disputes over trade and the impressment of sailors. British North America becomes a major theatre of the war, defended by British regulars, colonial militia and Indigenous allies.",
+      "fact": "The United States declares war on Great Britain following disputes over maritime trade restrictions, impressment of sailors and British support for Indigenous resistance to American westward expansion.\n\nWith Britain committed to the Napoleonic Wars, American leaders believed British North America was vulnerable. Upper and Lower Canada became major theatres of the conflict, defended by British regulars, colonial militia, naval forces and Indigenous allies. Major-General Isaac Brock and the Shawnee leader Tecumseh cooperated in the defence of Upper Canada, including the capture of Detroit. Indigenous nations pursued their own objectives of preserving their lands and political independence.\n\nFighting continued for more than two years, including Queenston Heights, Châteauguay, Crysler’s Farm and Lundy’s Lane. Naval operations on the Great Lakes were critical. The Treaty of Ghent, signed on 24 December 1814, largely restored prewar boundaries, while Indigenous nations suffered lasting setbacks to their aspirations. The defence of British North America became an important element of Canadian identity and remains commemorated in military traditions, battle honours and historic sites.",
       "category": "military history",
       "priority": "5",
       "collections": [
@@ -2510,13 +2504,13 @@
           "url": "https://www.canada.ca/en/services/defence/caf/militaryhistory/military-history-heritage/timelines-military-history.html"
         }
       ],
-      "review_status": "v1.4.28 — narrative expanded",
+      "review_status": "v1.4.65 editorial revision",
       "research_notes": "",
       "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1812-06-18",
       "display_note": "On This Date",
-      "graphic": "maritime-heritage"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0833",
@@ -4790,10 +4784,10 @@
       "date": "1916-07-05",
       "month_day": "07-05",
       "year": "1916",
-      "title": "No. 2 Construction Battalion",
-      "fact": "Canada authorizes the predominantly Black construction battalion for overseas service.",
+      "title": "No. 2 Construction Battalion is established",
+      "fact": "Canada authorizes No. 2 Construction Battalion, Canadian Expeditionary Force, at Pictou, Nova Scotia, on 5 July 1916. It becomes the largest segregated Black military unit in Canadian history.\n\nBlack Canadians had faced racial discrimination when attempting to enlist. Sustained efforts by community leaders and prospective recruits led to the formation of the battalion under Lieutenant-Colonel Daniel H. Sutherland. Its chaplain, Reverend William Andrew White, was one of the few Black commissioned officers in the Canadian army. Among its recruits were Arthur Nelson Ware and William James Ware, sons of Alberta cowboy John Ware.\n\nThe battalion sailed overseas in March 1917 and, reorganized as a construction company, joined the Canadian Forestry Corps in France. Its timber production supported trenches, artillery positions, railways and other military infrastructure. Members continued to experience discrimination despite their contributions. They returned to Canada in 1919 and the unit was disbanded in 1920.\n\nDesignated an event of national historic significance in 1992, the battalion received further recognition in 2022 through the award of a battle honour, perpetuation by 4 Engineer Support Regiment and a formal national apology on 9 July. Its legacy reflects the determination of Canadians who overcame prejudice to serve. Battle Honours: {France and Flanders, 1917–18}.",
       "category": "military history",
-      "priority": "5",
+      "priority": "1",
       "collections": [
         "Canadian military history"
       ],
@@ -4804,7 +4798,7 @@
           "url": "https://veterans.gc.ca/en/about-vac/reports-policies-and-legislation/departmental-reports/commemoration-strategic-plan/annex-multi-year-themes-and-notable-military-milestones"
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.65 editorial revision",
       "research_notes": "",
       "source_status": "editorial addition; source review required",
       "date_precision": "day",
@@ -5144,8 +5138,8 @@
       "date": "1917-07-10",
       "month_day": "07-10",
       "year": "1917",
-      "title": "First wartime convoy departs Canada",
-      "fact": "During the First World War, the first convoy from Canada leaves Sydney, Nova Scotia for the United Kingdom.",
+      "title": "First regular transatlantic merchant convoy departs Canada",
+      "fact": "A convoy of merchant ships departs Sydney, Nova Scotia, for the United Kingdom under escort of HMS Highflyer, marking the extension of the regular Allied transatlantic merchant convoy system to Canadian ports.\n\nGermany had resumed unrestricted submarine warfare in February 1917, threatening Britain’s supplies. Grouping merchant ships under naval protection proved more effective than independent sailings. Sydney became a regular convoy assembly port and Halifax subsequently assembled faster convoys. The RCN contributed coastal patrols, local escorts, harbour defence, minesweeping and shipping organization. This experience laid foundations for the Battle of the Atlantic in the Second World War.\n\nProtection of merchant shipping remained a fundamental naval responsibility long after both world wars. Throughout the Cold War and into the 1990s, convoy escort remained an important component of Canadian Naval Reserve training. Reservists exercised convoy navigation, formation manoeuvring, communications and escort duties, maintaining skills developed through decades of naval experience.",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -5159,7 +5153,7 @@
           "page": 2
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.65 editorial revision",
       "research_notes": "",
       "source_status": "source-derived; review required",
       "date_precision": "day",
@@ -6711,9 +6705,9 @@
       "month_day": "06-15",
       "year": "1920",
       "title": "RNCVR disbanded",
-      "fact": "The Royal Naval Canadian Volunteer Reserve, raised in 1914, is disbanded after the First World War. Its successor, the Royal Canadian Naval Volunteer Reserve, is established in 1923.",
+      "fact": "The Royal Naval Canadian Volunteer Reserve (RNCVR), established in May 1914, is disbanded following the First World War.\n\nCommander Walter Hose had encouraged volunteer naval training to supplement Canada’s small permanent naval force. During the war, thousands of Canadians enrolled in the RNCVR, supporting coastal defence and service overseas. Postwar demobilization and financial reductions brought the organization to an end in 1920; formal abolition followed in January 1923.\n\nHose remained convinced that a nationwide reserve could sustain the Navy. His proposals led to the establishment of the RCNR and RCNVR in 1923, including the Calgary Half-Company, predecessor of HMCS Tecumseh. The modern Naval Reserve continues this tradition of citizen sailors.",
       "category": "institutional history",
-      "priority": "3",
+      "priority": "1",
       "collections": [
         "Naval Reserve",
         "RCN"
@@ -6729,7 +6723,7 @@
           "url": "https://blatherwick.net/documents/Canadian%20Orders%20Decorations%20and%20Medals%206/029%20-%20Canadian%20Reserve%20Army%20RCAF%20RCNVR%20LS%26GC%20Medals.pdf#page=6"
         }
       ],
-      "review_status": "v1.4.28 — narrative expanded",
+      "review_status": "v1.4.65 editorial revision",
       "research_notes": "",
       "source_status": "source documented",
       "date_precision": "day",
@@ -8349,9 +8343,9 @@
       "month_day": "07-01",
       "year": "1934",
       "title": "Walter Hose retires as Chief of Naval Staff",
-      "fact": "Rear-Admiral Walter Hose retires as Chief of Naval Staff and is replaced by Commodore 1st Class Percy W. Nelles. Admiral Hose’s enthusiasm and drive result in a Canadian Navy which has grown steadily in strength and numbers since the early 20th Century.",
+      "fact": "Rear-Admiral Walter Hose retires as Chief of Naval Staff and is succeeded by Commodore First Class Percy W. Nelles. His leadership preserved the Navy through severe financial and political uncertainty.\n\nBorn at sea on 2 October 1875, Hose entered the Royal Navy as a teenager. His experience training naval reservists in Newfoundland influenced his vision for Canada’s navy. He assumed command of HMCS Rainbow in 1911 and transferred permanently to the RCN in 1912. His encouragement of volunteer training helped establish the RNCVR in 1914. During the First World War he held senior appointments organizing Atlantic coastal patrols.\n\nIn 1921 he succeeded Sir Charles Edmund Kingsmill as Director of the Naval Service. Facing postwar cuts, he advocated a nationwide reserve, leading to the RCNR and RCNVR in 1923, including the Calgary Half-Company. He became Chief of Naval Staff in 1928 and oversaw acquisition of Skeena and Saguenay, the first warships purpose-built for the RCN. During the Depression he resisted proposals to abolish the naval service, preserving the nucleus for wartime expansion.\n\nAfter retirement he settled in the Windsor area and maintained ties with the naval community. He died on 22 June 1965, aged 89. Remembered as the father of the modern Naval Reserve, his legacy endures in every naval reserve division, including HMCS Tecumseh.",
       "category": "institutional history",
-      "priority": "3",
+      "priority": "1",
       "collections": [
         "RCN",
         "Naval Reserve"
@@ -8364,7 +8358,7 @@
           "page": 1
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.65 editorial revision",
       "research_notes": "",
       "source_status": "source-derived; review required",
       "date_precision": "day",
@@ -9723,8 +9717,8 @@
       "date": "1940-07-18",
       "month_day": "07-18",
       "year": "1940",
-      "title": "Gray and John Edmund Diamond enlist in Calgary",
-      "fact": "Gray and John Edmund Diamond enlist in Calgary. Both joined the Calgary Division RCNVR.",
+      "title": "Robert Hampton Gray and John Edmund Diamond enlist in Calgary",
+      "fact": "Robert Hampton Gray and John Edmund Diamond enlist in the Calgary Division of the Royal Canadian Naval Volunteer Reserve (RCNVR). Both subsequently served as officers in the Fleet Air Arm and lost their lives during the Second World War. Gray was posthumously awarded the Victoria Cross.",
       "category": "service",
       "priority": "1",
       "collections": [
@@ -9746,7 +9740,7 @@
           "profile": "/book-of-remembrance/profiles/017.html"
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.65 editorial revision",
       "research_notes": "",
       "source_status": "profile-derived",
       "date_precision": "day",
@@ -10112,38 +10106,6 @@
       "end_date": "1940-09-25",
       "display_note": "On This Date",
       "graphic": "military-operations"
-    },
-    {
-      "id": "VP14-BIO-BIM003",
-      "date": "1940-10-09",
-      "title": "Mark Charles Anderson, MMM CD — birth",
-      "fact": "Born on 9 October 1940, Mark Charles Anderson, MMM CD, served as a Writer and became Coxswain of HMCS Tecumseh from 1979 to 1981. He received the Member of the Order of Military Merit and the Canadian Forces Decoration. He died on Christmas Day, aged 50 on 25 December 1990.",
-      "category": "birth",
-      "priority": "1",
-      "collections": [
-        "HMCS Tecumseh",
-        "Naval Reserve"
-      ],
-      "memorial_ids": [
-        "IM-003"
-      ],
-      "links": [
-        "https://voicepipe.ca/book-of-remembrance/profiles/IM-003.html"
-      ],
-      "sources": [
-        {
-          "profile": "/book-of-remembrance/profiles/IM-003.html"
-        }
-      ],
-      "review_status": "Book of Remembrance biography audit — death date added",
-      "research_notes": "Birth narrative closes with the death date and circumstances recorded in the linked memorial entry.",
-      "source_status": "profile-derived; editorially expanded",
-      "date_precision": "day",
-      "end_date": "1940-10-09",
-      "display_note": "On This Date",
-      "graphic": "personnel-remembrance",
-      "month_day": "10-09",
-      "year": "1940"
     },
     {
       "id": "VP-0596",
@@ -13840,8 +13802,8 @@
       "date": "1942-07-24",
       "month_day": "07-24",
       "year": "1942",
-      "title": "HMCS St. Croix",
-      "fact": "HMCS St. Croix (I81), one of the former United States Navy Town Class destroyers spots a surfaced U-boat several miles away from her. Though the submarine was out of ASDIC range, was far from the convoy and had unlimited choice of depth and underwater course, her time had run out. Escape was not a possibility, for St.",
+      "title": "HMCS St. Croix (I81) sinks U-90",
+      "fact": "While escorting convoy ON-113 in the North Atlantic, HMCS St. Croix (I81), commanded by Lieutenant-Commander A. Hedley Dobson, DSC, RCNR, sights and destroys the German submarine U-90. Originally USS McCook, the Town-class destroyer had transferred to the RCN in September 1940 under the Destroyers for Bases Agreement. St. Croix subsequently assisted HMCS Shediac in destroying U-87 on 4 March 1943. Her operational career ended when she was torpedoed and sunk on 20 September 1943. A painting of the U-90 engagement by Ronald Weyman is preserved at the Canadian War Museum.",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -13855,13 +13817,13 @@
           "page": 3
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.65 editorial revision",
       "research_notes": "",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1942-07-24",
       "display_note": "On This Date",
-      "graphic": "ships-naval-service"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0947",
@@ -19790,8 +19752,8 @@
       "date": "1944-08-06",
       "month_day": "08-06",
       "year": "1944",
-      "title": "Gray joins 1841 Squadron",
-      "fact": "Gray joins 1841 Squadron. Joined aboard HMS Formidable.",
+      "title": "Robert Hampton Gray joins 1841 Squadron",
+      "fact": "Robert Hampton Gray joins 1841 Squadron. Joined aboard HMS Formidable.",
       "category": "service",
       "priority": "1",
       "collections": [
@@ -19808,7 +19770,7 @@
           "profile": "/book-of-remembrance/profiles/017.html"
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.65 editorial revision",
       "research_notes": "",
       "source_status": "profile-derived",
       "date_precision": "day",
@@ -30913,7 +30875,7 @@
       "month_day": "06-19",
       "year": "1952",
       "title": "HMCS Oriole (KC-480) commissions",
-      "fact": "HMCS Oriole (KC-480), the RCN’s sail training vessel, commissions on 19 June 1952. The former racing yacht became a platform for seamanship, navigation and leadership training under sail. She remains in commissioned service; routine maintenance payoffs and recommissionings are not terminal lifecycle events. Battle Honours: {Dunkirk 1940}.",
+      "fact": "HMCS Oriole (KC-480) commissions on 19 June 1952 as a sail training vessel. Launched in 1921 as Oriole IV, the sailing ketch had served as flagship of the Royal Canadian Yacht Club. She was acquired by the Navy League in 1941 for Sea Cadet training and chartered by the RCN in 1943. Following recommissioning in 1954, she served from Esquimalt for more than six decades before returning to Halifax in 2018. The RCN’s oldest commissioned vessel continues to develop seamanship, navigation, teamwork and leadership under sail. Her inherited battle honour perpetuates the service of Royal Navy predecessors. Battle Honours: {Dunkirk 1940}.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -30926,38 +30888,11 @@
           "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/official-military-history-lineages/lineages/list-commissioned-ships/oriole.html"
         }
       ],
-      "review_status": "added from named-ship lifecycle audit",
+      "review_status": "v1.4.65 editorial revision",
       "research_notes": "Added in the full named HMC ships lifecycle audit. Separate same-name hulls and documented recommissionings are recorded independently; earlier Royal Navy service dates are excluded when they precede RCN service.",
       "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1952-06-19",
-      "display_note": "On This Date",
-      "graphic": "ships-naval-service"
-    },
-    {
-      "id": "VP-U1-019",
-      "date": "1952-06-21",
-      "month_day": "06-21",
-      "year": "1952",
-      "title": "HMCS Chaleur (MCB 144) is launched",
-      "fact": "The Bay-class minesweeper HMCS Chaleur (MCB 144) is launched.",
-      "category": "ship lifecycle",
-      "priority": "3",
-      "collections": [
-        "RCN"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "reference": "On This Day Update 1 (user-supplied research notes)"
-        }
-      ],
-      "review_status": "intake addition; editorial review pending",
-      "research_notes": "Date and detail from intake; not independently source-verified",
-      "source_status": "user-supplied",
-      "date_precision": "day",
-      "end_date": "1952-06-21",
       "display_note": "On This Date",
       "graphic": "ships-naval-service"
     },
@@ -31846,7 +31781,7 @@
       "month_day": "06-18",
       "year": "1954",
       "title": "HMCS Chaleur (MCB 144) is commissioned",
-      "fact": "HMCS Chaleur (MCB 144), a Bay-class minesweeper, commissions on 18 June 1954. After just over three months of Canadian service, she pays off on 30 September 1954 and is transferred to the French Navy, where she serves as La Dieppoise.",
+      "fact": "HMCS Chaleur (MCB 144), a Bay-class minesweeper, commissions on 18 June 1954. She had been launched at Port Arthur on 21 June 1952. After just over three months of Canadian service, she paid off on 30 September 1954 and transferred to the French Navy on 9 October as La Dieppoise, serving until 1985.",
       "category": "ship lifecycle",
       "priority": "3",
       "collections": [
@@ -31862,7 +31797,7 @@
           "url": "https://www.canada.ca/en/navy/services/history/ships-histories/chaleur.html"
         }
       ],
-      "review_status": "editorially revised",
+      "review_status": "v1.4.65 editorial revision",
       "research_notes": "Lifecycle entry standardized 2026-12-13; checked against official RCN ship history.",
       "source_status": "user-supplied",
       "date_precision": "day",
@@ -32959,38 +32894,6 @@
       "graphic": "ships-naval-service"
     },
     {
-      "id": "VP14-BIO-BIM004",
-      "date": "1957-01-13",
-      "title": "Alan Robert Brunt, CD — birth",
-      "fact": "Born on 13 January 1957 in Prince George, Alan Robert Brunt, CD, joined the Navy as a Sonarman and Naval Acoustic Operator. During roughly 20 years of service he sailed in five HMC ships and later coached junior football in Calgary. He died following a battle with leukemia, aged 43 on 30 August 2000.",
-      "category": "birth",
-      "priority": "1",
-      "collections": [
-        "HMCS Tecumseh",
-        "Naval Reserve"
-      ],
-      "memorial_ids": [
-        "IM-004"
-      ],
-      "links": [
-        "https://voicepipe.ca/book-of-remembrance/profiles/IM-004.html"
-      ],
-      "sources": [
-        {
-          "profile": "/book-of-remembrance/profiles/IM-004.html"
-        }
-      ],
-      "review_status": "Book of Remembrance biography audit — death date added",
-      "research_notes": "Birth narrative closes with the death date and circumstances recorded in the linked memorial entry.",
-      "source_status": "profile-derived; editorially expanded",
-      "date_precision": "day",
-      "end_date": "1957-01-13",
-      "display_note": "On This Date",
-      "graphic": "personnel-remembrance",
-      "month_day": "01-13",
-      "year": "1957"
-    },
-    {
       "id": "VP-0240",
       "date": "1957-01-17",
       "month_day": "01-17",
@@ -33542,66 +33445,6 @@
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1958-03-25",
-      "display_note": "On This Date",
-      "graphic": "maritime-heritage"
-    },
-    {
-      "id": "VP14-BIO-BIM001",
-      "date": "1958-07-12",
-      "title": "Karen Leslie Wellis, CD — birth",
-      "fact": "Born on 12 July 1958, Karen Leslie Wellis, CD, served as a Petty Officer First Class with HMCS Tecumseh and received the Canadian Forces Decoration. Her profile records her family and Calgary commemoration. She died aged 37 on 2 October 1995.",
-      "category": "birth",
-      "priority": "1",
-      "collections": [
-        "HMCS Tecumseh",
-        "Naval Reserve"
-      ],
-      "memorial_ids": [
-        "IM-001"
-      ],
-      "links": [
-        "https://voicepipe.ca/book-of-remembrance/profiles/IM-001.html"
-      ],
-      "sources": [
-        {
-          "profile": "/book-of-remembrance/profiles/IM-001.html"
-        }
-      ],
-      "review_status": "Book of Remembrance biography audit — death date added",
-      "research_notes": "Birth narrative closes with the death date and circumstances recorded in the linked memorial entry.",
-      "source_status": "profile-derived; editorially expanded",
-      "date_precision": "day",
-      "end_date": "1958-07-12",
-      "display_note": "On This Date",
-      "graphic": "personnel-remembrance",
-      "month_day": "07-12",
-      "year": "1958"
-    },
-    {
-      "id": "VP-0479",
-      "date": "1958-07-15",
-      "month_day": "07-15",
-      "year": "1958",
-      "title": "Canada hosts its first Royal Fleet Review",
-      "fact": "The first Royal Fleet Review in Canada is held in Royal Roads, British Columbia, as Her Royal Highness Princess Margaret reviews the Pacific Command.",
-      "category": "naval history",
-      "priority": "4",
-      "collections": [
-        "RCN"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "file": "07-July-RCN-Historical-Events.pdf",
-          "page": 3
-        }
-      ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
-      "source_status": "source-derived; review required",
-      "date_precision": "day",
-      "end_date": "1958-07-15",
       "display_note": "On This Date",
       "graphic": "maritime-heritage"
     },
@@ -35766,27 +35609,6 @@
       "graphic": "ships-naval-service"
     },
     {
-      "id": "VP-U24-010",
-      "date": "1970-06-16",
-      "month_day": "06-16",
-      "year": "1970",
-      "title": "Fort Garry Horse Regular Force Component Stood Down",
-      "fact": "The Regular Force component of the Fort Garry Horse is reduced to nil strength and placed on the Supplementary Order of Battle, while the Reserve Force regiment continues serving.",
-      "category": "heritage",
-      "priority": "2",
-      "collections": [
-        "Canadian military history"
-      ],
-      "sources": [],
-      "review_status": "v1.4.24 conservative audit — accepted",
-      "research_notes": "Date checked against prior research; see audit evidence",
-      "source_status": "previous research review; independently reconfirm before publication",
-      "date_precision": "day",
-      "end_date": "1970-06-16",
-      "display_note": "On This Date",
-      "graphic": "maritime-heritage"
-    },
-    {
       "id": "VP-0241",
       "date": "1970-07-03",
       "month_day": "07-03",
@@ -35819,27 +35641,6 @@
       "end_date": "1970-07-03",
       "display_note": "On This Date",
       "graphic": "ships-naval-service"
-    },
-    {
-      "id": "VP-U24-060",
-      "date": "1970-07-16",
-      "month_day": "07-16",
-      "year": "1970",
-      "title": "4th Regiment Royal Canadian Horse Artillery Stood Down",
-      "fact": "The 4th Regiment, Royal Canadian Horse Artillery, is placed on the Supplementary Order of Battle.",
-      "category": "heritage",
-      "priority": "2",
-      "collections": [
-        "Canadian military history"
-      ],
-      "sources": [],
-      "review_status": "v1.4.24 conservative audit — accepted",
-      "research_notes": "Date checked against prior research; see audit evidence",
-      "source_status": "previous research review; independently reconfirm before publication",
-      "date_precision": "day",
-      "end_date": "1970-07-16",
-      "display_note": "On This Date",
-      "graphic": "maritime-heritage"
     },
     {
       "id": "VP-0638",
@@ -36499,38 +36300,6 @@
       "graphic": "tecumseh"
     },
     {
-      "id": "VP14-BIO-BIM005",
-      "date": "1982-10-28",
-      "title": "Athanasios Vassilios (Thano) Tsivos — birth",
-      "fact": "Born on 28 October 1982 in Calgary, Athanasios Vassilios (Thano) Tsivos attended local schools and joined HMCS Tecumseh’s ship’s company in 2000 at age 17. He was remembered for his love of sport, honesty and happiness. He died following a motor-vehicle collision in Victoria, aged 19 on 27 September 2002.",
-      "category": "birth",
-      "priority": "1",
-      "collections": [
-        "HMCS Tecumseh",
-        "Naval Reserve"
-      ],
-      "memorial_ids": [
-        "IM-005"
-      ],
-      "links": [
-        "https://voicepipe.ca/book-of-remembrance/profiles/IM-005.html"
-      ],
-      "sources": [
-        {
-          "profile": "/book-of-remembrance/profiles/IM-005.html"
-        }
-      ],
-      "review_status": "Book of Remembrance biography audit — death date added",
-      "research_notes": "Birth narrative closes with the death date and circumstances recorded in the linked memorial entry.",
-      "source_status": "profile-derived; editorially expanded",
-      "date_precision": "day",
-      "end_date": "1982-10-28",
-      "display_note": "On This Date",
-      "graphic": "personnel-remembrance",
-      "month_day": "10-28",
-      "year": "1982"
-    },
-    {
       "id": "VP14-011",
       "date": "1985-09-28",
       "month_day": "09-28",
@@ -36942,38 +36711,6 @@
       "graphic": "military-operations"
     },
     {
-      "id": "VP14-BIO-BIM002",
-      "date": "1991-11-11",
-      "title": "Joseph Allan (Joey) Wills — birth",
-      "fact": "Born on 11 November 1991 in Revelstoke, Joseph Allan (Joey) Wills attended Jolliet High School and McGill University. He served with HMCS Tecumseh and later worked as a water-treatment engineer. He died in Calgary, aged 31 on 5 November 2023.",
-      "category": "birth",
-      "priority": "1",
-      "collections": [
-        "HMCS Tecumseh",
-        "Naval Reserve"
-      ],
-      "memorial_ids": [
-        "IM-002"
-      ],
-      "links": [
-        "https://voicepipe.ca/book-of-remembrance/profiles/IM-002.html"
-      ],
-      "sources": [
-        {
-          "profile": "/book-of-remembrance/profiles/IM-002.html"
-        }
-      ],
-      "review_status": "Book of Remembrance biography audit — death date added",
-      "research_notes": "Birth narrative closes with the death date and circumstances recorded in the linked memorial entry.",
-      "source_status": "profile-derived; editorially expanded",
-      "date_precision": "day",
-      "end_date": "1991-11-11",
-      "display_note": "On This Date",
-      "graphic": "personnel-remembrance",
-      "month_day": "11-11",
-      "year": "1991"
-    },
-    {
       "id": "VP-0163",
       "date": "1992-04-04",
       "month_day": "04-04",
@@ -37362,7 +37099,7 @@
       "month_day": "07-21",
       "year": "1994",
       "title": "HMCS Montréal (336) commissions",
-      "fact": "HMCS Montréal (336), a Halifax-class frigate, commissions on 21 July 1994. She carries the name of Canada’s largest city in the fleet and remains in service.",
+      "fact": "HMCS Montréal (336), a Halifax-class frigate, commissions in her namesake city on 21 July 1994 and is designated a French Language Unit. She deployed with NATO forces to the Adriatic in 1995, enforcing the embargo against the former Yugoslavia. Subsequent service included Operation APOLLO, Mediterranean maritime security operations and Arctic sovereignty patrols. Based in Halifax, she supports Canadian domestic and international naval operations. Battle Honours: {Atlantic 1944–45, Arabian Sea}.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -37379,7 +37116,7 @@
           "url": "https://www.canada.ca/en/navy/services/history/ships-histories/montreal.html"
         }
       ],
-      "review_status": "editorially revised",
+      "review_status": "v1.4.65 editorial revision",
       "research_notes": "Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material.",
       "source_status": "source-derived; review required",
       "date_precision": "day",
@@ -39376,7 +39113,7 @@
       "month_day": "06-13",
       "year": "2025",
       "title": "HMCS Frédérick Rolette (434) commissions",
-      "fact": "HMCS Frédérick Rolette (434) commissions on 13 June 2025. The Arctic and offshore patrol vessel supports sovereignty patrols, surveillance and operations in Canadian waters, including the Arctic.\n\nThe ship is affiliated with the Nunavik region of Inuit Nunangat, fostering relationships and mutual understanding with northern communities.\n\nLieutenant Frédérick Rolette serves in the Provincial Marine during the War of 1812. His capture of the American vessel Cuyahoga in July 1812 provides valuable intelligence before the capture of Detroit. He subsequently serves in the Lake Erie campaign. His service links the modern Navy with the maritime defence of Canada before Confederation. See 2 July 1812 and 16 August 1812.",
+      "fact": "HMCS Frédérick Rolette (434) commissions on 13 June 2025. The Arctic and offshore patrol vessel supports sovereignty patrols, surveillance and operations in Canadian waters, including the Arctic.\n\nThe ship is affiliated with the Nunavik region of Inuit Nunangat, fostering relationships and mutual understanding with northern communities.\n\nThe ship is named in honour of Lieutenant Frédérick Rolette, who served in the Provincial Marine during the War of 1812. His capture of the American vessel Cuyahoga in July 1812 provided valuable intelligence before the capture of Detroit. He subsequently served in the Lake Erie campaign. His legacy connects the modern Royal Canadian Navy with the maritime defence of Canada before Confederation. See 2 July 1812 and 16 August 1812.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -39395,7 +39132,7 @@
           "url": "https://www.canada.ca/en/navy/corporate/fleet-units/surface/harry-dewolf-class/frederick-rolette/biography.html"
         }
       ],
-      "review_status": "v1.4.63 editorial revision",
+      "review_status": "v1.4.65 editorial revision",
       "research_notes": "Added in the full named HMC ships lifecycle audit. Separate same-name hulls and documented recommissionings are recorded independently; earlier Royal Navy service dates are excluded when they precede RCN service. Existing commissioning date retained; independent confirmation required where not already sourced.",
       "source_status": "source documented",
       "date_precision": "day",
@@ -40644,9 +40381,78 @@
       "end_date": "1945-06-12",
       "display_note": "On This Date",
       "graphic": "military-operations"
+    },
+    {
+      "id": "VP-U65-001",
+      "date": "1813-06-21",
+      "month_day": "06-21",
+      "year": "1813",
+      "title": "Laura Secord learns of American attack plans",
+      "fact": "Laura Secord learns of an impending American attack on Lieutenant James FitzGibbon’s detachment at Beaver Dams.\n\nBorn Laura Ingersoll in Massachusetts in 1775, she had moved to Upper Canada in 1795 and married James Secord in 1797. Her husband had been wounded at Queenston Heights in October 1812. On 22 June 1813 she travelled approximately 32 kilometres through American-occupied territory to deliver the warning. Indigenous warriors escorted her to FitzGibbon’s headquarters. Two days later, Indigenous forces ambushed the American detachment at Beaver Dams, compelling its surrender to FitzGibbon.\n\nHer contribution received little official recognition for decades. In 1860 the visiting Prince of Wales awarded her £100. She died in 1868, having lived to witness Confederation. Recognized as a person of national historic significance, she remains a symbol of civilian courage and service. See 13 October 1812 and 24 June 1813.",
+      "category": "military history",
+      "priority": "1",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [],
+      "review_status": "v1.4.65 editorial addition",
+      "research_notes": "Narrative approved in chronological review; independent source verification outstanding.",
+      "source_status": "editorial review",
+      "date_precision": "day",
+      "end_date": "1813-06-21",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-U65-002",
+      "date": "1941-06-30",
+      "month_day": "06-30",
+      "year": "1941",
+      "title": "No. 412 (Fighter) Squadron RCAF forms",
+      "fact": "No. 412 (Fighter) Squadron forms at RAF Digby, England, under Squadron Leader Charles Warren Trevena. Equipped with Supermarine Spitfires, the Falcon Squadron undertook defensive and offensive operations over Britain and occupied Europe. It participated in the Dieppe Raid and later supported the Normandy campaign and Allied advance through northwestern Europe. Among its early pilots was John Gillespie Magee Jr., author of High Flight, who died in a flying accident on 11 December 1941. The squadron disbanded in March 1946, reformed in 1947 and became a transport squadron in 1949, subsequently transporting military personnel, senior officials and visiting dignitaries.",
+      "category": "military history",
+      "priority": "4",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [],
+      "review_status": "v1.4.65 editorial addition",
+      "research_notes": "Narrative approved in chronological review; independent source verification outstanding.",
+      "source_status": "editorial review",
+      "date_precision": "day",
+      "end_date": "1941-06-30",
+      "display_note": "On This Date",
+      "graphic": "military-operations"
+    },
+    {
+      "id": "VP-U65-003",
+      "date": "2011-07-07",
+      "month_day": "07-07",
+      "year": "2011",
+      "title": "Canada concludes its combat mission in Afghanistan",
+      "fact": "Canada concludes combat operations in Afghanistan, ending a decade-long combat commitment.\n\nCanada’s involvement began in 2001 under Operation APOLLO. Special forces and conventional ground troops deployed to Afghanistan, followed by Operation ATHENA in Kabul in 2003 and a shift to Kandahar in 2005. Canadian personnel conducted counter-insurgency operations alongside coalition and Afghan forces, supporting reconstruction and local institutions. Operation MEDUSA in September 2006 was a major Canadian combat operation. Naval personnel supported maritime security and joint operations, while air personnel provided airlift, helicopter support and reconnaissance.\n\nThe departure of the final battle group was followed by a transition task force. ATHENA formally ended on 1 December 2011. Operation ATTENTION continued training and mentoring Afghan forces until 12 March 2014.\n\nOf 40,026 Canadian military personnel who deployed during the entire mission, 5,386 were Primary Reserve members, approximately 13.5 percent. At certain stages reservists represented approximately one-fifth of the Canadian contingent. Their contribution demonstrated the importance of citizen sailors, soldiers and aviators in sustaining prolonged operations. Across the campaign 158 Canadian military personnel and seven Canadian civilians lost their lives. Many returned with physical or psychological injuries.\n\nThe campaign influenced Canadian doctrine, equipment, training and operational medicine. The Kandahar Cenotaph now occupies a permanent place in the Afghanistan Memorial Hall at National Defence Headquarters in Ottawa.",
+      "category": "military history",
+      "priority": "1",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [],
+      "review_status": "v1.4.65 editorial addition",
+      "research_notes": "Narrative approved in chronological review; independent source verification outstanding.",
+      "source_status": "editorial review",
+      "date_precision": "day",
+      "end_date": "2011-07-07",
+      "display_note": "On This Date",
+      "graphic": "military-operations"
     }
   ],
-  "editorial_revision": "June 1–13 review and Victoria Cross consolidation",
-  "editorial_note": "Historical source verification remains pending for revised narratives; Flowerdew birth retained to preserve January 2 coverage; Book of Remembrance exception retained.",
+  "editorial_revision": "v1.4.65",
+  "editorial_note": "Approved June–July narrative revisions and commemorative consolidation; independent source verification and comprehensive prose audit remain outstanding.",
   "graphic_revision": "v1.4.11: apply approved chronological cutoff (pre-1900 = maritime heritage), institutional Naval Reserve precursor precedence after 1900, and operations versus ship facts. Robert Hampton Gray VC graphic remains a future optional addition; no facts or dates modified. v1.4.12 classification correction: five Mill Cove and Aldergrove records assigned Ships & Naval Service (naval history / ships-naval-service); historical content unchanged. v1.4.34 consolidates operations under military-operations, including Canadian-connected combat, peacekeeping, deployments and domestic operations."
 }
