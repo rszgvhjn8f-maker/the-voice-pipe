@@ -1,5 +1,5 @@
 {
-  "version": "1.4.73",
+  "version": "1.4.74",
   "publication_status": "educational editorial edition — all 366 calendar dates covered",
   "days": {
     "01-01": [
@@ -2422,7 +2422,7 @@
       "date_precision": "day",
       "end_date": "1805-10-26",
       "display_note": "On This Date",
-      "graphic": "military-operations",
+      "graphic": "pickle",
       "related_records": [
         "VP-U73-004",
         "VP12-0834",
@@ -2454,7 +2454,7 @@
       "date_precision": "day",
       "end_date": "1805-10-28",
       "display_note": "On This Date",
-      "graphic": "military-operations",
+      "graphic": "pickle",
       "related_records": [
         "VP-U73-004",
         "VP12-0833",
@@ -2486,7 +2486,7 @@
       "date_precision": "day",
       "end_date": "1805-11-02",
       "display_note": "On This Date",
-      "graphic": "military-operations",
+      "graphic": "pickle",
       "related_records": [
         "VP-U73-004",
         "VP12-0833",
@@ -2518,7 +2518,7 @@
       "date_precision": "day",
       "end_date": "1805-11-04",
       "display_note": "On This Date",
-      "graphic": "military-operations",
+      "graphic": "pickle",
       "related_records": [
         "VP-U73-004",
         "VP12-0833",
@@ -2550,7 +2550,7 @@
       "date_precision": "day",
       "end_date": "1805-11-05",
       "display_note": "On This Date",
-      "graphic": "maritime-heritage"
+      "graphic": "pickle"
     },
     {
       "id": "VP12-0838",
@@ -2575,7 +2575,7 @@
       "date_precision": "day",
       "end_date": "1805-11-06",
       "display_note": "On This Date",
-      "graphic": "maritime-heritage"
+      "graphic": "pickle"
     },
     {
       "id": "VP-0832",
@@ -42629,7 +42629,7 @@
       "graphic": "maritime-heritage"
     }
   ],
-  "editorial_revision": "v1.4.73 October–December review",
-  "editorial_note": "Consolidated Armistice; expanded and added historical features; corrected Algonquin honours and Bruse date; retained Cape Scott baseline date pending verification.",
-  "graphic_revision": "Seven-category graphic audit; Naval Service separated from Ships; Tecumseh restricted to unit-specific history."
+  "editorial_revision": "v1.4.74 dedicated Pickle graphic",
+  "editorial_note": "Consolidated Armistice; expanded and added historical features; corrected Algonquin honours and Bruse date; retained Cape Scott baseline date pending verification. Dedicated Pickle graphic assigned to six dispatch voyage and Trafalgar Way records.",
+  "graphic_revision": "Seven-category graphic audit; Naval Service separated from Ships; Tecumseh restricted to unit-specific history. Pickle is a special-purpose graphic, not a browse category."
 }

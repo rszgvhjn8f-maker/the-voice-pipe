@@ -99,7 +99,7 @@ for(const r of db.records){if(r.memorial_ids?.length===1 && r.title?.endsWith(' 
 const zone='America/Edmonton';
 const operationsGraphics=new Set(['military-operations','naval-operations','canadian-military-operations','peacekeeping-international-operations']);
 const graphicCategory=key=>operationsGraphics.has(key)?'military-operations':key;
-const graphicSrc=key=>'./graphics/'+(operationsGraphics.has(key)?'military-operations':['tecumseh','personnel-remembrance','ships-naval-service','maritime-heritage','victoria-cross','naval-service'].includes(key)?key:'ships-naval-service')+'.webp';
+const graphicSrc=key=>'./graphics/'+(operationsGraphics.has(key)?'military-operations':['tecumseh','personnel-remembrance','ships-naval-service','maritime-heritage','victoria-cross','naval-service','pickle'].includes(key)?key:'ships-naval-service')+'.webp';
 const nowParts=new Intl.DateTimeFormat('en-CA',{timeZone:zone,year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date());
 const getPart=t=>nowParts.find(p=>p.type===t).value;
 const today=`${getPart('year')}-${getPart('month')}-${getPart('day')}`;
@@ -112,7 +112,7 @@ function formatDate(s){const [y,m,d]=s.split('-').map(Number);return new Intl.Da
 function changeDays(n){let [y,m,d]=selected.split('-').map(Number);const date=new Date(Date.UTC(y,m-1,d+n));selected=date.toISOString().slice(0,10);dateInput.value=selected;render()}
 function card(r,featured=false,archive=false){
  const div=document.createElement('article');div.className='card'+(featured?' featured':'');if(!archive)div.id='event-'+r.id;
- const img=document.createElement('img');img.className='entry-thumb';img.src=graphicSrc(r.graphic);img.alt=({tecumseh:'HMCS Tecumseh crest','personnel-remembrance':'Sailor silhouette','ships-naval-service':'Warship silhouette','naval-service':'Canadian naval anchor','military-operations':'Warship, helicopter, and paratrooper silhouettes','maritime-heritage':'Age-of-sail ship silhouette','victoria-cross':'Victoria Cross medal'})[graphicCategory(r.graphic)]||'Naval history illustration';img.loading='lazy';
+ const img=document.createElement('img');img.className='entry-thumb';img.src=graphicSrc(r.graphic);img.alt=({tecumseh:'HMCS Tecumseh crest','personnel-remembrance':'Sailor silhouette','ships-naval-service':'Warship silhouette','naval-service':'Canadian naval anchor','military-operations':'Warship, helicopter, and paratrooper silhouettes','maritime-heritage':'Age-of-sail ship silhouette','victoria-cross':'Victoria Cross medal','pickle':'Pickle schooner emblem'})[graphicCategory(r.graphic)]||'Naval history illustration';img.loading='lazy';
  const content=document.createElement('div');content.className='entry-content';
  const meta=document.createElement('div');meta.className='meta';meta.textContent=[archive?r.date:r.year,r.category,(r.collections||[]).join(' · ')].filter(Boolean).join('  ·  ');
  const title=document.createElement('h3');title.textContent=r.title||'Untitled historical entry';
