@@ -1,5 +1,5 @@
 {
-  "version": "1.4.72",
+  "version": "1.4.73",
   "publication_status": "educational editorial edition — all 366 calendar dates covered",
   "days": {
     "01-01": [
@@ -1598,7 +1598,10 @@
       "VP-U69-039"
     ],
     "10-12": [
-      "VP-U1-007"
+      "VP-U73-002",
+      "VP-U1-007",
+      "VP-U73-001",
+      "VP-U73-003"
     ],
     "10-13": [
       "VP-0834",
@@ -1633,7 +1636,6 @@
       "VP-0912"
     ],
     "10-18": [
-      "VP-0600",
       "VP-0601"
     ],
     "10-19": [
@@ -1648,6 +1650,7 @@
       "VP-0607"
     ],
     "10-21": [
+      "VP-U73-004",
       "VP-U1-017",
       "VP-0609",
       "VP-0613",
@@ -1748,8 +1751,8 @@
       "VP-1107"
     ],
     "11-03": [
-      "VP-0638",
-      "VP-0639"
+      "VP-0639",
+      "VP-0638"
     ],
     "11-04": [
       "VP12-0836",
@@ -1793,8 +1796,8 @@
       "VP-0404"
     ],
     "11-10": [
-      "VP-0652",
       "VP-0849",
+      "VP-0652",
       "VP-0975",
       "VP-0606",
       "VP-0653",
@@ -1802,11 +1805,12 @@
     ],
     "11-11": [
       "VP-0657",
-      "VP-0852",
       "VP-1130",
       "VP-0658"
     ],
     "11-12": [
+      "VP-U73-005",
+      "VP-U73-006",
       "VP-0660"
     ],
     "11-13": [
@@ -1884,6 +1888,7 @@
       "VP-U24-055",
       "VP-U24-056",
       "VP-U24-058",
+      "VP-0600",
       "VP-0676",
       "VP-0977"
     ],
@@ -1989,6 +1994,7 @@
       "VP-0079"
     ],
     "12-09": [
+      "VP-U73-007",
       "VP-0195"
     ],
     "12-10": [
@@ -2416,7 +2422,14 @@
       "date_precision": "day",
       "end_date": "1805-10-26",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "military-operations",
+      "related_records": [
+        "VP-U73-004",
+        "VP12-0834",
+        "VP12-0835",
+        "VP12-0836",
+        "VP-0609"
+      ]
     },
     {
       "id": "VP12-0834",
@@ -2441,7 +2454,14 @@
       "date_precision": "day",
       "end_date": "1805-10-28",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "military-operations",
+      "related_records": [
+        "VP-U73-004",
+        "VP12-0833",
+        "VP12-0835",
+        "VP12-0836",
+        "VP-0609"
+      ]
     },
     {
       "id": "VP12-0835",
@@ -2466,7 +2486,14 @@
       "date_precision": "day",
       "end_date": "1805-11-02",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "military-operations",
+      "related_records": [
+        "VP-U73-004",
+        "VP12-0833",
+        "VP12-0834",
+        "VP12-0836",
+        "VP-0609"
+      ]
     },
     {
       "id": "VP12-0836",
@@ -2491,7 +2518,14 @@
       "date_precision": "day",
       "end_date": "1805-11-04",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "military-operations",
+      "related_records": [
+        "VP-U73-004",
+        "VP12-0833",
+        "VP12-0834",
+        "VP12-0835",
+        "VP-0609"
+      ]
     },
     {
       "id": "VP12-0837",
@@ -2602,10 +2636,10 @@
       "date": "1812-10-13",
       "month_day": "10-13",
       "year": "1812",
-      "title": "Queenston Heights",
-      "fact": "British, Canadian and Indigenous forces repel an American invasion; Isaac Brock dies in battle.",
+      "title": "Battle of Queenston Heights",
+      "fact": "British regulars, Upper Canadian militia and Indigenous allies defeat an American invasion across the Niagara River at Queenston Heights. The victory protects a vital frontier of Upper Canada, but costs the life of Major-General Sir Isaac Brock.\n\nAmerican troops under Major-General Stephen Van Rensselaer cross from Lewiston and seize high ground above Queenston. Brock is killed while attempting to recover the position; his aide Lieutenant-Colonel John Macdonell is mortally wounded in a subsequent attack.\n\nMohawk warriors led by John Norton and John Brant help contain the American foothold while British reinforcements assemble. Major-General Roger Hale Sheaffe leads the decisive counterattack, supported by regulars, militia and Indigenous warriors. Captain Robert Runchey's Company of Coloured Men, composed of Black Upper Canadians, also participates. Hundreds of American soldiers surrender.\n\nThe victory demonstrates the importance of cooperation among the different communities defending Upper Canada. It also makes Brock a lasting symbol of the defence of the colony. Brock and Macdonell are interred beneath Brock's Monument, which overlooks the battlefield today.",
       "category": "military history",
-      "priority": "5",
+      "priority": "2",
       "collections": [
         "Canadian military history"
       ],
@@ -2616,7 +2650,7 @@
           "url": "https://www.canada.ca/en/services/defence/caf/militaryhistory/military-history-heritage/timelines-military-history.html"
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.73 editorial revision",
       "research_notes": "",
       "source_status": "editorial addition; source review required",
       "date_precision": "day",
@@ -2707,7 +2741,7 @@
       "month_day": "10-05",
       "year": "1813",
       "title": "Tecumseh is killed at the Battle of the Thames",
-      "fact": "The Shawnee leader Tecumseh is killed at the Battle of the Thames, also known as the Battle of Moraviantown, in present-day southwestern Ontario. For years he had worked to unite Indigenous nations to defend their homelands against American expansion. That purpose drew him into an alliance with Britain during the War of 1812. His death is a severe blow to the confederacy and its hope of securing an independent Indigenous homeland. More than a century later, Calgary’s Naval Reserve Division takes his name.",
+      "fact": "The Shawnee leader Tecumseh is killed at the Battle of the Thames (Moraviantown), in Upper Canada. His death marks a turning point in the War of 1812 and in the struggle of Indigenous nations to resist American territorial expansion.\n\nBorn around 1768 in the Ohio country, Tecumseh worked with his brother Tenskwatawa to unite Indigenous nations in a confederacy. He opposed the surrender of Indigenous lands through separate treaties and sought to preserve their collective independence. When war broke out in 1812, he allied with Britain, whose interests temporarily coincided with his own.\n\nTecumseh and Major-General Isaac Brock cooperated in the capture of Detroit in August 1812. Following the British defeat on Lake Erie in September 1813, Major-General Henry Procter withdrew from the Detroit frontier. American forces under William Henry Harrison overtook the retreating army near Moraviantown. Tecumseh died during the ensuing battle; the precise circumstances of his death and the location of his remains are unknown.\n\nThe defeat weakened the confederacy and the prospect of an independent Indigenous territory south of the Great Lakes. Tecumseh remains remembered for his leadership and determination to defend his people's sovereignty.\n\nCalgary's Naval Reserve Division was commissioned as HMCS Tecumseh on 1 November 1941, perpetuating his name in Canadian naval service.",
       "category": "naval history",
       "priority": "2",
       "collections": [
@@ -2729,13 +2763,16 @@
           "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/official-military-history-lineages/lineages/list-commissioned-ships/tecumseh.html"
         }
       ],
-      "review_status": "v1.4.29 — expanded historical narrative",
+      "review_status": "v1.4.73 editorial revision",
       "research_notes": "",
       "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1813-10-05",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "tecumseh",
+      "related_records": [
+        "VP14-006"
+      ]
     },
     {
       "id": "VP-U23-017",
@@ -3807,7 +3844,15 @@
       "date_precision": "day",
       "end_date": "1910-10-21",
       "display_note": "On This Date",
-      "graphic": "naval-service"
+      "graphic": "naval-service",
+      "related_records": [
+        "VP-U73-004",
+        "VP12-0833",
+        "VP12-0834",
+        "VP12-0835",
+        "VP12-0836",
+        "VP-0616"
+      ]
     },
     {
       "id": "VP-0643",
@@ -4428,8 +4473,8 @@
       "date": "1914-10-22",
       "month_day": "10-22",
       "year": "1914",
-      "title": "HMCS Niobe departs on first operational cruise",
-      "fact": "The cruiser HMCS Niobe departs on her first operational cruise.",
+      "title": "HMCS Niobe undertakes an early wartime patrol",
+      "fact": "HMCS Niobe patrols the approaches to the Strait of Belle Isle following a report of a German cruiser in the Gulf of St. Lawrence. The report proves unfounded, but the assignment illustrates the uncertainty facing Canada's small naval service in the opening months of the war.\n\nThe cruiser had required extensive preparation for wartime service after a period of inactivity. Under Captain Robert G. Corbett, RN, she had already escorted the Royal Canadian Regiment to Bermuda in September. Her subsequent duties with the Royal Navy's Fourth Cruiser Squadron included patrols off the eastern United States to intercept contraband and monitor enemy shipping.\n\nBy July 1915 her machinery was worn out and she returned to Halifax, where she subsequently served as a depot ship. Her early wartime operations demonstrate the contribution of Canada's first generation of warships to maritime defence.",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -4441,15 +4486,24 @@
         {
           "file": "10-Oct-RCN-Historical-Activities.pdf",
           "page": 4
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/niobe.html"
+        },
+        {
+          "url": "https://www.canada.ca/content/dam/themes/defence/caf/militaryhistory/dhh/official/book-1962-naval-service-1-en.pdf"
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.73 editorial revision",
       "research_notes": "",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1914-10-22",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "military-operations",
+      "related_records": [
+        "VP-0609"
+      ]
     },
     {
       "id": "VP-0633",
@@ -4898,7 +4952,7 @@
       "date_precision": "day",
       "end_date": "1916-10-16",
       "display_note": "On This Date",
-      "graphic": "personnel-remembrance"
+      "graphic": "tecumseh"
     },
     {
       "id": "VP-1204",
@@ -5510,10 +5564,10 @@
       "date": "1917-11-10",
       "month_day": "11-10",
       "year": "1917",
-      "title": "Passchendaele operations conclude",
-      "fact": "Canadian operations at Passchendaele draw to a close.",
+      "title": "Battle of Passchendaele — victory at a terrible cost",
+      "fact": "The Canadian Corps completes its final assault at Passchendaele, securing the remaining high ground and bringing the Third Battle of Ypres to a conclusion. The battle becomes an enduring symbol of Canadian courage, endurance and sacrifice.\n\n**The road to Passchendaele**\n\nThe Allied offensive began on 31 July 1917. Its objectives included breaking German defences in Flanders and advancing towards the Belgian coast, where German naval bases supported submarine operations. Artillery bombardment destroyed drainage systems and heavy rain turned the battlefield into mud and flooded shell craters. British, Australian and New Zealand troops had already suffered heavily when the Canadian Corps was called upon to complete the offensive.\n\nLieutenant-General Sir Arthur Currie opposed the operation, estimating that it could cost 16,000 Canadian casualties. Overruled, he insisted on preparations. Engineers improved tracks and roads, artillery positions were established and arrangements made for moving supplies and evacuating wounded personnel.\n\n**The Canadian offensive**\n\nBeginning on 26 October, successive attacks secure limited objectives. German concrete defensive positions dominate the approaches, and infantrymen and stretcher-bearers struggle through deep mud. Crest Farm is captured on 30 October, the village on 6 November, and the remaining objectives on 10 November.\n\n**Courage and sacrifice**\n\nNine Canadians earn the Victoria Cross during the battle: Thomas William Holmes, Christopher Patrick John O’Kelly, George Harry Mullin, George Randolph Pearkes, James Peter Robertson, Colin Fraser Barron, Cecil John Kinross, Hugh McKenzie and Robert Shankland. McKenzie and Robertson die during their actions.\n\nCurrie's casualty estimate proves remarkably accurate: approximately 16,000 Canadians are killed or wounded, including around 4,000 dead. Although the Canadian Corps achieves its assigned objectives, the wider offensive fails to achieve its original strategic ambitions. Much of the ground is relinquished during the German offensives of 1918.\n\nToday the Passchendaele Canadian Memorial at Crest Farm overlooks the battlefield. Passchendaele remains a testament to the fighting effectiveness of Canadian soldiers and a reminder of the terrible human cost of tactical success.",
       "category": "military history",
-      "priority": "5",
+      "priority": "2",
       "collections": [
         "Canadian military history"
       ],
@@ -5524,13 +5578,18 @@
           "url": "https://www.canada.ca/en/services/defence/caf/militaryhistory/military-history-heritage/timelines-military-history.html"
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.73 editorial revision",
       "research_notes": "",
       "source_status": "editorial addition; source review required",
       "date_precision": "day",
       "end_date": "1917-11-10",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "military-operations",
+      "related_records": [
+        "VP-U69-021",
+        "VP-U69-020",
+        "VP-U69-022"
+      ]
     },
     {
       "id": "VP-0716",
@@ -5589,7 +5648,7 @@
       "date_precision": "day",
       "end_date": "1917-12-16",
       "display_note": "On This Date",
-      "graphic": "personnel-remembrance"
+      "graphic": "tecumseh"
     },
     {
       "id": "VP-0361",
@@ -5978,9 +6037,9 @@
       "month_day": "10-30",
       "year": "1918",
       "title": "HMCS Galiano is lost with all hands",
-      "fact": "The patrol vessel HMCS Galiano is wrecked in bad weather and lost with all hands while transiting Barkley Sound. She will be the only vessel lost by the Royal Canadian Navy in the First World War.",
+      "fact": "HMCS Galiano disappears in a severe storm in the waters south of Haida Gwaii, with no survivors. Her loss, twelve days before the Armistice, is the only loss of a commissioned RCN warship during the First World War.\n\n**From fisheries protection to naval service**\n\nBuilt in Dublin in 1913 for the Canadian Fisheries Protection Service, Galiano arrived at Esquimalt in February 1914. Her name honoured Spanish naval explorer Dionisio Alcalá Galiano, who surveyed the British Columbia coast in 1792. Requisitioned in September 1917 and commissioned on 15 December, she combined fisheries protection, examination duties and naval patrols with her sister Malaspina.\n\n**An ill-fated voyage**\n\nIn October 1918, influenza had affected Galiano's crew and the vessel needed repairs. Malaspina was assigned to resupply remote coastal stations but sustained damage alongside. Galiano undertook the mission instead. After delivering supplies to Triangle Island she departed on 29 October for the Queen Charlotte Islands, now Haida Gwaii.\n\nAs the storm intensified, wireless operator Michael John Neary transmitted a distress call: “Holds full of water — send help.” His brother, a wireless operator on Triangle Island, received the message. Nothing further was heard from the ship. Search vessels encountered severe conditions and no survivors were found.\n\n**Remembering Galiano**\n\nAmong those lost were Lieutenant Robert Mayes Pope, members of the Royal Naval Canadian Volunteer Reserve and a civilian passenger. The Naval Memorial at Ross Bay Cemetery in Victoria commemorates members of her crew.\n\nThe tragedy illustrates the hazards of service in Canadian waters. Galiano's sailors were supporting the remote maritime infrastructure upon which safe navigation depended, a vital responsibility in peace and war.",
       "category": "naval history",
-      "priority": "4",
+      "priority": "2",
       "collections": [
         "RCN"
       ],
@@ -5990,10 +6049,19 @@
         {
           "file": "10-Oct-RCN-Historical-Activities.pdf",
           "page": 6
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/galiano.html"
+        },
+        {
+          "url": "https://www.veterans.gc.ca/en/remembrance/memorials/canada/navy-memorial"
+        },
+        {
+          "url": "https://navalandmilitarymuseum.org/archives/articles/ship-histories/hmcs-galiano/"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
+      "review_status": "v1.4.73 editorial revision",
+      "research_notes": "Official RCN ship history says Barkley Sound; contemporary announcement and museum account locate distress near Cape St James. Published complement totals differ.",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1918-10-30",
@@ -6005,10 +6073,10 @@
       "date": "1918-11-11",
       "month_day": "11-11",
       "year": "1918",
-      "title": "Armistice ends fighting on the Western Front",
-      "fact": "The Armistice with Germany stops fighting on the Western Front at 11 a.m. Canadian troops had reached Mons, Belgium, in the final hours. November 11 later becomes Canada’s annual day of remembrance.",
+      "title": "The Armistice — the guns fall silent",
+      "fact": "At eleven o'clock on 11 November 1918, hostilities cease along the Western Front. After more than four years of destruction, fighting between Germany and the Allied powers ends. The armistice signed near Compiègne requires German withdrawal from occupied territory and surrender of military equipment. A formal peace treaty follows at Versailles on 28 June 1919.\n\n**Canada fights to the last**\n\nUnder Lieutenant-General Sir Arthur Currie, the Canadian Corps has advanced through successive German defensive positions since the Battle of Amiens on 8 August. During Canada's Hundred Days, Canadian troops fight at the Canal du Nord, Cambrai and Valenciennes. On the morning of 11 November they liberate Mons, where British forces had fought in 1914. Private George Lawrence Price is killed shortly before the ceasefire, the last Canadian soldier killed in combat during the war.\n\n**Canada's contribution**\n\nMore than 650,000 Canadians and Newfoundlanders served during the war; over 66,000 died. At sea the RCN and its reservists undertook coastal defence, patrols, minesweeping and trade protection. Canadians also served with the Royal Navy, while merchant sailors sustained the movement of supplies and personnel across the Atlantic. Canada's contribution helped secure separate representation at the Paris Peace Conference and membership in the League of Nations.\n\n**From Armistice Day to Remembrance Day**\n\nThe first anniversary was commemorated in 1919. In 1931 Canada established 11 November as Remembrance Day, separating the observance from Thanksgiving. The red poppy, inspired by John McCrae's In Flanders Fields, became a symbol of remembrance. Silence, wreath laying, the Last Post and the Act of Remembrance remain familiar elements of ceremonies honouring those who served and sacrificed.\n\n**Remembrance at HMCS Tecumseh**\n\nThe unit's Roll of Honour records sailors who gave their lives in service. Its Book of Remembrance preserves their individual stories, ensuring that they are remembered as people rather than simply names on a memorial. Each November, Tecumseh joins veterans, serving personnel and the Calgary community in honouring those who came before them.\n\nAt the going down of the sun and in the morning, we will remember them.",
       "category": "naval history",
-      "priority": "4",
+      "priority": "1",
       "collections": [
         "RCN"
       ],
@@ -6020,36 +6088,9 @@
           "page": 3
         }
       ],
-      "review_status": "v1.4.28 — narrative expanded",
+      "review_status": "v1.4.73 editorial revision",
       "research_notes": "The armistice stopped the fighting. The peace treaty with Germany followed in 1919.",
       "source_status": "source documented",
-      "date_precision": "day",
-      "end_date": "1918-11-11",
-      "display_note": "On This Date",
-      "graphic": "maritime-heritage"
-    },
-    {
-      "id": "VP-0852",
-      "date": "1918-11-11",
-      "month_day": "11-11",
-      "year": "1918",
-      "title": "Armistice",
-      "fact": "The armistice ends fighting on the Western Front. The date becomes the foundation of Remembrance Day in Canada, an annual occasion to remember those who died in military service.",
-      "category": "military history",
-      "priority": "5",
-      "collections": [
-        "Canadian military history"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "url": "https://www.canada.ca/en/services/defence/caf/militaryhistory/military-history-heritage/timelines-military-history.html"
-        }
-      ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
-      "source_status": "editorial addition; source review required",
       "date_precision": "day",
       "end_date": "1918-11-11",
       "display_note": "On This Date",
@@ -6254,7 +6295,7 @@
       "date_precision": "day",
       "end_date": "1919-04-06",
       "display_note": "On This Date",
-      "graphic": "personnel-remembrance",
+      "graphic": "tecumseh",
       "month_day": "04-06",
       "year": "1919"
     },
@@ -6878,7 +6919,7 @@
       "date_precision": "day",
       "end_date": "1921-03-03",
       "display_note": "On This Date",
-      "graphic": "personnel-remembrance"
+      "graphic": "tecumseh"
     },
     {
       "id": "VP-0313",
@@ -7037,7 +7078,7 @@
       "date_precision": "day",
       "end_date": "1921-11-24",
       "display_note": "On This Date",
-      "graphic": "personnel-remembrance",
+      "graphic": "tecumseh",
       "month_day": "11-24",
       "year": "1921"
     },
@@ -10124,13 +10165,13 @@
     },
     {
       "id": "VP-0600",
-      "date": "1940-10-18",
-      "month_day": "10-18",
+      "date": "1940-11-23",
+      "month_day": "11-23",
       "year": "1940",
       "title": "HMCS Skeena rescues survivors of SS Bruse",
-      "fact": "The destroyer HMCS Skeena (D59, later I59) rescues six survivors from the torpedoed SS Bruse.",
+      "fact": "HMCS Skeena rescues five survivors, including Captain Ole Brekke, from the Norwegian merchant ship Bruse after she is torpedoed in the North Atlantic while sailing in convoy SC-11 from Sydney, Nova Scotia, to Britain.\n\nBruse, built in Oslo in 1933, was carrying lumber to Ipswich. The ship broke in two and sixteen members of her crew died. The forward section remained afloat and was later recovered, but the vessel was beyond repair.\n\nCommanded by Lieutenant-Commander James Calcutt Hibbard, Skeena was one of Canada's first purpose-built destroyers, commissioned in 1931 alongside Saguenay. During the war she undertook convoy escort and rescue duties, helping protect the merchant shipping upon which Britain depended.\n\nRescuing survivors was a demanding responsibility for escorts, which had to balance the immediate need to save lives against the continuing protection of the convoy. Norwegian merchant sailors continued to contribute to the Allied war effort after the occupation of their homeland in 1940. The rescue illustrates the international character of the Battle of the Atlantic.",
       "category": "naval history",
-      "priority": "4",
+      "priority": "2",
       "collections": [
         "RCN"
       ],
@@ -10140,13 +10181,16 @@
         {
           "file": "10-Oct-RCN-Historical-Activities.pdf",
           "page": 3
+        },
+        {
+          "url": "https://www.uboat.net/allies/merchants/ships/663.html"
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.73 editorial revision",
       "research_notes": "",
       "source_status": "source-derived; review required",
       "date_precision": "day",
-      "end_date": "1940-10-18",
+      "end_date": "1940-11-23",
       "display_note": "On This Date",
       "graphic": "military-operations"
     },
@@ -10155,8 +10199,8 @@
       "date": "1940-10-19",
       "month_day": "10-19",
       "year": "1940",
-      "title": "HMCS Bras D'or",
-      "fact": "The auxiliary minesweeper HMCS Bras D'or (J06) disappears in the Gulf of St. Lawrence.",
+      "title": "HMCS Bras d’Or is lost with all hands",
+      "fact": "The auxiliary minesweeper HMCS Bras d’Or (J06) disappears in the Gulf of St. Lawrence with all hands during a storm. The ship had been employed on patrol and examination duties in Canadian waters.\n\nOriginally a government lightship, she was commissioned into the RCN in October 1939. Her duties included monitoring merchant vessels and enforcing wartime controls. In June 1940 she participated in the seizure of the Italian merchant ship Capo Noli following Italy's entry into the war.\n\nDuring the night of 18–19 October she was monitoring the Romanian merchant vessel Ingener N. Vlassopol. Bras d’Or is presumed to have foundered in severe weather; the precise circumstances of her loss remain unknown.\n\nHer name was later perpetuated by the experimental Canadian hydrofoil HMCS Bras d’Or (FHE 400). The loss is a reminder of the dangers faced by crews of small vessels undertaking essential wartime duties in home waters.",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -10168,9 +10212,12 @@
         {
           "file": "10-Oct-RCN-Historical-Activities.pdf",
           "page": 3
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/bras-dor.html"
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.73 editorial revision",
       "research_notes": "",
       "source_status": "source-derived; review required",
       "date_precision": "day",
@@ -11191,7 +11238,7 @@
       "date_precision": "day",
       "end_date": "1941-05-15",
       "display_note": "On This Date",
-      "graphic": "ships-naval-service"
+      "graphic": "tecumseh"
     },
     {
       "id": "VP-0237",
@@ -12478,7 +12525,10 @@
       "date_precision": "day",
       "end_date": "1941-11-01",
       "display_note": "On This Date",
-      "graphic": "tecumseh"
+      "graphic": "tecumseh",
+      "related_records": [
+        "VP-0836"
+      ]
     },
     {
       "id": "VP-0971",
@@ -13782,7 +13832,7 @@
       "date_precision": "day",
       "end_date": "1942-07-20",
       "display_note": "On This Date",
-      "graphic": "personnel-remembrance"
+      "graphic": "tecumseh"
     },
     {
       "id": "VP-0490",
@@ -16104,7 +16154,7 @@
       "date_precision": "day",
       "end_date": "1943-09-20",
       "display_note": "On This Date",
-      "graphic": "personnel-remembrance"
+      "graphic": "tecumseh"
     },
     {
       "id": "VP-0055-022",
@@ -16504,7 +16554,7 @@
       "date_precision": "day",
       "end_date": "1943-11-02",
       "display_note": "On This Date",
-      "graphic": "personnel-remembrance"
+      "graphic": "tecumseh"
     },
     {
       "id": "VP-0640",
@@ -17457,7 +17507,14 @@
       "date_precision": "day",
       "end_date": "1944-02-17",
       "display_note": "On This Date",
-      "graphic": "ships-naval-service"
+      "graphic": "ships-naval-service",
+      "related_records": [
+        "VP-0639",
+        "VP-0292",
+        "VP-U73-005",
+        "VP-U73-006",
+        "VP-0349"
+      ]
     },
     {
       "id": "VP-0295",
@@ -17811,7 +17868,7 @@
       "month_day": "03-31",
       "year": "1944",
       "title": "HMCS Algonquin and HMCS Sioux depart for Tirpitz operation",
-      "fact": "On 31 March 1944, HMCS Algonquin (R17), a Tribal-class destroyer assigned to the 26th Destroyer Flotilla of the British Home Fleet, departed Scapa Flow with HMCS Sioux to help escort the carrier force mounting an attack against the German battleship Tirpitz in Norway.",
+      "fact": "On 31 March 1944, HMCS Algonquin (R17), a V-class destroyer assigned to the 26th Destroyer Flotilla of the British Home Fleet, departed Scapa Flow with HMCS Sioux to help escort the carrier force mounting an attack against the German battleship Tirpitz in Norway.",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -17831,7 +17888,13 @@
       "date_precision": "day",
       "end_date": "1944-03-31",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "military-operations",
+      "related_records": [
+        "VP-U73-005",
+        "VP-U73-006",
+        "VP-0639",
+        "VP-0291"
+      ]
     },
     {
       "id": "VP-0017",
@@ -19559,7 +19622,7 @@
       "date_precision": "day",
       "end_date": "1944-07-16",
       "display_note": "On This Date",
-      "graphic": "personnel-remembrance"
+      "graphic": "tecumseh"
     },
     {
       "id": "VP-0042",
@@ -19590,7 +19653,7 @@
       "date_precision": "day",
       "end_date": "1944-07-19",
       "display_note": "On This Date",
-      "graphic": "personnel-remembrance"
+      "graphic": "tecumseh"
     },
     {
       "id": "VP-0484",
@@ -20953,10 +21016,10 @@
       "date": "1944-10-17",
       "month_day": "10-17",
       "year": "1944",
-      "title": "Canadian landing ships land forces in Greece",
-      "fact": "The infantry landing ships HMCS Prince Henry and HMCS Prince David land liberation forces in Greece.",
+      "title": "Canadian landing ships support the liberation of Greece",
+      "fact": "HMCS Prince Henry and HMCS Prince David participate in the Allied return to Greece during Operation MANNA, landing troops and supporting the restoration of Allied control following the German withdrawal.\n\nBoth ships had been Canadian National passenger liners before wartime conversion into armed merchant cruisers and subsequently infantry landing ships. Their landing craft allowed troops to be carried ashore without relying on intact port facilities. Both had already supported the Normandy landings and operations in the Mediterranean.\n\nThe Greek operation required the movement of troops, supplies and equipment into ports damaged or obstructed during the occupation. Canadian landing ships and their crews helped establish the maritime link needed for the returning forces. Their work continued beyond the initial landings, as the Allies faced the logistical and humanitarian consequences of occupation and political instability.\n\nThe deployment illustrates the transformation of civilian Canadian ships into specialized amphibious vessels and the breadth of the RCN's wartime contribution beyond the Atlantic convoy routes. Both ships earned the battle honour Aegean 1944.",
       "category": "naval history",
-      "priority": "4",
+      "priority": "2",
       "collections": [
         "RCN"
       ],
@@ -20968,7 +21031,7 @@
           "page": 3
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.73 editorial revision",
       "research_notes": "Source date range 17–18 October; indexed by start date.",
       "source_status": "source-derived; review required",
       "date_precision": "day",
@@ -28537,7 +28600,7 @@
       "date_precision": "day",
       "end_date": "1945-12-29",
       "display_note": "On This Date",
-      "graphic": "personnel-remembrance"
+      "graphic": "tecumseh"
     },
     {
       "id": "VP-0429",
@@ -34590,10 +34653,10 @@
       "date": "1964-11-14",
       "month_day": "11-14",
       "year": "1964",
-      "title": "HMCS Cape Scott sails for Easter Island",
-      "fact": "The support vessel HMCS Cape Scott (101) sails on a scientific expedition to Easter Island.",
+      "title": "HMCS Cape Scott sails on a medical expedition to Easter Island",
+      "fact": "HMCS Cape Scott (101) departs Halifax to transport and support the Medical Expedition to Easter Island (METEI), an international scientific expedition led by McGill University physician Dr. Stanley Skoryna. The researchers seek to document the health of the inhabitants of Rapa Nui before a new airport increases contact with the outside world.\n\n**A floating workshop**\n\nOriginally built in Vancouver as HMS Beachy Head, Cape Scott was a modified Fort-type cargo ship designed for fleet maintenance. Following British and Dutch service she transferred to Canada in 1952 and commissioned in 1959. Her workshops, cargo capacity and technical personnel make her well suited to supporting scientific work in a remote location.\n\nOn arrival at Easter Island, the crew assists with the demanding task of transferring equipment ashore and establishing the infrastructure required for the expedition. The deployment illustrates the versatility of naval logistics and engineering in support of peaceful scientific work.\n\n**An enduring scientific legacy**\n\nSoil samples collected during the expedition subsequently lead to the discovery of rapamycin, named after Rapa Nui. Also known as sirolimus, the compound becomes an important pharmaceutical agent used to prevent organ transplant rejection and continues to be studied for other medical applications.\n\nThe deployment, Cape Scott's longest, demonstrates how naval expertise can contribute to international scientific cooperation with benefits extending far beyond the original mission.",
       "category": "naval history",
-      "priority": "4",
+      "priority": "2",
       "collections": [
         "RCN"
       ],
@@ -34603,10 +34666,13 @@
         {
           "file": "11-Nov-RCN-Historical-Events.pdf",
           "page": 3
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/cape-scott.html"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
+      "review_status": "v1.4.73 editorial revision",
+      "research_notes": "Existing date 14 November retained; proposed 16 November and detailed flag ceremony and personnel claims require primary-source confirmation.",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1964-11-14",
@@ -35557,7 +35623,11 @@
       "date_precision": "day",
       "end_date": "1970-04-01",
       "display_note": "On This Date",
-      "graphic": "ships-naval-service"
+      "graphic": "ships-naval-service",
+      "related_records": [
+        "VP-0639",
+        "VP-0291"
+      ]
     },
     {
       "id": "VP-0241",
@@ -35816,9 +35886,9 @@
       "month_day": "11-03",
       "year": "1973",
       "title": "HMCS Algonquin — commissioned",
-      "fact": "HMCS Algonquin (283), an Iroquois-class helicopter-carrying destroyer, commissions on 3 November 1973. She serves with the Atlantic fleet and undertakes NATO and domestic operations before paying off on 11 June 2015. The earlier HMCS Algonquin’s Battle Honours were added to the list: {Korea 1950–53}.",
+      "fact": "HMCS Algonquin (DDH 283), the final Iroquois-class helicopter-carrying destroyer, commissions into Canadian naval service. Built at Lauzon, Quebec, she represents a major advance in Canadian anti-submarine warfare capability, with gas turbine propulsion and facilities for two Sea King helicopters.\n\nHer predecessor, a V-class destroyer commissioned in 1944, served off Norway, Normandy and in Arctic waters. She returned to service after modernization in 1953 and paid off in 1970.\n\nInitially based in Halifax, the second Algonquin rescues the crew of the fishing vessel Paul & Maria in 1974 and becomes the first of her class to cross the equator in 1977. Her early career includes extensive multinational exercises and NATO deployments.\n\n**The Tecumseh connection**\n\nIn 1985, future HMCS Tecumseh Unit Historian Captain Mike Mirtle serves aboard Algonquin as a Naval Reserve communicator during Exercise OCEAN SAFARI 85. Among his enduring memories is the exercise's conclusion, marked by a full broadside fired by USS Iowa.\n\n**A changing operational role**\n\nThe Tribal Class Update and Modernization Project transforms Algonquin into an area air defence destroyer with enhanced command capabilities. After modernization she transfers to the Pacific fleet. In 1993 she participates in NATO embargo enforcement in the Adriatic. In March 2002 she deploys on Operation APOLLO, serving as flagship of the Canadian Naval Task Group in the Arabian Sea and supporting maritime interdiction operations.\n\nShe pays off at Esquimalt on 11 June 2015 after nearly 42 years of service, spanning the Cold War and the subsequent era of expeditionary naval operations.\n\nBattle Honours: {Norway 1944} {Normandy 1944} {Arctic 1944–45} {Arabian Sea}.",
       "category": "ship lifecycle",
-      "priority": "8",
+      "priority": "2",
       "collections": [
         "RCN"
       ],
@@ -35828,15 +35898,28 @@
         {
           "file": "11-Nov-RCN-Historical-Events.pdf",
           "page": 1
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/official-military-history-lineages/lineages/paid-off-commissioned-ships/algonquin.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/algonquin.html"
         }
       ],
-      "review_status": "editorially revised to lifecycle format",
+      "review_status": "v1.4.73 editorial revision",
       "research_notes": "Historical present-tense status removed in v1.4.2; subsequent fate may be added after verification.; September–November lifecycle entry standardized to the established format; narrative retained or expanded from the project’s existing source material.",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1973-11-03",
       "display_note": "On This Date",
-      "graphic": "ships-naval-service"
+      "graphic": "ships-naval-service",
+      "related_records": [
+        "VP-0291",
+        "VP-0292",
+        "VP-U73-005",
+        "VP-U73-006",
+        "VP-0349"
+      ]
     },
     {
       "id": "VP-0173",
@@ -37344,7 +37427,7 @@
       "date_precision": "day",
       "end_date": "1995-10-02",
       "display_note": "On This Date",
-      "graphic": "personnel-remembrance"
+      "graphic": "tecumseh"
     },
     {
       "id": "VP-0726",
@@ -38379,7 +38462,7 @@
       "date_precision": "day",
       "end_date": "2002-09-27",
       "display_note": "On This Date",
-      "graphic": "personnel-remembrance"
+      "graphic": "tecumseh"
     },
     {
       "id": "VP-U23-021",
@@ -38987,7 +39070,7 @@
       "date_precision": "day",
       "end_date": "2023-11-05",
       "display_note": "On This Date",
-      "graphic": "personnel-remembrance"
+      "graphic": "tecumseh"
     },
     {
       "id": "VP-1199",
@@ -41302,7 +41385,11 @@
       "end_date": "1917-10-26",
       "display_note": "On This Date",
       "graphic": "victoria-cross",
-      "related_records": []
+      "related_records": [
+        "VP-0849",
+        "VP-U69-021",
+        "VP-U69-022"
+      ]
     },
     {
       "id": "VP-U69-021",
@@ -41333,7 +41420,11 @@
       "end_date": "1917-10-30",
       "display_note": "On This Date",
       "graphic": "victoria-cross",
-      "related_records": []
+      "related_records": [
+        "VP-0849",
+        "VP-U69-020",
+        "VP-U69-022"
+      ]
     },
     {
       "id": "VP-U69-022",
@@ -41364,7 +41455,11 @@
       "end_date": "1917-11-06",
       "display_note": "On This Date",
       "graphic": "victoria-cross",
-      "related_records": []
+      "related_records": [
+        "VP-0849",
+        "VP-U69-021",
+        "VP-U69-020"
+      ]
     },
     {
       "id": "VP-U69-023",
@@ -42333,9 +42428,208 @@
       "related_records": [
         "VP-U69-024"
       ]
+    },
+    {
+      "id": "VP-U73-001",
+      "date": "1916-10-12",
+      "month_day": "10-12",
+      "year": "1916",
+      "category": "military history",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://legionmagazine.com/on-this-date-october-2026/"
+        }
+      ],
+      "research_notes": "",
+      "source_status": "editorial addition",
+      "date_precision": "day",
+      "end_date": "1916-10-12",
+      "display_note": "On This Date",
+      "title": "Newfoundland Regiment captures Hilt Trench",
+      "fact": "The Newfoundland Regiment captures Hilt Trench near Gueudecourt during the Battle of Le Transloy on the Somme. The attack succeeds in less than half an hour, and the Newfoundlanders hold their position despite counterattacks and the withdrawal of neighbouring troops.\n\nThe regiment had suffered devastating losses at Beaumont-Hamel on 1 July 1916. Its performance at Gueudecourt demonstrates its recovery as a fighting formation, although the period in the front line costs it 239 casualties. Newfoundland was then a separate Dominion; the regiment received its Royal designation in 1917.",
+      "priority": "4",
+      "review_status": "v1.4.73 editorial revision",
+      "graphic": "military-operations"
+    },
+    {
+      "id": "VP-U73-002",
+      "date": "1944-10-12",
+      "month_day": "10-12",
+      "year": "1944",
+      "category": "military history",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [],
+      "research_notes": "",
+      "source_status": "editorial addition",
+      "date_precision": "day",
+      "end_date": "1944-10-12",
+      "display_note": "On This Date",
+      "title": "RCMP St. Roch completes single-season Northwest Passage",
+      "fact": "The Royal Canadian Mounted Police schooner St. Roch arrives in Vancouver after completing the Northwest Passage from Halifax in a single navigation season. Under Sergeant Henry Larsen, the vessel demonstrates the feasibility of a northern route through the Canadian Arctic.\n\nBuilt in North Vancouver in 1928 for Arctic police duties, St. Roch had a reinforced wooden hull suited to ice navigation. Her earlier west-to-east passage had taken from 1940 to 1942. The return voyage in 1944 establishes another milestone in Canadian Arctic navigation.\n\nThese voyages supported Canada's presence in the North and demonstrated the importance of ships capable of operating in remote ice-covered waters. St. Roch is preserved at the Vancouver Maritime Museum.",
+      "priority": "2",
+      "review_status": "v1.4.73 editorial revision",
+      "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-U73-003",
+      "date": "1970-10-12",
+      "month_day": "10-12",
+      "year": "1970",
+      "category": "military history",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://todayincanadianhistory.com/10-12"
+        }
+      ],
+      "research_notes": "",
+      "source_status": "editorial addition",
+      "date_precision": "day",
+      "end_date": "1970-10-12",
+      "display_note": "On This Date",
+      "title": "October Crisis — military protection of federal facilities",
+      "fact": "Canadian military personnel deploy to Ottawa to protect federal facilities and diplomatic residences following the FLQ kidnappings of British diplomat James Cross and Quebec cabinet minister Pierre Laporte. The deployment precedes the request for military assistance in Quebec and the invocation of the War Measures Act on 16 October.\n\nThe crisis illustrates the domestic responsibilities of the Canadian Armed Forces when civilian authorities require assistance, as well as the difficult balance between public security and civil liberties.",
+      "priority": "4",
+      "review_status": "v1.4.73 editorial revision",
+      "graphic": "military-operations"
+    },
+    {
+      "id": "VP-U73-004",
+      "date": "1805-10-21",
+      "month_day": "10-21",
+      "year": "1805",
+      "category": "military history",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [],
+      "research_notes": "",
+      "source_status": "editorial addition",
+      "date_precision": "day",
+      "end_date": "1805-10-21",
+      "display_note": "On This Date",
+      "title": "Battle of Trafalgar — a victory remembered",
+      "fact": "The Royal Navy under Vice-Admiral Lord Horatio Nelson defeats a combined French and Spanish fleet off Cape Trafalgar, Spain. The victory becomes one of the defining events of British naval history and an enduring part of the heritage inherited by the Royal Canadian Navy.\n\nDuring the Napoleonic Wars, British security and commerce depended on control of the seas. Nelson commands 27 ships of the line against 33 opposing ships. He divides his fleet into two columns to break the enemy formation and force a decisive engagement. Before the battle his flagship HMS Victory signals: “England expects that every man will do his duty.”\n\nThe British fleet achieves a decisive victory without losing a ship, but Nelson is mortally wounded. Vice-Admiral Cuthbert Collingwood assumes command. The victory helps secure British maritime supremacy for generations.\n\n**A tradition inherited by the RCN**\n\nTrafalgar took place 105 years before Canada's naval service was established. Many Royal Navy customs and traditions were inherited by Canadian sailors. At HMCS Tecumseh the victory is generally commemorated with an annual Trafalgar mess dinner, connecting Calgary sailors with a much older naval heritage.\n\n**A small ship with an important mission**\n\nHMS Pickle, a schooner commanded by Lieutenant John Richards Lapenotière, assists in rescuing survivors after the battle. Collingwood entrusts her with the dispatches announcing the victory and Nelson's death. Pickle sails for England, where Lapenotière travels overland from Falmouth to the Admiralty in London. The voyage is commemorated through the naval tradition of Pickle Night. The following Pickle entries trace the schooner's remarkable journey.",
+      "priority": "2",
+      "review_status": "v1.4.73 editorial revision",
+      "graphic": "maritime-heritage",
+      "related_records": [
+        "VP12-0833",
+        "VP12-0834",
+        "VP12-0835",
+        "VP12-0836",
+        "VP-0609"
+      ]
+    },
+    {
+      "id": "VP-U73-005",
+      "date": "1944-11-12",
+      "month_day": "11-12",
+      "year": "1944",
+      "category": "military history",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/norway.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/official-military-history-lineages/lineages/paid-off-commissioned-ships/algonquin.html"
+        }
+      ],
+      "research_notes": "",
+      "source_status": "editorial addition",
+      "date_precision": "day",
+      "end_date": "1944-11-12",
+      "display_note": "On This Date",
+      "title": "HMCS Algonquin strikes German shipping off Norway",
+      "fact": "HMCS Algonquin (R17) participates in Operation COUNTERBLAST, a Royal Navy surface offensive against German coastal shipping off southwestern Norway. German occupation provided access to naval bases and maritime supply routes carrying strategic materials.\n\nAlgonquin joins cruisers HMS Kent and HMS Bellona and other destroyers in an attack on a German coastal convoy during the night of 12–13 November. Several merchant ships and escorts are destroyed. Despite fire from coastal batteries, the Allied force withdraws successfully.\n\nThe operation illustrates the effectiveness of radar-equipped surface forces against coastal shipping. Algonquin had already supported the Normandy landings and Arctic convoy operations. Her battle honour Norway 1944 is subsequently inherited by the second HMCS Algonquin, commissioned in 1973.",
+      "priority": "2",
+      "review_status": "v1.4.73 editorial revision",
+      "graphic": "military-operations",
+      "related_records": [
+        "VP-U73-006",
+        "VP-0639",
+        "VP-0291",
+        "VP-0349"
+      ]
+    },
+    {
+      "id": "VP-U73-006",
+      "date": "1944-11-12",
+      "month_day": "11-12",
+      "year": "1944",
+      "category": "military history",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [],
+      "research_notes": "",
+      "source_status": "editorial addition",
+      "date_precision": "day",
+      "end_date": "1944-11-12",
+      "display_note": "On This Date",
+      "title": "Operation CATECHISM — Tirpitz is sunk",
+      "fact": "Royal Air Force Lancaster bombers from Nos. 9 and 617 Squadrons sink the German battleship Tirpitz near Tromsø, Norway. Her presence in Norwegian waters had compelled the Allies to maintain substantial forces to protect Arctic convoys supplying the Soviet Union.\n\nRepeated attacks by miniature submarines, carrier aircraft and heavy bombers had sought to neutralize the battleship. HMCS Algonquin and HMCS Sioux had escorted British carriers during earlier attacks, and Canadian naval aviator Lieutenant Robert Hampton Gray had participated in Fleet Air Arm operations against Tirpitz in August 1944. Canadian aircrew also served in the RAF bomber squadrons.\n\nThe final attack uses heavy Tallboy bombs and the battleship capsizes. Her destruction removes a major threat to Arctic shipping and releases naval resources for other operations.",
+      "priority": "4",
+      "review_status": "v1.4.73 editorial revision",
+      "graphic": "military-operations",
+      "related_records": [
+        "VP-U73-005",
+        "VP-0639",
+        "VP-0291",
+        "VP-0349"
+      ]
+    },
+    {
+      "id": "VP-U73-007",
+      "date": "1943-12-09",
+      "month_day": "12-09",
+      "year": "1943",
+      "category": "military history",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://focbs.ca/our-history/"
+        }
+      ],
+      "research_notes": "",
+      "source_status": "editorial addition",
+      "date_precision": "day",
+      "end_date": "1943-12-09",
+      "display_note": "On This Date",
+      "title": "Colonel Belcher Military Hospital opens in Calgary",
+      "fact": "Ian Mackenzie, Minister of Pensions and National Health, officially opens Calgary's new 250-bed Colonel Belcher Military Hospital on 13th Avenue SW. The facility provides treatment, convalescence and rehabilitation for returning Canadian military personnel.\n\nThe original hospital had been established in 1919 to care for veterans of the First World War. The outbreak of the Second World War created a need for additional hospital capacity. The hospital honours Colonel Robert Belcher, an early member of the North-West Mounted Police and a veteran of military service.\n\nThe new hospital becomes an important part of Calgary's wartime military infrastructure alongside its training establishments, airfields and HMCS Tecumseh. In subsequent decades its role evolves towards long-term veterans' care, a tradition continued by the Carewest Colonel Belcher facility in northwest Calgary.\n\n**Serving those who served**\n\nThe relationship between the Colonel Belcher and Calgary's military units continues today. Members of HMCS Tecumseh and other local units maintain connections with the hospital and its residents, supporting sick and elderly veterans through visits, commemorative activities and community engagement.\n\nThis enduring relationship reflects a fundamental obligation of military service: caring for those who have served before us.",
+      "priority": "2",
+      "review_status": "v1.4.73 editorial revision",
+      "graphic": "maritime-heritage"
     }
   ],
-  "editorial_revision": "v1.4.69 Victoria Cross roster coverage",
-  "editorial_note": "All 81 official Canadian military VC recipients represented; grouped supplemental cards and selected features. Individual citation verification remains outstanding. Existing graphics retained.",
+  "editorial_revision": "v1.4.73 October–December review",
+  "editorial_note": "Consolidated Armistice; expanded and added historical features; corrected Algonquin honours and Bruse date; retained Cape Scott baseline date pending verification.",
   "graphic_revision": "Seven-category graphic audit; Naval Service separated from Ships; Tecumseh restricted to unit-specific history."
 }
