@@ -1,5 +1,5 @@
 {
-  "version": "1.4.76",
+  "version": "1.4.77",
   "publication_status": "educational editorial edition — all 366 calendar dates covered",
   "days": {
     "01-01": [
@@ -287,7 +287,8 @@
     ],
     "03-04": [
       "VP14-BIO-B039",
-      "VP-0314"
+      "VP-0314",
+      "VP-U77-003"
     ],
     "03-05": [
       "VP-U22-005"
@@ -769,7 +770,8 @@
       "VP-U63-015",
       "VP-U1-003",
       "VP-U66-001",
-      "VP-1063"
+      "VP-1063",
+      "VP-U77-002"
     ],
     "06-02": [
       "VP-0841",
@@ -2078,7 +2080,8 @@
       "VP-0270"
     ],
     "12-23": [
-      "VP-0748"
+      "VP-0748",
+      "VP-U77-001"
     ],
     "12-24": [
       "VP14-DEC24-001",
@@ -42637,9 +42640,116 @@
       "priority": "2",
       "review_status": "v1.4.73 editorial revision",
       "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-U77-001",
+      "date": "1916-12-23",
+      "month_day": "12-23",
+      "year": "1916",
+      "title": "Canada becomes a centre for military aviation training",
+      "fact": "The Canadian High Commissioner receives formal notification that Britain will establish a military aviation training organization in Canada in the coming year. The decision opens a new chapter in Canadian military history: training aircrew on a scale that will become one of Canada's major contributions to Allied victory in two world wars.\n\nWhen the First World War began, Canadian military aviation was in its infancy. The Silver Dart had made Canada's first powered flight in 1909, and early attempts to establish a military flying capability had met with limited success. Canadians seeking to join Britain's flying services initially had to obtain flying qualifications at their own expense.\n\nThe growing demands of aerial warfare prompted Britain and Canada to develop a training organization supported by domestic aircraft production. Lieutenant-Colonel Cuthbert Hoare established Royal Flying Corps Canada headquarters in Toronto on 25 January 1917. Flying schools followed at Camp Borden, Deseronto and around Toronto, using the Canadian-built JN-4 Canuck as their principal trainer.\n\nThe enterprise required far more than pilots and aircraft. Mechanics, instructors, administrators and specialist schools supported instruction in navigation, observation, wireless communications and aerial gunnery. Cooperation with the United States enabled Canadian-based units to train in Texas during the winter while American personnel received training in Canada.\n\nWhen the Royal Flying Corps and Royal Naval Air Service merged on 1 April 1918, the organization became Royal Air Force Canada. Over its 22 months of operation it graduated 3,135 pilots, of whom 2,539 went overseas, as well as 137 observers. It demonstrated that Canada could sustain a substantial military aviation training enterprise far from the battlefront.\n\nDuring the Second World War, the British Commonwealth Air Training Plan built on this experience on a much larger scale. Under the agreement signed on 17 December 1939, Canada administered a vast network of schools training pilots, navigators, wireless operators, air gunners and other aircrew for Allied service. More than 131,000 aircrew graduated before the plan ended in March 1945.\n\nCalgary became an important centre of this activity. Service flying training schools, a wireless school, maintenance and equipment establishments, and No. 4 Training Command headquarters made the city a hub of wartime aviation. Nearby communities including High River, De Winton, Claresholm and Vulcan also hosted flying schools. The program left a legacy of airfields, technical expertise and experienced aviators across southern Alberta.\n\nPostwar naval aviation added a distinctive local chapter. In 1954, VC 924 Naval Reserve Squadron was established in Calgary under HMCS Tecumseh. By January 1957 the squadron had four Harvard trainers and thirteen pilots, supported by naval reservists learning aircraft maintenance at Tecumseh. Aircrew and ground crew travelled to HMCS Shearwater for summer training.\n\nFrom the first wartime flying schools in Ontario to naval aviators training on the Alberta prairie, Canada's ability to prepare people for military aviation became an enduring contribution to national and Allied defence.",
+      "category": "heritage",
+      "priority": "1",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/air-force/services/history-heritage/royal-flying-corps-canada/timeline.html"
+        },
+        {
+          "url": "https://www.canada.ca/content/dam/themes/defence/caf/militaryhistory/dhh/official/book-1965-naval-aviation-en.pdf#page=71"
+        }
+      ],
+      "review_status": "v1.4.77 editorial addition",
+      "research_notes": "RFC date and figures checked against official RCAF timeline; Calgary and BCATP contextual details drawn from preceding editorial discussion, not independently rechecked in this build. January 1957 archival article supports local squadron details.",
+      "source_status": "official sources checked; archival context supplied by unit historian",
+      "date_precision": "day",
+      "end_date": "1916-12-23",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage",
+      "related_records": [
+        "VP-U77-002",
+        "VP-U77-003",
+        "VP-0862",
+        "VP-0861"
+      ]
+    },
+    {
+      "id": "VP-U77-002",
+      "date": "1954-06-01",
+      "month_day": "06-01",
+      "year": "1954",
+      "title": "VC 924 Naval Reserve Squadron established at HMCS Tecumseh",
+      "fact": "VC 924 Naval Reserve Squadron is established in Calgary, bringing naval flying training to the Alberta prairie under the administrative authority of HMCS Tecumseh. The last of five Naval Reserve flying squadrons to be formed, it operates from the Calgary Flying Club's hangar. Its formal authorization as 924 Composite Squadron follows on 1 July 1954.\n\nThe squadron uses North American Harvard aircraft for flying instruction and wins the Naval Reserve Flying Award in 1955. Its organization illustrates how a Naval Reserve division far from the ocean could contribute to Canada's postwar naval aviation capability.\n\nA January 1957 article in Tecumseh's unit magazine provides a detailed snapshot of the squadron. Lieutenant-Commander (P) R. S. Harris, CD, commanded VC 924, reporting to Tecumseh's commanding officer, Commander G. K. Whynot, RCN(R). The aircrew operated at the Calgary Flying Club while the ground crew component was based at Tecumseh.\n\nThirteen pilots were on strength, nine of whom had qualified for naval wings. Prospective aircrew needed junior matriculation, a valid private flying licence, medical fitness, an age below 24 and acceptance by two naval commissioning boards. The squadron was no longer seeking additional aircrew at the time of the article, but continued to recruit ground crew.\n\nTechnical training began with general aircraft maintenance before sailors specialized in engine or airframe work. More advanced technician instruction was available after reaching the required trade qualification. During the summer, pilots and ground crew travelled to the naval air station HMCS Shearwater at Dartmouth, Nova Scotia, for technical courses and operational flying instruction.\n\nThe squadron then had four Harvards and was looking forward to receiving an Expeditor and two Avengers. The magazine records these as anticipated deliveries, not aircraft already on strength.\n\nVC 924 demonstrates the breadth of opportunities available to Calgary naval reservists during the 1950s. Its pilots and aircraft technicians formed a local link between the city's established aviation community and the fleet's developing air arm. The squadron served until 4 March 1959.",
+      "category": "historical feature",
+      "priority": "1",
+      "collections": [
+        "Canadian military history",
+        "HMCS Tecumseh"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/content/dam/themes/defence/caf/militaryhistory/dhh/official/book-1965-naval-aviation-en.pdf#page=71"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/official-military-history-lineages/lineages/list-flying-squadrons/924-squadron.html"
+        }
+      ],
+      "review_status": "v1.4.77 editorial addition",
+      "research_notes": "January 1957 HMCS Tecumseh unit magazine, “Reserve Squadron VC924” (archival page supplied by unit historian). Official history gives establishment 1 June; official lineage gives formal authorization 1 July. Both retained as distinct milestones.",
+      "source_status": "official sources checked; archival context supplied by unit historian",
+      "date_precision": "day",
+      "end_date": "1954-06-01",
+      "display_note": "On This Date",
+      "graphic": "tecumseh",
+      "related_records": [
+        "VP-U77-001",
+        "VP-U77-003",
+        "VP14-006"
+      ]
+    },
+    {
+      "id": "VP-U77-003",
+      "date": "1959-03-04",
+      "month_day": "03-04",
+      "year": "1959",
+      "title": "VC 924 Naval Reserve Squadron pays off",
+      "fact": "VC 924 Naval Reserve Squadron disbands in Calgary as the Royal Canadian Navy reorganizes its reserve aviation capability. Its closure ends nearly five years of naval flying training associated with HMCS Tecumseh.\n\nEstablished in June 1954, VC 924 was the youngest of five Naval Reserve air squadrons. Its Harvard aircraft provided flying instruction at the Calgary Flying Club, while sailors at Tecumseh trained in aircraft maintenance. The squadron earned the Naval Reserve Flying Award in 1955, demonstrating the proficiency of its members.\n\nThe official history of Canadian naval aviation identifies the reorganization of reserve aviation as the reason VC 924 and its Quebec City counterpart, VC 923, were no longer required. The official squadron lineage confirms the Calgary squadron's disbandment on 4 March 1959.\n\nAlthough its operational life was brief, VC 924 remains a distinctive part of Tecumseh's heritage. Its existence reflects the wide range of skills cultivated by the Naval Reserve and the importance of Calgary's aviation community to Canada's military flying tradition.",
+      "category": "historical feature",
+      "priority": "4",
+      "collections": [
+        "Canadian military history",
+        "HMCS Tecumseh"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/content/dam/themes/defence/caf/militaryhistory/dhh/official/book-1965-naval-aviation-en.pdf#page=71"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/official-military-history-lineages/lineages/list-flying-squadrons/924-squadron.html"
+        }
+      ],
+      "review_status": "v1.4.77 editorial addition",
+      "research_notes": "Disbandment date confirmed by official lineage and 1965 official history. January 1957 HMCS Tecumseh unit magazine, “Reserve Squadron VC924” (archival page supplied by unit historian).",
+      "source_status": "official sources checked; archival context supplied by unit historian",
+      "date_precision": "day",
+      "end_date": "1959-03-04",
+      "display_note": "On This Date",
+      "graphic": "tecumseh",
+      "related_records": [
+        "VP-U77-001",
+        "VP-U77-002"
+      ]
     }
   ],
-  "editorial_revision": "v1.4.76 — calendar placement of five year-only records",
-  "editorial_note": "Consolidated Armistice; expanded and added historical features; corrected Algonquin honours and Bruse date; retained Cape Scott baseline date pending verification. Dedicated Pickle graphic assigned to six dispatch voyage and Trafalgar Way records. Five previously unindexed records assigned calendar dates; two placements are editorial approximations.",
+  "editorial_revision": "v1.4.77 — military aviation training and VC 924",
+  "editorial_note": "Consolidated Armistice; expanded and added historical features; corrected Algonquin honours and Bruse date; retained Cape Scott baseline date pending verification. Dedicated Pickle graphic assigned to six dispatch voyage and Trafalgar Way records. Five previously unindexed records assigned calendar dates; two placements are editorial approximations. Added three linked aviation history cards, including two Tecumseh squadron entries.",
   "graphic_revision": "Seven-category graphic audit; Naval Service separated from Ships; Tecumseh restricted to unit-specific history. Pickle is a special-purpose graphic, not a browse category. Personnel birth, service and remembrance records restored to personnel-remembrance where previously assigned Tecumseh."
 }
