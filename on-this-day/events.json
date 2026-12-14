@@ -1,5 +1,5 @@
 {
-  "version": "1.4.69",
+  "version": "1.4.70",
   "publication_status": "educational editorial edition — all 366 calendar dates covered",
   "days": {
     "01-01": [
@@ -3391,7 +3391,7 @@
       "date_precision": "day",
       "end_date": "1900-04-20",
       "display_note": "On This Date",
-      "graphic": "maritime-heritage"
+      "graphic": "victoria-cross"
     },
     {
       "id": "VP14-BIO-B054",
@@ -26005,7 +26005,7 @@
       "date_precision": "day",
       "end_date": "1945-08-09",
       "display_note": "On This Date",
-      "graphic": "tecumseh",
+      "graphic": "victoria-cross",
       "related_records": [
         "VP-0065",
         "VP-1202",
@@ -39516,7 +39516,7 @@
       "year": "1918",
       "title": "Corporal Joseph Thomas Kaeble — Victoria Cross action",
       "fact": "Corporal Joseph Thomas Kaeble — 22nd Battalion, CEF. On 8 June 1918, he defends his position against a German raid despite repeated wounds. He dies of his injuries the following day and receives the Victoria Cross posthumously.",
-      "graphic": "military-operations",
+      "graphic": "victoria-cross",
       "category": "military history",
       "priority": "8",
       "collections": [
@@ -40154,7 +40154,7 @@
       "date_precision": "day",
       "end_date": "1857-11-16",
       "display_note": "On This Date",
-      "graphic": "military-operations",
+      "graphic": "victoria-cross",
       "related_records": [
         "VP-1200"
       ]
@@ -40309,7 +40309,7 @@
       "date_precision": "day",
       "end_date": "1944-06-12",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "victoria-cross"
     },
     {
       "id": "VP-U64-005",
@@ -40712,7 +40712,7 @@
       "date_precision": "day",
       "end_date": "1900-07-05",
       "display_note": "On This Date",
-      "graphic": "military-operations",
+      "graphic": "victoria-cross",
       "related_records": []
     },
     {
@@ -40743,7 +40743,7 @@
       "date_precision": "day",
       "end_date": "1900-11-07",
       "display_note": "On This Date",
-      "graphic": "military-operations",
+      "graphic": "victoria-cross",
       "related_records": []
     },
     {
@@ -40774,7 +40774,7 @@
       "date_precision": "day",
       "end_date": "1915-04-23",
       "display_note": "On This Date",
-      "graphic": "military-operations",
+      "graphic": "victoria-cross",
       "related_records": []
     },
     {
@@ -40805,7 +40805,7 @@
       "date_precision": "day",
       "end_date": "1915-04-24",
       "display_note": "On This Date",
-      "graphic": "military-operations",
+      "graphic": "victoria-cross",
       "related_records": []
     },
     {
@@ -40836,7 +40836,7 @@
       "date_precision": "day",
       "end_date": "1915-04-25",
       "display_note": "On This Date",
-      "graphic": "military-operations",
+      "graphic": "victoria-cross",
       "related_records": []
     },
     {
@@ -40867,7 +40867,7 @@
       "date_precision": "day",
       "end_date": "1915-06-15",
       "display_note": "On This Date",
-      "graphic": "military-operations",
+      "graphic": "victoria-cross",
       "related_records": []
     },
     {
@@ -40898,7 +40898,7 @@
       "date_precision": "day",
       "end_date": "1916-09-09",
       "display_note": "On This Date",
-      "graphic": "military-operations",
+      "graphic": "victoria-cross",
       "related_records": []
     },
     {
@@ -40929,7 +40929,7 @@
       "date_precision": "day",
       "end_date": "1916-09-16",
       "display_note": "On This Date",
-      "graphic": "military-operations",
+      "graphic": "victoria-cross",
       "related_records": []
     },
     {
@@ -40960,7 +40960,7 @@
       "date_precision": "day",
       "end_date": "1916-10-08",
       "display_note": "On This Date",
-      "graphic": "military-operations",
+      "graphic": "victoria-cross",
       "related_records": []
     },
     {
@@ -40991,7 +40991,7 @@
       "date_precision": "day",
       "end_date": "1917-03-27",
       "display_note": "On This Date",
-      "graphic": "military-operations",
+      "graphic": "victoria-cross",
       "related_records": []
     },
     {
@@ -41022,7 +41022,7 @@
       "date_precision": "day",
       "end_date": "1917-04-09",
       "display_note": "On This Date",
-      "graphic": "military-operations",
+      "graphic": "victoria-cross",
       "related_records": []
     },
     {
@@ -41053,7 +41053,7 @@
       "date_precision": "day",
       "end_date": "1917-04-10",
       "display_note": "On This Date",
-      "graphic": "military-operations",
+      "graphic": "victoria-cross",
       "related_records": []
     },
     {
@@ -41084,7 +41084,7 @@
       "date_precision": "day",
       "end_date": "1917-05-03",
       "display_note": "On This Date",
-      "graphic": "military-operations",
+      "graphic": "victoria-cross",
       "related_records": []
     },
     {
@@ -41115,7 +41115,7 @@
       "date_precision": "day",
       "end_date": "1917-06-02",
       "display_note": "On This Date",
-      "graphic": "military-operations",
+      "graphic": "victoria-cross",
       "related_records": []
     },
     {
@@ -41146,7 +41146,7 @@
       "date_precision": "day",
       "end_date": "1917-08-15",
       "display_note": "On This Date",
-      "graphic": "military-operations",
+      "graphic": "victoria-cross",
       "related_records": []
     },
     {
@@ -41177,7 +41177,7 @@
       "date_precision": "day",
       "end_date": "1917-08-16",
       "display_note": "On This Date",
-      "graphic": "military-operations",
+      "graphic": "victoria-cross",
       "related_records": []
     },
     {
@@ -41208,7 +41208,7 @@
       "date_precision": "day",
       "end_date": "1917-08-18",
       "display_note": "On This Date",
-      "graphic": "military-operations",
+      "graphic": "victoria-cross",
       "related_records": []
     },
     {
@@ -41239,7 +41239,7 @@
       "date_precision": "day",
       "end_date": "1917-08-21",
       "display_note": "On This Date",
-      "graphic": "military-operations",
+      "graphic": "victoria-cross",
       "related_records": []
     },
     {
@@ -41270,7 +41270,7 @@
       "date_precision": "day",
       "end_date": "1917-08-22",
       "display_note": "On This Date",
-      "graphic": "military-operations",
+      "graphic": "victoria-cross",
       "related_records": []
     },
     {
@@ -41301,7 +41301,7 @@
       "date_precision": "day",
       "end_date": "1917-10-26",
       "display_note": "On This Date",
-      "graphic": "military-operations",
+      "graphic": "victoria-cross",
       "related_records": []
     },
     {
@@ -41332,7 +41332,7 @@
       "date_precision": "day",
       "end_date": "1917-10-30",
       "display_note": "On This Date",
-      "graphic": "military-operations",
+      "graphic": "victoria-cross",
       "related_records": []
     },
     {
@@ -41363,7 +41363,7 @@
       "date_precision": "day",
       "end_date": "1917-11-06",
       "display_note": "On This Date",
-      "graphic": "military-operations",
+      "graphic": "victoria-cross",
       "related_records": []
     },
     {
@@ -41394,7 +41394,7 @@
       "date_precision": "day",
       "end_date": "1917-11-20",
       "display_note": "On This Date",
-      "graphic": "military-operations",
+      "graphic": "victoria-cross",
       "related_records": []
     },
     {
@@ -41425,7 +41425,7 @@
       "date_precision": "day",
       "end_date": "1918-03-30",
       "display_note": "On This Date",
-      "graphic": "military-operations",
+      "graphic": "victoria-cross",
       "related_records": []
     },
     {
@@ -41456,7 +41456,7 @@
       "date_precision": "day",
       "end_date": "1918-04-27",
       "display_note": "On This Date",
-      "graphic": "military-operations",
+      "graphic": "victoria-cross",
       "related_records": []
     },
     {
@@ -41487,7 +41487,7 @@
       "date_precision": "day",
       "end_date": "1918-08-08",
       "display_note": "On This Date",
-      "graphic": "military-operations",
+      "graphic": "victoria-cross",
       "related_records": []
     },
     {
@@ -41518,7 +41518,7 @@
       "date_precision": "day",
       "end_date": "1918-08-09",
       "display_note": "On This Date",
-      "graphic": "military-operations",
+      "graphic": "victoria-cross",
       "related_records": []
     },
     {
@@ -41549,7 +41549,7 @@
       "date_precision": "day",
       "end_date": "1918-08-12",
       "display_note": "On This Date",
-      "graphic": "military-operations",
+      "graphic": "victoria-cross",
       "related_records": []
     },
     {
@@ -41580,7 +41580,7 @@
       "date_precision": "day",
       "end_date": "1918-08-26",
       "display_note": "On This Date",
-      "graphic": "military-operations",
+      "graphic": "victoria-cross",
       "related_records": []
     },
     {
@@ -41611,7 +41611,7 @@
       "date_precision": "day",
       "end_date": "1918-08-27",
       "display_note": "On This Date",
-      "graphic": "military-operations",
+      "graphic": "victoria-cross",
       "related_records": []
     },
     {
@@ -41642,7 +41642,7 @@
       "date_precision": "day",
       "end_date": "1918-09-01",
       "display_note": "On This Date",
-      "graphic": "military-operations",
+      "graphic": "victoria-cross",
       "related_records": []
     },
     {
@@ -41673,7 +41673,7 @@
       "date_precision": "day",
       "end_date": "1918-09-02",
       "display_note": "On This Date",
-      "graphic": "military-operations",
+      "graphic": "victoria-cross",
       "related_records": []
     },
     {
@@ -41704,7 +41704,7 @@
       "date_precision": "day",
       "end_date": "1918-09-02",
       "display_note": "On This Date",
-      "graphic": "military-operations",
+      "graphic": "victoria-cross",
       "related_records": []
     },
     {
@@ -41735,7 +41735,7 @@
       "date_precision": "day",
       "end_date": "1918-09-27",
       "display_note": "On This Date",
-      "graphic": "military-operations",
+      "graphic": "victoria-cross",
       "related_records": [
         "VP-0851"
       ]
@@ -41768,7 +41768,7 @@
       "date_precision": "day",
       "end_date": "1918-09-28",
       "display_note": "On This Date",
-      "graphic": "military-operations",
+      "graphic": "victoria-cross",
       "related_records": [
         "VP-0851"
       ]
@@ -41801,7 +41801,7 @@
       "date_precision": "day",
       "end_date": "1918-09-29",
       "display_note": "On This Date",
-      "graphic": "military-operations",
+      "graphic": "victoria-cross",
       "related_records": [
         "VP-0851"
       ]
@@ -41834,7 +41834,7 @@
       "date_precision": "day",
       "end_date": "1918-10-01",
       "display_note": "On This Date",
-      "graphic": "military-operations",
+      "graphic": "victoria-cross",
       "related_records": [
         "VP-0851"
       ]
@@ -41867,7 +41867,7 @@
       "date_precision": "day",
       "end_date": "1918-10-08",
       "display_note": "On This Date",
-      "graphic": "military-operations",
+      "graphic": "victoria-cross",
       "related_records": []
     },
     {
@@ -41898,7 +41898,7 @@
       "date_precision": "day",
       "end_date": "1918-10-11",
       "display_note": "On This Date",
-      "graphic": "military-operations",
+      "graphic": "victoria-cross",
       "related_records": []
     },
     {
@@ -41929,7 +41929,7 @@
       "date_precision": "day",
       "end_date": "1918-10-14",
       "display_note": "On This Date",
-      "graphic": "military-operations",
+      "graphic": "victoria-cross",
       "related_records": []
     },
     {
@@ -41960,7 +41960,7 @@
       "date_precision": "day",
       "end_date": "1918-10-27",
       "display_note": "On This Date",
-      "graphic": "military-operations",
+      "graphic": "victoria-cross",
       "related_records": []
     },
     {
@@ -41991,7 +41991,7 @@
       "date_precision": "day",
       "end_date": "1918-11-01",
       "display_note": "On This Date",
-      "graphic": "military-operations",
+      "graphic": "victoria-cross",
       "related_records": []
     },
     {
@@ -42022,7 +42022,7 @@
       "date_precision": "day",
       "end_date": "1941-12-19",
       "display_note": "On This Date",
-      "graphic": "military-operations",
+      "graphic": "victoria-cross",
       "related_records": []
     },
     {
@@ -42053,7 +42053,7 @@
       "date_precision": "day",
       "end_date": "1942-08-19",
       "display_note": "On This Date",
-      "graphic": "military-operations",
+      "graphic": "victoria-cross",
       "related_records": []
     },
     {
@@ -42084,7 +42084,7 @@
       "date_precision": "day",
       "end_date": "1943-12-14",
       "display_note": "On This Date",
-      "graphic": "military-operations",
+      "graphic": "victoria-cross",
       "related_records": []
     },
     {
@@ -42115,7 +42115,7 @@
       "date_precision": "day",
       "end_date": "1944-05-24",
       "display_note": "On This Date",
-      "graphic": "military-operations",
+      "graphic": "victoria-cross",
       "related_records": []
     },
     {
@@ -42146,7 +42146,7 @@
       "date_precision": "day",
       "end_date": "1944-06-24",
       "display_note": "On This Date",
-      "graphic": "military-operations",
+      "graphic": "victoria-cross",
       "related_records": []
     },
     {
@@ -42177,7 +42177,7 @@
       "date_precision": "day",
       "end_date": "1944-08-18",
       "display_note": "On This Date",
-      "graphic": "military-operations",
+      "graphic": "victoria-cross",
       "related_records": []
     },
     {
@@ -42208,7 +42208,7 @@
       "date_precision": "day",
       "end_date": "1944-10-21",
       "display_note": "On This Date",
-      "graphic": "military-operations",
+      "graphic": "victoria-cross",
       "related_records": []
     },
     {
@@ -42239,7 +42239,7 @@
       "date_precision": "day",
       "end_date": "1945-02-25",
       "display_note": "On This Date",
-      "graphic": "military-operations",
+      "graphic": "victoria-cross",
       "related_records": []
     },
     {
@@ -42270,7 +42270,7 @@
       "date_precision": "day",
       "end_date": "1945-03-01",
       "display_note": "On This Date",
-      "graphic": "military-operations",
+      "graphic": "victoria-cross",
       "related_records": []
     },
     {
@@ -42301,7 +42301,7 @@
       "date_precision": "day",
       "end_date": "1945-03-24",
       "display_note": "On This Date",
-      "graphic": "military-operations",
+      "graphic": "victoria-cross",
       "related_records": []
     },
     {
@@ -42337,5 +42337,5 @@
   ],
   "editorial_revision": "v1.4.69 Victoria Cross roster coverage",
   "editorial_note": "All 81 official Canadian military VC recipients represented; grouped supplemental cards and selected features. Individual citation verification remains outstanding. Existing graphics retained.",
-  "graphic_revision": "v1.4.11: apply approved chronological cutoff (pre-1900 = maritime heritage), institutional Naval Reserve precursor precedence after 1900, and operations versus ship facts. Robert Hampton Gray VC graphic remains a future optional addition; no facts or dates modified. v1.4.12 classification correction: five Mill Cove and Aldergrove records assigned Ships & Naval Service (naval history / ships-naval-service); historical content unchanged. v1.4.34 consolidates operations under military-operations, including Canadian-connected combat, peacekeeping, deployments and domestic operations."
+  "graphic_revision": "v1.4.70: Victoria Cross graphic assigned only to dedicated action records; other graphics retained."
 }
