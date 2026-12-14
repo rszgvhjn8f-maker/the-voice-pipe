@@ -1,5 +1,5 @@
 {
-  "version": "1.4.65",
+  "version": "1.4.66",
   "publication_status": "educational editorial edition — all 366 calendar dates covered",
   "days": {
     "01-01": [
@@ -753,7 +753,8 @@
     "06-01": [
       "VP-U24-066",
       "VP-1063",
-      "VP-U1-003"
+      "VP-U1-003",
+      "VP-U66-001"
     ],
     "06-02": [
       "VP-0841",
@@ -1114,7 +1115,6 @@
       "VP-1183"
     ],
     "07-29": [
-      "VP-0499",
       "VP14-BIO-B005",
       "VP-1194",
       "VP-0500",
@@ -3697,7 +3697,7 @@
       "title": "HMCS Rainbow commissions",
       "fact": "HMCS Rainbow, an Apollo-class protected cruiser built for the Royal Navy and completed in 1893, commissions at Portsmouth on 4 August 1910 as the first warship of the Canadian Naval Service. Purchased to establish a Pacific naval presence, she complements the larger HMCS Niobe on the Atlantic coast. Her passage around South America brings her to Esquimalt on 7 November. See 18 May 1914 for her connection to the origins of the Naval Reserve. Rainbow is withdrawn from seagoing service in 1917 and serves as a depot ship until 1920.",
       "category": "ship lifecycle",
-      "priority": "2",
+      "priority": "8",
       "collections": [
         "RCN"
       ],
@@ -3712,7 +3712,7 @@
           "url": "https://www.canada.ca/en/navy/services/history/ships-histories/rainbow.html"
         }
       ],
-      "review_status": "v1.4.63 editorial revision",
+      "review_status": "v1.4.66 editorial revision",
       "research_notes": "Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material.",
       "source_status": "source-derived; review required",
       "date_precision": "day",
@@ -4085,34 +4085,6 @@
       "graphic": "tecumseh"
     },
     {
-      "id": "VP-0499",
-      "date": "1914-07-29",
-      "month_day": "07-29",
-      "year": "1914",
-      "title": "Canada receives warning of possible war in Europe",
-      "fact": "A warning telegram is received by Canada outlining a situation of possible war between Britain and Germany.",
-      "category": "naval history",
-      "priority": "4",
-      "collections": [
-        "RCN"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "file": "07-July-RCN-Historical-Events.pdf",
-          "page": 4
-        }
-      ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
-      "source_status": "source-derived; review required",
-      "date_precision": "day",
-      "end_date": "1914-07-29",
-      "display_note": "On This Date",
-      "graphic": "maritime-heritage"
-    },
-    {
       "id": "VP-0510",
       "date": "1914-08-01",
       "month_day": "08-01",
@@ -4174,9 +4146,9 @@
       "month_day": "08-04",
       "year": "1914",
       "title": "Canada enters the First World War",
-      "fact": "Britain declares war on Germany after the invasion of Belgium, bringing Canada into the war as part of the British Empire. On the Pacific coast, HMCS Rainbow puts to sea and personnel at Esquimalt prepare the shore defences.",
+      "fact": "On 4 August 1914, Britain declares war on Germany following the invasion of neutral Belgium, bringing Canada into a conflict that will transform its armed forces, society and international standing.\n\nThe assassination of Archduke Franz Ferdinand at Sarajevo on 28 June had triggered a diplomatic crisis. Competing alliances, imperial rivalries and military mobilizations turned a regional dispute into a European war that eventually spread across the world.\n\n**Canada goes to war**\n\nAs a self-governing Dominion within the British Empire, Canada entered the war automatically when Britain declared war. The Canadian government nevertheless determined the scale and nature of its contribution. Prime Minister Sir Robert Borden committed Canada to the Allied cause.\n\nA warning received on 29 July had already prompted preparations to protect ports, communications facilities and other strategic infrastructure. Canada faced the challenge of mobilizing its small peacetime armed forces.\n\n**The Royal Canadian Navy**\n\nEstablished just four years earlier, the Navy possessed two aging cruisers, HMCS Rainbow and HMCS Niobe. Rainbow, commanded by Walter Hose, was dispatched from Esquimalt to assist British naval forces in the Pacific. Niobe was prepared for operational service at Halifax.\n\nConcern over the vulnerability of British Columbia prompted Premier Sir Richard McBride to arrange the purchase of two submarines from a Seattle shipyard. They arrived in Canadian waters on 5 August and entered service as CC-1 and CC-2.\n\nThe recently established Royal Naval Canadian Volunteer Reserve provided a foundation for expansion. Canadians undertook coastal patrols, maritime communications, minesweeping, convoy protection and overseas naval service. The growing submarine threat eventually required a substantial auxiliary patrol fleet, and the experience gained in protecting merchant shipping would prove valuable in the next world war.\n\n**Canada’s military contribution**\n\nThe government mobilized volunteers at Valcartier, Quebec. In October 1914, more than 30,000 members of the first Canadian contingent departed for Britain. The Canadian Expeditionary Force eventually developed into a four-division Canadian Corps, which fought at Ypres, the Somme, Vimy Ridge, Hill 70, Passchendaele and during the Hundred Days offensive of 1918.\n\nThousands of Canadians also served in British flying services, gaining experience that helped lay the foundations of Canadian military aviation. Calgary became an important recruitment and training centre, with local militia units contributing personnel for overseas service.\n\nAt home, civilians supported the war through industry, agriculture, fundraising and voluntary service. Women took on new responsibilities in the wartime economy, and military nursing sisters served overseas. The war also exposed deep divisions over conscription and the treatment of people classified as enemy aliens.\n\n**The legacy**\n\nApproximately 620,000 people served in the Canadian Expeditionary Force. More than 66,000 Canadians died and over 170,000 were wounded. Canada’s separate signature on the Treaty of Versailles and membership in the League of Nations marked steps towards greater national autonomy.\n\nFor the Navy, the war demonstrated the importance of maritime defence and trained reservists. Despite severe postwar reductions, these lessons helped shape the nationwide naval reserve organization established in 1923, including the Calgary Half-Company from which HMCS Tecumseh traces its origins.\n\nThe war’s legacy remains visible in Canadian communities, military traditions and the annual observance of Remembrance Day.",
       "category": "naval history",
-      "priority": "4",
+      "priority": "1",
       "collections": [
         "RCN",
         "Canadian military history"
@@ -4192,13 +4164,13 @@
           "url": "https://www.canada.ca/en/services/defence/caf/militaryhistory/military-history-heritage/timelines-military-history.html"
         }
       ],
-      "review_status": "v1.4.28 — duplicate consolidated",
+      "review_status": "v1.4.66 editorial revision",
       "research_notes": "",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1914-08-04",
       "display_note": "On This Date",
-      "graphic": "maritime-heritage"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0517",
@@ -9781,7 +9753,7 @@
       "month_day": "07-25",
       "year": "1940",
       "title": "HMCS Reindeer (S08/Z08) commissions",
-      "fact": "HMCS Reindeer (S08/Z08) commissions on 25 July 1940. She was employed there on A/S training with RN submarines until the end of the war, except for a stint at Saint John, N.B., during the first half of 1944. She was paid off on 20 July 1945.",
+      "fact": "HMCS Reindeer (S08/Z08), a converted American yacht formerly named Mascotte, commissions at Halifax on 25 July 1940. She undertook coastal patrol and escort duties before joining HMCS Cornwallis for training in December 1942. After the establishment moved to Digby in 1943, she supported anti-submarine training, apart from a period at Saint John in 1944. She was paid off at Sydney on 20 July 1945 and sold later that year. Battle Honours: {Atlantic 1940}.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -9794,7 +9766,7 @@
           "url": "https://readyayeready.com/ships/shipview.php?id=1351"
         }
       ],
-      "review_status": "added from named-ship lifecycle audit",
+      "review_status": "v1.4.66 editorial revision",
       "research_notes": "Added in the full named HMC ships lifecycle audit. Separate same-name hulls and documented recommissionings are recorded independently; earlier Royal Navy service dates are excluded when they precede RCN service.",
       "source_status": "source documented",
       "date_precision": "day",
@@ -13913,7 +13885,7 @@
       "month_day": "07-31",
       "year": "1942",
       "title": "Women’s Royal Canadian Naval Service established",
-      "fact": "The WRCNS is established and recruiting begins in Calgary. Wren recruits undertake basic training at HMCS Conestoga.",
+      "fact": "On 31 July 1942, Canada establishes the Women’s Royal Canadian Naval Service (WRCNS). Recruiting extends across the country, including Calgary, opening a new chapter in Canadian naval history.\n\nWartime expansion and personnel shortages had prompted the Navy to establish a women’s service modelled on Britain’s Women's Royal Naval Service. Its members became affectionately known as Wrens. They initially filled shore-based support positions, releasing men for operational service at sea.\n\nTheir duties expanded to include wireless communications, cryptography, intelligence, operational plotting, radar and technical support. By the end of the war, women were employed in 49 naval trades.\n\nBasic training began at Galt, Ontario, in 1942. The establishment, initially known as HMCS Bytown II, commissioned as HMCS Conestoga on 1 June 1943. Recruits completed three weeks of naval instruction before undertaking specialist training. Lieutenant-Commander Isabel Macneill commanded Conestoga, while Captain Adelaide Sinclair became the first Canadian director of the WRCNS.\n\nMore than 6,500 women served during the war. Their work at naval establishments in Canada and overseas contributed to the Battle of the Atlantic and the wider Allied war effort.\n\nConestoga was paid off in March 1945, and the WRCNS was disbanded in August 1946. In 1951, women were admitted to the Royal Canadian Navy (Reserve), and many former Wrens returned to uniform. Opportunities subsequently expanded to Regular Force service and operational duties at sea.\n\nThe wartime Wrens established a tradition of women’s naval service that continues at HMCS Tecumseh and throughout the Royal Canadian Navy. Their achievements helped lay the foundations for the integrated naval service of today.",
       "category": "institutional history",
       "priority": "1",
       "collections": [
@@ -13935,9 +13907,12 @@
         {
           "file": "07-July-RCN-Historical-Events.pdf",
           "page": 5
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/conestoga.html"
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.66 editorial revision",
       "research_notes": "",
       "source_status": "source-derived",
       "date_precision": "day",
@@ -22322,7 +22297,7 @@
       "month_day": "03-09",
       "year": "1945",
       "title": "HMCS Uganda approaches Sydney to join the British Pacific Fleet",
-      "fact": "On 9–10 March 1945, HMCS Uganda completes the final stage of her passage to Sydney, Australia, entering Sydney Harbour on 10 March. The cruiser joins the British Pacific Fleet and later takes part in operations against Japanese forces. The harbour arrival is documented on 10 March; this calendar entry retains the requested 9 March placement for the two-day passage.",
+      "fact": "On 9–10 March 1945, HMCS Uganda completes the final stage of her passage to Sydney, Australia, entering Sydney Harbour on 10 March. The cruiser joins the British Pacific Fleet and later takes part in operations against Japanese forces.",
       "category": "naval history",
       "priority": "2",
       "collections": [
@@ -22334,8 +22309,8 @@
           "url": "https://publications.gc.ca/collections/Collection/D12-7-9-10.pdf"
         }
       ],
-      "review_status": "editorially verified for v1.4.22",
-      "research_notes": "Conservative integration review, 2026-12-12; date qualifications preserved in narrative where necessary.",
+      "review_status": "v1.4.66 editorial revision",
+      "research_notes": "Conservative integration review, 2026-12-12; date qualifications preserved in narrative where necessary. The harbour arrival is documented on 10 March; this calendar entry retains the requested 9 March placement for the two-day passage.",
       "source_status": "verified against cited source",
       "date_precision": "day",
       "end_date": "1945-03-09",
@@ -25379,7 +25354,7 @@
       "month_day": "07-20",
       "year": "1945",
       "title": "HMCS Reindeer (S08/Z08) is paid off",
-      "fact": "HMCS Reindeer (S08/Z08) was paid off on 20 July 1945. She was commissioned into Canadian service on 25 July 1940. She was employed there on A/S training with RN submarines until the end of the war, except for a stint at Saint John, N.B., during the first half of 1944.",
+      "fact": "HMCS Reindeer (S08/Z08) pays off at Sydney on 20 July 1945 after wartime coastal defence and anti-submarine training service. The former civilian yacht had commissioned on 25 July 1940 and later served with HMCS Cornwallis. She was sold later in 1945. Battle Honours: {Atlantic 1940}.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -25392,7 +25367,7 @@
           "url": "https://readyayeready.com/ships/shipview.php?id=1351"
         }
       ],
-      "review_status": "added from named-ship lifecycle audit",
+      "review_status": "v1.4.66 editorial revision",
       "research_notes": "Added in the full named HMC ships lifecycle audit. Separate same-name hulls and documented recommissionings are recorded independently; earlier Royal Navy service dates are excluded when they precede RCN service.",
       "source_status": "source documented",
       "date_precision": "day",
@@ -31198,10 +31173,10 @@
       "date": "1953-07-27",
       "month_day": "07-27",
       "year": "1953",
-      "title": "Cease fire is declared in Korean conflict",
-      "fact": "The Korean Armistice halts large-scale fighting and establishes a demilitarized zone across the peninsula. Canadian troops and ships continue serving in the region after the ceasefire.",
+      "title": "Korean War armistice signed",
+      "fact": "On 27 July 1953, an armistice signed at Panmunjom ends large-scale fighting in the Korean War. The agreement establishes a demilitarized zone separating North and South Korea, but does not constitute a peace treaty.\n\nThe war had begun on 25 June 1950 when North Korean forces invaded South Korea. Canada joined the multinational United Nations response, contributing naval, land and air forces to the defence of South Korea.\n\n**Canada at sea**\n\nThe destroyers HMCS Cayuga, Athabaskan and Sioux departed Esquimalt on 5 July 1950. Eight Canadian destroyers ultimately served in Korean waters, including Crusader, Haida, Huron, Iroquois and Nootka. Their duties included escorting aircraft carriers, enforcing blockades, supporting forces ashore and disrupting enemy transport along the coast. Canadian ships became particularly associated with the interdiction of railway traffic, earning recognition as trainbusters.\n\n**Land and air operations**\n\nCanada raised a special force for service in Korea. The 25th Canadian Infantry Brigade subsequently served with Commonwealth formations. At Kapyong in April 1951, the 2nd Battalion, Princess Patricia’s Canadian Light Infantry helped withstand a major enemy offensive and received a United States Presidential Unit Citation. Canadian troops also fought at Hill 355 and other positions along the front.\n\nThe Royal Canadian Air Force contributed a vital trans-Pacific transport service through No. 426 Squadron. Canadian exchange pilots also flew combat missions with allied air forces. Together, the three services demonstrated Canada’s ability to sustain operations far from home in a multinational coalition.\n\n**After the armistice**\n\nCanadian personnel remained in Korea to support the ceasefire. Naval deployments continued until 1955, and the remaining Canadian military contingent withdrew in 1957. More than 26,000 Canadians served during the fighting, with thousands more serving after the armistice. The Korean War Book of Remembrance commemorates 516 Canadians who died in connection with the conflict.\n\nThe war established an important precedent for Canadian participation in collective security operations under the United Nations. It also accelerated the expansion of Canada’s armed forces during the early Cold War. The armistice remains a defining element of security on the Korean peninsula.",
       "category": "naval history",
-      "priority": "4",
+      "priority": "1",
       "collections": [
         "RCN"
       ],
@@ -31213,13 +31188,13 @@
           "page": 4
         }
       ],
-      "review_status": "v1.4.28 — narrative expanded",
+      "review_status": "v1.4.66 editorial revision",
       "research_notes": "",
       "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1953-07-27",
       "display_note": "On This Date",
-      "graphic": "maritime-heritage"
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0550",
@@ -33736,7 +33711,7 @@
       "month_day": "08-01",
       "year": "1959",
       "title": "Queen Elizabeth II presents her Colour to the RCN",
-      "fact": "Her Majesty Queen Elizabeth II presents her Colour to the Royal Canadian Navy in Halifax, Nova Scotia.",
+      "fact": "On 1 August 1959, Queen Elizabeth II presents her Colour to the Royal Canadian Navy in Halifax during her royal tour of Canada.\n\nThe Sovereign’s Colour is a ceremonial flag symbolizing the Navy’s allegiance to the Crown and its service to Canada. Unlike the naval ensign flown aboard warships, it is reserved for important ceremonial occasions and receives special honours.\n\nKing George V had granted the Navy the right to carry a Colour in 1925. King George VI presented the first King’s Colour in Victoria in May 1939, shortly before the Second World War. The 1959 presentation renewed that tradition following the Navy’s major wartime expansion and its contribution to the Battle of the Atlantic.\n\nChanges to Canada’s national flag and the unification of the armed forces subsequently led to redesigned Colours. Queen Elizabeth the Queen Mother presented a replacement in 1979, and Governor General Michaëlle Jean presented new Colours in 2009 ahead of the naval centennial.\n\nThe Sovereign’s Colour remains a tangible expression of the collective service and heritage of Canadian sailors.",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -33750,13 +33725,13 @@
           "page": 1
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.66 editorial revision",
       "research_notes": "",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1959-08-01",
       "display_note": "On This Date",
-      "graphic": "tecumseh"
+      "graphic": "maritime-heritage"
     },
     {
       "id": "VP-0139",
@@ -40450,9 +40425,40 @@
       "end_date": "2011-07-07",
       "display_note": "On This Date",
       "graphic": "military-operations"
+    },
+    {
+      "id": "VP-U66-001",
+      "date": "1943-06-01",
+      "month_day": "06-01",
+      "year": "1943",
+      "title": "HMCS Conestoga commissions",
+      "fact": "HMCS Conestoga commissions at Galt, Ontario, as the basic training establishment for the Women’s Royal Canadian Naval Service. Training had begun in 1942 at the former Grandview School for Girls, under the designation HMCS Bytown II.\n\nRecruits completed three weeks of naval instruction before moving to specialist training. Its commanding officer, Lieutenant-Commander Isabel Macneill, became the first woman to command a commissioned naval establishment in the British Commonwealth. She was appointed an Officer of the Order of the British Empire in 1944.\n\nMacneill later became a pioneering federal prison warden and was appointed to the Order of Canada in 1971. She died in 1990.\n\nConestoga was paid off on 31 March 1945, having introduced thousands of Canadian women to naval service.",
+      "category": "institutional history",
+      "priority": "4",
+      "collections": [
+        "RCN",
+        "Naval Reserve"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/conestoga.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/corporate/history-heritage/canadian-naval-heroes/isabel-macneill.html"
+        }
+      ],
+      "review_status": "v1.4.66 editorial addition",
+      "research_notes": "",
+      "source_status": "source-derived",
+      "date_precision": "day",
+      "end_date": "1943-06-01",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
     }
   ],
-  "editorial_revision": "v1.4.65",
-  "editorial_note": "Approved June–July narrative revisions and commemorative consolidation; independent source verification and comprehensive prose audit remain outstanding.",
+  "editorial_revision": "1.4.66",
+  "editorial_note": "July–August editorial updates and database-wide automated readability and integrity screening. Historical source and manual narrative verification remain ongoing.",
   "graphic_revision": "v1.4.11: apply approved chronological cutoff (pre-1900 = maritime heritage), institutional Naval Reserve precursor precedence after 1900, and operations versus ship facts. Robert Hampton Gray VC graphic remains a future optional addition; no facts or dates modified. v1.4.12 classification correction: five Mill Cove and Aldergrove records assigned Ships & Naval Service (naval history / ships-naval-service); historical content unchanged. v1.4.34 consolidates operations under military-operations, including Canadian-connected combat, peacekeeping, deployments and domestic operations."
 }
