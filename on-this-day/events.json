@@ -1,5 +1,5 @@
 {
-  "version": "1.4.62",
+  "version": "1.4.63",
   "publication_status": "educational editorial edition — all 366 calendar dates covered",
   "days": {
     "01-01": [
@@ -38,6 +38,7 @@
       "VP14-JAN09-01",
       "VP14-JAN09-04",
       "VP14-JAN09-02",
+      "VP-U63-008",
       "VP14-JAN09-03",
       "VP-U26-001"
     ],
@@ -56,7 +57,6 @@
     ],
     "01-13": [
       "VP-0233",
-      "VP-U1-015",
       "VP-1213",
       "VP14-BIO-BIM004"
     ],
@@ -521,8 +521,9 @@
       "VP14-BIO-B035"
     ],
     "04-21": [
-      "VP-0375",
-      "VP-U62-001"
+      "VP-U62-001",
+      "VP-U63-004",
+      "VP-0375"
     ],
     "04-22": [
       "VP-0840",
@@ -582,14 +583,13 @@
     ],
     "05-03": [
       "VP-0024",
-      "VP-0395",
-      "VP-1199",
       "VP14-BIO-B015",
-      "VP14-BIO-B041"
+      "VP14-BIO-B041",
+      "VP-0395",
+      "VP-1199"
     ],
     "05-04": [
       "VP-0199",
-      "VP-0396",
       "VP-0397",
       "VP-0398",
       "VP-0399",
@@ -602,7 +602,6 @@
     ],
     "05-06": [
       "VP-U23-014",
-      "VP-U23-015",
       "VP-U23-016",
       "VP-1169",
       "VP14-BIO-B029"
@@ -632,8 +631,8 @@
       "VP-0411"
     ],
     "05-11": [
-      "VP-0412",
       "VP-U1-024",
+      "VP-0412",
       "VP-0937",
       "VP-1178"
     ],
@@ -645,6 +644,9 @@
       "VP-0417"
     ],
     "05-13": [
+      "VP-U63-001",
+      "VP-U63-002",
+      "VP-U63-003",
       "VP-0418"
     ],
     "05-14": [
@@ -715,8 +717,7 @@
       "VP-0030",
       "VP-0440",
       "VP-0441",
-      "VP-0442",
-      "VP-U1-014"
+      "VP-0442"
     ],
     "05-26": [
       "VP14-004",
@@ -730,10 +731,10 @@
       "VP-1102"
     ],
     "05-28": [
+      "VP-U23-032",
       "VP-U23-029",
       "VP-U23-030",
       "VP-U23-031",
-      "VP-U23-032",
       "VP-1106"
     ],
     "05-29": [
@@ -943,6 +944,7 @@
       "VP-1123"
     ],
     "07-02": [
+      "VP-U63-014",
       "VP-0456",
       "VP-0457",
       "VP-0656",
@@ -1156,9 +1158,9 @@
       "VP-0994"
     ],
     "08-04": [
+      "VP-0515",
       "VP-0516",
       "VP-0517",
-      "VP-0515",
       "VP-1023",
       "VP-1099"
     ],
@@ -1168,6 +1170,7 @@
     ],
     "08-06": [
       "VP-0046",
+      "VP-U63-010",
       "VP-0521",
       "VP-0522",
       "VP-0523",
@@ -1224,8 +1227,8 @@
     ],
     "08-16": [
       "VP-0833",
-      "VP-0541",
-      "VP-U24-065"
+      "VP-U24-065",
+      "VP-0541"
     ],
     "08-17": [
       "VP-U24-036",
@@ -1276,8 +1279,9 @@
       "VP-0557"
     ],
     "08-25": [
-      "VP-0558",
-      "VP-U62-005"
+      "VP-U62-005",
+      "VP-U63-013",
+      "VP-0558"
     ],
     "08-26": [
       "VP-0559",
@@ -1339,8 +1343,9 @@
       "VP-0863"
     ],
     "09-06": [
-      "VP-0098",
       "VP-0099",
+      "VP-0122",
+      "VP-0098",
       "VP-0933",
       "VP-0989"
     ],
@@ -1394,7 +1399,6 @@
       "VP-1164"
     ],
     "09-16": [
-      "VP-0122",
       "VP-0123"
     ],
     "09-17": [
@@ -1560,6 +1564,7 @@
       "VP-1165"
     ],
     "10-14": [
+      "VP-U63-009",
       "VP-0595",
       "VP-0596",
       "VP-0597",
@@ -1588,28 +1593,30 @@
       "VP-0601"
     ],
     "10-19": [
+      "VP14-BIO-B023",
       "VP-0604",
       "VP-0602",
       "VP-0605",
-      "VP-0917",
-      "VP14-BIO-B023"
+      "VP-0917"
     ],
     "10-20": [
+      "VP-U63-006",
       "VP-0607"
     ],
     "10-21": [
+      "VP-U1-017",
       "VP-0609",
       "VP-0613",
       "VP-0610",
       "VP-0611",
       "VP-0614",
-      "VP-U1-017",
       "VP-0957",
       "VP-1132"
     ],
     "10-22": [
       "VP-0061",
       "VP-0062",
+      "VP-U63-005",
       "VP-0616",
       "VP-0617",
       "VP-0618",
@@ -1648,13 +1655,14 @@
       "VP-0626"
     ],
     "10-28": [
+      "VP14-BIO-BIM005",
+      "VP-U63-012",
       "VP-0629",
       "VP12-0834",
       "VP-0965",
       "VP-1004",
       "VP-1111",
-      "VP-1198",
-      "VP14-BIO-BIM005"
+      "VP-1198"
     ],
     "10-29": [
       "VP-0630",
@@ -1775,6 +1783,7 @@
       "VP-1021"
     ],
     "11-16": [
+      "VP-U63-011",
       "VP-0637",
       "VP-0695",
       "VP-1018",
@@ -1977,10 +1986,11 @@
       "VP-U21-003"
     ],
     "12-18": [
-      "VP-0742",
-      "VP-0318",
+      "VP14-BIO-B036",
       "VP-U1-026",
-      "VP14-BIO-B036"
+      "VP-U63-007",
+      "VP-0742",
+      "VP-0318"
     ],
     "12-19": [
       "VP-0165",
@@ -2202,8 +2212,8 @@
       "date": "1776-05-19",
       "month_day": "05-19",
       "year": "1776",
-      "title": "American garrison at the Cedars surrenders",
-      "fact": "During the American Revolutionary War, the American garrison at Les Cèdres west of Montreal surrenders to British-led forces supported by Canadian volunteers and Indigenous allies. The action contributes to the collapse of the American campaign in Quebec.",
+      "title": "American garrison at Les Cèdres surrenders",
+      "fact": "During the American Revolutionary War, the Continental Army occupies Montréal and establishes an outpost at Les Cèdres on the St. Lawrence River. Captain George Forster of the British 8th Regiment of Foot advances with Canadian volunteers and Indigenous allies. The American garrison surrenders on 19 May and a relief force is subsequently defeated. The action contributes to the collapse of the American campaign in Quebec and the withdrawal from Montréal in June. The battlefield is designated a national historic site in 1923.",
       "category": "military history",
       "priority": "2",
       "collections": [
@@ -2214,7 +2224,7 @@
           "url": "https://www.thecanadianencyclopedia.ca/en/article/american-revolution"
         }
       ],
-      "review_status": "v1.4.23 editorial integration",
+      "review_status": "v1.4.63 editorial revision",
       "research_notes": "confirmed",
       "source_status": "source supplied in research review; final audit",
       "date_precision": "day",
@@ -2513,7 +2523,7 @@
       "month_day": "08-16",
       "year": "1812",
       "title": "Surrender of Detroit",
-      "fact": "Isaac Brock and Tecumseh lead allied forces in securing the surrender of Detroit.",
+      "fact": "Isaac Brock and Tecumseh lead allied forces in securing the surrender of Detroit.\n\nProvincial Marine officer Frédérick Rolette is commemorated by HMCS Frédérick Rolette, commissioned 13 June 2025.",
       "category": "naval history",
       "priority": "2",
       "collections": [
@@ -2526,7 +2536,7 @@
           "url": "https://www.canada.ca/en/services/defence/caf/militaryhistory/military-history-heritage/timelines-military-history.html"
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.63 editorial revision",
       "research_notes": "",
       "source_status": "editorial addition; source review required",
       "date_precision": "day",
@@ -2566,10 +2576,10 @@
       "date": "1813-05-05",
       "month_day": "05-05",
       "year": "1813",
-      "title": "Fort Meigs",
-      "fact": "British, Canadian and Indigenous forces engage American troops near Fort Meigs.",
+      "title": "Battle of the Maumee at Fort Meigs",
+      "fact": "During the War of 1812, British regulars, Canadian militia and Indigenous warriors under Major-General Henry Procter and Shawnee leader Tecumseh besiege Fort Meigs on the Maumee River in present-day Ohio. American Major-General William Henry Harrison has established the fort as a base for recovering Detroit and invading Upper Canada.\n\nOn 5 May an American relief force from Kentucky arrives. Despite initial successes, a substantial part of the force is defeated and captured. Tecumseh intervenes to stop the killing of American prisoners, an episode remembered as evidence of his leadership and character.\n\nProcter cannot capture the fort and lifts the siege on 9 May. A second attempt in July also fails. The British defeat on Lake Erie in September undermines their position and leads to the Battle of the Thames on 5 October, where Tecumseh dies. The campaign illustrates the alliance between Britain and Indigenous nations seeking to preserve their lands and independence. See also 16 August 1812 and 5 October 1813.",
       "category": "military history",
-      "priority": "5",
+      "priority": "3",
       "collections": [
         "Canadian military history"
       ],
@@ -2580,7 +2590,7 @@
           "url": "https://www.canada.ca/en/services/defence/caf/militaryhistory/military-history-heritage/timelines-military-history.html"
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.63 editorial revision",
       "research_notes": "",
       "source_status": "editorial addition; source review required",
       "date_precision": "day",
@@ -3652,10 +3662,10 @@
       "date": "1910-05-04",
       "month_day": "05-04",
       "year": "1910",
-      "title": "Naval Service Act establishes Canadian navy",
-      "fact": "The Naval Service Act establishes Canada’s own naval service and provides for a naval college and reserves. The service acquires the cruisers Niobe and Rainbow in its first year and receives the Royal Canadian Navy name in 1911.",
+      "title": "Establishment of the Canadian Naval Service",
+      "fact": "The Naval Service Act receives Royal Assent, establishing Canada's own naval service. Until this time Canada has relied principally on the Royal Navy for maritime defence. The naval arms race between Britain and Germany prompts debate over Canada's contribution to imperial defence. Prime Minister Sir Wilfrid Laurier favours a Canadian-controlled navy rather than direct contributions to British warship construction.\n\nThe Act establishes the Department of the Naval Service under the Minister of Marine and Fisheries, provides for a deputy minister, a permanent force, a Naval Reserve Force, a Naval Volunteer Force and a naval college. Rear-Admiral Charles Kingsmill becomes the first Director of the Naval Service. Existing maritime functions including fisheries protection, hydrography and wireless communications are incorporated into the department.\n\nCanada acquires HMCS Rainbow and HMCS Niobe from the Royal Navy. Rainbow commissions on 4 August 1910 and Niobe on 6 September; they arrive at Esquimalt on 7 November and Halifax on 21 October respectively. The naval college opens in 1911, and King George V authorizes the Royal Canadian Navy designation that August.\n\nThe First World War exposes the limitations of the small fleet. Postwar reductions threaten its survival until Commodore Walter Hose proposes a nationwide reserve supported by a small permanent force in 1922. The RCNR and RCNVR are established in January 1923, including Calgary Half-Company, the predecessor of HMCS Tecumseh.\n\nThe Navy expands enormously during the Second World War, protects Allied shipping in the Battle of the Atlantic, and later serves in Korea, the Cold War and international operations. Following unification on 1 February 1968 it operates as Maritime Command; the Royal Canadian Navy designation is restored on 16 August 2011. May 4 remains the birthday of Canada's Navy.",
       "category": "institutional history",
-      "priority": "3",
+      "priority": "1",
       "collections": [
         "RCN"
       ],
@@ -3668,39 +3678,14 @@
         },
         {
           "url": "https://www.canada.ca/en/navy/services/history/research/naval-act-1910.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/niobe-day.html"
         }
       ],
-      "review_status": "v1.4.56 — editorial review",
+      "review_status": "v1.4.63 editorial revision",
       "research_notes": "",
       "source_status": "source documented",
-      "date_precision": "day",
-      "end_date": "1910-05-04",
-      "display_note": "On This Date",
-      "graphic": "maritime-heritage"
-    },
-    {
-      "id": "VP-0396",
-      "date": "1910-05-04",
-      "month_day": "05-04",
-      "year": "1910",
-      "title": "The Naval Service Bill receives Royal Assent",
-      "fact": "The Naval Service Bill receives Royal Assent. It creates a Department of the Naval Service under the Minister of Marine and Fisheries, who will be the minister of the Naval Service, and authorizes the appointment of a Deputy Minister. A Naval Reserve Force and a Naval Volunteer Force are authorized, with both forces liable for active service in an emergency.",
-      "category": "institutional history",
-      "priority": "3",
-      "collections": [
-        "RCN"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "file": "05-May-RCN-Historical-Events.pdf",
-          "page": 1
-        }
-      ],
-      "review_status": "v1.4.56 — editorial review",
-      "research_notes": "",
-      "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1910-05-04",
       "display_note": "On This Date",
@@ -3711,10 +3696,10 @@
       "date": "1910-08-04",
       "month_day": "08-04",
       "year": "1910",
-      "title": "HMCS Rainbow — commissioned",
-      "fact": "HMCS Rainbow, a light cruiser, commissions at Portsmouth on 4 August 1910 as the first warship of the Canadian Naval Service. She serves on Canada’s west coast before paying off on 1 June 1920.",
+      "title": "HMCS Rainbow commissions",
+      "fact": "HMCS Rainbow, an Apollo-class protected cruiser built for the Royal Navy and completed in 1893, commissions at Portsmouth on 4 August 1910 as the first warship of the Canadian Naval Service. Purchased to establish a Pacific naval presence, she complements the larger HMCS Niobe on the Atlantic coast. Her passage around South America brings her to Esquimalt on 7 November. See 18 May 1914 for her connection to the origins of the Naval Reserve. Rainbow is withdrawn from seagoing service in 1917 and serves as a depot ship until 1920.",
       "category": "ship lifecycle",
-      "priority": "8",
+      "priority": "2",
       "collections": [
         "RCN"
       ],
@@ -3729,7 +3714,7 @@
           "url": "https://www.canada.ca/en/navy/services/history/ships-histories/rainbow.html"
         }
       ],
-      "review_status": "editorially revised",
+      "review_status": "v1.4.63 editorial revision",
       "research_notes": "Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material.",
       "source_status": "source-derived; review required",
       "date_precision": "day",
@@ -3739,11 +3724,11 @@
     },
     {
       "id": "VP-0122",
-      "date": "1910-09-16",
-      "month_day": "09-16",
+      "date": "1910-09-06",
+      "month_day": "09-06",
       "year": "1910",
       "title": "HMCS Niobe commissions",
-      "fact": "HMCS Niobe, Canada’s first large warship, commissions into the Naval Service of Canada at Devonport on 16 September 1910. She arrives in Halifax the following month, helping establish the country’s new navy, and later serves as a depot ship until 31 May 1920.",
+      "fact": "HMCS Niobe, a Diadem-class protected cruiser, commissions at Devonport on 6 September 1910 under Commander W. B. MacDonald, RN. Built at Barrow-in-Furness for the Royal Navy and launched in 1897, she serves during the South African War and escorts the royal yacht HMS Ophir during the 1901 royal tour. Canada purchases her to establish an Atlantic naval presence under the Naval Service Act. Together with HMCS Rainbow, she forms the initial Canadian fleet. She arrives at Halifax on 21 October. See 31 May 1920 for her Canadian career.",
       "category": "ship history",
       "priority": "4",
       "collections": [
@@ -3755,13 +3740,16 @@
         {
           "file": "09-Sep-RCN-Historical-Events.pdf",
           "page": 4
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/niobe-day.html"
         }
       ],
-      "review_status": "editorially revised to lifecycle format",
-      "research_notes": "September–November lifecycle entry standardized to the established format; narrative retained or expanded from the project’s existing source material.",
+      "review_status": "v1.4.63 editorial revision",
+      "research_notes": "September–November lifecycle entry standardized to the established format; narrative retained or expanded from the project’s existing source material. Dedicated RCN Niobe Day history supports 6 September rather than ship profile’s 16 September.",
       "source_status": "source-derived; review required",
       "date_precision": "day",
-      "end_date": "1910-09-16",
+      "end_date": "1910-09-06",
       "display_note": "On This Date",
       "graphic": "ships-naval-service"
     },
@@ -3771,7 +3759,7 @@
       "month_day": "10-21",
       "year": "1910",
       "title": "HMCS Niobe arrives at Halifax",
-      "fact": "The cruiser HMCS Niobe arrives at Halifax, Nova Scotia on the day of the 105th anniversary of the Battle of Trafalgar.",
+      "fact": "The cruiser HMCS Niobe arrives at Halifax, Nova Scotia on the day of the 105th anniversary of the Battle of Trafalgar.\n\nHer arrival on Trafalgar Day establishes a Canadian naval presence at Halifax. See 6 September 1910 and 31 May 1920. The RCN commemorates 21 October as Niobe Day.",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -3785,7 +3773,7 @@
           "page": 3
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.63 editorial revision",
       "research_notes": "",
       "source_status": "source-derived; review required",
       "date_precision": "day",
@@ -3799,7 +3787,7 @@
       "month_day": "11-07",
       "year": "1910",
       "title": "HMCS Rainbow arrives at Esquimalt",
-      "fact": "The Apollo class cruiser HMCS Rainbow arrives at her home port of Esquimalt, British Columbia.",
+      "fact": "The Apollo class cruiser HMCS Rainbow arrives at her home port of Esquimalt, British Columbia.\n\nHer arrival establishes the new Canadian naval service on the Pacific coast. See 4 August 1910 and 18 May 1914.",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -3813,7 +3801,7 @@
           "page": 2
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.63 editorial revision",
       "research_notes": "",
       "source_status": "source-derived; review required",
       "date_precision": "day",
@@ -4075,9 +4063,9 @@
       "month_day": "05-18",
       "year": "1914",
       "title": "Royal Naval Canadian Volunteer Reserve established",
-      "fact": "The Royal Naval Canadian Volunteer Reserve (RNCVR) is established during the First World War, providing a means for Canadian volunteers to serve at sea and supplement the small permanent naval service.",
+      "fact": "The Government of Canada authorizes the Royal Naval Canadian Volunteer Reserve (RNCVR) before the outbreak of the First World War. Although the Naval Service Act of 1910 provides for volunteer reserves, implementation is slow. Commander Walter Hose, commanding HMCS Rainbow, encourages a volunteer force in Victoria in 1913, with instruction from Rainbow’s sailors.\n\nThe new reserve has an authorized strength of 1,200. Members undertake annual training and may serve with the Canadian or Royal Navy in wartime. At the outbreak of war, the small reserve helps bring Rainbow to operational readiness. An Overseas Division is established in 1916 to recruit Canadians for Royal Navy service, and thousands enrol during the war.\n\nThe RNCVR becomes inactive after demobilization. In January 1923 a new nationwide reserve organization is established, including the RCNVR and Calgary Half-Company, predecessor of HMCS Tecumseh. The RNCVR of 1914 and RCNVR of 1923 are distinct stages in the development of Canada’s citizen navy. See 4 May 1910, 19 April 1922 and 31 January 1923.",
       "category": "institutional history",
-      "priority": "3",
+      "priority": "2",
       "collections": [
         "RCN",
         "Naval Reserve"
@@ -4090,8 +4078,8 @@
           "page": 4
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
+      "review_status": "v1.4.63 editorial revision",
+      "research_notes": " No dedicated Naval Reserve graphic in current schema; retain existing Tecumseh graphic.",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1914-05-18",
@@ -5277,11 +5265,11 @@
     },
     {
       "id": "VP-0098",
-      "date": "1917-09-06",
+      "date": "1915-09-06",
       "month_day": "09-06",
-      "year": "1917",
+      "year": "1915",
       "title": "HMCS Niobe is paid off",
-      "fact": "HMCS Niobe, Canada’s first large warship, pays off from seagoing service on 6 September 1917. Commissioned into the Naval Service of Canada on 16 September 1910, she later serves as a depot ship in Britain and is finally paid off on 31 May 1920.",
+      "fact": "HMCS Niobe is withdrawn from seagoing service after returning to Halifax on 17 July 1915 with worn machinery. She becomes a depot ship, supporting the wartime naval establishment. See 31 May 1920 for her final retirement and career retrospective.",
       "category": "ship history",
       "priority": "4",
       "collections": [
@@ -5293,13 +5281,16 @@
         {
           "file": "09-Sep-RCN-Historical-Events.pdf",
           "page": 2
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/niobe-day.html"
         }
       ],
-      "review_status": "editorially revised to lifecycle format",
-      "research_notes": "September–November lifecycle entry standardized to the established format; narrative retained or expanded from the project’s existing source material.",
+      "review_status": "v1.4.63 editorial revision",
+      "research_notes": "September–November lifecycle entry standardized to the established format; narrative retained or expanded from the project’s existing source material. RCN Niobe Day history places paying off on 6 September 1915; individual ship profile gives 17 August 1915.",
       "source_status": "source-derived; review required",
       "date_precision": "day",
-      "end_date": "1917-09-06",
+      "end_date": "1915-09-06",
       "display_note": "On This Date",
       "graphic": "ships-naval-service"
     },
@@ -5429,7 +5420,7 @@
       "month_day": "11-02",
       "year": "1917",
       "title": "Robert Hampton Gray, VC DSC — birth",
-      "fact": "Born on 2 November 1917 in Trail, British Columbia, Robert Hampton Gray grew up in Nelson and studied at the Universities of Alberta and British Columbia. He died after his Corsair crashed into Onagawa Bay following an attack that sank the Japanese escort Amakusa on 9 August 1945.",
+      "fact": "Born on 2 November 1917 in Trail, British Columbia, Robert Hampton Gray grew up in Nelson and studied at the Universities of Alberta and British Columbia. He died after his Corsair crashed into Onagawa Bay following an attack that sank the Japanese escort Amakusa on 9 August 1945.\n\nHis namesake Arctic and Offshore Patrol Ship is HMCS Robert Hampton Gray (435).",
       "category": "birth",
       "priority": "1",
       "collections": [
@@ -5446,7 +5437,7 @@
           "profile": "/book-of-remembrance/profiles/017.html"
         }
       ],
-      "review_status": "Book of Remembrance biography audit — death date added",
+      "review_status": "v1.4.63 editorial revision",
       "research_notes": "Birth narrative closes with the death date and circumstances recorded in the linked memorial entry.",
       "source_status": "profile-derived; editorially expanded",
       "date_precision": "day",
@@ -6632,10 +6623,10 @@
       "date": "1920-05-31",
       "month_day": "05-31",
       "year": "1920",
-      "title": "HMCS Niobe is paid off.",
-      "fact": "HMCS Niobe, a Diadem-class protected cruiser, pays off on 31 May 1920 after serving as a depot ship at Halifax. Commissioned into Canadian service on 6 September 1910, she was badly damaged in the Halifax Explosion in 1917 and thereafter remained in harbour service.",
+      "title": "HMCS Niobe is paid off",
+      "fact": "HMCS Niobe, a Diadem-class protected cruiser and one of Canada’s first two warships, concludes her service as a depot ship at Halifax. Commissioned at Devonport on 6 September 1910, she arrives at Halifax on Trafalgar Day, 21 October.\n\nHer early Canadian career is interrupted by grounding off Cape Sable in July 1911. Repairs and reduced naval expenditure limit her activity until the outbreak of war. In 1914 she joins the Royal Navy’s 4th Cruiser Squadron, patrolling off New York for contraband. Worn machinery forces her return to Halifax in July 1915, never to put to sea again. As a depot ship she provides support to the growing wartime naval establishment.\n\nThe Halifax Explosion on 6 December 1917 wrecks her upperworks, but she continues harbour service until 1920. Sold for scrap, she is dismantled at Philadelphia in 1922. The RCN commemorates her arrival each 21 October as Niobe Day. Together with HMCS Rainbow, she represents the foundation of the modern Canadian Navy.",
       "category": "ship lifecycle",
-      "priority": "8",
+      "priority": "2",
       "collections": [
         "RCN"
       ],
@@ -6655,10 +6646,13 @@
         },
         {
           "url": "https://www.canada.ca/en/navy/services/history/ships-histories/niobe.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/niobe-day.html"
         }
       ],
-      "review_status": "editorially revised",
-      "research_notes": "Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material.",
+      "review_status": "v1.4.63 editorial revision",
+      "research_notes": "Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material. Final depot retirement day retained from existing record; official histories confirm year but not exact day.",
       "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1920-05-31",
@@ -8847,7 +8841,7 @@
       "month_day": "05-26",
       "year": "1939",
       "title": "Calgary sailors welcome the King and Queen",
-      "fact": "Sixty ratings of Calgary Division line the royal procession route opposite City Hall during the visit of King George VI and Queen Elizabeth.",
+      "fact": "Sixty ratings of Calgary Division, RCNVR, line the royal procession route opposite City Hall during the visit of King George VI and Queen Elizabeth. The six-week Royal Tour of 1939 is the first visit to Canada by a reigning monarch and affirms Canada’s relationship with the Crown at a time of growing international tension.\n\nMayor Andrew Davison welcomes the royal couple at City Hall. Calgary Division, established as Calgary Half-Company in 1923, is an established part of the city’s military community. Naval Reserve divisions participate in royal ceremonies across Canada. On 30 May the King presents the King’s Colour to the RCN in Victoria.\n\nLess than four months later Canada declares war on Germany. Calgary Division becomes an important recruiting and training establishment and receives the commissioned name HMCS Tecumseh in 1941. The royal visit is one of its last major peacetime ceremonial occasions before wartime expansion.",
       "category": "institutional history",
       "priority": "1",
       "collections": [
@@ -8862,8 +8856,8 @@
           "page": 9
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
+      "review_status": "v1.4.63 editorial revision",
+      "research_notes": " Turnout of 60 retained from existing unit record.",
       "source_status": "source-derived",
       "date_precision": "day",
       "end_date": "1939-05-26",
@@ -8875,10 +8869,10 @@
       "date": "1939-05-30",
       "month_day": "05-30",
       "year": "1939",
-      "title": "King George VI presents King’s Colours to the RCN",
-      "fact": "HM King George VI presents King’s Colours to the Royal Canadian Navy in Beacon Hill Park, Victoria, British Columbia.",
+      "title": "King George VI presents the King’s Colour to the RCN",
+      "fact": "King George VI presents the King’s Colour to the Royal Canadian Navy at Beacon Hill Park, Victoria, accompanied by Queen Elizabeth. The ceremony takes place during the first visit to Canada by a reigning monarch. Naval Reserve personnel participate in ceremonies across the country, including sixty Calgary ratings on 26 May.\n\nKing George V had authorized a Colour for the RCN in 1925, but financial and practical constraints delayed its presentation. Unlike a ship’s ensign, the Sovereign’s Colour is a consecrated ceremonial flag representing the service’s honour and loyalty to Sovereign and country. It receives special ceremonial honours and is paraded on significant occasions.\n\nWithin four months Canada is at war and the small peacetime Navy begins its extraordinary expansion. The tradition continues in the modern RCN. See 26 May 1939 and 1 August 1959.",
       "category": "naval history",
-      "priority": "4",
+      "priority": "2",
       "collections": [
         "RCN"
       ],
@@ -8888,15 +8882,18 @@
         {
           "file": "05-May-RCN-Historical-Events.pdf",
           "page": 6
+        },
+        {
+          "url": "https://www.canada.ca/en/services/defence/caf/military-identity-system/heritage-manual/chapter-5.html"
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.63 editorial revision",
       "research_notes": "",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1939-05-30",
       "display_note": "On This Date",
-      "graphic": "tecumseh"
+      "graphic": "maritime-heritage"
     },
     {
       "id": "VP-0559",
@@ -9316,7 +9313,7 @@
       "month_day": "10-19",
       "year": "1939",
       "title": "HMCS Assiniboine (D18 and later I18) commissions",
-      "fact": "HMCS Assiniboine (D18, later I18), a River-class destroyer, commissions on 19 October 1939. She serves on Atlantic convoy escort duty, including the sinking of U-210, and pays off on 8 August 1945. Battle Honours: {Atlantic 1939–44}.",
+      "fact": "HMCS Assiniboine (D18, later I18), a River-class destroyer, commissions on 19 October 1939. She serves on Atlantic convoy escort duty, including the sinking of U-210, and pays off on 8 August 1945. Battle Honours: {Atlantic 1939–44}.\n\nSee 6 August 1942 for the gallantry of Max Bernays and 3 May 2024 for the commissioning of his namesake ship.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -9330,7 +9327,7 @@
           "page": 3
         }
       ],
-      "review_status": "editorially revised to lifecycle format",
+      "review_status": "v1.4.63 editorial revision",
       "research_notes": "September–November lifecycle entry standardized to the established format; narrative retained or expanded from the project’s existing source material.",
       "source_status": "source-derived; review required",
       "date_precision": "day",
@@ -9575,8 +9572,8 @@
       "date": "1940-05-24",
       "month_day": "05-24",
       "year": "1940",
-      "title": "HMCS St. Laurent sails for the United Kingdom",
-      "fact": "The destroyers HMCS St. Laurent (H83), HMCS Restigouche (H00) and HMCS Skeena (D59 and later I59) sail from Halifax for the United Kingdom to reinforce the seaward defence.",
+      "title": "Canadian destroyers sail to reinforce British naval defences",
+      "fact": "The destroyers HMCS St. Laurent (H83), HMCS Restigouche (H00) and HMCS Skeena (I59) sail from Halifax to reinforce British naval defences as German forces advance through France and the Low Countries. HMCS Fraser proceeds independently from the Caribbean. The deployment represents a substantial commitment from Canada’s small destroyer fleet. Assigned to Western Approaches Command, the ships participate in evacuation operations from French ports. Fraser is lost in a collision with HMS Calcutta on 25 June. The deployment marks a transition from escort duties in Canadian waters to combat operations in European waters. See also 25 June 1940 and 26 June 2021, HMCS Harry DeWolf.",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -9590,7 +9587,7 @@
           "page": 5
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.63 editorial revision",
       "research_notes": "",
       "source_status": "source-derived; review required",
       "date_precision": "day",
@@ -18403,7 +18400,7 @@
       "month_day": "05-10",
       "year": "1944",
       "title": "HMCS Jonquière (K318) commissions",
-      "fact": "HMCS Jonquière (K318), a River-class frigate, commissions into the RCN on 10 May 1944. She joins the wartime escort fleet and pays off on 4 December 1945.",
+      "fact": "HMCS Jonquière (K318), a River-class frigate, commissions at Quebec City on 10 May 1944. Following work-ups in Bermuda, she joins Escort Group C-2 in August, conducting Atlantic convoy escort duties before transferring to Escort Group 26 at Londonderry for anti-submarine operations. She pays off on 4 December 1945 and recommissions as a modernized Prestonian-class ocean escort on 20 September 1954, serving until September 1966. Battle Honours: {Atlantic 1944}.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -18420,7 +18417,7 @@
           "url": "https://www.canada.ca/en/navy/services/history/ships-histories/jonquiere.html"
         }
       ],
-      "review_status": "editorially revised",
+      "review_status": "v1.4.63 editorial revision",
       "research_notes": "Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material.",
       "source_status": "source-derived; review required",
       "date_precision": "day",
@@ -26007,7 +26004,7 @@
       "month_day": "08-09",
       "year": "1945",
       "title": "Remembering Lieutenant Robert Hampton Gray, VC, DSC",
-      "fact": "Five years after enlisting in the Royal Canadian Naval Volunteer Reserve in Calgary, Lieutenant Robert Hampton Gray leads an attack on Japanese shipping in Onagawa Bay. Flying a Corsair from HMS Formidable, he presses home his attack despite heavy fire and hits the escort vessel Amakusa, which sinks. His aircraft crashes into the bay. Gray is awarded the Victoria Cross posthumously. His service links Calgary’s wartime reserve division to the Fleet Air Arm’s final operations in the Pacific, only days before Japan’s surrender is announced.",
+      "fact": "Five years after enlisting in the Royal Canadian Naval Volunteer Reserve in Calgary, Lieutenant Robert Hampton Gray leads an attack on Japanese shipping in Onagawa Bay. Flying a Corsair from HMS Formidable, he presses home his attack despite heavy fire and hits the escort vessel Amakusa, which sinks. His aircraft crashes into the bay. Gray is awarded the Victoria Cross posthumously. His service links Calgary’s wartime reserve division to the Fleet Air Arm’s final operations in the Pacific, only days before Japan’s surrender is announced.\n\nHis legacy is commemorated by HMCS Robert Hampton Gray (435).",
       "category": "remembrance",
       "priority": "1",
       "collections": [
@@ -26036,7 +26033,7 @@
           "url": "https://veterans.gc.ca/en/remembrance/memorials/canadian-virtual-war-memorial/650456?page=2"
         }
       ],
-      "review_status": "v1.4.29 — expanded historical narrative",
+      "review_status": "v1.4.63 editorial revision",
       "research_notes": "",
       "source_status": "source documented",
       "date_precision": "day",
@@ -29948,31 +29945,6 @@
       "graphic": "ships-naval-service"
     },
     {
-      "id": "VP-U23-015",
-      "date": "1947-05-06",
-      "month_day": "05-06",
-      "year": "1947",
-      "title": "First postwar enlistment in 23rd Field Squadron",
-      "fact": "Sapper R. C. Spencer, MM, becomes the first other rank to enlist in the postwar 23rd Field Squadron, Royal Canadian Engineers, at Camp Chilliwack, British Columbia.",
-      "category": "military history",
-      "priority": "2",
-      "collections": [
-        "Canadian military history"
-      ],
-      "sources": [
-        {
-          "url": "https://cmea-agmc.ca/en/day-history?page=1"
-        }
-      ],
-      "review_status": "v1.4.23 editorial integration",
-      "research_notes": "confirmed",
-      "source_status": "source supplied in research review; final audit",
-      "date_precision": "day",
-      "end_date": "1947-05-06",
-      "display_note": "On This Date",
-      "graphic": "maritime-heritage"
-    },
-    {
       "id": "VP-0607",
       "date": "1947-10-20",
       "month_day": "10-20",
@@ -33125,11 +33097,12 @@
       "month_day": "05-11",
       "year": "1957",
       "title": "HMCS Chaleur (MCB 164) is launched",
-      "fact": "The Bay-class HMCS Chaleur is launched at Sorel, Quebec, replacing an earlier ship of the same name transferred to France. She later serves in Training Group Pacific, giving junior officers practical experience in ship-handling.",
+      "fact": "The Bay-class coastal minesweeper HMCS Chaleur (MCB 164) is launched at Sorel, Quebec, replacing an earlier ship transferred to France under NATO mutual aid. Commissioned on 12 September 1957, she later serves as a patrol escort with Training Group Pacific, giving junior officers practical experience in navigation and ship-handling.\n\nFuture Captain Mike Mirtle of HMCS Tecumseh serves aboard from May to August 1989 as a Master Seaman, initially as sole radio operator and subsequently as sole naval communicator. Chaleur pays off on 18 December 1998 after more than four decades of service.",
       "category": "ship lifecycle",
       "priority": "3",
       "collections": [
-        "RCN"
+        "RCN",
+        "Tecumseh"
       ],
       "memorial_ids": [],
       "links": [],
@@ -33141,8 +33114,8 @@
           "url": "https://www.canada.ca/en/navy/services/history/ships-histories/chaleur.html"
         }
       ],
-      "review_status": "v1.4.28 — narrative expanded",
-      "research_notes": "Date and detail from intake; not independently source-verified",
+      "review_status": "v1.4.63 editorial revision",
+      "research_notes": "Date and detail from intake; not independently source-verified Personal service details supplied by Mike Mirtle. Later civilian disposition requires verification.",
       "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1957-05-11",
@@ -34302,7 +34275,7 @@
       "month_day": "05-17",
       "year": "1963",
       "title": "HMCS Bras D'or",
-      "fact": "Approval is granted to proceed with plans and construction for Canada's first military hydrofoil HMCS Bras D'or (400).",
+      "fact": "Approval is granted to proceed with plans and construction for Canada's experimental military hydrofoil HMCS Bras d'Or (400). The project builds on the pioneering work of Alexander Graham Bell and Casey Baldwin, whose HD-4 establishes a world water-speed record on Bras d'Or Lake in 1919.\n\nCanadian defence scientists revisit hydrofoils in the 1950s in response to increasingly capable Soviet submarines. De Havilland Aircraft of Canada develops the design, with construction at Marine Industries in Sorel, Quebec. The vessel operates as a displacement ship at low speeds and rises onto hydrofoils at higher speeds, using gas-turbine propulsion.\n\nCommissioned on 19 July 1968, she reaches 63 knots during trials in 1969. Changing priorities and development costs lead to suspension of the programme in 1971 before her intended operational weapons systems are installed. She pays off on 1 May 1972 and is preserved at the Musée maritime du Québec in L'Islet, a remarkable example of Canadian naval engineering.",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -34316,7 +34289,7 @@
           "page": 4
         }
       ],
-      "review_status": "editorial baseline",
+      "review_status": "v1.4.63 editorial revision",
       "research_notes": "",
       "source_status": "source-derived; review required",
       "date_precision": "day",
@@ -35584,7 +35557,7 @@
       "month_day": "07-19",
       "year": "1968",
       "title": "HMCS Bras D’or (400) commissions",
-      "fact": "HMCS Bras d’Or (400), the RCN’s experimental fast hydrofoil, commissions on 19 July 1968. During trials the prototype reaches speeds of up to 63 knots, demonstrating the hydrofoil’s potential for naval use. She pays off on 1 May 1972.",
+      "fact": "HMCS Bras d’Or (400), the RCN’s experimental fast hydrofoil, commissions on 19 July 1968. During trials the prototype reaches speeds of up to 63 knots, demonstrating the hydrofoil’s potential for naval use. She pays off on 1 May 1972.\n\nThe experimental design responds to the Cold War submarine threat and draws on Canadian aerospace expertise. See 17 May 1963 for the project’s origins and 1 May 1972 for its conclusion.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -35601,7 +35574,7 @@
           "url": "https://www.canada.ca/en/navy/services/history/ships-histories/bras-dor.html"
         }
       ],
-      "review_status": "editorially revised",
+      "review_status": "v1.4.63 editorial revision",
       "research_notes": "Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material.",
       "source_status": "source-derived; review required",
       "date_precision": "day",
@@ -35935,7 +35908,7 @@
       "month_day": "05-01",
       "year": "1972",
       "title": "HMCS Bras D’or is paid off.",
-      "fact": "HMCS Bras d’Or (400), the RCN’s experimental hydrofoil, pays off on 1 May 1972. Commissioned on 19 July 1968, she reached exceptional speeds during trials and helped demonstrate the potential of high-speed hydrofoil design.",
+      "fact": "HMCS Bras d’Or (400), the RCN’s experimental hydrofoil, pays off on 1 May 1972. Commissioned on 19 July 1968, she reached exceptional speeds during trials and helped demonstrate the potential of high-speed hydrofoil design.\n\nThe programme is suspended in 1971 before the intended operational weapons systems are installed. The vessel is preserved at the Musée maritime du Québec in L’Islet. See 17 May 1963 and 19 July 1968.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -35952,7 +35925,7 @@
           "url": "https://www.canada.ca/en/navy/services/history/ships-histories/bras-dor.html"
         }
       ],
-      "review_status": "editorially revised",
+      "review_status": "v1.4.63 editorial revision",
       "research_notes": "Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material.",
       "source_status": "source-derived; review required",
       "date_precision": "day",
@@ -36552,60 +36525,6 @@
       "graphic": "personnel-remembrance",
       "month_day": "10-28",
       "year": "1982"
-    },
-    {
-      "id": "VP-U1-014",
-      "date": "1983-05-25",
-      "month_day": "05-25",
-      "year": "1983",
-      "title": "HMCS Qu’Appelle (DDE 264) begins DELEX refit",
-      "fact": "HMCS Qu’Appelle (DDE 264) begins its Destroyer Life Extension (DELEX) refit, which runs until 13 January 1984.",
-      "category": "ship lifecycle",
-      "priority": "3",
-      "collections": [
-        "RCN"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "reference": "On This Day Update 1 (user-supplied research notes)"
-        }
-      ],
-      "review_status": "intake addition; editorial review pending",
-      "research_notes": "Date and detail from intake; not independently source-verified",
-      "source_status": "user-supplied",
-      "date_precision": "day",
-      "end_date": "1983-05-25",
-      "display_note": "On This Date",
-      "graphic": "ships-naval-service"
-    },
-    {
-      "id": "VP-U1-015",
-      "date": "1984-01-13",
-      "month_day": "01-13",
-      "year": "1984",
-      "title": "HMCS Qu’Appelle (DDE 264) completes DELEX refit",
-      "fact": "HMCS Qu’Appelle (DDE 264) completes the DELEX refit begun on 25 May 1983.",
-      "category": "ship lifecycle",
-      "priority": "3",
-      "collections": [
-        "RCN"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "reference": "On This Day Update 1 (user-supplied research notes)"
-        }
-      ],
-      "review_status": "intake addition; editorial review pending",
-      "research_notes": "Date and detail from intake; not independently source-verified",
-      "source_status": "user-supplied",
-      "date_precision": "day",
-      "end_date": "1984-01-13",
-      "display_note": "On This Date",
-      "graphic": "ships-naval-service"
     },
     {
       "id": "VP-U24-059",
@@ -38630,24 +38549,27 @@
       "month_day": "05-28",
       "year": "2000",
       "title": "Canada’s Unknown Soldier laid to rest in Ottawa",
-      "fact": "An unidentified Canadian soldier from the First World War is laid to rest in the Tomb of the Unknown Soldier at the National War Memorial in Ottawa after repatriation from a cemetery near Vimy Ridge. The tomb becomes a national place of remembrance.",
+      "fact": "An unidentified Canadian soldier from the First World War is laid to rest in the Tomb of the Unknown Soldier at the National War Memorial in Ottawa after repatriation from a cemetery near Vimy Ridge. The tomb becomes a national place of remembrance.\n\nOn 22 October 2014, Corporal Nathan Cirillo, an Army reservist with The Argyll and Sutherland Highlanders of Canada (Princess Louise’s), is fatally shot while standing sentry at the Tomb. His death adds particular significance to the National Sentry Program, which continues to draw members of the Navy, Army, Air Force and Canadian Rangers to honour Canada’s fallen. See 22 October 2014.",
       "category": "military history",
-      "priority": "2",
+      "priority": "1",
       "collections": [
         "Canadian military history"
       ],
       "sources": [
         {
           "url": "https://www.veterans.gc.ca/en/remembrance/memorials/national-war-memorial/tomb-unknown-soldier"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/operations/military-operations/current-operations/national-sentry-program.html"
         }
       ],
-      "review_status": "v1.4.23 editorial integration",
+      "review_status": "v1.4.63 editorial revision",
       "research_notes": "confirmed",
       "source_status": "source supplied in research review; final audit",
       "date_precision": "day",
       "end_date": "2000-05-28",
       "display_note": "On This Date",
-      "graphic": "personnel-remembrance"
+      "graphic": "maritime-heritage"
     },
     {
       "id": "VP-1183",
@@ -39276,7 +39198,7 @@
       "month_day": "06-26",
       "year": "2021",
       "title": "HMCS Harry DeWolf (430) commissions",
-      "fact": "HMCS Harry DeWolf (430) commissions on 26 June 2021. The lead ship of the Harry DeWolf class introduced a new Arctic and offshore patrol capability, supporting Canadian sovereignty, surveillance and operations in northern waters.\n\nThe ship and class honour Vice-Admiral Harry DeWolf, first commanding officer of HMCS Haida. See 30 August 1943 and 26 May 2018.",
+      "fact": "HMCS Harry DeWolf (430) commissions on 26 June 2021. The lead ship of the Harry DeWolf class introduced a new Arctic and offshore patrol capability, supporting Canadian sovereignty, surveillance and operations in northern waters.\n\nThe ship and class honour Vice-Admiral Harry DeWolf, first commanding officer of HMCS Haida. See 30 August 1943 and 26 May 2018.\n\nThe ship is affiliated with the Qikiqtani region of Inuit Nunangat, fostering relationships and mutual understanding with northern communities.\n\nVice-Admiral Harry George DeWolf, CBE, DSO, DSC, CD, joins the RCN in 1918. He commands HMCS St. Laurent during the evacuation of troops from France in 1940 and HMCS Haida from her commissioning in 1943, earning distinction in Channel operations and the rescue of Athabaskan survivors. After commanding Canadian aircraft carriers, he becomes Chief of the Naval Staff in 1956 and retires in 1960. He dies on 18 December 2000. See 24 May 1940, 30 August 1943, 29 April 1944 and 26 May 2018.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -39290,10 +39212,16 @@
         },
         {
           "url": "https://www.canada.ca/en/navy/corporate/history-heritage/haida/flagship-designation-ceremony.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/corporate/fleet-units/surface/harry-dewolf-class/harry-dewolf-class-northern-affiliation.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/corporate/fleet-units/surface/harry-dewolf-class/harry-dewolf/biography.html"
         }
       ],
-      "review_status": "v1.4.62 editorial revision",
-      "research_notes": "Added in the full named HMC ships lifecycle audit. Separate same-name hulls and documented recommissionings are recorded independently; earlier Royal Navy service dates are excluded when they precede RCN service.",
+      "review_status": "v1.4.63 editorial revision",
+      "research_notes": "Added in the full named HMC ships lifecycle audit. Separate same-name hulls and documented recommissionings are recorded independently; earlier Royal Navy service dates are excluded when they precede RCN service. Existing commissioning date retained; independent confirmation required where not already sourced.",
       "source_status": "source documented",
       "date_precision": "day",
       "end_date": "2021-06-26",
@@ -39331,7 +39259,7 @@
       "month_day": "10-28",
       "year": "2022",
       "title": "HMCS Margaret Brooke (431) commissions",
-      "fact": "HMCS Margaret Brooke (431) commissions on 28 October 2022. The Arctic and offshore patrol vessel supports sovereignty patrols, surveillance and operations in Canadian waters, including the Arctic.",
+      "fact": "HMCS Margaret Brooke (431) commissions on 28 October 2022. The Arctic and offshore patrol vessel supports sovereignty patrols, surveillance and operations in Canadian waters, including the Arctic.\n\nThe ship is affiliated with the Nunatsiavut region of Inuit Nunangat, fostering relationships and mutual understanding with northern communities.\n\nLieutenant-Commander Margaret Martha Brooke, MBE, joins the RCN as a nursing sister dietitian in 1942. When SS Caribou sinks on 14 October 1942, she struggles to save fellow nursing sister Agnes Wilkie, who dies despite her efforts. Brooke is appointed MBE for her courage. She serves until 1962 and later earns a doctorate in paleontology. She dies on 9 January 2016 aged 100. See 14 October 1942.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -39342,10 +39270,16 @@
       "sources": [
         {
           "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/official-military-history-lineages/lineages/list-commissioned-ships/margaret-brooke.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/corporate/fleet-units/surface/harry-dewolf-class/harry-dewolf-class-northern-affiliation.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/corporate/fleet-units/surface/harry-dewolf-class/margaret-brooke/biography.html"
         }
       ],
-      "review_status": "added from named-ship lifecycle audit",
-      "research_notes": "Added in the full named HMC ships lifecycle audit. Separate same-name hulls and documented recommissionings are recorded independently; earlier Royal Navy service dates are excluded when they precede RCN service.",
+      "review_status": "v1.4.63 editorial revision",
+      "research_notes": "Added in the full named HMC ships lifecycle audit. Separate same-name hulls and documented recommissionings are recorded independently; earlier Royal Navy service dates are excluded when they precede RCN service. Existing commissioning date retained; independent confirmation required where not already sourced.",
       "source_status": "source documented",
       "date_precision": "day",
       "end_date": "2022-10-28",
@@ -39390,7 +39324,7 @@
       "month_day": "05-03",
       "year": "2024",
       "title": "HMCS Max Bernays (432) commissions",
-      "fact": "HMCS Max Bernays (432) commissions on 3 May 2024. The Arctic and offshore patrol vessel supports sovereignty patrols, surveillance and operations in Canadian waters, including the Arctic.",
+      "fact": "HMCS Max Bernays (432) commissions on 3 May 2024. The Arctic and offshore patrol vessel supports sovereignty patrols, surveillance and operations in Canadian waters, including the Arctic.\n\nThe ship is affiliated with the Kitikmeot region of Inuit Nunangat, fostering relationships and mutual understanding with northern communities.\n\nChief Petty Officer Max Bernays, CGM, serves aboard HMCS Assiniboine during her engagement with U-210 on 6 August 1942. As the ship’s wheelhouse fills with smoke and flames, he remains at his post and carries out orders that help the destroyer defeat the submarine. He receives the Conspicuous Gallantry Medal. See 6 August 1942.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -39401,10 +39335,16 @@
       "sources": [
         {
           "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/official-military-history-lineages/lineages/list-commissioned-ships/max-bernays.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/corporate/fleet-units/surface/harry-dewolf-class/harry-dewolf-class-northern-affiliation.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/corporate/fleet-units/surface/harry-dewolf-class/max-bernays/biography.html"
         }
       ],
-      "review_status": "added from named-ship lifecycle audit",
-      "research_notes": "Added in the full named HMC ships lifecycle audit. Separate same-name hulls and documented recommissionings are recorded independently; earlier Royal Navy service dates are excluded when they precede RCN service.",
+      "review_status": "v1.4.63 editorial revision",
+      "research_notes": "Added in the full named HMC ships lifecycle audit. Separate same-name hulls and documented recommissionings are recorded independently; earlier Royal Navy service dates are excluded when they precede RCN service. Existing commissioning date retained; independent confirmation required where not already sourced.",
       "source_status": "source documented",
       "date_precision": "day",
       "end_date": "2024-05-03",
@@ -39417,7 +39357,7 @@
       "month_day": "05-16",
       "year": "2024",
       "title": "HMCS William Hall (433) commissions",
-      "fact": "HMCS William Hall (433) commissions on 16 May 2024. The Arctic and offshore patrol vessel supports sovereignty patrols, surveillance and operations in Canadian waters, including the Arctic.",
+      "fact": "HMCS William Hall (433) commissions on 16 May 2024. The Arctic and offshore patrol vessel supports sovereignty patrols, surveillance and operations in Canadian waters, including the Arctic.\n\nThe ship is affiliated with the Kivalliq region of Inuit Nunangat, fostering relationships and mutual understanding with northern communities.\n\nPetty Officer William Hall, VC, is the son of formerly enslaved African Americans who settle in Nova Scotia. He joins the Royal Navy in 1852 and serves in the Crimean War. During the Relief of Lucknow on 16 November 1857 he and Lieutenant Thomas James Young continue serving their gun under intense fire. Hall receives the Victoria Cross in 1859, becoming its first Black recipient and the first Canadian sailor so honoured. He retires in 1876 and dies on 25 August 1904. See 16 November 1857 and 25 August 1904.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -39428,10 +39368,16 @@
       "sources": [
         {
           "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/official-military-history-lineages/lineages/list-commissioned-ships/william-hall.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/corporate/fleet-units/surface/harry-dewolf-class/harry-dewolf-class-northern-affiliation.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/corporate/fleet-units/surface/harry-dewolf-class/william-hall/biography.html"
         }
       ],
-      "review_status": "added from named-ship lifecycle audit",
-      "research_notes": "Added in the full named HMC ships lifecycle audit. Separate same-name hulls and documented recommissionings are recorded independently; earlier Royal Navy service dates are excluded when they precede RCN service.",
+      "review_status": "v1.4.63 editorial revision",
+      "research_notes": "Added in the full named HMC ships lifecycle audit. Separate same-name hulls and documented recommissionings are recorded independently; earlier Royal Navy service dates are excluded when they precede RCN service. Existing commissioning date retained; independent confirmation required where not already sourced.",
       "source_status": "source documented",
       "date_precision": "day",
       "end_date": "2024-05-16",
@@ -39444,7 +39390,7 @@
       "month_day": "06-13",
       "year": "2025",
       "title": "HMCS Frédérick Rolette (434) commissions",
-      "fact": "HMCS Frédérick Rolette (434) commissions on 13 June 2025. The Arctic and offshore patrol vessel supports sovereignty patrols, surveillance and operations in Canadian waters, including the Arctic.",
+      "fact": "HMCS Frédérick Rolette (434) commissions on 13 June 2025. The Arctic and offshore patrol vessel supports sovereignty patrols, surveillance and operations in Canadian waters, including the Arctic.\n\nThe ship is affiliated with the Nunavik region of Inuit Nunangat, fostering relationships and mutual understanding with northern communities.\n\nLieutenant Frédérick Rolette serves in the Provincial Marine during the War of 1812. His capture of the American vessel Cuyahoga in July 1812 provides valuable intelligence before the capture of Detroit. He subsequently serves in the Lake Erie campaign. His service links the modern Navy with the maritime defence of Canada before Confederation. See 2 July 1812 and 16 August 1812.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -39455,10 +39401,16 @@
       "sources": [
         {
           "url": "https://www.canada.ca/en/department-national-defence/news/2025/06/his-majestys-canadian-ship-frederick-rolette-commissioned-into-service.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/corporate/fleet-units/surface/harry-dewolf-class/harry-dewolf-class-northern-affiliation.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/corporate/fleet-units/surface/harry-dewolf-class/frederick-rolette/biography.html"
         }
       ],
-      "review_status": "added from named-ship lifecycle audit",
-      "research_notes": "Added in the full named HMC ships lifecycle audit. Separate same-name hulls and documented recommissionings are recorded independently; earlier Royal Navy service dates are excluded when they precede RCN service.",
+      "review_status": "v1.4.63 editorial revision",
+      "research_notes": "Added in the full named HMC ships lifecycle audit. Separate same-name hulls and documented recommissionings are recorded independently; earlier Royal Navy service dates are excluded when they precede RCN service. Existing commissioning date retained; independent confirmation required where not already sourced.",
       "source_status": "source documented",
       "date_precision": "day",
       "end_date": "2025-06-13",
@@ -39498,7 +39450,7 @@
       "month_day": "11-16",
       "year": "2026",
       "title": "HMCS Robert Hampton Gray (435) commissions",
-      "fact": "HMCS Robert Hampton Gray (435) commissions on 16 November 2026. The Arctic and offshore patrol vessel supports sovereignty patrols, surveillance and operations in Canadian waters, including the Arctic.",
+      "fact": "HMCS Robert Hampton Gray (435) commissions on 16 November 2026. The Arctic and offshore patrol vessel supports sovereignty patrols, surveillance and operations in Canadian waters, including the Arctic.\n\nThe ship is affiliated with the Inuvialuit region of Inuit Nunangat, fostering relationships and mutual understanding with northern communities.\n\nLieutenant Robert Hampton Gray, VC, DSC, RCNVR, enlists in Calgary in 1940 and serves as a Fleet Air Arm pilot. On 9 August 1945 he leads an attack on Japanese shipping at Onagawa Bay and is killed in action. His gallantry earns a posthumous Victoria Cross. His Calgary Naval Reserve connection is part of the heritage of HMCS Tecumseh. See 2 November 1917 and 9 August 1945.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -39509,10 +39461,16 @@
       "sources": [
         {
           "url": "https://www.canada.ca/en/department-national-defence/news/2026/11/governor-general-of-canada-presides-over-commissioning-ceremony-of-hmcs-robert-hampton-gray.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/corporate/fleet-units/surface/harry-dewolf-class/harry-dewolf-class-northern-affiliation.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/corporate/fleet-units/surface/harry-dewolf-class/robert-hampton-gray/biography.html"
         }
       ],
-      "review_status": "added from named-ship lifecycle audit",
-      "research_notes": "Added in the full named HMC ships lifecycle audit. Separate same-name hulls and documented recommissionings are recorded independently; earlier Royal Navy service dates are excluded when they precede RCN service.",
+      "review_status": "v1.4.63 editorial revision",
+      "research_notes": "Added in the full named HMC ships lifecycle audit. Separate same-name hulls and documented recommissionings are recorded independently; earlier Royal Navy service dates are excluded when they precede RCN service. Existing commissioning date retained; independent confirmation required where not already sourced.",
       "source_status": "source documented",
       "date_precision": "day",
       "end_date": "2026-11-16",
@@ -40210,7 +40168,7 @@
       "month_day": "05-26",
       "year": "2018",
       "title": "HMCS Haida becomes ceremonial flagship of the RCN",
-      "fact": "At Hamilton, Ontario, HMCS Haida is designated the ceremonial flagship of the Royal Canadian Navy, honouring generations of Canadian sailors. Commissioned on 30 August 1943 under Commander Harry DeWolf, the Tribal-class destroyer served in Arctic convoy operations, the English Channel, the Normandy campaign and the Bay of Biscay. Her record of enemy surface tonnage destroyed earned her a distinctive place in Canadian naval history.\n\nHer wartime career included the destruction of T-29 on 26 April 1944, the rescue of survivors from HMCS Athabaskan on 29 April, and the Battle of Ushant on 9 June. After modernization she completed two Korean tours and continued Cold War duties until paying off in 1963.\n\nPrivate citizens saved the ship from disposal, and she eventually became a national historic site in Hamilton. As the sole surviving Tribal-class destroyer, she preserves the experience of naval service for future generations.\n\nThe ceremony also brings representatives of the Haida Nation aboard their namesake ship and sees the presentation of the Nation’s flag. The modern naval ensign is raised, linking the historic vessel with the serving fleet. DeWolf’s legacy continues in the Arctic and Offshore Patrol Ship class bearing his name.\n\nToday the Haida Sentry Program enables Naval Reservists to share naval history with visitors, linking the wartime ship’s company with the sailors of today. See also 30 August 1943, 27 September 1952, 11 October 1963 and 26 June 2021.",
+      "fact": "At Hamilton, Ontario, HMCS Haida is designated the ceremonial flagship of the Royal Canadian Navy, honouring generations of Canadian sailors. Commissioned on 30 August 1943 under Commander Harry DeWolf, the Tribal-class destroyer served in Arctic convoy operations, the English Channel, the Normandy campaign and the Bay of Biscay. Her record of enemy surface tonnage destroyed earned her a distinctive place in Canadian naval history.\n\nHer wartime career included the destruction of T-29 on 26 April 1944, the rescue of survivors from HMCS Athabaskan on 29 April, and the Battle of Ushant on 9 June. After modernization she completed two Korean tours and continued Cold War duties until paying off in 1963.\n\nPrivate citizens saved the ship from disposal, and she eventually became a national historic site in Hamilton. As the sole surviving Tribal-class destroyer, she preserves the experience of naval service for future generations.\n\nThe ceremony also brings representatives of the Haida Nation aboard their namesake ship and sees the presentation of the Nation’s flag. The modern naval ensign is raised, linking the historic vessel with the serving fleet. DeWolf’s legacy continues in the Arctic and Offshore Patrol Ship class bearing his name.\n\nToday the Haida Sentry Program enables Naval Reservists to share naval history with visitors, linking the wartime ship’s company with the sailors of today. See also 30 August 1943, 27 September 1952, 11 October 1963 and 26 June 2021.\n\nSee 26 June 2021 for the commissioning of HMCS Harry DeWolf.",
       "category": "naval history",
       "priority": "1",
       "collections": [
@@ -40232,16 +40190,400 @@
           "url": "https://www.canada.ca/en/navy/services/history/ships-histories/haida.html"
         }
       ],
-      "review_status": "v1.4.62 editorial addition",
+      "review_status": "v1.4.63 editorial revision",
       "research_notes": "",
       "source_status": "editorial review; see sources",
       "date_precision": "day",
       "end_date": "2018-05-26",
       "display_note": "On This Date",
       "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-U63-001",
+      "date": "1943-05-13",
+      "month_day": "05-13",
+      "year": "1943",
+      "title": "No. 6 (RCAF) Group attacks Bochum",
+      "fact": "On the night of 13–14 May, Halifax and Wellington bombers of No. 6 (RCAF) Group participate in a major RAF Bomber Command raid against Bochum in the Ruhr. The raid forms part of the Battle of the Ruhr, a sustained campaign against German industrial capacity. The Canadian group, established in January 1943, brings Canadian bomber squadrons together under Canadian group-level command within Bomber Command. The campaign exacts heavy losses among aircrews. See also 3 January 1943.",
+      "category": "military history",
+      "priority": "3",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [],
+      "review_status": "v1.4.63 editorial addition",
+      "research_notes": "Not the first Canadian bombing raid; detailed aircraft totals require independent verification.",
+      "source_status": "source review required",
+      "date_precision": "day",
+      "end_date": "1943-05-13",
+      "display_note": "On This Date",
+      "graphic": "military-operations"
+    },
+    {
+      "id": "VP-U63-002",
+      "date": "1943-05-13",
+      "month_day": "05-13",
+      "year": "1943",
+      "title": "Allied victory in North Africa",
+      "fact": "The surrender of remaining Axis forces in Tunisia ends the North African Campaign and opens the way for the invasion of Sicily. Canadian Army officers and NCOs gain combat experience through attachments to British formations, although no formed Canadian Army units participate in the Tunisian land campaign. Canadian sailors and aircrew also contribute to Allied operations in the wider Mediterranean theatre. On 10 July the 1st Canadian Infantry Division and 1st Canadian Army Tank Brigade participate in Operation HUSKY, beginning Canada’s major land campaign in the Mediterranean.",
+      "category": "military history",
+      "priority": "3",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [],
+      "review_status": "v1.4.63 editorial addition",
+      "research_notes": "",
+      "source_status": "source review required",
+      "date_precision": "day",
+      "end_date": "1943-05-13",
+      "display_note": "On This Date",
+      "graphic": "military-operations"
+    },
+    {
+      "id": "VP-U63-003",
+      "date": "1997-05-13",
+      "month_day": "05-13",
+      "year": "1997",
+      "title": "Winnipeg honours departing Operation ASSISTANCE personnel",
+      "fact": "A convoy of Canadian Forces vehicles passes through downtown Winnipeg as troops begin returning to their home bases following weeks of flood relief. Residents gather to thank them. Operation ASSISTANCE begins on 21 April in response to severe flooding along the Red River. More than 8,000 Regular and Reserve personnel assist civilian authorities and volunteers with dikes, sandbags, evacuations, transportation and emergency support. The withdrawal marks a public expression of gratitude following the Flood of the Century. See also 21 April 1997 and 8 January 1998, Operation RECUPERATION.",
+      "category": "military history",
+      "priority": "3",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [],
+      "review_status": "v1.4.63 editorial addition",
+      "research_notes": "",
+      "source_status": "source review required",
+      "date_precision": "day",
+      "end_date": "1997-05-13",
+      "display_note": "On This Date",
+      "graphic": "military-operations"
+    },
+    {
+      "id": "VP-U63-004",
+      "date": "1997-04-21",
+      "month_day": "04-21",
+      "year": "1997",
+      "title": "Operation ASSISTANCE begins",
+      "fact": "Canadian Forces personnel deploy to Manitoba to assist civil authorities during severe Red River flooding. More than 8,000 Regular and Reserve Force personnel eventually participate, constructing protective dikes, evacuating residents and providing transport and emergency support. The operation demonstrates the value of rapidly mobilizing military resources in domestic emergencies. On 13 May Winnipeg residents honour departing troops. See also 8 January 1998, Operation RECUPERATION.",
+      "category": "military history",
+      "priority": "3",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [],
+      "review_status": "v1.4.63 editorial addition",
+      "research_notes": "",
+      "source_status": "source review required",
+      "date_precision": "day",
+      "end_date": "1997-04-21",
+      "display_note": "On This Date",
+      "graphic": "military-operations"
+    },
+    {
+      "id": "VP-U63-005",
+      "date": "2014-10-22",
+      "month_day": "10-22",
+      "year": "2014",
+      "title": "Corporal Nathan Cirillo killed on sentry duty",
+      "fact": "Corporal Nathan Cirillo, a 24-year-old Army reservist with The Argyll and Sutherland Highlanders of Canada (Princess Louise’s) in Hamilton, is fatally shot while standing ceremonial sentry at the Tomb of the Unknown Soldier in Ottawa. Despite the efforts of civilians and emergency responders, he dies of his injuries. His death follows that of Warrant Officer Patrice Vincent in a separate attack on 20 October. Canadians gather along the Highway of Heroes as Cirillo’s remains return to Hamilton, where his military funeral takes place on 28 October. The National Sentry Program continues, with renewed significance for those entrusted with guarding the Tomb. See 28 May 2000 and 20 October 2014.",
+      "category": "military history",
+      "priority": "1",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/operations/military-operations/current-operations/national-sentry-program.html"
+        }
+      ],
+      "review_status": "v1.4.63 editorial addition",
+      "research_notes": "",
+      "source_status": "editorial review; see sources",
+      "date_precision": "day",
+      "end_date": "2014-10-22",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-U63-006",
+      "date": "2014-10-20",
+      "month_day": "10-20",
+      "year": "2014",
+      "title": "Warrant Officer Patrice Vincent killed",
+      "fact": "Warrant Officer Patrice Vincent is killed in an attack in Saint-Jean-sur-Richelieu, Quebec. A long-serving member of the Canadian Armed Forces, he is remembered for his service and dedication. Two days later Corporal Nathan Cirillo is killed while standing sentry at the Tomb of the Unknown Soldier in Ottawa. See 22 October 2014.",
+      "category": "military history",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [],
+      "review_status": "v1.4.63 editorial addition",
+      "research_notes": "",
+      "source_status": "source review required",
+      "date_precision": "day",
+      "end_date": "2014-10-20",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-U63-007",
+      "date": "2000-12-18",
+      "month_day": "12-18",
+      "year": "2000",
+      "title": "Vice-Admiral Harry DeWolf dies",
+      "fact": "Vice-Admiral Harry DeWolf, CBE, DSO, DSC, CD, dies in Ottawa. His distinguished career includes wartime command of HMCS St. Laurent and HMCS Haida, command of Canadian aircraft carriers and service as Chief of the Naval Staff from 1956 to 1960. His legacy is commemorated by HMCS Harry DeWolf, commissioned 26 June 2021.",
+      "category": "naval history",
+      "priority": "3",
+      "collections": [
+        "RCN"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/navy/corporate/fleet-units/surface/harry-dewolf-class/harry-dewolf/biography.html"
+        }
+      ],
+      "review_status": "v1.4.63 editorial addition",
+      "research_notes": "",
+      "source_status": "editorial review; see sources",
+      "date_precision": "day",
+      "end_date": "2000-12-18",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-U63-008",
+      "date": "2016-01-09",
+      "month_day": "01-09",
+      "year": "2016",
+      "title": "Lieutenant-Commander Margaret Brooke dies",
+      "fact": "Margaret Brooke, MBE, dies in Victoria aged 100. A naval nursing sister, she is decorated for her efforts to save Agnes Wilkie following the sinking of SS Caribou on 14 October 1942. After naval service she becomes a paleontologist. Her namesake ship commissions on 28 October 2022.",
+      "category": "naval history",
+      "priority": "3",
+      "collections": [
+        "RCN"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/navy/corporate/fleet-units/surface/harry-dewolf-class/margaret-brooke/biography.html"
+        }
+      ],
+      "review_status": "v1.4.63 editorial addition",
+      "research_notes": "",
+      "source_status": "editorial review; see sources",
+      "date_precision": "day",
+      "end_date": "2016-01-09",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-U63-009",
+      "date": "1942-10-14",
+      "month_day": "10-14",
+      "year": "1942",
+      "title": "SS Caribou sinks in Cabot Strait",
+      "fact": "The ferry SS Caribou is sunk by U-69. Naval nursing sister Sub-Lieutenant Margaret Brooke attempts to save her colleague Agnes Wilkie, who dies despite Brooke’s efforts. Brooke is appointed MBE for her courage. See 28 October 2022, commissioning of HMCS Margaret Brooke.",
+      "category": "naval history",
+      "priority": "3",
+      "collections": [
+        "RCN"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/navy/corporate/fleet-units/surface/harry-dewolf-class/margaret-brooke/biography.html"
+        }
+      ],
+      "review_status": "v1.4.63 editorial addition",
+      "research_notes": "",
+      "source_status": "editorial review; see sources",
+      "date_precision": "day",
+      "end_date": "1942-10-14",
+      "display_note": "On This Date",
+      "graphic": "military-operations"
+    },
+    {
+      "id": "VP-U63-010",
+      "date": "1942-08-06",
+      "month_day": "08-06",
+      "year": "1942",
+      "title": "HMCS Assiniboine engages U-210",
+      "fact": "HMCS Assiniboine engages and sinks U-210 during the Battle of the Atlantic. Max Bernays remains at his post in the smoke-filled wheelhouse and receives the Conspicuous Gallantry Medal for his courage. See 3 May 2024, commissioning of HMCS Max Bernays.",
+      "category": "naval history",
+      "priority": "3",
+      "collections": [
+        "RCN"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/navy/corporate/fleet-units/surface/harry-dewolf-class/max-bernays/biography.html"
+        }
+      ],
+      "review_status": "v1.4.63 editorial addition",
+      "research_notes": "",
+      "source_status": "editorial review; see sources",
+      "date_precision": "day",
+      "end_date": "1942-08-06",
+      "display_note": "On This Date",
+      "graphic": "military-operations"
+    },
+    {
+      "id": "VP-U63-011",
+      "date": "1857-11-16",
+      "month_day": "11-16",
+      "year": "1857",
+      "title": "William Hall earns the Victoria Cross at Lucknow",
+      "fact": "Able Seaman William Hall of HMS Shannon and Lieutenant Thomas James Young continue serving their gun under intense fire during the Relief of Lucknow. Hall is awarded the Victoria Cross, becoming the first Black recipient and first Canadian sailor to receive it. See 16 May 2024, commissioning of HMCS William Hall.",
+      "category": "naval history",
+      "priority": "3",
+      "collections": [
+        "RCN"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/navy/corporate/fleet-units/surface/harry-dewolf-class/william-hall/biography.html"
+        }
+      ],
+      "review_status": "v1.4.63 editorial addition",
+      "research_notes": "",
+      "source_status": "editorial review; see sources",
+      "date_precision": "day",
+      "end_date": "1857-11-16",
+      "display_note": "On This Date",
+      "graphic": "military-operations"
+    },
+    {
+      "id": "VP-U63-012",
+      "date": "1859-10-28",
+      "month_day": "10-28",
+      "year": "1859",
+      "title": "William Hall receives the Victoria Cross",
+      "fact": "William Hall receives the Victoria Cross for his gallantry at Lucknow on 16 November 1857. He is the first Black recipient of the decoration. See 16 May 2024.",
+      "category": "naval history",
+      "priority": "3",
+      "collections": [
+        "RCN"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/navy/corporate/fleet-units/surface/harry-dewolf-class/william-hall/biography.html"
+        }
+      ],
+      "review_status": "v1.4.63 editorial addition",
+      "research_notes": "",
+      "source_status": "editorial review; see sources",
+      "date_precision": "day",
+      "end_date": "1859-10-28",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-U63-013",
+      "date": "1904-08-25",
+      "month_day": "08-25",
+      "year": "1904",
+      "title": "Petty Officer William Hall, VC, dies",
+      "fact": "William Hall dies in Nova Scotia after a Royal Navy career that includes the Crimean War and the Relief of Lucknow. His Victoria Cross recognizes his courage in 1857. His legacy is commemorated by HMCS William Hall, commissioned 16 May 2024.",
+      "category": "naval history",
+      "priority": "3",
+      "collections": [
+        "RCN"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/navy/corporate/fleet-units/surface/harry-dewolf-class/william-hall/biography.html"
+        }
+      ],
+      "review_status": "v1.4.63 editorial addition",
+      "research_notes": "",
+      "source_status": "editorial review; see sources",
+      "date_precision": "day",
+      "end_date": "1904-08-25",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-U63-014",
+      "date": "1812-07-02",
+      "month_day": "07-02",
+      "year": "1812",
+      "title": "Frédérick Rolette captures Cuyahoga",
+      "fact": "Provincial Marine officer Frédérick Rolette captures the American vessel Cuyahoga, obtaining intelligence useful to British forces during the War of 1812. See 16 August 1812 and 13 June 2025, commissioning of HMCS Frédérick Rolette.",
+      "category": "naval history",
+      "priority": "3",
+      "collections": [
+        "RCN"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/navy/corporate/fleet-units/surface/harry-dewolf-class/frederick-rolette/biography.html"
+        }
+      ],
+      "review_status": "v1.4.63 editorial addition",
+      "research_notes": "",
+      "source_status": "editorial review; see sources",
+      "date_precision": "day",
+      "end_date": "1812-07-02",
+      "display_note": "On This Date",
+      "graphic": "military-operations"
+    },
+    {
+      "id": "VP-U63-015",
+      "date": "1920",
+      "year": "1920",
+      "title": "HMCS Rainbow concludes her naval service",
+      "fact": "HMCS Rainbow concludes her career as a depot ship at Esquimalt. Commissioned on 4 August 1910, she establishes Canada’s Pacific naval presence. Commander Walter Hose encourages volunteer naval training, helping lay the foundations of the RNCVR in 1914. In July 1914 Rainbow is involved in enforcing the departure of the Komagata Maru from Vancouver under discriminatory immigration regulations. During the First World War she patrols the Pacific and captures German merchant vessels. Withdrawn from seagoing service in 1917, she serves as a depot ship until 1920. Her enduring legacy includes the development of Canada’s citizen navy. See 4 August 1910, 7 November 1910 and 18 May 1914.",
+      "category": "ship lifecycle",
+      "priority": "2",
+      "collections": [
+        "RCN"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/rainbow.html"
+        }
+      ],
+      "review_status": "v1.4.63 editorial addition",
+      "research_notes": "Final retirement exact date not established; year precision.",
+      "source_status": "source-derived; review required",
+      "date_precision": "year",
+      "end_date": "1920",
+      "display_note": "On This Year",
+      "graphic": "ships-naval-service"
     }
   ],
-  "editorial_revision": "1.4.62",
-  "editorial_note": "Expanded Hose, Ypres, unification and Haida chronology; added Brown and May. Textual cross-references. Historical source review remains open for non-Haida additions.",
+  "editorial_revision": "v1.4.63",
+  "editorial_note": "May editorial review, AOPS namesakes, refit audit, Niobe and Rainbow, remembrance and institutional history. Exact dates not independently confirmed retained or deferred.",
   "graphic_revision": "v1.4.11: apply approved chronological cutoff (pre-1900 = maritime heritage), institutional Naval Reserve precursor precedence after 1900, and operations versus ship facts. Robert Hampton Gray VC graphic remains a future optional addition; no facts or dates modified. v1.4.12 classification correction: five Mill Cove and Aldergrove records assigned Ships & Naval Service (naval history / ships-naval-service); historical content unchanged. v1.4.34 consolidates operations under military-operations, including Canadian-connected combat, peacekeeping, deployments and domestic operations."
 }
