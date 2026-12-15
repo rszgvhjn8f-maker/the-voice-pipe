@@ -124,7 +124,7 @@ function dailyTier(r){
  // The Armistice is the national observance's featured exception on 11 November.
  if(r.id==='VP-0657' && r.month_day==='11-11')return 0;
  if(isPrincipal(r))return 1;
- if(exceptionalFeatures.has(r.id))return 2;
+ if(exceptionalFeatures.has(r.id) || String(r.priority)==='1')return 2;
  const groups=r.collections||[];
  if(groups.includes('Tecumseh') || groups.includes('HMCS Tecumseh'))return 3;
  if(groups.includes('Naval Reserve'))return 4;

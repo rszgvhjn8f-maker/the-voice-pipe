@@ -1,5 +1,5 @@
 {
-  "version": "v1.4.91",
+  "version": "v1.4.92",
   "publication_status": "educational editorial edition — all 366 calendar dates covered",
   "days": {
     "01-01": [
@@ -71,7 +71,9 @@
       "VP-0568",
       "VP-0671"
     ],
-    "01-16": [],
+    "01-16": [
+      "VP-A92-001"
+    ],
     "01-17": [
       "VP-0956",
       "VP-0240"
@@ -39452,7 +39454,7 @@
       "date": "1964-12-15",
       "month_day": "12-15",
       "year": "1964",
-      "title": "Adoption of the National Flag of Canada",
+      "title": "Parliament Adopts New Flag Design",
       "fact": "Following intense parliamentary debate over Canadian national identity, the House of Commons votes 163–78 to adopt the red-and-white maple leaf design.\n\nPrime Minister Lester B. Pearson championed a distinctive Canadian flag, while many Canadians, including veterans, remained attached to the Canadian Red Ensign under which Canadians had served during two world wars.\n\nThe successful design was based on a proposal by George Stanley, Dean of Arts at the Royal Military College of Canada, inspired by the college's own flag.\n\nThe new national flag was officially raised on 15 February 1965, when it also replaced the previous naval ensigns aboard Canadian warships.",
       "category": "heritage",
       "priority": "1",
@@ -39469,16 +39471,48 @@
           "url": "https://parks.canada.ca/culture/designation/evenement-event/drapeau-flag"
         }
       ],
-      "review_status": "v1.4.90 editorial addition",
+      "review_status": "v1.4.92 headline revision",
       "research_notes": "House of Commons approval distinguished from official inauguration on 15 February 1965. Naval transition cross-reference VP-0285.",
       "source_status": "official sources verified",
       "date_precision": "day",
       "end_date": "1964-12-15",
       "display_note": "On This Date",
       "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-A92-001",
+      "date": "1991-01-16",
+      "month_day": "01-16",
+      "year": "1991",
+      "title": "Operation DESERT STORM begins",
+      "fact": "Coalition air operations against Iraq begin on 16 January 1991 in North American time (17 January in the Persian Gulf), opening Operation DESERT STORM after Iraq refused to withdraw from Kuwait.\n\nCanada participates under Operation FRICTION. HMCS Athabaskan, HMCS Terra Nova and HMCS Protecteur support coalition maritime operations, while Canadian CF-18 fighters based in Qatar fly combat missions. A Canadian field hospital in Saudi Arabia treats wounded personnel.\n\nThe Canadian naval task group, which had deployed from Halifax in August 1990, shifts from enforcing United Nations sanctions to supporting and protecting coalition forces. Coalition combat operations end on 28 February 1991.",
+      "category": "operations",
+      "priority": "1",
+      "collections": [
+        "RCN",
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.veterans.gc.ca/en/remembrance/military-history/gulf-war?wbdisable=true"
+        },
+        {
+          "file": "08-Aug-RCN-Historical-Events.pdf",
+          "page": 4
+        }
+      ],
+      "review_status": "v1.4.92 editorial addition",
+      "research_notes": "North American calendar date distinguished from Gulf local date. Related context VP-0557 and VP-U26-004.",
+      "source_status": "existing database sources recorded; opening date not independently rechecked",
+      "date_precision": "day",
+      "end_date": "1991-01-16",
+      "display_note": "On This Date",
+      "graphic": "military-operations"
     }
   ],
-  "editorial_revision": "v1.4.91",
-  "editorial_note": "MCI-040 reconciles Book of Remembrance biographies, consolidates redundant anniversaries and establishes featured Remembrance precedence.",
+  "editorial_revision": "v1.4.92",
+  "editorial_note": "MCI-040 follow-up: restore explicit featured priority beneath principal remembrance, revise flag headline and add Operation DESERT STORM on 16 January.",
   "graphic_revision": "Seven-category graphic audit; Naval Service separated from Ships; Tecumseh restricted to unit-specific history. Pickle is a special-purpose graphic, not a browse category. Personnel birth, service and remembrance records restored to personnel-remembrance where previously assigned Tecumseh. MCI-035 verified four ship lifecycle graphics against the existing rendering contract."
 }
