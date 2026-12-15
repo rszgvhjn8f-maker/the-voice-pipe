@@ -117,7 +117,34 @@ const records=new Map(db.records.map(r=>[r.id,r]));
 const totalRecordCount=new Intl.NumberFormat('en-CA').format(db.records.length);
 const eventText=r=>typeof r.fact==='string'?r.fact.replaceAll('{{record_count}}',totalRecordCount):'';
 const memorialNames=new Map();
-for(const r of db.records){if(r.memorial_ids?.length===1 && r.title?.endsWith(' — birth'))memorialNames.set(String(r.memorial_ids[0]),r.title.slice(0,-8));}
+// Priority 0 identifies an individual principal death anniversary.
+const isPrincipal=r=>r.category==='remembrance' && String(r.priority)==='0' && Boolean(r.memorial_ids?.length);
+const exceptionalFeatures=new Set(["VP-0844", "VP-0854", "VP-0857", "VP-0407"]);
+function dailyTier(r){
+ // The Armistice is the national observance's featured exception on 11 November.
+ if(r.id==='VP-0657' && r.month_day==='11-11')return 0;
+ if(isPrincipal(r))return 1;
+ if(exceptionalFeatures.has(r.id))return 2;
+ const groups=r.collections||[];
+ if(groups.includes('Tecumseh') || groups.includes('HMCS Tecumseh'))return 3;
+ if(groups.includes('Naval Reserve'))return 4;
+ if(groups.includes('RCN') || r.category==='naval operations' || r.category==='naval history')return 5;
+ return 6;
+}
+function compareDaily(a,b){
+ const tierA=dailyTier(a),tierB=dailyTier(b);
+ if(tierA!==tierB)return tierA-tierB;
+ // Use the existing memorial register sequence without weighing rank or circumstance.
+ if(tierA===1)return String(a.memorial_ids[0]).localeCompare(String(b.memorial_ids[0]),'en-CA');
+ return Number(a.priority??99)-Number(b.priority??99)||Number(a.year)-Number(b.year);
+}
+for(const r of db.records){
+ if(isPrincipal(r)){
+  memorialNames.set(String(r.memorial_ids[0]),r.title.replace(/^Remembering /,''));
+ }else if(r.memorial_ids?.length===1 && r.title?.endsWith(' — birth') && !memorialNames.has(String(r.memorial_ids[0]))){
+  memorialNames.set(String(r.memorial_ids[0]),r.title.slice(0,-8));
+ }
+}
 
 const zone='America/Edmonton';
 const operationsGraphics=new Set(['military-operations','naval-operations','canadian-military-operations','peacekeeping-international-operations']);
@@ -230,7 +257,7 @@ function card(r,featured=false,archive=false){
 function render(){
  const key=selected.slice(5), ids=db.days[key]||[];
  const raw=ids.map(id=>records.get(id)).filter(Boolean);
- const filtered=raw.sort((a,b)=>Number(a.priority||99)-Number(b.priority||99)||Number(a.year)-Number(b.year));
+ const filtered=raw.sort(compareDaily);
  document.getElementById('dateHeading').textContent=formatDate(selected);
  document.getElementById('count').textContent=`${filtered.length} ${filtered.length===1?'entry':'entries'} for this date`;
  const featured=document.getElementById('featured'),more=additionalCards;
