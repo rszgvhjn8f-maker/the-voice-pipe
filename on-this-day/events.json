@@ -1,5 +1,5 @@
 {
-  "version": "v1.4.94",
+  "version": "v1.4.95",
   "publication_status": "educational editorial edition — all 366 calendar dates covered",
   "days": {
     "01-01": [
@@ -44,9 +44,7 @@
       "VP14-JAN09-01",
       "VP14-JAN09-02",
       "VP-A88-007",
-      "VP-U26-001",
-      "VP-U63-008",
-      "VP14-JAN09-04"
+      "VP-U63-008"
     ],
     "01-10": [
       "VP-U21-008",
@@ -185,8 +183,7 @@
     ],
     "02-09": [
       "VP-A89-001",
-      "VP-U22-001",
-      "VP-A80-026"
+      "VP-U22-001"
     ],
     "02-10": [
       "VP-0009",
@@ -278,7 +275,6 @@
     ],
     "03-01": [
       "VP-0310",
-      "VP-A80-023",
       "VP-U69-051",
       "VP-0311",
       "VP-0312",
@@ -372,7 +368,8 @@
     "03-21": [
       "VP-M36-037",
       "VP-0334",
-      "VP-0336"
+      "VP-0336",
+      "VP-0406"
     ],
     "03-22": [
       "VP-1214"
@@ -613,8 +610,6 @@
       "VP-0025",
       "VP-0402",
       "VP-0403",
-      "VP-0405",
-      "VP-0406",
       "VP-M36-137"
     ],
     "05-08": [
@@ -744,7 +739,6 @@
       "VP-0447"
     ],
     "05-31": [
-      "VP-0448",
       "VP-A86-002",
       "VP-0741"
     ],
@@ -919,7 +913,6 @@
     ],
     "06-30": [
       "VP-1160",
-      "VP-A80-024",
       "VP-U65-002"
     ],
     "07-01": [
@@ -1185,10 +1178,8 @@
     "08-15": [
       "VP-0846",
       "VP-U69-015",
-      "VP-M36-007",
       "VP-0537",
       "VP-0538",
-      "VP-0539",
       "VP-0540"
     ],
     "08-16": [
@@ -1287,15 +1278,12 @@
       "VP-0738"
     ],
     "09-01": [
-      "VP-0087",
       "VP-U69-031",
       "VP-0089",
       "VP-0090",
       "VP-A84-012",
       "VP-A84-020",
-      "VP-0091",
-      "VP-0858",
-      "VP-A80-027"
+      "VP-0091"
     ],
     "09-02": [
       "VP-U69-032",
@@ -1319,8 +1307,6 @@
       "VP-U68-003"
     ],
     "09-06": [
-      "VP-0122",
-      "VP-0098",
       "VP-0099",
       "VP-A87-003",
       "VP-0989",
@@ -1571,16 +1557,13 @@
       "VP-U63-006"
     ],
     "10-21": [
-      "VP-U73-004",
       "VP-0609",
       "VP-0610",
       "VP-0613",
       "VP-0614",
-      "VP-U69-049",
-      "VP-U1-017"
+      "VP-U69-049"
     ],
     "10-22": [
-      "VP-0616",
       "VP-0061",
       "VP-0617",
       "VP-0062",
@@ -1646,9 +1629,6 @@
       "VP-U69-042",
       "VP-0634",
       "VP-A80-057",
-      "VP-A84-004",
-      "VP-A84-005",
-      "VP-A84-013",
       "VP14-006"
     ],
     "11-02": [
@@ -1890,7 +1870,6 @@
       "VP-0736"
     ],
     "12-15": [
-      "VP-A80-025",
       "VP-1138",
       "VP-A90-001"
     ],
@@ -2281,36 +2260,6 @@
       "graphic": "maritime-heritage"
     },
     {
-      "id": "VP-U73-004",
-      "date": "1805-10-21",
-      "month_day": "10-21",
-      "year": "1805",
-      "category": "military history",
-      "collections": [
-        "Canadian military history"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [],
-      "research_notes": "",
-      "source_status": "editorial addition",
-      "date_precision": "day",
-      "end_date": "1805-10-21",
-      "display_note": "On This Date",
-      "title": "Battle of Trafalgar — a victory remembered",
-      "fact": "The Royal Navy under Vice-Admiral Lord Horatio Nelson defeats a combined French and Spanish fleet off Cape Trafalgar, Spain. The victory becomes one of the defining events of British naval history and an enduring part of the heritage inherited by the Royal Canadian Navy.\n\nDuring the Napoleonic Wars, British security and commerce depended on control of the seas. Nelson commands 27 ships of the line against 33 opposing ships. He divides his fleet into two columns to break the enemy formation and force a decisive engagement. Before the battle his flagship HMS Victory signals: “England expects that every man will do his duty.”\n\nThe British fleet achieves a decisive victory without losing a ship, but Nelson is mortally wounded. Vice-Admiral Cuthbert Collingwood assumes command. The victory helps secure British maritime supremacy for generations.\n\n**A tradition inherited by the RCN**\n\nTrafalgar took place 105 years before Canada's naval service was established. Many Royal Navy customs and traditions were inherited by Canadian sailors. At HMCS Tecumseh the victory is generally commemorated with an annual Trafalgar mess dinner, connecting Calgary sailors with a much older naval heritage.\n\n**A small ship with an important mission**\n\nHMS Pickle, a schooner commanded by Lieutenant John Richards Lapenotière, assists in rescuing survivors after the battle. Collingwood entrusts her with the dispatches announcing the victory and Nelson's death. Pickle sails for England, where Lapenotière travels overland from Falmouth to the Admiralty in London. The voyage is commemorated through the naval tradition of Pickle Night. The following Pickle entries trace the schooner's remarkable journey.",
-      "priority": "2",
-      "review_status": "v1.4.73 editorial revision",
-      "graphic": "maritime-heritage",
-      "related_records": [
-        "VP12-0833",
-        "VP12-0834",
-        "VP12-0835",
-        "VP12-0836",
-        "VP-0609"
-      ]
-    },
-    {
       "id": "VP12-0833",
       "date": "1805-10-26",
       "month_day": "10-26",
@@ -2335,11 +2284,10 @@
       "display_note": "On This Date",
       "graphic": "pickle",
       "related_records": [
-        "VP-U73-004",
+        "VP-0609",
         "VP12-0834",
         "VP12-0835",
-        "VP12-0836",
-        "VP-0609"
+        "VP12-0836"
       ]
     },
     {
@@ -2367,11 +2315,10 @@
       "display_note": "On This Date",
       "graphic": "pickle",
       "related_records": [
-        "VP-U73-004",
+        "VP-0609",
         "VP12-0833",
         "VP12-0835",
-        "VP12-0836",
-        "VP-0609"
+        "VP12-0836"
       ]
     },
     {
@@ -2399,11 +2346,10 @@
       "display_note": "On This Date",
       "graphic": "pickle",
       "related_records": [
-        "VP-U73-004",
+        "VP-0609",
         "VP12-0833",
         "VP12-0834",
-        "VP12-0836",
-        "VP-0609"
+        "VP12-0836"
       ]
     },
     {
@@ -2431,11 +2377,10 @@
       "display_note": "On This Date",
       "graphic": "pickle",
       "related_records": [
-        "VP-U73-004",
+        "VP-0609",
         "VP12-0833",
         "VP12-0834",
-        "VP12-0835",
-        "VP-0609"
+        "VP12-0835"
       ]
     },
     {
@@ -3991,45 +3936,14 @@
       "graphic": "ships-naval-service"
     },
     {
-      "id": "VP-0122",
-      "date": "1910-09-06",
-      "month_day": "09-06",
-      "year": "1910",
-      "title": "HMCS Niobe is commissioned",
-      "fact": "HMCS Niobe, a Diadem-class protected cruiser, is commissioned at Devonport on 6 September 1910 under Commander W. B. MacDonald, RN. Built at Barrow-in-Furness for the Royal Navy and launched in 1897, she serves during the South African War and escorts the royal yacht HMS Ophir during the 1901 royal tour. Canada purchases her to establish an Atlantic naval presence under the Naval Service Act. Together with HMCS Rainbow, she forms the initial Canadian fleet. She arrives at Halifax on 21 October. See 31 May 1920 for her Canadian career.",
-      "category": "ship history",
-      "priority": "4",
-      "collections": [
-        "RCN"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "file": "09-Sep-RCN-Historical-Events.pdf",
-          "page": 4
-        },
-        {
-          "url": "https://www.canada.ca/en/navy/services/history/niobe-day.html"
-        }
-      ],
-      "review_status": "v1.4.63 editorial revision",
-      "research_notes": "September–November lifecycle entry standardized to the established format; narrative retained or expanded from the project’s existing source material. Dedicated RCN Niobe Day history supports 6 September rather than ship profile’s 16 September.",
-      "source_status": "source-derived; review required",
-      "date_precision": "day",
-      "end_date": "1910-09-06",
-      "display_note": "On This Date",
-      "graphic": "ships-naval-service"
-    },
-    {
       "id": "VP-0609",
       "date": "1910-10-21",
       "month_day": "10-21",
       "year": "1910",
-      "title": "HMCS Niobe arrives at Halifax",
-      "fact": "The cruiser HMCS Niobe arrives at Halifax, Nova Scotia on the day of the 105th anniversary of the Battle of Trafalgar.\n\nHer arrival on Trafalgar Day establishes a Canadian naval presence at Halifax. See 6 September 1910 and 31 May 1920. The RCN commemorates 21 October as Niobe Day.",
+      "title": "From Trafalgar to Niobe Day",
+      "fact": "The Royal Navy under Vice-Admiral Lord Horatio Nelson defeats a combined French and Spanish fleet off Cape Trafalgar, Spain. The victory becomes one of the defining events of British naval history and an enduring part of the heritage inherited by the Royal Canadian Navy.\n\nDuring the Napoleonic Wars, British security and commerce depended on control of the seas. Nelson commands 27 ships of the line against 33 opposing ships. He divides his fleet into two columns to break the enemy formation and force a decisive engagement. Before the battle his flagship HMS Victory signals: “England expects that every man will do his duty.”\n\nThe British fleet achieves a decisive victory without losing a ship, but Nelson is mortally wounded. Vice-Admiral Cuthbert Collingwood assumes command. The victory helps secure British maritime supremacy for generations.\n\n**A tradition inherited by the RCN**\n\nTrafalgar took place 105 years before Canada's naval service was established. Many Royal Navy customs and traditions were inherited by Canadian sailors. At HMCS Tecumseh the victory is generally commemorated with an annual Trafalgar mess dinner, connecting Calgary sailors with a much older naval heritage.\n\n**A small ship with an important mission**\n\nHMS Pickle, a schooner commanded by Lieutenant John Richards Lapenotière, assists in rescuing survivors after the battle. Collingwood entrusts her with the dispatches announcing the victory and Nelson's death. Pickle sails for England, where Lapenotière travels overland from Falmouth to the Admiralty in London. The voyage is commemorated through the naval tradition of Pickle Night. The following Pickle entries trace the schooner's remarkable journey.\n\n**Canada’s Atlantic naval presence**\n\nExactly 105 years after Trafalgar, HMCS Niobe arrives at Halifax on 21 October 1910. The Diadem-class protected cruiser had been launched in 1897 at Barrow-in-Furness, served in the South African War and escorted the royal yacht HMS Ophir in 1901. Purchased by Canada under the Naval Service Act, she was commissioned at Devonport on 6 September 1910 under Commander W. B. MacDonald, RN. Together with HMCS Rainbow, she formed the initial Canadian fleet.\n\nAfter grounding off Cape Sable in July 1911, repairs and reduced expenditure limited her activity. She reported ready for wartime duty on 1 September 1914, escorted the Royal Canadian Regiment to Bermuda that month and joined the Royal Navy’s Fourth Cruiser Squadron on contraband patrols off the United States. On 22 October she investigated an unfounded report of a German cruiser near the Strait of Belle Isle. Worn machinery forced her return to Halifax on 17 July 1915. She continued to serve as a depot ship despite damage in the Halifax Explosion of 6 December 1917, until finally paid off on 31 May 1920. She was dismantled at Philadelphia in 1922.\n\nThe name Niobe returned to naval service as a shore establishment on 1 March 1941, replacing Dominion. Paid off on 30 June, it was recommissioned at Greenock on 15 December 1941 and served until 9 February 1946. The third shore commission ended effective 1 September 1965, through an administrative action dated 1 April 1966. These establishments were distinct from the original cruiser. The RCN commemorates her arrival each 21 October as Niobe Day.",
       "category": "naval history",
-      "priority": "4",
+      "priority": "1",
       "collections": [
         "RCN"
       ],
@@ -4039,22 +3953,55 @@
         {
           "file": "10-Oct-RCN-Historical-Activities.pdf",
           "page": 3
+        },
+        {
+          "file": "09-Sep-RCN-Historical-Events.pdf",
+          "page": 4
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/niobe-day.html"
+        },
+        {
+          "file": "09-Sep-RCN-Historical-Events.pdf",
+          "page": 1
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/niobe.html"
+        },
+        {
+          "url": "https://canadasnavalmemorial.ca/wp-content/uploads/2011/11/09-Sep-RCN-Historical-Events.pdf#page=1"
+        },
+        {
+          "file": "10-Oct-RCN-Historical-Activities.pdf",
+          "page": 4
+        },
+        {
+          "url": "https://www.canada.ca/content/dam/themes/defence/caf/militaryhistory/dhh/official/book-1962-naval-service-1-en.pdf"
+        },
+        {
+          "file": "09-Sep-RCN-Historical-Events.pdf",
+          "page": 2
+        },
+        {
+          "file": "05-May-RCN-Historical-Events.pdf",
+          "page": 6
+        },
+        {
+          "url": "https://www.navalassoc.ca/nac-news-edition-566/"
         }
       ],
-      "review_status": "v1.4.63 editorial revision",
-      "research_notes": "",
+      "review_status": "v1.4.95 editorial reconciliation",
+      "research_notes": "\nConsolidated VP-0122 (1910-09-06): September–November lifecycle entry standardized to the established format; narrative retained or expanded from the project’s existing source material. Dedicated RCN Niobe Day history supports 6 September rather than ship profile’s 16 September.\nConsolidated VP-0087 (1914-09-01): \nConsolidated VP-0616 (1914-10-22): \nConsolidated VP-0098 (1915-09-06): September–November lifecycle entry standardized to the established format; narrative retained or expanded from the project’s existing source material. RCN Niobe Day history places paying off on 6 September 1915; individual ship profile gives 17 August 1915.\nConsolidated VP-0448 (1920-05-31): Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material. Final depot retirement day retained from existing record; official histories confirm year but not exact day.\nConsolidated VP-A80-023 (1941-03-01): MCI-012; carried forward from Master Change Index v1.5 audit evidence.\nConsolidated VP-A80-024 (1941-06-30): MCI-012; carried forward from Master Change Index v1.5 audit evidence.\nConsolidated VP-A80-025 (1941-12-15): MCI-012; carried forward from Master Change Index v1.5 audit evidence.\nConsolidated VP-A80-026 (1946-02-09): MCI-012; carried forward from Master Change Index v1.5 audit evidence.\nConsolidated VP-A80-027 (1965-09-01): MCI-012; carried forward from Master Change Index v1.5 audit evidence.\nConsolidated VP-U73-004 (1805-10-21): ",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1910-10-21",
       "display_note": "On This Date",
       "graphic": "naval-service",
       "related_records": [
-        "VP-U73-004",
         "VP12-0833",
         "VP12-0834",
         "VP12-0835",
-        "VP12-0836",
-        "VP-0616"
+        "VP12-0836"
       ]
     },
     {
@@ -4497,40 +4444,6 @@
       "graphic": "maritime-heritage"
     },
     {
-      "id": "VP-0087",
-      "date": "1914-09-01",
-      "month_day": "09-01",
-      "year": "1914",
-      "title": "HMCS Niobe reports ready for wartime duty",
-      "fact": "The cruiser HMCS Niobe reports ready for wartime service after being brought back into operational condition at Halifax. She later joins a Royal Navy squadron patrolling off the United States to intercept shipping carrying contraband.",
-      "category": "historical event",
-      "priority": "4",
-      "collections": [
-        "RCN"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "file": "09-Sep-RCN-Historical-Events.pdf",
-          "page": 1
-        },
-        {
-          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/niobe.html"
-        },
-        {
-          "url": "https://canadasnavalmemorial.ca/wp-content/uploads/2011/11/09-Sep-RCN-Historical-Events.pdf#page=1"
-        }
-      ],
-      "review_status": "v1.4.28 — narrative expanded",
-      "research_notes": "",
-      "source_status": "source documented",
-      "date_precision": "day",
-      "end_date": "1914-09-01",
-      "display_note": "On This Date",
-      "graphic": "military-operations"
-    },
-    {
       "id": "VP-0102",
       "date": "1914-09-08",
       "month_day": "09-08",
@@ -4578,43 +4491,6 @@
       "end_date": "1914-10-03",
       "display_note": "On This Date",
       "graphic": "military-operations"
-    },
-    {
-      "id": "VP-0616",
-      "date": "1914-10-22",
-      "month_day": "10-22",
-      "year": "1914",
-      "title": "HMCS Niobe undertakes an early wartime patrol",
-      "fact": "HMCS Niobe patrols the approaches to the Strait of Belle Isle following a report of a German cruiser in the Gulf of St. Lawrence. The report proves unfounded, but the assignment illustrates the uncertainty facing Canada's small naval service in the opening months of the war.\n\nThe cruiser had required extensive preparation for wartime service after a period of inactivity. Under Captain Robert G. Corbett, RN, she had already escorted the Royal Canadian Regiment to Bermuda in September. Her subsequent duties with the Royal Navy's Fourth Cruiser Squadron included patrols off the eastern United States to intercept contraband and monitor enemy shipping.\n\nBy July 1915 her machinery was worn out and she returned to Halifax, where she subsequently served as a depot ship. Her early wartime operations demonstrate the contribution of Canada's first generation of warships to maritime defence.",
-      "category": "naval history",
-      "priority": "4",
-      "collections": [
-        "RCN"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "file": "10-Oct-RCN-Historical-Activities.pdf",
-          "page": 4
-        },
-        {
-          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/niobe.html"
-        },
-        {
-          "url": "https://www.canada.ca/content/dam/themes/defence/caf/militaryhistory/dhh/official/book-1962-naval-service-1-en.pdf"
-        }
-      ],
-      "review_status": "v1.4.73 editorial revision",
-      "research_notes": "",
-      "source_status": "source-derived; review required",
-      "date_precision": "day",
-      "end_date": "1914-10-22",
-      "display_note": "On This Date",
-      "graphic": "military-operations",
-      "related_records": [
-        "VP-0609"
-      ]
     },
     {
       "id": "VP-0633",
@@ -4861,37 +4737,6 @@
       "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1915-07-15",
-      "display_note": "On This Date",
-      "graphic": "ships-naval-service"
-    },
-    {
-      "id": "VP-0098",
-      "date": "1915-09-06",
-      "month_day": "09-06",
-      "year": "1915",
-      "title": "HMCS Niobe is paid off",
-      "fact": "HMCS Niobe is withdrawn from seagoing service after returning to Halifax on 17 July 1915 with worn machinery. She becomes a depot ship, supporting the wartime naval establishment. See 31 May 1920 for her final retirement and career retrospective.",
-      "category": "ship history",
-      "priority": "4",
-      "collections": [
-        "RCN"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "file": "09-Sep-RCN-Historical-Events.pdf",
-          "page": 2
-        },
-        {
-          "url": "https://www.canada.ca/en/navy/services/history/niobe-day.html"
-        }
-      ],
-      "review_status": "v1.4.63 editorial revision",
-      "research_notes": "September–November lifecycle entry standardized to the established format; narrative retained or expanded from the project’s existing source material. RCN Niobe Day history places paying off on 6 September 1915; individual ship profile gives 17 August 1915.",
-      "source_status": "source-derived; review required",
-      "date_precision": "day",
-      "end_date": "1915-09-06",
       "display_note": "On This Date",
       "graphic": "ships-naval-service"
     },
@@ -7108,39 +6953,6 @@
       "related_records": []
     },
     {
-      "id": "VP-M36-007",
-      "date": "1918-08-15",
-      "month_day": "08-15",
-      "year": "1918",
-      "title": "PV IV receives a wartime skipper",
-      "fact": "Skipper Joseph Barr Champion of the Royal Naval Canadian Volunteer Reserve takes command of PV IV on 15 August 1918. She was a converted fishing trawler employed in patrol and minesweeping. She was built in New England.\n\nMartin J. Marran became PV IV in the Canadian Naval Service in March 1917. She was part of the seven-ship patrol and minesweeping flotilla working from Sydney, Nova Scotia. She also fetched a sick man from Sable Island in February 1919.\n\nReturned to her former owner in April 1919, she again used her civilian name.",
-      "category": "ship lifecycle",
-      "priority": "8",
-      "collections": [
-        "RCN"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "url": "https://www.forposterityssake.ca/Navy/PVIV.htm"
-        },
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Report_of_the_Department_of_the_Naval_Service%2C_for_the_fiscal_year_ending_March_31%2C_1919._%28IA_1920v56i10p39_1532%29.pdf#page=13"
-        },
-        {
-          "url": "https://www.forposterityssake.ca/RCN-DOCS/NAVY%20LISTS/1919-03-MAR.pdf#page=77"
-        }
-      ],
-      "review_status": "v1.4.94 — MCI-036 hull audit",
-      "research_notes": "MCI-036 principal history. Related records include independently significant events where present. The title date is an attested crew appointment. The commissioning day remains unverified.",
-      "source_status": "source-derived, audited",
-      "date_precision": "day",
-      "end_date": "1918-08-15",
-      "display_note": "On This Date",
-      "graphic": "ships-naval-service"
-    },
-    {
       "id": "VP-U67-004",
       "date": "1918-08-26",
       "month_day": "08-26",
@@ -8309,47 +8121,6 @@
       "graphic": "military-operations"
     },
     {
-      "id": "VP-0448",
-      "date": "1920-05-31",
-      "month_day": "05-31",
-      "year": "1920",
-      "title": "HMCS Niobe is paid off",
-      "fact": "HMCS Niobe, a Diadem-class protected cruiser and one of Canada’s first two warships, concludes her service as a depot ship at Halifax. Commissioned at Devonport on 6 September 1910, she arrives at Halifax on Trafalgar Day, 21 October.\n\nHer early Canadian career is interrupted by grounding off Cape Sable in July 1911. Repairs and reduced naval expenditure limit her activity until the outbreak of war. In 1914 she joins the Royal Navy’s 4th Cruiser Squadron, patrolling off New York for contraband. Worn machinery forces her return to Halifax in July 1915, never to put to sea again. As a depot ship she provides support to the growing wartime naval establishment.\n\nThe Halifax Explosion on 6 December 1917 wrecks her upperworks, but she continues harbour service until 1920. Sold for scrap, she is dismantled at Philadelphia in 1922. The RCN commemorates her arrival each 21 October as Niobe Day. Together with HMCS Rainbow, she represents the foundation of the modern Canadian Navy.",
-      "category": "ship lifecycle",
-      "priority": "2",
-      "collections": [
-        "RCN"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "file": "05-May-RCN-Historical-Events.pdf",
-          "page": 6
-        },
-        {
-          "file": "09-Sep-RCN-Historical-Events.pdf",
-          "page": 2
-        },
-        {
-          "url": "https://www.navalassoc.ca/nac-news-edition-566/"
-        },
-        {
-          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/niobe.html"
-        },
-        {
-          "url": "https://www.canada.ca/en/navy/services/history/niobe-day.html"
-        }
-      ],
-      "review_status": "v1.4.63 editorial revision",
-      "research_notes": "Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material. Final depot retirement day retained from existing record; official histories confirm year but not exact day.",
-      "source_status": "source documented",
-      "date_precision": "day",
-      "end_date": "1920-05-31",
-      "display_note": "On This Date",
-      "graphic": "ships-naval-service"
-    },
-    {
       "id": "VP-U63-015",
       "date": "1920-06-01",
       "year": "1920",
@@ -8770,7 +8541,7 @@
       "month_day": "03-31",
       "year": "1923",
       "title": "Calgary’s naval reserve announced",
-      "fact": "The Calgary Daily Herald announces that Calgary is to have a half-company of the Royal Canadian Naval Volunteer Reserve (RCNVR). The announcement brings Commodore Walter Hose’s plan for a citizen navy to a city far from either coast. As Director of the Naval Service, Hose had secured the creation of the RCNVR on 31 January 1923. Its local units gave Canadians a way to train for naval service while staying in their own communities. Calgary’s half-company had an establishment of 50.\n\nThe Navy League provided the first foothold. Commander Hibbard consulted two of its local members, Lieutenant Raymond Hinton, who had served in the Royal Naval Volunteer Reserve, and W. H. Mitchell, a retired Royal Navy chief petty officer. Hinton was appointed Calgary’s first commanding officer, effective 1 April 1923. Mitchell became the petty officer instructor. With no barracks available, applicants went to the Navy League office in Henry Irwin’s insurance agency in the Leeson and Lineham Block. Recruits received kit, initial instruction and travel arrangements in the back of Grant Radio, in the same block on Second Street West.\n\nThe first intake drew heavily on senior Sea Cadets. Among the young men who came forward was Reginald Jackson, still short of his seventeenth birthday according to the unit history. Early recruits travelled to HMCS Naden at Esquimalt for two weeks with the permanent navy. Mitchell later secured the former No. 2 Police Barracks at 1807 Second Street East. The half-company drilled there twice a week, learning seamanship and working with the equipment sent from Esquimalt.\n\nThe half-company became the Calgary Division in 1935, with an establishment of 80. Jackson rose to command it and was in charge when it mobilized in September 1939. During the war the division recruited and trained Albertans for further instruction and naval service. Its volunteers included Robert Hampton Gray, who enlisted in Calgary in July 1940 and went on to serve as a naval aviator. The division commissioned as HMCS Tecumseh, a tender to Naden, on 1 November 1941 and became an independent shore establishment on 1 September 1942.",
+      "fact": "The Calgary Daily Herald announces that Calgary is to have a half-company of the Royal Canadian Naval Volunteer Reserve (RCNVR). The announcement brings Commodore Walter Hose’s plan for a citizen navy to a city far from either coast. As Director of the Naval Service, Hose had secured the creation of the RCNVR on 31 January 1923. Its local units gave Canadians a way to train for naval service while staying in their own communities. Calgary’s half-company had an establishment of 50.\n\nThe Navy League provided the first foothold. Commander Hibbard consulted two of its local members, Lieutenant Raymond Hinton, who had served in the Royal Naval Volunteer Reserve, and W. H. Mitchell, a retired Royal Navy chief petty officer. Hinton was appointed Calgary’s first commanding officer, effective 1 April 1923. Mitchell became the petty officer instructor. With no barracks available, applicants went to the Navy League office in Henry Irwin’s insurance agency in the Leeson and Lineham Block. Recruits received kit, initial instruction and travel arrangements in the back of Grant Radio, in the same block on Second Street West.\n\nThe first intake drew heavily on senior Sea Cadets. Among the young men who came forward was Reginald Jackson, still short of his seventeenth birthday according to the unit history. Early recruits travelled to HMCS Naden at Esquimalt for two weeks with the permanent navy. Mitchell later secured the former No. 2 Police Barracks at 1807 Second Street East. The half-company drilled there twice a week, learning seamanship and working with the equipment sent from Esquimalt.\n\nThe half-company became the Calgary Division in 1935, with an establishment of 80. Jackson rose to command it and was in charge when it mobilized in September 1939. During the war the division recruited and trained Albertans for further instruction and naval service. Its volunteers included Robert Hampton Gray, who enlisted in Calgary in July 1940 and went on to serve as a naval aviator. The division commissioned as HMCS Tecumseh, a detachment of HMCS Naden, on 1 November 1941 and became an independent shore establishment on 1 September 1942.",
       "category": "institutional history",
       "priority": "1",
       "collections": [
@@ -8804,7 +8575,7 @@
           "url": "https://calgaryheritage.org/wp/celebrating-calgary-150-calgary-at-war-part-two/"
         }
       ],
-      "review_status": "v1.4.89 editorial revision",
+      "review_status": "v1.4.95 editorial reconciliation",
       "research_notes": "Expanded the founding narrative. The newspaper anniversary is corroborated by the Naval Museum of Alberta and remains distinct from Hinton’s appointment.",
       "source_status": "source-derived",
       "date_precision": "day",
@@ -8946,7 +8717,7 @@
       "month_day": "04-22",
       "year": "1924",
       "title": "White Ensign first flown in Manitoba",
-      "fact": "The White Ensign is flown for the first time in Manitoba on 22 April 1924. Winnipeg’s Naval Reserve Division, HMCS Chippawa, commissioned on 1 November 1941 as a tender to HMCS Naden and became independent on 1 September 1942. It contributed to wartime recruiting and assisted during the Manitoba floods of 1950 and 1997. It continues to train Naval Reservists.",
+      "fact": "The White Ensign is flown for the first time in Manitoba on 22 April 1924. Winnipeg’s Naval Reserve Division, HMCS Chippawa, commissioned on 1 November 1941 as a detachment of HMCS Naden and became independent on 1 September 1942. It contributed to wartime recruiting and assisted during the Manitoba floods of 1950 and 1997. It continues to train Naval Reservists.",
       "category": "ship lifecycle",
       "priority": "2",
       "collections": [
@@ -8960,7 +8731,7 @@
           "url": "https://www.canada.ca/en/navy/services/history/ships-histories/chippawa.html"
         }
       ],
-      "review_status": "v1.4.84 — research register reconciliation",
+      "review_status": "v1.4.95 editorial reconciliation",
       "research_notes": "MCI v1.18 queued research | v1.4.85: anniversary relocation from MCI v1.19; original source references retained.",
       "source_status": "official source recorded in research audit",
       "date_precision": "day",
@@ -11917,31 +11688,6 @@
       "graphic": "ships-naval-service"
     },
     {
-      "id": "VP-A80-023",
-      "date": "1941-03-01",
-      "month_day": "03-01",
-      "year": "1941",
-      "title": "HMCS Niobe (second shore commission) is commissioned",
-      "fact": "The second Niobe is commissioned as a shore establishment, replacing Dominion.",
-      "category": "ship lifecycle",
-      "priority": "2",
-      "collections": [
-        "RCN"
-      ],
-      "sources": [
-        {
-          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/niobe.html"
-        }
-      ],
-      "review_status": "v1.4.80 editorial revision",
-      "research_notes": "MCI-012; carried forward from Master Change Index v1.5 audit evidence.",
-      "source_status": "official source recorded in research audit",
-      "date_precision": "day",
-      "end_date": "1941-03-01",
-      "display_note": "On This Date",
-      "graphic": "ships-naval-service"
-    },
-    {
       "id": "VP-0327",
       "date": "1941-03-17",
       "month_day": "03-17",
@@ -13051,31 +12797,6 @@
       "graphic": "ships-naval-service"
     },
     {
-      "id": "VP-A80-024",
-      "date": "1941-06-30",
-      "month_day": "06-30",
-      "year": "1941",
-      "title": "HMCS Niobe (second shore commission) is paid off",
-      "fact": "The second Niobe is paid off after commissioning on 1 March 1941. She is recommissioned at Greenock on 15 December 1941.",
-      "category": "ship lifecycle",
-      "priority": "2",
-      "collections": [
-        "RCN"
-      ],
-      "sources": [
-        {
-          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/niobe.html"
-        }
-      ],
-      "review_status": "v1.4.80 editorial revision",
-      "research_notes": "MCI-012; carried forward from Master Change Index v1.5 audit evidence.",
-      "source_status": "official source recorded in research audit",
-      "date_precision": "day",
-      "end_date": "1941-06-30",
-      "display_note": "On This Date",
-      "graphic": "ships-naval-service"
-    },
-    {
       "id": "VP-U65-002",
       "date": "1941-06-30",
       "month_day": "06-30",
@@ -14023,95 +13744,30 @@
       "date": "1941-11-01",
       "month_day": "11-01",
       "year": "1941",
-      "title": "HMCS Montréal (shore establishment) is commissioned as a tender",
-      "fact": "HMCS Montréal is commissioned as a tender to HMCS Hochelaga II on 1 November 1941. It becomes independent on 1 September 1942 and is redesignated HMCS Donnacona on 26 October 1943 according to the official lineage.",
-      "category": "ship lifecycle",
+      "title": "Naval Reserve divisions are commissioned across Canada",
+      "fact": "As Canada’s wartime naval establishment expands, four Naval Reserve divisions are commissioned as detachments of existing naval establishments on 1 November 1941. All four become independent on 1 September 1942.\n\nHMCS Montréal is commissioned as a detachment of HMCS Hochelaga II on 1 November 1941. It becomes independent on 1 September 1942 and is redesignated HMCS Donnacona on 26 October 1943 according to the official lineage.\n\nHMCS Discovery, the Naval Reserve Division in Vancouver, was first commissioned on 1 November 1941 as a detachment of HMCS Givenchy. It became an independent shore establishment on 1 September 1942. It continues to train Naval Reservists. Its origins date to 1914, with a revival in 1923. It served as a West Coast demobilization centre and contributed to maritime security during the 2010 Olympics.\n\nCommonwealth Battle Honours: {Portland 1653, Copenhagen 1801}.\n\nHMCS Hunter, the Naval Reserve Division in Windsor, was first commissioned on 1 November 1941 as a detachment of HMCS Stadacona. It became an independent shore establishment on 1 September 1942. It continues to train Naval Reservists. Its history includes training Polish-American naval volunteers, Walter Hose’s naval funeral in 1965 and the appointment of the first female Naval Reserve Division commanding officer in 1981.\n\nCommonwealth Battle Honours: {Gabbard 1653, Scheveningen 1653, Barfleur 1692, Vigo 1702, Velez Malaga 1704, Louisburg 1758, Québec 1759, Narvik 1940, Salerno 1943, Aegean 1944, South France 1944, Burma 1945}.\n\nHMCS Cataraqui, the Naval Reserve Division in Kingston, was first commissioned on 1 November 1941 as a detachment of HMCS Stadacona. It became an independent shore establishment on 1 September 1942. It continues to train Naval Reservists. Its naval aviation history includes VC 921 Squadron, which operated Harvard aircraft from 1954 to 1959.",
+      "category": "naval history",
       "priority": "2",
       "collections": [
+        "Naval Reserve",
         "RCN"
       ],
       "sources": [
         {
           "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/official-military-history-lineages/lineages/list-commissioned-ships/montreal.html"
-        }
-      ],
-      "review_status": "v1.4.84 — research register reconciliation",
-      "research_notes": "MCI-015; carried forward from Master Change Index v1.5 audit evidence. | MCI v1.18 queued research applied. | Consolidated VP-A80-058: MCI-015; carried forward from Master Change Index v1.5 audit evidence.",
-      "source_status": "official source recorded in research audit",
-      "date_precision": "day",
-      "end_date": "1941-11-01",
-      "display_note": "On This Date",
-      "graphic": "ships-naval-service"
-    },
-    {
-      "id": "VP-A84-004",
-      "date": "1941-11-01",
-      "month_day": "11-01",
-      "year": "1941",
-      "title": "HMCS Discovery is commissioned as a tender",
-      "fact": "HMCS Discovery, the Naval Reserve Division in Vancouver, was first commissioned on 1 November 1941 as a tender to HMCS Givenchy. It became an independent shore establishment on 1 September 1942. It continues to train Naval Reservists. Its origins date to 1914, with a revival in 1923. It served as a West Coast demobilization centre and contributed to maritime security during the 2010 Olympics.\n\nCommonwealth Battle Honours: {Portland 1653, Copenhagen 1801}.",
-      "category": "ship lifecycle",
-      "priority": "2",
-      "collections": [
-        "RCN"
-      ],
-      "sources": [
+        },
         {
           "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/official-military-history-lineages/lineages/list-commissioned-ships/discovery.html"
         },
         {
           "url": "https://www.canada.ca/en/navy/services/history/ships-histories/discovery.html"
-        }
-      ],
-      "review_status": "v1.4.84 — research register reconciliation",
-      "research_notes": "MCI v1.18 queued research",
-      "source_status": "official source recorded in research audit",
-      "date_precision": "day",
-      "end_date": "1941-11-01",
-      "display_note": "On This Date",
-      "graphic": "ships-naval-service"
-    },
-    {
-      "id": "VP-A84-005",
-      "date": "1941-11-01",
-      "month_day": "11-01",
-      "year": "1941",
-      "title": "HMCS Hunter is commissioned as a tender",
-      "fact": "HMCS Hunter, the Naval Reserve Division in Windsor, was first commissioned on 1 November 1941 as a tender to HMCS Stadacona. It became an independent shore establishment on 1 September 1942. It continues to train Naval Reservists. Its history includes training Polish-American naval volunteers, Walter Hose’s naval funeral in 1965 and the appointment of the first female Naval Reserve Division commanding officer in 1981.\n\nCommonwealth Battle Honours: {Gabbard 1653, Scheveningen 1653, Barfleur 1692, Vigo 1702, Velez Malaga 1704, Louisburg 1758, Québec 1759, Narvik 1940, Salerno 1943, Aegean 1944, South France 1944, Burma 1945}.",
-      "category": "ship lifecycle",
-      "priority": "2",
-      "collections": [
-        "RCN"
-      ],
-      "sources": [
+        },
         {
           "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/official-military-history-lineages/lineages/list-commissioned-ships/hunter.html"
         },
         {
           "url": "https://www.canada.ca/en/navy/services/history/ships-histories/hunter.html"
-        }
-      ],
-      "review_status": "v1.4.84 — research register reconciliation",
-      "research_notes": "MCI v1.18 queued research",
-      "source_status": "official source recorded in research audit",
-      "date_precision": "day",
-      "end_date": "1941-11-01",
-      "display_note": "On This Date",
-      "graphic": "ships-naval-service"
-    },
-    {
-      "id": "VP-A84-013",
-      "date": "1941-11-01",
-      "month_day": "11-01",
-      "year": "1941",
-      "title": "HMCS Cataraqui is commissioned as a tender",
-      "fact": "HMCS Cataraqui, the Naval Reserve Division in Kingston, was first commissioned on 1 November 1941 as a tender to HMCS Stadacona. It became an independent shore establishment on 1 September 1942. It continues to train Naval Reservists. Its naval aviation history includes VC 921 Squadron, which operated Harvard aircraft from 1954 to 1959.",
-      "category": "ship lifecycle",
-      "priority": "2",
-      "collections": [
-        "RCN"
-      ],
-      "sources": [
+        },
         {
           "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/official-military-history-lineages/lineages/list-commissioned-ships/cataraqui.html"
         },
@@ -14119,13 +13775,13 @@
           "url": "https://www.canada.ca/en/navy/services/history/ships-histories/cataraqui.html"
         }
       ],
-      "review_status": "v1.4.84 — research register reconciliation",
-      "research_notes": "MCI v1.18 queued research",
+      "review_status": "v1.4.95 editorial reconciliation",
+      "research_notes": "MCI-015; carried forward from Master Change Index v1.5 audit evidence. | MCI v1.18 queued research applied. | Consolidated VP-A80-058: MCI-015; carried forward from Master Change Index v1.5 audit evidence.\nConsolidated VP-A84-004 (1941-11-01): MCI v1.18 queued research\nConsolidated VP-A84-005 (1941-11-01): MCI v1.18 queued research\nConsolidated VP-A84-013 (1941-11-01): MCI v1.18 queued research",
       "source_status": "official source recorded in research audit",
       "date_precision": "day",
       "end_date": "1941-11-01",
       "display_note": "On This Date",
-      "graphic": "ships-naval-service"
+      "graphic": "naval-service"
     },
     {
       "id": "VP14-006",
@@ -14133,7 +13789,7 @@
       "month_day": "11-01",
       "year": "1941",
       "title": "Calgary’s Naval Reserve Division is commissioned as HMCS Tecumseh",
-      "fact": "Calgary’s wartime Naval Reserve Division is commissioned as HMCS Tecumseh, initially as a tender to HMCS Naden at Esquimalt. The unit had begun in 1923 as the Calgary Half-Company and had already been recruiting when war broke out. One of those recruits was Robert Hampton Gray, who enlisted in Calgary in 1940 and went on to fly with the Fleet Air Arm. The commissioning gives the division its enduring ship’s name and marks a stage in the growth of an inland unit that brings prairie recruits into a navy fighting overseas.",
+      "fact": "Calgary’s wartime Naval Reserve Division is commissioned as HMCS Tecumseh, initially as a detachment of HMCS Naden at Esquimalt. The unit had begun in 1923 as the Calgary Half-Company and had already been recruiting when war broke out. One of those recruits was Robert Hampton Gray, who enlisted in Calgary in 1940 and went on to fly with the Fleet Air Arm. The commissioning gives the division its enduring ship’s name and marks a stage in the growth of an inland unit that brings prairie recruits into a navy fighting overseas.",
       "category": "institutional history",
       "priority": "1",
       "collections": [
@@ -14157,7 +13813,7 @@
           "url": "https://veterans.gc.ca/en/remembrance/memorials/canadian-virtual-war-memorial/650456?page=2"
         }
       ],
-      "review_status": "v1.4.29 — expanded historical narrative",
+      "review_status": "v1.4.95 editorial reconciliation",
       "research_notes": "",
       "source_status": "source documented",
       "date_precision": "day",
@@ -14592,31 +14248,6 @@
       "source_status": "official source recorded in research audit",
       "date_precision": "day",
       "end_date": "1941-12-13",
-      "display_note": "On This Date",
-      "graphic": "ships-naval-service"
-    },
-    {
-      "id": "VP-A80-025",
-      "date": "1941-12-15",
-      "month_day": "12-15",
-      "year": "1941",
-      "title": "HMCS Niobe (second shore commission) is recommissioned",
-      "fact": "Niobe is recommissioned at Greenock and serves until 9 February 1946.",
-      "category": "ship lifecycle",
-      "priority": "2",
-      "collections": [
-        "RCN"
-      ],
-      "sources": [
-        {
-          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/niobe.html"
-        }
-      ],
-      "review_status": "v1.4.80 editorial revision",
-      "research_notes": "MCI-012; carried forward from Master Change Index v1.5 audit evidence.",
-      "source_status": "official source recorded in research audit",
-      "date_precision": "day",
-      "end_date": "1941-12-15",
       "display_note": "On This Date",
       "graphic": "ships-naval-service"
     },
@@ -15651,7 +15282,7 @@
       "month_day": "05-21",
       "year": "1942",
       "title": "HMCS Carleton is paid off and amalgamated",
-      "fact": "HMCS Carleton is paid off and amalgamated on 21 May 1942.\n\nHMCS Carleton, the Naval Reserve Division in Ottawa, was first commissioned on 1 November 1941 as a tender to HMCS Bytown. Paid off and amalgamated on 21 May 1942, it was recommissioned on 23 November 1942. Its North Bay tender operated from January 1955 to 31 July 1958. It continues to train Naval Reservists.\n\nCommonwealth Battle Honours: {Lake Champlain 1776}.",
+      "fact": "HMCS Carleton is paid off and amalgamated on 21 May 1942.\n\nHMCS Carleton, the Naval Reserve Division in Ottawa, was first commissioned on 1 November 1941 as a detachment of HMCS Bytown. Paid off and amalgamated on 21 May 1942, it was recommissioned on 23 November 1942. Its North Bay detachment operated from January 1955 to 31 July 1958. It continues to train Naval Reservists.\n\nCommonwealth Battle Honours: {Lake Champlain 1776}.",
       "category": "ship lifecycle",
       "priority": "2",
       "collections": [
@@ -15662,7 +15293,7 @@
           "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/official-military-history-lineages/lineages/list-commissioned-ships/carleton.html"
         }
       ],
-      "review_status": "v1.4.86 — historical/editorial revision",
+      "review_status": "v1.4.95 editorial reconciliation",
       "research_notes": "MCI v1.18 queued research",
       "source_status": "official source recorded in research audit",
       "date_precision": "day",
@@ -16362,7 +15993,7 @@
       "display_note": "On This Date",
       "graphic": "military-operations",
       "related_records": [
-        "VP-0858"
+        "VP-0091"
       ]
     },
     {
@@ -16662,7 +16293,7 @@
       "month_day": "09-01",
       "year": "1942",
       "title": "HMCS Griffon becomes independent",
-      "fact": "HMCS Griffon, the Naval Reserve Division in Port Arthur (now Thunder Bay), was first commissioned on 1 November 1941 as a tender to HMCS Naden. It became an independent shore establishment on 1 September 1942. It continues to train Naval Reservists. Its origins date to 1937. During the war it processed recruits travelling east from the Prairies.",
+      "fact": "HMCS Griffon, the Naval Reserve Division in Port Arthur (now Thunder Bay), was first commissioned on 1 November 1941 as a detachment of HMCS Naden. It became an independent shore establishment on 1 September 1942. It continues to train Naval Reservists. Its origins date to 1937. During the war it processed recruits travelling east from the Prairies.",
       "category": "ship lifecycle",
       "priority": "2",
       "collections": [
@@ -16676,7 +16307,7 @@
           "url": "https://www.canada.ca/en/navy/services/history/ships-histories/griffon.html"
         }
       ],
-      "review_status": "v1.4.84 — research register reconciliation",
+      "review_status": "v1.4.95 editorial reconciliation",
       "research_notes": "MCI v1.18 queued research",
       "source_status": "official source recorded in research audit",
       "date_precision": "day",
@@ -16690,11 +16321,12 @@
       "month_day": "09-01",
       "year": "1942",
       "title": "HMCS Tecumseh becomes an independent shore establishment",
-      "fact": "HMCS Tecumseh becomes an independent shore establishment under Canadian Naval Order 2245/42 on 1 September 1942. Calgary’s Naval Reserve Division had commissioned as a tender to HMCS Naden on 1 November 1941. Its independent status marks another stage in the development of the prairie naval establishment during the Second World War.",
+      "fact": "HMCS Tecumseh becomes an independent shore establishment under Canadian Naval Order 2245/42 on 1 September 1942. Calgary’s Naval Reserve Division had been commissioned on 1 November 1941 as a detachment of HMCS Naden in Esquimalt, British Columbia.\n\nThe establishment’s transition to independent status marks an important milestone in the development of Calgary’s naval presence during the Second World War.",
       "category": "ship lifecycle",
-      "priority": "2",
+      "priority": "1",
       "collections": [
-        "Tecumseh",
+        "HMCS Tecumseh",
+        "Naval Reserve",
         "RCN"
       ],
       "sources": [
@@ -16702,13 +16334,13 @@
           "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/official-military-history-lineages/lineages/list-commissioned-ships/tecumseh.html"
         }
       ],
-      "review_status": "v1.4.84 — research register reconciliation",
+      "review_status": "v1.4.95 editorial reconciliation",
       "research_notes": "MCI v1.18 queued research",
       "source_status": "official source recorded in research audit",
       "date_precision": "day",
       "end_date": "1942-09-01",
       "display_note": "On This Date",
-      "graphic": "ships-naval-service"
+      "graphic": "tecumseh"
     },
     {
       "id": "VP-U68-004",
@@ -23287,8 +22919,8 @@
       "date": "1944-09-01",
       "month_day": "09-01",
       "year": "1944",
-      "title": "HMCS Saint John and Swansea sink U-247",
-      "fact": "The frigates HMCS Saint John and Swansea sink U-247 near Land’s End after a prolonged hunt. Their patrol helps guard the Western Approaches, where merchant ships enter and leave British waters.",
+      "title": "Canadian forces liberate Dieppe and sink U-247",
+      "fact": "Canadian troops enter Dieppe as German forces withdraw from the French port. Their return comes just over two years after the costly Canadian-led raid of 19 August 1942.\n\nMeanwhile, near Land’s End, the Canadian frigates HMCS Saint John and HMCS Swansea sink the German submarine U-247 after a prolonged hunt. Their patrol helps protect the vital shipping routes through the Western Approaches.",
       "category": "historical event",
       "priority": "4",
       "collections": [
@@ -23303,31 +22935,7 @@
         },
         {
           "url": "https://canadasnavalmemorial.ca/wp-content/uploads/2011/11/09-Sep-RCN-Historical-Events.pdf#page=1"
-        }
-      ],
-      "review_status": "v1.4.28 — narrative expanded",
-      "research_notes": "",
-      "source_status": "source documented",
-      "date_precision": "day",
-      "end_date": "1944-09-01",
-      "display_note": "On This Date",
-      "graphic": "military-operations"
-    },
-    {
-      "id": "VP-0858",
-      "date": "1944-09-01",
-      "month_day": "09-01",
-      "year": "1944",
-      "title": "Dieppe liberated",
-      "fact": "Canadian troops enter Dieppe as German forces withdraw from the French port. Their return comes just over two years after the costly Canadian-led raid of August 1942.",
-      "category": "military history",
-      "priority": "5",
-      "collections": [
-        "Canadian military history"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
+        },
         {
           "url": "https://www.canada.ca/en/services/defence/caf/militaryhistory/military-history-heritage/timelines-military-history.html"
         },
@@ -23335,8 +22943,8 @@
           "url": "https://veterans.gc.ca/en/remembrance/memorials/overseas/canada-square"
         }
       ],
-      "review_status": "v1.4.28 — narrative expanded",
-      "research_notes": "",
+      "review_status": "v1.4.95 editorial reconciliation",
+      "research_notes": "\nConsolidated VP-0858 (1944-09-01): ",
       "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1944-09-01",
@@ -26084,34 +25692,6 @@
       "end_date": "1945-05-06",
       "display_note": "On This Date",
       "graphic": "military-operations"
-    },
-    {
-      "id": "VP-0405",
-      "date": "1945-05-07",
-      "month_day": "05-07",
-      "year": "1945",
-      "title": "Grand Admiral Karl Dönitz becomes head of Germany’s government",
-      "fact": "Grand Admiral Karl Doenitz, architect of the U-boat campaigns in the Atlantic and now head of what is left of the German Reich, accepts the Allies terms of unconditional surrender.",
-      "category": "naval history",
-      "priority": "4",
-      "collections": [
-        "RCN"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "file": "05-May-RCN-Historical-Events.pdf",
-          "page": 2
-        }
-      ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
-      "source_status": "source-derived; review required",
-      "date_precision": "day",
-      "end_date": "1945-05-07",
-      "display_note": "On This Date",
-      "graphic": "maritime-heritage"
     },
     {
       "id": "VP-0407",
@@ -29581,37 +29161,6 @@
       "graphic": "ships-naval-service"
     },
     {
-      "id": "VP-U1-017",
-      "date": "1945-10-21",
-      "month_day": "10-21",
-      "year": "1945",
-      "title": "Quebec NOIC establishment (HMCS Chaleur) is paid off",
-      "fact": "The Naval Officer in Charge establishment at Quebec City, known as HMCS Chaleur, is paid off on 21 October 1945. Its former RCMP patrol-vessel tender, HMCS Chaleur (Z20/J20), had already been paid off in June 1945.",
-      "category": "institutional history",
-      "priority": "3",
-      "collections": [
-        "RCN"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/chaleur.html"
-        },
-        {
-          "url": "https://readyayeready.com/crowsnest/1957/1957-07.pdf",
-          "note": "Crowsnest, July 1957, identifies the first Chaleur as an ex-RCMP motor boat and distinguishes it from the Quebec shore establishment of the same name."
-        }
-      ],
-      "review_status": "v1.4.87 — historical/editorial revision",
-      "research_notes": "The October 21, 1945 date applies to the NOIC Quebec shore establishment. The patrol-vessel tender was paid off earlier, in June 1945. | Applied queued paying-off terminology edit.",
-      "source_status": "source documented",
-      "date_precision": "day",
-      "end_date": "1945-10-21",
-      "display_note": "On This Date",
-      "graphic": "naval-service"
-    },
-    {
       "id": "VP-0973",
       "date": "1945-10-23",
       "month_day": "10-23",
@@ -31390,31 +30939,6 @@
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1946-02-05",
-      "display_note": "On This Date",
-      "graphic": "ships-naval-service"
-    },
-    {
-      "id": "VP-A80-026",
-      "date": "1946-02-09",
-      "month_day": "02-09",
-      "year": "1946",
-      "title": "HMCS Niobe (second shore commission) is paid off",
-      "fact": "The second Niobe is paid off, having recommissioned on 15 December 1941.",
-      "category": "ship lifecycle",
-      "priority": "2",
-      "collections": [
-        "RCN"
-      ],
-      "sources": [
-        {
-          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/niobe.html"
-        }
-      ],
-      "review_status": "v1.4.80 editorial revision",
-      "research_notes": "MCI-012; carried forward from Master Change Index v1.5 audit evidence.",
-      "source_status": "official source recorded in research audit",
-      "date_precision": "day",
-      "end_date": "1946-02-09",
       "display_note": "On This Date",
       "graphic": "ships-naval-service"
     },
@@ -33997,7 +33521,7 @@
       "month_day": "05-01",
       "year": "1954",
       "title": "HMCS Montcalm hosts a new naval air squadron",
-      "fact": "VC-923 is established at HMCS Montcalm on 1 May 1954. The Québec City Naval Reserve Division originated as a half-company and commissioned as a tender to HMCS Chaleur II on 1 November 1941. It became independent in 1942 and hosted the D’Iberville training school from 21 October 1952 to 31 July 1961.",
+      "fact": "VC-923 is established at HMCS Montcalm on 1 May 1954. The Québec City Naval Reserve Division originated as a half-company and commissioned as a detachment of HMCS Chaleur II on 1 November 1941. It became independent in 1942 and hosted the D’Iberville training school from 21 October 1952 to 31 July 1961.",
       "category": "ship lifecycle",
       "priority": "2",
       "collections": [
@@ -34008,7 +33532,7 @@
           "url": "https://www.nauticapedia.ca/articles.php?article=104"
         }
       ],
-      "review_status": "v1.4.84 — research register reconciliation",
+      "review_status": "v1.4.95 editorial reconciliation",
       "research_notes": "MCI v1.18 queued research",
       "source_status": "official source recorded in research audit",
       "date_precision": "day",
@@ -36685,34 +36209,6 @@
       "graphic": "ships-naval-service"
     },
     {
-      "id": "VP-0539",
-      "date": "1964-08-15",
-      "month_day": "08-15",
-      "year": "1964",
-      "title": "Canada announces new Chief of the Defence Staff",
-      "fact": "The Minister of National Defence announces the replacement of the ‘Chiefs’ of the three services by the position of Chief of the Defence Staff.",
-      "category": "naval history",
-      "priority": "4",
-      "collections": [
-        "RCN"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "file": "08-Aug-RCN-Historical-Events.pdf",
-          "page": 3
-        }
-      ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
-      "source_status": "source-derived; review required",
-      "date_precision": "day",
-      "end_date": "1964-08-15",
-      "display_note": "On This Date",
-      "graphic": "maritime-heritage"
-    },
-    {
       "id": "VP-U62-005",
       "date": "1964-08-25",
       "month_day": "08-25",
@@ -37146,31 +36642,6 @@
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1965-07-16",
-      "display_note": "On This Date",
-      "graphic": "ships-naval-service"
-    },
-    {
-      "id": "VP-A80-027",
-      "date": "1965-09-01",
-      "month_day": "09-01",
-      "year": "1965",
-      "title": "HMCS Niobe (third shore commission) is paid off",
-      "fact": "The final paying off of the third Niobe takes effect on this date. The administrative action occurs on 1 April 1966 and is retroactive.",
-      "category": "ship lifecycle",
-      "priority": "2",
-      "collections": [
-        "RCN"
-      ],
-      "sources": [
-        {
-          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/niobe.html"
-        }
-      ],
-      "review_status": "v1.4.80 editorial revision",
-      "research_notes": "MCI-012; carried forward from Master Change Index v1.5 audit evidence.",
-      "source_status": "official source recorded in research audit",
-      "date_precision": "day",
-      "end_date": "1965-09-01",
       "display_note": "On This Date",
       "graphic": "ships-naval-service"
     },
@@ -38547,7 +38018,7 @@
       "month_day": "09-27",
       "year": "1975",
       "title": "HMCS Nonsuch is recommissioned",
-      "fact": "HMCS Nonsuch, the Naval Reserve Division in Edmonton, was first commissioned on 1 November 1941 as a tender to HMCS Naden. It became an independent shore establishment on 1 September 1942. Paid off on 30 November 1964, it was recommissioned on 27 September 1975. It continues to train Naval Reservists.\n\nCommonwealth Battle Honours: {Kentish Knock 1652, Portland 1653, Gabbard 1653, Texel 1673, St. Lucia 1778, The Saints 1782, Jutland 1916}.",
+      "fact": "HMCS Nonsuch, the Naval Reserve Division in Edmonton, was first commissioned on 1 November 1941 as a detachment of HMCS Naden. It became an independent shore establishment on 1 September 1942. Paid off on 30 November 1964, it was recommissioned on 27 September 1975. It continues to train Naval Reservists.\n\nCommonwealth Battle Honours: {Kentish Knock 1652, Portland 1653, Gabbard 1653, Texel 1673, St. Lucia 1778, The Saints 1782, Jutland 1916}.",
       "category": "ship lifecycle",
       "priority": "2",
       "collections": [
@@ -38558,7 +38029,7 @@
           "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/official-military-history-lineages/lineages/list-commissioned-ships/nonsuch.html"
         }
       ],
-      "review_status": "v1.4.84 — research register reconciliation",
+      "review_status": "v1.4.95 editorial reconciliation",
       "research_notes": "MCI v1.18 queued research",
       "source_status": "official source recorded in research audit",
       "date_precision": "day",
@@ -38572,7 +38043,7 @@
       "month_day": "09-28",
       "year": "1975",
       "title": "HMCS Queen is recommissioned",
-      "fact": "HMCS Queen, the Naval Reserve Division in Regina, was first commissioned on 1 November 1941 as a tender to HMCS Naden. It became an independent shore establishment on 1 September 1942. Paid off on 30 November 1964, it was recommissioned on 28 September 1975. It continues to train Naval Reservists.\n\nCommonwealth Battle Honours: {Ushant 1781, First of June 1794, Groix Island 1795, Crimea 1854–55, Dardanelles 1915, Atlantic 1944, Norway 1945, Arctic 1945}.",
+      "fact": "HMCS Queen, the Naval Reserve Division in Regina, was first commissioned on 1 November 1941 as a detachment of HMCS Naden. It became an independent shore establishment on 1 September 1942. Paid off on 30 November 1964, it was recommissioned on 28 September 1975. It continues to train Naval Reservists.\n\nCommonwealth Battle Honours: {Ushant 1781, First of June 1794, Groix Island 1795, Crimea 1854–55, Dardanelles 1915, Atlantic 1944, Norway 1945, Arctic 1945}.",
       "category": "ship lifecycle",
       "priority": "2",
       "collections": [
@@ -38583,7 +38054,7 @@
           "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/official-military-history-lineages/lineages/list-commissioned-ships/queen.html"
         }
       ],
-      "review_status": "v1.4.84 — research register reconciliation",
+      "review_status": "v1.4.95 editorial reconciliation",
       "research_notes": "MCI v1.18 queued research",
       "source_status": "official source recorded in research audit",
       "date_precision": "day",
@@ -38830,37 +38301,6 @@
       "graphic": "maritime-heritage"
     },
     {
-      "id": "VP-0406",
-      "date": "1989-05-07",
-      "month_day": "05-07",
-      "year": "1989",
-      "title": "HMCS Anticosti (110) is commissioned",
-      "fact": "HMCS Anticosti (110) is commissioned with HMCS Moresby (112) on 7 May 1989. She was an Anticosti-class auxiliary minesweeper. She was built by Allied Shipbuilders, North Vancouver.\n\nThe former offshore supply vessel Jean Tide was bought in 1988 and converted for reserve training in route survey, minesweeping and coastal defence. She and Moresby gave reservists practical experience before the Kingston class became available. She took part in the First Shield mine countermeasures exercise in 1990 and joined the response to the Swissair Flight 111 crash in 1998.\n\nShe was paid off on 21 March 2000. She was paid off in 2000 and sold for commercial service in 2002.",
-      "category": "ship lifecycle",
-      "priority": "8",
-      "collections": [
-        "RCN"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "file": "05-May-RCN-Historical-Events.pdf",
-          "page": 2
-        },
-        {
-          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/anticosti.html"
-        }
-      ],
-      "review_status": "v1.4.94 — MCI-036 hull audit",
-      "research_notes": "MCI-036 principal history. Related records include independently significant events where present. Baseline notes: Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material.",
-      "source_status": "source-derived, audited",
-      "date_precision": "day",
-      "end_date": "1989-05-07",
-      "display_note": "On This Date",
-      "graphic": "ships-naval-service"
-    },
-    {
       "id": "VP-M36-137",
       "date": "1989-05-07",
       "month_day": "05-07",
@@ -39010,7 +38450,7 @@
       "month_day": "09-29",
       "year": "1990",
       "title": "HMCS Prevost is recommissioned",
-      "fact": "HMCS Prevost is recommissioned at London, Ontario, on 29 September 1990. The division first commissioned as a tender to HMCS Stadacona on 1 November 1941, became independent on 1 September 1942 and paid off on 30 November 1964. It resumes local training and recruiting.",
+      "fact": "HMCS Prevost is recommissioned at London, Ontario, on 29 September 1990. The division first commissioned as a detachment of HMCS Stadacona on 1 November 1941, became independent on 1 September 1942 and paid off on 30 November 1964. It resumes local training and recruiting.",
       "category": "ship history",
       "priority": "3",
       "collections": [
@@ -39028,7 +38468,7 @@
           "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/official-military-history-lineages/lineages/list-commissioned-ships/prevost.html"
         }
       ],
-      "review_status": "v1.4.84 — research register reconciliation",
+      "review_status": "v1.4.95 editorial reconciliation",
       "research_notes": "September–November lifecycle entry standardized to the established format; narrative retained or expanded from the project’s existing source material. | MCI v1.18 queued research applied.",
       "source_status": "source-derived; review required",
       "date_precision": "day",
@@ -39594,7 +39034,7 @@
       "month_day": "09-17",
       "year": "1994",
       "title": "HMCS Queen Charlotte is recommissioned",
-      "fact": "HMCS Queen Charlotte is recommissioned at Charlottetown on 17 September 1994. The division first commissioned as a tender to HMCS Stadacona on 1 November 1941 and became independent on 1 September 1942. Paid off in December 1964, it now resumes naval training and recruiting on Prince Edward Island.",
+      "fact": "HMCS Queen Charlotte is recommissioned at Charlottetown on 17 September 1994. The division first commissioned as a detachment of HMCS Stadacona on 1 November 1941 and became independent on 1 September 1942. Paid off in December 1964, it now resumes naval training and recruiting on Prince Edward Island.",
       "category": "ship history",
       "priority": "3",
       "collections": [
@@ -39619,7 +39059,7 @@
           "url": "https://www.canada.ca/content/dam/themes/defence/caf/militaryhistory/dhh/lineages/lineages-vol2-part1-ships.pdf#page=106"
         }
       ],
-      "review_status": "v1.4.84 — research register reconciliation",
+      "review_status": "v1.4.95 editorial reconciliation",
       "research_notes": "September–November lifecycle entry standardized to the established format; narrative retained or expanded from the project’s existing source material. | MCI v1.18 queued research applied. | Consolidated VP-0739: Shore establishment.; Reviewed for December–April paying-off format: explicit paid-off date, commissioning context, hull identifier where applicable, and terminal brace-formatted honours.",
       "source_status": "source-derived; review required",
       "date_precision": "day",
@@ -40225,36 +39665,6 @@
       "graphic": "military-operations"
     },
     {
-      "id": "VP-U26-001",
-      "date": "1998-01-09",
-      "month_day": "01-09",
-      "year": "1998",
-      "title": "Operation RECUPERATION: Petawawa troops reach Ottawa",
-      "fact": "A convoy of troops from CFB Petawawa arrives in Ottawa to assist residents affected by the ice storm. Soldiers help clear blocked roads, deliver emergency supplies and support civilian recovery efforts. Their arrival marks the local implementation of Operation RECUPERATION, launched the previous day.",
-      "category": "operations",
-      "priority": "5",
-      "collections": [
-        "Canadian military history"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "url": "https://valourcanada.ca/military-history-library/ice-storm-1998/"
-        },
-        {
-          "url": "https://veterans.gc.ca/en/remembrance/military-history/service-canada/1998-ice-storm"
-        }
-      ],
-      "review_status": "v1.4.56 — editorial review",
-      "research_notes": "The convoy arrival has its own dated photo caption. Retain January 8 for the start of Operation RECUPERATION (VP-0869).",
-      "source_status": "source documented",
-      "date_precision": "day",
-      "end_date": "1998-01-09",
-      "display_note": "On This Date",
-      "graphic": "military-operations"
-    },
-    {
       "id": "VP-0371",
       "date": "1998-04-17",
       "month_day": "04-17",
@@ -40581,6 +39991,37 @@
       "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1999-07-18",
+      "display_note": "On This Date",
+      "graphic": "ships-naval-service"
+    },
+    {
+      "id": "VP-0406",
+      "date": "2000-03-21",
+      "month_day": "03-21",
+      "year": "2000",
+      "title": "HMCS Anticosti (110) is paid off",
+      "fact": "HMCS Anticosti (110) is paid off on 21 March 2000. She was an Anticosti-class auxiliary minesweeper built by Allied Shipbuilders, North Vancouver.\n\nThe former offshore supply vessel Jean Tide was bought in 1988 and converted for reserve training in route survey, minesweeping and coastal defence. Commissioned with HMCS Moresby (112) on 7 May 1989, she gave reservists practical experience before the Kingston class became available. She took part in the First Shield mine countermeasures exercise in 1990 and joined the response to the Swissair Flight 111 crash in 1998. She was sold for commercial service in 2002.",
+      "category": "ship lifecycle",
+      "priority": "8",
+      "collections": [
+        "RCN"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "file": "05-May-RCN-Historical-Events.pdf",
+          "page": 2
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/anticosti.html"
+        }
+      ],
+      "review_status": "v1.4.95 editorial reconciliation",
+      "research_notes": "MCI-036 principal history. Related records include independently significant events where present. Baseline notes: Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material.",
+      "source_status": "source-derived, audited",
+      "date_precision": "day",
+      "end_date": "2000-03-21",
       "display_note": "On This Date",
       "graphic": "ships-naval-service"
     },
@@ -41559,7 +41000,7 @@
       "month_day": "06-06",
       "year": "2019",
       "title": "HMCS Brunswicker adds a Moncton satellite",
-      "fact": "HMCS Brunswicker adds a Moncton satellite on 6 June 2019. Saint John’s Naval Reserve unit began as a full company in 1923 and became a half-company in 1927. It commissioned as a tender to HMCS Captor II on 1 November 1941 and became independent on 1 September 1942. A wartime recruiting centre, it continues to serve the region.",
+      "fact": "HMCS Brunswicker adds a Moncton satellite on 6 June 2019. Saint John’s Naval Reserve unit began as a full company in 1923 and became a half-company in 1927. It commissioned as a detachment of HMCS Captor II on 1 November 1941 and became independent on 1 September 1942. A wartime recruiting centre, it continues to serve the region.",
       "category": "ship lifecycle",
       "priority": "2",
       "collections": [
@@ -41570,7 +41011,7 @@
           "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/official-military-history-lineages/lineages/list-commissioned-ships/brunswicker.html"
         }
       ],
-      "review_status": "v1.4.84 — research register reconciliation",
+      "review_status": "v1.4.95 editorial reconciliation",
       "research_notes": "MCI v1.18 queued research | v1.4.85: alternative anniversary already documented in production narrative.",
       "source_status": "official source recorded in research audit",
       "date_precision": "day",
@@ -41787,39 +41228,12 @@
       ]
     },
     {
-      "id": "VP14-JAN09-04",
-      "date": "2023-01-09",
-      "month_day": "01-09",
-      "year": "2023",
-      "title": "HMCS Glace Bay and HMCS Moncton depart for West Africa",
-      "fact": "The Kingston-class maritime coastal defence vessels HMCS Glace Bay and HMCS Moncton depart Halifax for West Africa under Operation PROJECTION. Their deployment supports maritime security cooperation in the Gulf of Guinea, strengthening relationships with regional navies and international partners in waters affected by piracy and other maritime crime.",
-      "category": "operations",
-      "priority": "2",
-      "collections": [
-        "Canadian military history"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "url": "https://www.canada.ca/en/department-national-defence/services/operations/military-operations/current-operations/operation-projection.html"
-        }
-      ],
-      "review_status": "editorial review completed",
-      "research_notes": "Added from user-supplied historical references; source not independently reopened.",
-      "source_status": "user-supplied source",
-      "date_precision": "day",
-      "end_date": "2023-01-09",
-      "display_note": "On This Date",
-      "graphic": "military-operations"
-    },
-    {
       "id": "VP-A84-008",
       "date": "2023-03-15",
       "month_day": "03-15",
       "year": "2023",
       "title": "HMCS Star — Naval Reserve centennial programme",
-      "fact": "The official Naval Reserve centennial programme schedules HMCS Star’s centennial celebration for this day.\n\nHMCS Star, the Naval Reserve Division in Hamilton, was first commissioned on 1 November 1941 as a tender to HMCS Stadacona. It became an independent shore establishment on 1 September 1942. Its Kitchener tender operated from 1 June 1954 to 30 November 1964. It continues to train Naval Reservists.\n\nCommonwealth Battle Honours: {Dover 1652, Martinique 1809, Guadeloupe 1810}.",
+      "fact": "The official Naval Reserve centennial programme schedules HMCS Star’s centennial celebration for this day.\n\nHMCS Star, the Naval Reserve Division in Hamilton, was first commissioned on 1 November 1941 as a detachment of HMCS Stadacona. It became an independent shore establishment on 1 September 1942. Its Kitchener detachment operated from 1 June 1954 to 30 November 1964. It continues to train Naval Reservists.\n\nCommonwealth Battle Honours: {Dover 1652, Martinique 1809, Guadeloupe 1810}.",
       "category": "ship lifecycle",
       "priority": "2",
       "collections": [
@@ -41833,7 +41247,7 @@
           "url": "https://www.canada.ca/content/dam/rcn-mrc/documents/history/navres100/backgrounder-naval-reserve-celebrates-their-centennial-in-2023.pdf"
         }
       ],
-      "review_status": "v1.4.86 — historical/editorial revision",
+      "review_status": "v1.4.95 editorial reconciliation",
       "research_notes": "MCI v1.18 queued research",
       "source_status": "official source recorded in research audit",
       "date_precision": "day",
@@ -41847,7 +41261,7 @@
       "month_day": "04-10",
       "year": "2023",
       "title": "HMCS York — Naval Reserve centennial programme",
-      "fact": "The official Naval Reserve centennial programme schedules HMCS York’s centennial celebration for this day.\n\nHMCS York, the Naval Reserve Division in Toronto, was first commissioned on 1 November 1941 as a tender to HMCS Stadacona. It became an independent shore establishment on 1 September 1942. It continues to train Naval Reservists.\n\nCommonwealth Battle Honours: {Lowestoft 1665, Orfordness 1666, Sole Bay 1672, Schoonevelt 1673, Texel 1673, Louisburg 1758, Martinique 1809, Atlantic 1939, Norway 1940, Mediterranean 1940–41, Malta Convoys 1941}.",
+      "fact": "The official Naval Reserve centennial programme schedules HMCS York’s centennial celebration for this day.\n\nHMCS York, the Naval Reserve Division in Toronto, was first commissioned on 1 November 1941 as a detachment of HMCS Stadacona. It became an independent shore establishment on 1 September 1942. It continues to train Naval Reservists.\n\nCommonwealth Battle Honours: {Lowestoft 1665, Orfordness 1666, Sole Bay 1672, Schoonevelt 1673, Texel 1673, Louisburg 1758, Martinique 1809, Atlantic 1939, Norway 1940, Mediterranean 1940–41, Malta Convoys 1941}.",
       "category": "ship lifecycle",
       "priority": "2",
       "collections": [
@@ -41861,7 +41275,7 @@
           "url": "https://www.canada.ca/content/dam/rcn-mrc/documents/history/navres100/backgrounder-naval-reserve-celebrates-their-centennial-in-2023.pdf"
         }
       ],
-      "review_status": "v1.4.86 — historical/editorial revision",
+      "review_status": "v1.4.95 editorial reconciliation",
       "research_notes": "MCI v1.18 queued research",
       "source_status": "official source recorded in research audit",
       "date_precision": "day",
@@ -41875,7 +41289,7 @@
       "month_day": "04-27",
       "year": "2023",
       "title": "HMCS Unicorn — Naval Reserve centennial programme",
-      "fact": "The official Naval Reserve centennial programme schedules HMCS Unicorn’s centennial celebration for this day.\n\nHMCS Unicorn, the Naval Reserve Division in Saskatoon, was first commissioned on 1 November 1941 as a tender to HMCS Naden. It became an independent shore establishment on 1 September 1942. It continues to train Naval Reservists.\n\nCommonwealth Battle Honours: {Armada 1588, Cadiz 1596, Porto Farina 1655, Santa Cruz 1657, Lowestoft 1665, Orfordness 1666, Sole Bay 1672, Schoonevelt 1673, Texel 1673, Vestale 1761, Tribune 1796, Basques Roads 1809, Salerno 1943, Okinawa 1945, Korea 1950–53}.",
+      "fact": "The official Naval Reserve centennial programme schedules HMCS Unicorn’s centennial celebration for this day.\n\nHMCS Unicorn, the Naval Reserve Division in Saskatoon, was first commissioned on 1 November 1941 as a detachment of HMCS Naden. It became an independent shore establishment on 1 September 1942. It continues to train Naval Reservists.\n\nCommonwealth Battle Honours: {Armada 1588, Cadiz 1596, Porto Farina 1655, Santa Cruz 1657, Lowestoft 1665, Orfordness 1666, Sole Bay 1672, Schoonevelt 1673, Texel 1673, Vestale 1761, Tribune 1796, Basques Roads 1809, Salerno 1943, Okinawa 1945, Korea 1950–53}.",
       "category": "ship lifecycle",
       "priority": "2",
       "collections": [
@@ -41889,7 +41303,7 @@
           "url": "https://www.canada.ca/content/dam/rcn-mrc/documents/history/navres100/backgrounder-naval-reserve-celebrates-their-centennial-in-2023.pdf"
         }
       ],
-      "review_status": "v1.4.86 — historical/editorial revision",
+      "review_status": "v1.4.95 editorial reconciliation",
       "research_notes": "MCI v1.18 queued research",
       "source_status": "official source recorded in research audit",
       "date_precision": "day",
@@ -42283,7 +41697,7 @@
       "graphic": "tecumseh"
     }
   ],
-  "editorial_revision": "v1.4.94",
-  "editorial_note": "Commissioned Canadian minesweepers reconciled by hull. Class boundaries, naval honours, source conflicts and remaining anniversary research are documented in the accompanying registers.",
+  "editorial_revision": "v1.4.95",
+  "editorial_note": "Calendar balance: approved deletions and consolidations, Niobe principal history, Naval Reserve terminology, Tecumseh featured graphic and Anticosti alternative anniversary.",
   "graphic_revision": "Seven-category graphic audit; Naval Service separated from Ships; Tecumseh restricted to unit-specific history. Pickle is a special-purpose graphic, not a browse category. Personnel birth, service and remembrance records restored to personnel-remembrance where previously assigned Tecumseh. MCI-035 verified four ship lifecycle graphics against the existing rendering contract."
 }
