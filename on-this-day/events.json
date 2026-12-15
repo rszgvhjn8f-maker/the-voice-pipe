@@ -1,5 +1,5 @@
 {
-  "version": "v1.4.96",
+  "version": "v1.4.97",
   "publication_status": "educational editorial edition — all 366 calendar dates covered",
   "days": {
     "01-01": [
@@ -29,7 +29,8 @@
       "VP-A93-007"
     ],
     "01-06": [
-      "VP-0823"
+      "VP-0823",
+      "VP-U69-040"
     ],
     "01-07": [
       "VP-U21-007",
@@ -163,9 +164,12 @@
       "VP-U25-001"
     ],
     "02-03": [
+      "VP-A97-001",
       "VP-0273"
     ],
     "02-04": [
+      "VP-A97-003",
+      "VP-A97-002",
       "VP-0274"
     ],
     "02-05": [
@@ -205,9 +209,12 @@
       "VP-0619"
     ],
     "02-12": [
-      "VP14-001"
+      "VP14-001",
+      "VP-A97-004",
+      "VP-A97-005"
     ],
     "02-13": [
+      "VP-A97-006",
       "VP-U22-002"
     ],
     "02-14": [
@@ -234,9 +241,12 @@
       "VP-0646"
     ],
     "02-19": [
-      "VP-U21-013"
+      "VP-A97-007",
+      "VP-U21-013",
+      "VP-A97-008"
     ],
     "02-20": [
+      "VP-A97-009",
       "VP-U21-014"
     ],
     "02-21": [
@@ -255,12 +265,13 @@
       "VP-A89-002"
     ],
     "02-24": [
+      "VP-A97-010",
       "VP-0301"
     ],
     "02-25": [
+      "VP-A97-011",
       "VP-U69-050",
-      "VP-0713",
-      "VP-0303"
+      "VP-0713"
     ],
     "02-26": [
       "VP-0908",
@@ -281,7 +292,8 @@
       "VP-U26-004"
     ],
     "02-29": [
-      "VP-U22-003"
+      "VP-U22-003",
+      "VP-A97-012"
     ],
     "03-01": [
       "VP-0310",
@@ -1531,10 +1543,9 @@
       "VP-1165"
     ],
     "10-14": [
-      "VP-0595",
-      "VP-U69-040",
-      "VP-0596",
       "VP-U63-009",
+      "VP-0595",
+      "VP-0596",
       "VP-0597",
       "VP-0663"
     ],
@@ -2279,6 +2290,33 @@
       "end_date": "1784-01-14",
       "display_note": "On This Date",
       "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-A97-012",
+      "date": "1796-02-29",
+      "month_day": "02-29",
+      "year": "1796",
+      "title": "Washington proclaims the Jay Treaty — peace along the Canadian frontier",
+      "fact": "United States President George Washington formally proclaims the Treaty of Amity, Commerce and Navigation between Great Britain and the United States, commonly known as the Jay Treaty. Signed on 19 November 1794, it entered into force on 28 October 1795.\n\nDespite the end of the American Revolutionary War in 1783, British forces continue to occupy frontier posts in American territory and maritime disputes threaten renewed hostilities. Negotiated by John Jay and Lord Grenville, the treaty provides for British withdrawal from American territory by 1 June 1796, cross-border commerce and navigation, Indigenous cross-border movement and trade, and commissions to resolve outstanding disputes.\n\nThe withdrawal from posts including Fort Detroit and Fort Niagara reshapes the military geography of the Great Lakes and increases the importance of British defensive establishments on the Canadian side. The treaty helps preserve peace for another sixteen years, although unresolved grievances eventually contribute to the War of 1812.",
+      "category": "military history",
+      "priority": "3",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://avalon.law.yale.edu/18th_century/jay.asp"
+        }
+      ],
+      "review_status": "v1.4.97 editorial addition",
+      "research_notes": "Intentional two-card leap-day exception. Proclamation, not entry into force.",
+      "source_status": "editorial research from preceding discussion; external links not rechecked in production pass",
+      "date_precision": "day",
+      "end_date": "1796-02-29",
+      "display_note": "On This Date",
+      "graphic": "military-operations"
     },
     {
       "id": "VP12-0833",
@@ -3525,6 +3563,33 @@
       "graphic": "military-operations"
     },
     {
+      "id": "VP-A97-004",
+      "date": "1900-02-12",
+      "month_day": "02-12",
+      "year": "1900",
+      "title": "Canadian troops join the British offensive in South Africa",
+      "fact": "The 2nd (Special Service) Battalion, Royal Canadian Regiment of Infantry, leaves Belmont and joins Major-General Horace Smith-Dorrien’s 19th Brigade in Lord Roberts’s offensive against Boer forces. Raised in October 1899 under Lieutenant-Colonel William Otter, the battalion consisted of approximately 1,000 volunteers.\n\nSix days later the Canadians enter their first major battle at Paardeberg. Their participation in the siege contributes to the surrender of Boer General Piet Cronje on 27 February. The South African War helps shape Canada’s emerging military identity.\n\nBattle Honours: PAARDEBERG, SOUTH AFRICA 1899–1900.",
+      "category": "military history",
+      "priority": "3",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/services/defence/caf/militaryhistory/military-history-heritage/timelines-military-history.html"
+        }
+      ],
+      "review_status": "v1.4.97 editorial addition",
+      "research_notes": "",
+      "source_status": "editorial research from preceding discussion; external links not rechecked in production pass",
+      "date_precision": "day",
+      "end_date": "1900-02-12",
+      "display_note": "On This Date",
+      "graphic": "military-operations"
+    },
+    {
       "id": "VP-0837",
       "date": "1900-02-18",
       "month_day": "02-18",
@@ -4702,6 +4767,36 @@
       "graphic": "ships-naval-service"
     },
     {
+      "id": "VP-A97-002",
+      "date": "1915-02-04",
+      "month_day": "02-04",
+      "year": "1915",
+      "title": "Canada suffers its first military aviation fatality",
+      "fact": "Lieutenant William Frederick Nelson Sharpe, aged 22, is killed during his first solo flight with the Royal Flying Corps at Shoreham, England, when his Maurice Farman biplane crashes.\n\nBorn in Prescott, Ontario, Sharpe received flying instruction in California. In September 1914 he became one of the three original members of the Canadian Aviation Corps, Canada’s first attempt to establish a military aviation capability. After accompanying the Canadian Expeditionary Force to England, he joined the Royal Flying Corps. His death marks a tragic milestone in Canadian military aviation.",
+      "category": "military history",
+      "priority": "3",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/air-force/corporate/reports-publications/on-windswept-heights-2/94-timeline.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/air-force/services/history-heritage/royal-flying-corps-canada/timeline.html"
+        }
+      ],
+      "review_status": "v1.4.97 editorial addition",
+      "research_notes": "",
+      "source_status": "editorial research from preceding discussion; external links not rechecked in production pass",
+      "date_precision": "day",
+      "end_date": "1915-02-04",
+      "display_note": "On This Date",
+      "graphic": "military-operations"
+    },
+    {
       "id": "VP-0840",
       "date": "1915-04-22",
       "month_day": "04-22",
@@ -5408,6 +5503,65 @@
       "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1917-01-31",
+      "display_note": "On This Date",
+      "graphic": "military-operations"
+    },
+    {
+      "id": "VP-A97-003",
+      "date": "1917-02-04",
+      "month_day": "02-04",
+      "year": "1917",
+      "title": "CFB Borden — Training generations of Canada’s military",
+      "fact": "On 4 February 1917, construction begins on a military aerodrome at Camp Borden, Ontario, despite harsh winter conditions. What begins as a wartime flying school evolves into a major tri-service training establishment.\n\nThe Army camp opened in 1916 to prepare Canadian Expeditionary Force soldiers for overseas service. Practice trenches simulated conditions on the Western Front. The Royal Flying Corps Canada subsequently built hangars, workshops and instructional facilities. Students learned to fly Curtiss training aircraft while ground personnel developed technical skills.\n\nThe Canadian Air Force took over the aerodrome in July 1920. Borden became a major station of the Royal Canadian Air Force following its establishment in 1924 and later hosted the Siskins aerobatic team. During the Second World War it again trained pilots under the British Commonwealth Air Training Plan, while the Army camp continued preparing land forces.\n\nIn 1966 the Army and Air Force establishments began integrating as Canadian Forces Base Borden. On 1 September 1967 the Canadian Forces Logistics Training Centre was established through amalgamation of service schools including HMCS Hochelaga Fleet School in Montreal. Borden has since trained naval logistics officers, cooks, supply personnel and financial and administrative specialists.\n\nThe Canadian Forces School of Music, now represented by the Music Division of CFLTC, has trained generations of Naval Reserve musicians in performance, conducting and musical leadership. During the 2000s and 2010s Borden was also a destination for Naval Reserve basic military training. For many sailors their first extended experience of military life was on Borden’s parade squares and training areas. A new Canadian Forces Leadership and Recruit School division opened there in 2023.\n\nFor members of HMCS Tecumseh, Borden represents a shared experience across generations, occupations and ranks. Some first learned to wear a uniform there, others developed professional skills or returned as instructors. Borden’s schools also provide training in health services, military policing, aircraft maintenance, firefighting and other disciplines. Far from either ocean, the base remains an important contributor to naval readiness.",
+      "category": "military history",
+      "priority": "1",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/air-force/services/history-heritage/royal-flying-corps-canada/timeline.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/air-force/corporate/who-we-are/organizational-structure/2-canadian-air-division/16-wing/history.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/benefits-military/education-training/establishments/canadian-forces-logistics-training-centre.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/bases-support-units/canadian-forces-base-borden.html"
+        }
+      ],
+      "review_status": "v1.4.97 editorial addition",
+      "research_notes": "Protected feature. Naval Reserve basic training period and Tecumseh connection supplied by project owner. Exact course dates not independently established.",
+      "source_status": "editorial research from preceding discussion; external links not rechecked in production pass",
+      "date_precision": "day",
+      "end_date": "1917-02-04",
+      "display_note": "On This Date",
+      "graphic": "military-operations"
+    },
+    {
+      "id": "VP-A97-006",
+      "date": "1917-02-13",
+      "month_day": "02-13",
+      "year": "1917",
+      "title": "Calgary soldiers raid German defences at Vimy Ridge",
+      "fact": "During the winter of 1916–17 the Canadian Corps conducts increasingly ambitious trench raids to gather intelligence, disrupt enemy defences and develop combat experience.\n\nOn 13 February approximately 870 Canadian personnel participate in a major raid near The Pimple at the northern end of Vimy Ridge. All four infantry battalions of the 10th Canadian Infantry Brigade, 4th Canadian Division, participate: the 44th (Manitoba), 46th (South Saskatchewan), 47th (British Columbia) and 50th (Calgary). Engineers and pioneers support the operation. Preparations include two full-scale rehearsals on 11 February.\n\nThe Canadians capture 52 prisoners, including a German officer, and destroy defensive works. Approximately 150 Canadians become casualties, including 14 killed and 35 wounded from Calgary’s 50th Battalion.\n\nLess than two months later all four Canadian divisions participate in the Battle of Vimy Ridge, beginning 9 April. The Pimple falls on 12 April. The raid illustrates the preparation and sacrifices preceding the better-known victory. The 50th Battalion is perpetuated by The King’s Own Calgary Regiment (RCAC).",
+      "category": "military history",
+      "priority": "1",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [],
+      "review_status": "v1.4.97 editorial addition",
+      "research_notes": "Protected feature. Nicholson, Canadian Expeditionary Force 1914–1919, p.234; Onward (University of Calgary Press); 10th Brigade raid report dated 13 February 1917, LAC. Exact URLs unavailable in current context.",
+      "source_status": "editorial research from preceding discussion; external links not rechecked in production pass",
+      "date_precision": "day",
+      "end_date": "1917-02-13",
       "display_note": "On This Date",
       "graphic": "military-operations"
     },
@@ -6650,6 +6804,33 @@
       "graphic": "military-operations"
     },
     {
+      "id": "VP-A97-001",
+      "date": "1918-02-03",
+      "month_day": "02-03",
+      "year": "1918",
+      "title": "Canadian troops hold the lines near Hill 70",
+      "fact": "Nearly six months after the Canadian victory at Hill 70, Canadian infantry continue to defend the industrial landscape around Lens in northern France.\n\nThe 3rd (Toronto) Battalion occupies the front line at Cité St. Émile alongside the 4th and 14th Canadian Battalions. Night patrols, defensive preparations and company rotations continue under the watch of low-flying German aircraft. Three Canadian artillery shells fall short into the battalion’s own trenches without causing damage.\n\nThe battalion’s war diary provides a glimpse into the daily realities of trench warfare between major offensives. Defending the territory captured in 1917 remains a demanding undertaking.",
+      "category": "military history",
+      "priority": "3",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://qormuseum.org/history/timeline-1900-1924/the-first-world-war/perpetuated-battalions/3rd-toronto-battalion-canadian-expeditionary-force/3rd-battalion-war-diaries-1918/"
+        }
+      ],
+      "review_status": "v1.4.97 editorial addition",
+      "research_notes": "",
+      "source_status": "editorial research from preceding discussion; external links not rechecked in production pass",
+      "date_precision": "day",
+      "end_date": "1918-02-03",
+      "display_note": "On This Date",
+      "graphic": "military-operations"
+    },
+    {
       "id": "VP-U61-003",
       "date": "1918-03-30",
       "month_day": "03-30",
@@ -7725,37 +7906,6 @@
       "related_records": []
     },
     {
-      "id": "VP-U69-040",
-      "date": "1918-10-14",
-      "month_day": "10-14",
-      "year": "1918",
-      "title": "Victoria Cross action — Private Thomas Ricketts",
-      "fact": "Private Thomas Ricketts — Royal Newfoundland Regiment. Overcomes resistance obstructing his unit's advance in Belgium. His initiative enables the capture of enemy guns and prisoners.",
-      "category": "military history",
-      "priority": "8",
-      "collections": [
-        "Canadian military history"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "url": "https://www.canada.ca/en/department-national-defence/services/medals/victoria-cross-recipients.html"
-        },
-        {
-          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/popular-books/pro-valore-canadas-victoria-cross/members-awarded-victoria-cross.html"
-        }
-      ],
-      "review_status": "v1.4.69 roster checked; action narrative provisional",
-      "research_notes": "Official roster and rank/unit checked; individual award citation review outstanding.",
-      "source_status": "official register checked; individual citation verification pending",
-      "date_precision": "day",
-      "end_date": "1918-10-14",
-      "display_note": "On This Date",
-      "graphic": "victoria-cross",
-      "related_records": []
-    },
-    {
       "id": "VP-U69-041",
       "date": "1918-10-27",
       "month_day": "10-27",
@@ -7975,6 +8125,40 @@
       "end_date": "1918-12-13",
       "display_note": "On This Date",
       "graphic": "ships-naval-service"
+    },
+    {
+      "id": "VP-U69-040",
+      "date": "1919-01-06",
+      "month_day": "01-06",
+      "year": "1919",
+      "title": "Private Thomas Ricketts is gazetted for the Victoria Cross",
+      "fact": "The London Gazette publishes the Victoria Cross citation for 17-year-old Private Thomas Ricketts of the Royal Newfoundland Regiment, the youngest combatant in the British Army to receive the decoration.\n\nDuring the advance near Ledegem, Belgium, on 14 October 1918, his courage enabled his platoon to capture four field guns, four machine guns and eight prisoners without further casualties. Having enlisted at 15, Ricketts received his Victoria Cross from King George V at Sandringham on 19 January 1919. He returned to Newfoundland, became a pharmacist in St. John’s and died on 10 February 1967, aged 65.",
+      "category": "military history",
+      "priority": "8",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/medals/victoria-cross-recipients.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/popular-books/pro-valore-canadas-victoria-cross/members-awarded-victoria-cross.html"
+        },
+        {
+          "url": "https://www.thegazette.co.uk/London/issue/31108/supplement/309"
+        }
+      ],
+      "review_status": "v1.4.97 editorial relocation",
+      "research_notes": "Fourth supplement dated 6 January 1919, parent Gazette issue indexed 3 January. Intentional two-card date.",
+      "source_status": "individual citation identified in editorial research",
+      "date_precision": "day",
+      "end_date": "1919-01-06",
+      "display_note": "On This Date",
+      "graphic": "victoria-cross",
+      "related_records": []
     },
     {
       "id": "VP-M36-001",
@@ -15122,6 +15306,29 @@
       "end_date": "1942-02-11",
       "display_note": "On This Date",
       "graphic": "ships-naval-service"
+    },
+    {
+      "id": "VP-A97-007",
+      "date": "1942-02-19",
+      "month_day": "02-19",
+      "year": "1942",
+      "title": "If Day — Winnipeg experiences a simulated Nazi occupation",
+      "fact": "Winnipeg experiences a staged German invasion and occupation organized to promote Victory Bond sales. Thousands of military personnel, reservists and civilian volunteers participate. Air-raid sirens sound, aircraft simulate attacks and Canadian troops stage a defence of the city.\n\nFollowing the simulated surrender, officials are arrested, Nazi flags replace Canadian and British symbols, newspapers undergo mock censorship, books are burned and imitation occupation currency circulates. The exercise attracts international press and newsreel attention. Winnipeg is symbolically liberated at the end of the day.\n\nMore than $3 million in Victory Bonds are purchased that day. Manitoba ultimately raises approximately $65 million, exceeding its $45 million target. The exercise remains an unusual example of wartime public engagement and civil defence.",
+      "category": "military history",
+      "priority": "1",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [],
+      "review_status": "v1.4.97 editorial addition",
+      "research_notes": "Protected feature. Manitoba Historical Society and Bank of Canada Museum identified in editorial research; exact URLs unavailable.",
+      "source_status": "editorial research from preceding discussion; external links not rechecked in production pass",
+      "date_precision": "day",
+      "end_date": "1942-02-19",
+      "display_note": "On This Date",
+      "graphic": "military-operations"
     },
     {
       "id": "VP-0908",
@@ -25315,6 +25522,29 @@
       "graphic": "military-operations"
     },
     {
+      "id": "VP-A97-008",
+      "date": "1945-02-19",
+      "month_day": "02-19",
+      "year": "1945",
+      "title": "Canadian divisions fight through Germany’s Rhineland defences",
+      "fact": "During Operation VERITABLE the 2nd and 3rd Canadian Infantry Divisions fight German forces in the Rhineland. At Moyland Wood the 7th Canadian Infantry Brigade encounters determined resistance from German paratroopers. On 19 February a company of the Canadian Scottish Regiment repels six counterattacks. The Royal Winnipeg Rifles and Regina Rifle Regiment are also engaged.\n\nFarther south the 4th Canadian Infantry Brigade attacks positions along the Goch–Calcar road, with the Essex Scottish Regiment and Royal Hamilton Light Infantry supported by the Fort Garry Horse. Moyland Wood is secured on 21 February after six days of fighting that cost the three infantry battalions of the 7th Brigade 485 casualties. VERITABLE, under First Canadian Army command, helps clear German forces west of the Rhine.",
+      "category": "military history",
+      "priority": "3",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [],
+      "review_status": "v1.4.97 editorial addition",
+      "research_notes": "Stacey, Official History of the Canadian Army in the Second World War, The Victory Campaign; official 1948 historical summary. Exact URLs unavailable.",
+      "source_status": "editorial research from preceding discussion; external links not rechecked in production pass",
+      "date_precision": "day",
+      "end_date": "1945-02-19",
+      "display_note": "On This Date",
+      "graphic": "military-operations"
+    },
+    {
       "id": "VP-0772",
       "date": "1945-02-22",
       "month_day": "02-22",
@@ -25394,6 +25624,29 @@
       "display_note": "On This Date",
       "graphic": "victoria-cross",
       "related_records": []
+    },
+    {
+      "id": "VP-A97-011",
+      "date": "1945-02-25",
+      "month_day": "02-25",
+      "year": "1945",
+      "title": "A voice from home — Canada launches its international shortwave service",
+      "fact": "Prime Minister William Lyon Mackenzie King officially inaugurates the CBC International Service, connecting Canadian military personnel overseas with news, entertainment and familiar voices.\n\nThe government authorized the service on 18 September 1942. Wartime equipment shortages delayed construction, but experimental broadcasts began on Christmas Day 1944 with English and French programming for Canadian troops in Europe. Programming originated in Montreal and was carried by landline to two 50-kilowatt shortwave transmitters on the Tantramar Marshes near Sackville, New Brunswick.\n\nThe service also broadcast in German, offering an alternative to Nazi-controlled information. After the war it expanded its multilingual programming, supported Canadian personnel in Korea and eventually became Radio Canada International. The Sackville transmitters carried Canada’s voice abroad for nearly seven decades until shortwave broadcasting ceased in 2012. The antenna arrays were subsequently dismantled.",
+      "category": "military history",
+      "priority": "1",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [],
+      "review_status": "v1.4.97 editorial addition",
+      "research_notes": "Protected feature. CBC institutional history, Canada Year Book 1948–49 and contemporary broadcasting publication dated 24 February 1945 identified in editorial research. Exact URLs unavailable.",
+      "source_status": "editorial research from preceding discussion; external links not rechecked in production pass",
+      "date_precision": "day",
+      "end_date": "1945-02-25",
+      "display_note": "On This Date",
+      "graphic": "military-operations"
     },
     {
       "id": "VP-U69-051",
@@ -32095,6 +32348,33 @@
       ]
     },
     {
+      "id": "VP-A97-005",
+      "date": "1947-02-12",
+      "month_day": "02-12",
+      "year": "1947",
+      "title": "Canada and the United States announce continued peacetime defence cooperation",
+      "fact": "Canada and the United States announce that their close wartime military cooperation will continue in peacetime. The statement builds on the Ogdensburg Agreement of 18 August 1940 and the Permanent Joint Board on Defence.\n\nThe principles include personnel exchanges, cooperation in exercises and equipment development, compatibility of equipment and training, reciprocal access to military facilities and preservation of national sovereignty. The statement is not a binding mutual defence treaty.\n\nAs the Cold War develops, continental defence cooperation expands, leading to the establishment of NORAD on 12 September 1957 and the formal agreement on 12 May 1958. The principles also anticipate close Canadian and American naval interoperability.",
+      "category": "military history",
+      "priority": "3",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/services/defence/caf/militaryhistory/military-history-heritage/timelines-military-history.html"
+        }
+      ],
+      "review_status": "v1.4.97 editorial addition",
+      "research_notes": "Canada Treaty Series 1947/43 and House of Commons Debates 12 February 1947 identified in editorial research.",
+      "source_status": "editorial research from preceding discussion; external links not rechecked in production pass",
+      "date_precision": "day",
+      "end_date": "1947-02-12",
+      "display_note": "On This Date",
+      "graphic": "military-operations"
+    },
+    {
       "id": "VP-0376",
       "date": "1947-04-23",
       "month_day": "04-23",
@@ -34660,34 +34940,6 @@
       "end_date": "1955-01-26",
       "display_note": "On This Date",
       "graphic": "naval-service"
-    },
-    {
-      "id": "VP-0303",
-      "date": "1955-02-25",
-      "month_day": "02-25",
-      "year": "1955",
-      "title": "Canada announces women will join the regular armed forces",
-      "fact": "The Honorable Ralph Campney, Minister of National Defence, announces that women will become a part of the permanent force in the Royal Canadian Navy. It had been the policy since 1951 that women would be enrolled in the Royal Canadian Navy (Reserve) only.",
-      "category": "naval history",
-      "priority": "4",
-      "collections": [
-        "RCN"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "file": "02-Feb-RCN-Historical-Events.pdf",
-          "page": 3
-        }
-      ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
-      "source_status": "source-derived; review required",
-      "date_precision": "day",
-      "end_date": "1955-02-25",
-      "display_note": "On This Date",
-      "graphic": "maritime-heritage"
     },
     {
       "id": "VP-U1-003",
@@ -38961,6 +39213,38 @@
       "graphic": "naval-service"
     },
     {
+      "id": "VP-A97-009",
+      "date": "1989-02-20",
+      "month_day": "02-20",
+      "year": "1989",
+      "title": "Opening the remaining doors — Women in Canada’s military",
+      "fact": "On 20 February 1989 the Canadian Human Rights Tribunal directs the Canadian Armed Forces to remove gender-based employment restrictions and integrate women throughout the Regular and Reserve Forces, with submarine service excepted. Policy changes follow in July 1989.\n\nThe Women’s Royal Canadian Naval Service, established in 1942, provides women with their first substantial opportunity to serve in the RCN. Approximately 7,100 Wrens serve during the Second World War in communications, intelligence, administration, transportation, logistics and other occupations. The WRCNS is disbanded in 1946.\n\nWomen return to the RCN Reserve in 1951. On 25 February 1955 Minister of National Defence Ralph Campney announces that women will also join the permanent force of the RCN. For nearly four decades before the tribunal ruling, women serve in numerous Naval Reserve occupations including radio communications, radar plotting, administration, supply, medical support and military music. They develop specialist skills, become instructors, supervise personnel and exercise leadership over male and female sailors. Mixed-gender ship’s companies become familiar at Naval Reserve Divisions including HMCS Tecumseh.\n\nRestrictions nevertheless remain, particularly in combat occupations and service at sea. The SWINTER trials beginning in the late 1970s and subsequent CREW trials expand opportunities in non-traditional roles. The 1989 ruling removes many remaining barriers rather than introducing women to naval service for the first time.\n\nIn 1989 Laraine Francis Orthlieb, a former Commanding Officer of HMCS Tecumseh, becomes the first woman appointed Commodore in the Canadian naval service. Her career illustrates the leadership opportunities developed before combat restrictions were removed. Canadian servicewomen undertake combat duties during the 1991 Gulf War. On 8 March 2000 the Navy announces the opening of submarine service to women, with the remaining restriction removed in 2001.\n\nToday’s opportunities to qualify in operational occupations, serve aboard warships and exercise command reflect decades of institutional change and the achievements of successive generations of servicewomen.",
+      "category": "military history",
+      "priority": "1",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "file": "02-Feb-RCN-Historical-Events.pdf",
+          "page": 3
+        }
+      ],
+      "review_status": "v1.4.97 editorial addition",
+      "research_notes": "Protected cornerstone feature and intentional two-card date. Tribunal T.D. 3/89. Exact Naval Reserve trade counts not established. 1955 record consolidated here.",
+      "source_status": "editorial research from preceding discussion; external links not rechecked in production pass",
+      "date_precision": "day",
+      "end_date": "1989-02-20",
+      "display_note": "On This Date",
+      "graphic": "military-operations",
+      "related_records": [
+        "VP-A97-010",
+        "VP-A92-001"
+      ]
+    },
+    {
       "id": "VP-U23-005",
       "date": "1989-04-11",
       "month_day": "04-11",
@@ -39236,7 +39520,43 @@
       "graphic": "military-operations",
       "related_records": [
         "VP-0557",
-        "VP-U26-004"
+        "VP-U26-004",
+        "VP-A97-009",
+        "VP-A97-010"
+      ]
+    },
+    {
+      "id": "VP-A97-010",
+      "date": "1991-02-24",
+      "month_day": "02-24",
+      "year": "1991",
+      "title": "The liberation of Kuwait — Coalition ground offensive begins",
+      "fact": "Following more than five weeks of aerial bombardment, Coalition ground forces launch their offensive to liberate Kuwait. Canadian CF-18 Hornets based in Doha conduct their first bombing missions of the conflict on this day, expanding their earlier patrol and escort role under Operation SCIMITAR.\n\nHMCS Athabaskan (282), HMCS Terra Nova (259) and HMCS Protecteur (509) support Coalition maritime operations. Captain(N) D.M. “Dusty” Miller exercises tactical control over the Coalition Logistics Force from Athabaskan. Terra Nova escorts shipping through the Strait of Hormuz and Protecteur replenishes ships of numerous nations.\n\nUnder Operation SCALPEL, 1 Canadian Field Hospital in Saudi Arabia provides medical care to Coalition personnel and Iraqi wounded. Kuwait is liberated and offensive operations cease on 28 February after approximately 100 hours of ground operations. More than 4,000 Canadian personnel serve during the Gulf War, the first war in which Canadian servicewomen undertake combat duties, almost exactly two years after the 1989 tribunal ruling.",
+      "category": "operations",
+      "priority": "3",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/past-operations/middle-east/friction.html"
+        },
+        {
+          "url": "https://www.veterans.gc.ca/en/remembrance/military-history/gulf-war"
+        }
+      ],
+      "review_status": "v1.4.97 editorial addition",
+      "research_notes": "",
+      "source_status": "editorial research from preceding discussion; external links not rechecked in production pass",
+      "date_precision": "day",
+      "end_date": "1991-02-24",
+      "display_note": "On This Date",
+      "graphic": "military-operations",
+      "related_records": [
+        "VP-A97-009",
+        "VP-A92-001"
       ]
     },
     {
@@ -42428,7 +42748,7 @@
       "graphic": "tecumseh"
     }
   ],
-  "editorial_revision": "v1.4.96",
-  "editorial_note": "December–January calendar balance: verified historical additions, No. 6 Group date reconciliation, expanded Gulf War and Bonaventure features, HMCS Nipigon duplicate consolidation, and intentional low-count exceptions.",
+  "editorial_revision": "v1.4.97",
+  "editorial_note": "January 6 relocation and February singleton audit; 12 additions, one consolidation, six approved low-count dates. March singleton audit next.",
   "graphic_revision": "Seven-category graphic audit; Naval Service separated from Ships; Tecumseh restricted to unit-specific history. Pickle is a special-purpose graphic, not a browse category. Personnel birth, service and remembrance records restored to personnel-remembrance where previously assigned Tecumseh. MCI-035 verified four ship lifecycle graphics against the existing rendering contract."
 }
