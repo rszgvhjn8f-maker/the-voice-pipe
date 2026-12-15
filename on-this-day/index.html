@@ -128,7 +128,14 @@ function card(r,featured=false,archive=false){
     else fact.textContent=entry;
     content.append(fact);
    });
-  }else{const fact=document.createElement('p');fact.textContent=r.fact.trim();content.append(fact);}
+  }else{
+   const paragraphs=r.fact.trim().split(/\r?\n(?:[ \t]*\r?\n)+/);
+   paragraphs.forEach((paragraph,i)=>{
+    const fact=document.createElement('p');fact.textContent=paragraph.trim();
+    if(i>0)fact.style.marginTop='0.75em';
+    content.append(fact);
+   });
+  }
  }
  const groups=new Map(), seen=new Set();
  function add(group,href,label,sort=''){if(seen.has(href))return;seen.add(href);if(!groups.has(group))groups.set(group,[]);groups.get(group).push({href,label,sort});}
