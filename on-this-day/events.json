@@ -1,5 +1,5 @@
 {
-  "version": "v1.4.88",
+  "version": "v1.4.89",
   "publication_status": "educational editorial edition — all 366 calendar dates covered",
   "days": {
     "01-01": [
@@ -47,7 +47,8 @@
     ],
     "01-10": [
       "VP-U21-008",
-      "VP-U21-009"
+      "VP-U21-009",
+      "VP-A89-006"
     ],
     "01-11": [
       "VP-1195",
@@ -178,7 +179,8 @@
     ],
     "02-09": [
       "VP-U22-001",
-      "VP-A80-026"
+      "VP-A80-026",
+      "VP-A89-001"
     ],
     "02-10": [
       "VP14-BIO-B012",
@@ -236,7 +238,8 @@
       "VP-0772"
     ],
     "02-23": [
-      "VP-0862"
+      "VP-0862",
+      "VP-A89-002"
     ],
     "02-24": [
       "VP14-BIO-B032",
@@ -867,7 +870,8 @@
     ],
     "06-23": [
       "VP-1196",
-      "VP-0673"
+      "VP-0673",
+      "VP-A89-003"
     ],
     "06-24": [
       "VP-U62-002",
@@ -920,7 +924,6 @@
       "VP-0455"
     ],
     "07-02": [
-      "VP-U63-014",
       "VP-0456",
       "VP-0457",
       "VP-0656",
@@ -929,7 +932,8 @@
     "07-03": [
       "VP-0458",
       "VP-0157",
-      "VP-0241"
+      "VP-0241",
+      "VP-U63-014"
     ],
     "07-04": [
       "VP14-BIO-B019",
@@ -1195,7 +1199,8 @@
       "VP-0543",
       "VP-U69-048",
       "VP-1030",
-      "VP-U60-002"
+      "VP-U60-002",
+      "VP-A89-004"
     ],
     "08-19": [
       "VP-1120",
@@ -1882,7 +1887,8 @@
       "VP-0081",
       "VP-A80-044",
       "VP-0247",
-      "VP-0740"
+      "VP-0740",
+      "VP-A89-005"
     ],
     "12-17": [
       "VP-U21-001",
@@ -2503,11 +2509,11 @@
     },
     {
       "id": "VP-U63-014",
-      "date": "1812-07-02",
-      "month_day": "07-02",
+      "date": "1812-07-03",
+      "month_day": "07-03",
       "year": "1812",
       "title": "Frédérick Rolette captures Cuyahoga",
-      "fact": "Provincial Marine officer Frédérick Rolette captures the American vessel Cuyahoga, obtaining intelligence useful to British forces during the War of 1812. See 16 August 1812 and 13 June 2025, commissioning of HMCS Frédérick Rolette.",
+      "fact": "On 3 July 1812, Lieutenant Frédérick Rolette of the Provincial Marine captures the American schooner Cuyahoga Packet on the Detroit River. The schooner carries General William Hull’s baggage and papers. The documents give British commanders intelligence on the American force before the surrender of Detroit in August.\n\nRolette was born in Québec City in September 1785 and went to sea with the Royal Navy while young. He returned to British North America and took a commission in the Provincial Marine, which provided government transport and naval service on the Great Lakes. By the outbreak of war he was at Amherstburg in command of the brig General Hunter.\n\nRolette fought on shore at Frenchtown in January 1813, where he was badly wounded. Back on duty by September, he took charge of Lady Prevost at the Battle of Lake Erie after the captain was mortally wounded. Rolette was wounded again, and the schooner surrendered with the British squadron. He was taken prisoner. His conduct was commended in wartime correspondence, and citizens of Québec City presented him with a sword of honour after his return.\n\nRolette died on 17 March 1831. The sword survives at the Naval Museum of Québec. The Arctic and Offshore Patrol Vessel (AOPV) HMCS Frédérick Rolette (434), commissioned on 13 June 2025, recalls the importance of naval service on the Great Lakes long before the creation of the Royal Canadian Navy.",
       "category": "naval history",
       "priority": "3",
       "collections": [
@@ -2518,15 +2524,28 @@
       "sources": [
         {
           "url": "https://www.canada.ca/en/navy/corporate/fleet-units/surface/harry-dewolf-class/frederick-rolette/biography.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/corporate/fleet-units/surface/harry-dewolf-class.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/corporate/history-heritage/canadian-naval-heroes/a-ship-captured-a-ship-named-the-legacy-of-frederick-rolette.html"
+        },
+        {
+          "url": "https://museenavaldequebec.ca/en/activites/mural-origins-1812/"
         }
       ],
-      "review_status": "v1.4.63 editorial addition",
-      "research_notes": "",
+      "review_status": "v1.4.89 editorial revision",
+      "research_notes": "Expanded and sourced the principal AOPV namesake biography. | Corrected the former 2 July date to 3 July from both RCN accounts and George B. Hall’s 1812 letter. Sources differ on Rolette’s exact September birth date.",
       "source_status": "editorial review; see sources",
       "date_precision": "day",
-      "end_date": "1812-07-02",
+      "end_date": "1812-07-03",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "military-operations",
+      "related_records": [
+        "VP-1201",
+        "VP-0833"
+      ]
     },
     {
       "id": "VP-0833",
@@ -2534,7 +2553,7 @@
       "month_day": "08-16",
       "year": "1812",
       "title": "Surrender of Detroit",
-      "fact": "Isaac Brock and Tecumseh lead allied forces in securing the surrender of Detroit.\n\nProvincial Marine officer Frédérick Rolette is commemorated by HMCS Frédérick Rolette, commissioned 13 June 2025.",
+      "fact": "Isaac Brock and Tecumseh lead allied forces in securing the surrender of Detroit.\n\nProvincial Marine officer Frédérick Rolette is commemorated by the Arctic and Offshore Patrol Vessel (AOPV) HMCS Frédérick Rolette (434), commissioned on 13 June 2025.",
       "category": "naval history",
       "priority": "2",
       "collections": [
@@ -2545,15 +2564,21 @@
       "sources": [
         {
           "url": "https://www.canada.ca/en/services/defence/caf/militaryhistory/military-history-heritage/timelines-military-history.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/corporate/fleet-units/surface/harry-dewolf-class.html"
         }
       ],
-      "review_status": "v1.4.63 editorial revision",
-      "research_notes": "",
+      "review_status": "v1.4.89 editorial revision",
+      "research_notes": "Identified the modern AOPV in the existing namesake reference.",
       "source_status": "editorial addition; source review required",
       "date_precision": "day",
       "end_date": "1812-08-16",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "military-operations",
+      "related_records": [
+        "VP-1201"
+      ]
     },
     {
       "id": "VP-0834",
@@ -2917,7 +2942,7 @@
       "month_day": "11-16",
       "year": "1857",
       "title": "Able Seaman William Hall — Victoria Cross action",
-      "fact": "Able Seaman William Hall of HMS Shannon and Lieutenant Thomas James Young continue serving their gun under intense fire during the Relief of Lucknow. Hall is awarded the Victoria Cross, becoming the first Black recipient and first Canadian sailor to receive it. See 16 May 2024, commissioning of HMCS William Hall. Born in Nova Scotia in 1829 to formerly enslaved African American parents, Hall joins the Royal Navy in 1852 and serves in the Crimean War. He receives his Victoria Cross on 28 October 1859, retires in 1876 and dies on 25 August 1904. His legacy is commemorated by HMCS William Hall (433).",
+      "fact": "On 16 November 1857, Able Seaman William Hall of HMS Shannon serves a naval gun ashore during the Relief of Lucknow. Under intense fire at the Shah Najaf enclosure, Hall and Lieutenant Thomas James Young keep their gun firing after the rest of its crew is put out of action. For his part in the assault, Hall receives the Victoria Cross.\n\nHall was born in Nova Scotia in 1829 to Jacob and Lucinda Hall, Black refugees from slavery in the United States. As a young man he worked in shipyards and went to sea in merchant ships. He enlisted as an able seaman in the Royal Navy in February 1852 and served aboard HMS Rodney during the Crimean War. When the Indian Rebellion broke out in 1857, sailors from Shannon formed part of a naval brigade operating ashore with heavy guns.\n\nHall received his Victoria Cross on 28 October 1859. He was the first Black recipient, the first Nova Scotian and the first Canadian sailor to receive it. He stayed in the Royal Navy until 1876, retired as a quartermaster and returned to the family farm near Hantsport. He died in Avonport on 25 August 1904. The Arctic and Offshore Patrol Vessel (AOPV) HMCS William Hall (433), commissioned on 16 May 2024, honours a Black Nova Scotian whose long career spanned merchant sailing, naval service and two major conflicts.",
       "category": "naval history",
       "priority": "1",
       "collections": [
@@ -2928,10 +2953,16 @@
       "sources": [
         {
           "url": "https://www.canada.ca/en/navy/corporate/fleet-units/surface/harry-dewolf-class/william-hall/biography.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/corporate/fleet-units/surface/harry-dewolf-class.html"
+        },
+        {
+          "url": "https://www.biographi.ca/en/bio/hall_william_1829_1904_13E.html"
         }
       ],
-      "review_status": "v1.4.64 editorial revision",
-      "research_notes": "",
+      "review_status": "v1.4.89 editorial revision",
+      "research_notes": "Expanded and sourced the principal AOPV namesake biography.",
       "source_status": "editorial review; see sources",
       "date_precision": "day",
       "end_date": "1857-11-16",
@@ -6507,7 +6538,7 @@
       "month_day": "11-02",
       "year": "1917",
       "title": "Robert Hampton Gray, VC DSC — birth",
-      "fact": "Born on 2 November 1917 in Trail, British Columbia, Robert Hampton Gray grew up in Nelson and studied at the Universities of Alberta and British Columbia. He died after his Corsair crashed into Onagawa Bay following an attack that sank the Japanese escort Amakusa on 9 August 1945.\n\nHis namesake Arctic and Offshore Patrol Ship is HMCS Robert Hampton Gray (435).",
+      "fact": "Born on 2 November 1917 in Trail, British Columbia, Robert Hampton Gray grew up in Nelson and studied at the Universities of Alberta and British Columbia. He died after his Corsair crashed into Onagawa Bay following an attack that sank the Japanese escort Amakusa on 9 August 1945.\n\nHis namesake Arctic and Offshore Patrol Vessel (AOPV) is HMCS Robert Hampton Gray (435).",
       "category": "birth",
       "priority": "1",
       "collections": [
@@ -6522,10 +6553,13 @@
       "sources": [
         {
           "profile": "/book-of-remembrance/profiles/017.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/corporate/fleet-units/surface/harry-dewolf-class.html"
         }
       ],
-      "review_status": "v1.4.63 editorial revision",
-      "research_notes": "Birth narrative closes with the death date and circumstances recorded in the linked memorial entry.",
+      "review_status": "v1.4.89 editorial revision",
+      "research_notes": "Birth narrative closes with the death date and circumstances recorded in the linked memorial entry. | Standardized the full AOPV designation on first reference.",
       "source_status": "profile-derived; editorially expanded",
       "date_precision": "day",
       "end_date": "1917-11-02",
@@ -9235,7 +9269,7 @@
       "month_day": "03-31",
       "year": "1923",
       "title": "Calgary’s naval reserve announced",
-      "fact": "The Calgary Daily Herald announces plans to establish an RCNVR half-company in Calgary. Lieutenant Ray Hinton becomes its first commanding officer.",
+      "fact": "The Calgary Daily Herald announces that Calgary is to have a half-company of the Royal Canadian Naval Volunteer Reserve (RCNVR). The announcement brings Commodore Walter Hose’s plan for a citizen navy to a city far from either coast. As Director of the Naval Service, Hose had secured the creation of the RCNVR on 31 January 1923. Its local units gave Canadians a way to train for naval service while staying in their own communities. Calgary’s half-company had an establishment of 50.\n\nThe Navy League provided the first foothold. Commander Hibbard consulted two of its local members, Lieutenant Raymond Hinton, who had served in the Royal Naval Volunteer Reserve, and W. H. Mitchell, a retired Royal Navy chief petty officer. Hinton was appointed Calgary’s first commanding officer, effective 1 April 1923. Mitchell became the petty officer instructor. With no barracks available, applicants went to the Navy League office in Henry Irwin’s insurance agency in the Leeson and Lineham Block. Recruits received kit, initial instruction and travel arrangements in the back of Grant Radio, in the same block on Second Street West.\n\nThe first intake drew heavily on senior Sea Cadets. Among the young men who came forward was Reginald Jackson, still short of his seventeenth birthday according to the unit history. Early recruits travelled to HMCS Naden at Esquimalt for two weeks with the permanent navy. Mitchell later secured the former No. 2 Police Barracks at 1807 Second Street East. The half-company drilled there twice a week, learning seamanship and working with the equipment sent from Esquimalt.\n\nThe half-company became the Calgary Division in 1935, with an establishment of 80. Jackson rose to command it and was in charge when it mobilized in September 1939. During the war the division recruited and trained Albertans for further instruction and naval service. Its volunteers included Robert Hampton Gray, who enlisted in Calgary in July 1940 and went on to serve as a naval aviator. The division commissioned as HMCS Tecumseh, a tender to Naden, on 1 November 1941 and became an independent shore establishment on 1 September 1942.",
       "category": "institutional history",
       "priority": "1",
       "collections": [
@@ -9252,15 +9286,38 @@
         {
           "file": "03-Mar-Historical-Events.pdf",
           "page": 4
+        },
+        {
+          "url": "https://navalmuseumab.ca/?10=&post=29"
+        },
+        {
+          "url": "https://www.forposterityssake.ca/RCN-DOCS/NAVY%20LISTS/1933-09-SEP.pdf#page=36"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/official-military-history-lineages/lineages/list-commissioned-ships/tecumseh.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/official-military-history-lineages/lineages/naval-reserve-divisions.html"
+        },
+        {
+          "url": "https://calgaryheritage.org/wp/celebrating-calgary-150-calgary-at-war-part-two/"
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
+      "review_status": "v1.4.89 editorial revision",
+      "research_notes": "Expanded the founding narrative. The newspaper anniversary is corroborated by the Naval Museum of Alberta and remains distinct from Hinton’s appointment.",
       "source_status": "source-derived",
       "date_precision": "day",
       "end_date": "1923-03-31",
       "display_note": "On This Date",
-      "graphic": "tecumseh"
+      "graphic": "tecumseh",
+      "related_records": [
+        "VP-0205",
+        "VP14-001",
+        "VP14-005",
+        "VP14-006",
+        "VP-A84-020",
+        "VP-0041"
+      ]
     },
     {
       "id": "VP-0362",
@@ -16227,7 +16284,7 @@
       "month_day": "08-06",
       "year": "1942",
       "title": "HMCS Assiniboine engages U-210",
-      "fact": "HMCS Assiniboine engages and sinks U-210 during the Battle of the Atlantic. Max Bernays remains at his post in the smoke-filled wheelhouse and receives the Conspicuous Gallantry Medal for his courage. See 3 May 2024, commissioning of HMCS Max Bernays.",
+      "fact": "HMCS Assiniboine engages U-210 in Atlantic fog on 6 August 1942. Fire spreads around the destroyer’s wheelhouse, and Acting Chief Petty Officer Max Leopold Bernays orders his two telegraph operators to safety. He stays at the helm and relays engine orders himself while the ship manoeuvres. Assiniboine eventually rams and sinks the submarine.\n\nBernays was born in Vancouver in 1910 and went to sea young, later working for Canadian National Steamships. He joined the naval reserve in 1929 and mobilized in 1939. In 1941 he became coxswain of the corvette HMCS Matapedia on Atlantic escort duty. He was promoted to acting chief petty officer and joined Assiniboine as coxswain in 1942.\n\nCanadian naval authorities recommended Bernays for the Victoria Cross. British authorities awarded him the Conspicuous Gallantry Medal, making him one of only two members of the Royal Canadian Navy to receive it in the Second World War. His actions demonstrated how much a warship under fire depended on experienced ratings carrying out their work under extreme pressure.\n\nHe remained in the navy after the war and retired as a chief petty officer on 20 February 1960. He died in North Vancouver on 30 March 1974. The Arctic and Offshore Patrol Vessel (AOPV) HMCS Max Bernays (432), commissioned in Vancouver on 3 May 2024, bears a ship’s wheel on its badge in recognition of his conduct at the helm.",
       "category": "naval history",
       "priority": "3",
       "collections": [
@@ -16238,15 +16295,28 @@
       "sources": [
         {
           "url": "https://www.canada.ca/en/navy/corporate/fleet-units/surface/harry-dewolf-class/max-bernays/biography.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/corporate/fleet-units/surface/harry-dewolf-class.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/official-military-history-lineages/lineages/list-commissioned-ships/max-bernays.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/corporate/history-heritage/canadian-naval-heroes/max-bernays.html"
         }
       ],
-      "review_status": "v1.4.63 editorial addition",
-      "research_notes": "",
+      "review_status": "v1.4.89 editorial revision",
+      "research_notes": "Expanded and sourced the principal AOPV namesake biography.",
       "source_status": "editorial review; see sources",
       "date_precision": "day",
       "end_date": "1942-08-06",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "military-operations",
+      "related_records": [
+        "VP-1199",
+        "VP-0602"
+      ]
     },
     {
       "id": "VP-1148",
@@ -16804,7 +16874,7 @@
       "month_day": "10-14",
       "year": "1942",
       "title": "SS Caribou sinks in Cabot Strait",
-      "fact": "The ferry SS Caribou is sunk by U-69. Naval nursing sister Sub-Lieutenant Margaret Brooke attempts to save her colleague Agnes Wilkie, who dies despite Brooke’s efforts. Brooke is appointed MBE for her courage. See 28 October 2022, commissioning of HMCS Margaret Brooke.",
+      "fact": "The ferry SS Caribou is sunk by U-69. Naval nursing sister Sub-Lieutenant Margaret Brooke attempts to save her colleague Agnes Wilkie, who dies despite Brooke’s efforts. Brooke is appointed MBE for her courage. The Arctic and Offshore Patrol Vessel (AOPV) HMCS Margaret Brooke (431) commemorates her service.",
       "category": "naval history",
       "priority": "3",
       "collections": [
@@ -16815,15 +16885,21 @@
       "sources": [
         {
           "url": "https://www.canada.ca/en/navy/corporate/fleet-units/surface/harry-dewolf-class/margaret-brooke/biography.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/corporate/fleet-units/surface/harry-dewolf-class.html"
         }
       ],
-      "review_status": "v1.4.63 editorial addition",
-      "research_notes": "",
+      "review_status": "v1.4.89 editorial revision",
+      "research_notes": "Identified the modern AOPV in the existing namesake reference.",
       "source_status": "editorial review; see sources",
       "date_precision": "day",
       "end_date": "1942-10-14",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "military-operations",
+      "related_records": [
+        "VP-1198"
+      ]
     },
     {
       "id": "VP-0069",
@@ -23141,7 +23217,7 @@
       "memorial_ids": [],
       "links": [],
       "sources": [],
-      "research_notes": "",
+      "research_notes": "Linked the established westward crossing entry to Larsen’s principal namesake biography.",
       "source_status": "editorial addition",
       "date_precision": "day",
       "end_date": "1944-10-12",
@@ -23149,8 +23225,11 @@
       "title": "RCMP St. Roch completes single-season Northwest Passage",
       "fact": "The Royal Canadian Mounted Police schooner St. Roch arrives in Vancouver after completing the Northwest Passage from Halifax in a single navigation season. Under Sergeant Henry Larsen, the vessel demonstrates the feasibility of a northern route through the Canadian Arctic.\n\nBuilt in North Vancouver in 1928 for Arctic police duties, St. Roch had a reinforced wooden hull suited to ice navigation. Her earlier west-to-east passage had taken from 1940 to 1942. The return voyage in 1944 establishes another milestone in Canadian Arctic navigation.\n\nThese voyages supported Canada's presence in the North and demonstrated the importance of ships capable of operating in remote ice-covered waters. St. Roch is preserved at the Vancouver Maritime Museum.",
       "priority": "2",
-      "review_status": "v1.4.73 editorial revision",
-      "graphic": "maritime-heritage"
+      "review_status": "v1.4.89 editorial revision",
+      "graphic": "maritime-heritage",
+      "related_records": [
+        "VP-A89-003"
+      ]
     },
     {
       "id": "VP-0597",
@@ -28036,7 +28115,7 @@
       "month_day": "08-09",
       "year": "1945",
       "title": "Lieutenant Robert Hampton Gray — Victoria Cross action",
-      "fact": "On 9 August 1945, six days before Japan announces its surrender, Lieutenant Robert Hampton Gray leads an attack on Japanese shipping in Onagawa Bay. His courage earns him the Victoria Cross posthumously. He is 27 years old.\n\nRobert Hampton Gray was born in Trail, British Columbia, on 2 November 1917 and grew up in Nelson. He attended the Universities of Alberta and British Columbia before enlisting with the Calgary Division of the Royal Canadian Naval Volunteer Reserve on 18 July 1940. His younger brother John died while serving with the RCAF in 1942.\n\nGray volunteered for naval aviation, trained in Canada and Britain and served with Royal Navy shore-based squadrons in Africa. In August 1944 he joined 1841 Naval Air Squadron aboard HMS Formidable as senior pilot. His operations against German naval forces in Norwegian waters earned him a Mention in Despatches.\n\nFormidable joined the British Pacific Fleet in April 1945, supporting operations around Okinawa and later against the Japanese home islands. Gray's leadership during operations in July earned him the Distinguished Service Cross.\n\nOn his final mission, Gray led an attack on Japanese vessels at Onagawa Bay. Despite intense enemy fire and severe damage to his aircraft, he continued the attack and sank the escort vessel Amakusa. His aircraft crashed into the bay and his remains were never recovered.\n\nThe Victoria Cross award was announced on 13 November 1945, recognizing his extraordinary bravery. Gray was the only RCN member awarded the Victoria Cross during the Second World War and remains its most recent Canadian recipient.\n\nGray's Peak in British Columbia commemorates Hampton and his brother John. Their mother Wilhelmina was Canada's National Memorial Cross Mother in 1969. A memorial was erected at Onagawa in 1989, and Gray is also commemorated at the Valiants Memorial in Ottawa, the Halifax Memorial and HMCS Tecumseh's Roll of Honour.\n\nThe sixth Harry DeWolf-class Arctic and Offshore Patrol Ship, HMCS Robert Hampton Gray (435), carries his name into a new generation of naval service. For Tecumseh, his story has particular significance: a young volunteer from Calgary's naval reserve division became a distinguished naval aviator within five years. His service and sacrifice remain an enduring part of the unit's heritage.",
+      "fact": "On 9 August 1945, six days before Japan announces its surrender, Lieutenant Robert Hampton Gray leads an attack on Japanese shipping in Onagawa Bay. His courage earns him the Victoria Cross posthumously. He is 27 years old.\n\nRobert Hampton Gray was born in Trail, British Columbia, on 2 November 1917 and grew up in Nelson. He attended the Universities of Alberta and British Columbia before enlisting with the Calgary Division of the Royal Canadian Naval Volunteer Reserve on 18 July 1940. His younger brother John died while serving with the RCAF in 1942.\n\nGray volunteered for naval aviation, trained in Canada and Britain and served with Royal Navy shore-based squadrons in Africa. In August 1944 he joined 1841 Naval Air Squadron aboard HMS Formidable as senior pilot. His operations against German naval forces in Norwegian waters earned him a Mention in Despatches.\n\nFormidable joined the British Pacific Fleet in April 1945, supporting operations around Okinawa and later against the Japanese home islands. Gray's leadership during operations in July earned him the Distinguished Service Cross.\n\nOn his final mission, Gray led an attack on Japanese vessels at Onagawa Bay. Despite intense enemy fire and severe damage to his aircraft, he continued the attack and sank the escort vessel Amakusa. His aircraft crashed into the bay and his remains were never recovered.\n\nThe Victoria Cross award was announced on 13 November 1945, recognizing his extraordinary bravery. Gray was the only Royal Canadian Navy member awarded the Victoria Cross during the Second World War and the last Canadian whose actions earned the decoration.\n\nGray's Peak in British Columbia commemorates Hampton and his brother John. Their mother Wilhelmina was Canada's National Memorial Cross Mother in 1969. A memorial was erected at Onagawa in 1989, and Gray is also commemorated at the Valiants Memorial in Ottawa, the Halifax Memorial and HMCS Tecumseh's Roll of Honour.\n\nThe sixth Harry DeWolf-class Arctic and Offshore Patrol Vessel (AOPV), HMCS Robert Hampton Gray (435), carries his name into a new generation of naval service. For Tecumseh, his story has particular significance: a young volunteer from Calgary's naval reserve division became a distinguished naval aviator within five years. His service and sacrifice remain an enduring part of the unit's heritage.",
       "category": "remembrance",
       "priority": "1",
       "collections": [
@@ -28066,10 +28145,16 @@
         },
         {
           "url": "https://www.canada.ca/en/navy/corporate/history-heritage/canadian-naval-heroes/robert-hampton.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/medals/victoria-cross-recipients/robert-hampton-gray.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/corporate/fleet-units/surface/harry-dewolf-class.html"
         }
       ],
-      "review_status": "v1.4.67 editorial revision",
-      "research_notes": "",
+      "review_status": "v1.4.89 editorial revision",
+      "research_notes": "Retained and cross-checked the existing principal biography against the DND Victoria Cross profile. | Standardized the full AOPV designation on first reference.",
       "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1945-08-09",
@@ -39092,7 +39177,7 @@
       "month_day": "12-18",
       "year": "2000",
       "title": "Vice-Admiral Harry DeWolf dies",
-      "fact": "Vice-Admiral Harry DeWolf, CBE, DSO, DSC, CD, dies in Ottawa. His distinguished career includes wartime command of HMCS St. Laurent and HMCS Haida, command of Canadian aircraft carriers and service as Chief of the Naval Staff from 1956 to 1960. His legacy is commemorated by HMCS Harry DeWolf, commissioned 26 June 2021.",
+      "fact": "Vice-Admiral Harry George DeWolf dies in Ottawa on 18 December 2000. His four decades in uniform took him from a small peacetime navy to wartime destroyer command and, eventually, leadership of the Royal Canadian Navy.\n\nBorn in Bedford, Nova Scotia, in 1903, he entered the Royal Naval College of Canada at Esquimalt as a cadet in 1918. He trained with the Royal Navy aboard HMS Resolution and specialized in navigation. In 1939 he took command of HMCS St. Laurent, which escorted Atlantic convoys and helped evacuate troops from France in 1940. His command earned him two Mentions in Despatches.\n\nIn 1943 Commander DeWolf took over the Tribal-class destroyer HMCS Haida. In little more than a year the ship helped destroy more than a dozen enemy vessels. DeWolf received the Distinguished Service Order and Distinguished Service Cross and was appointed a Commander of the Order of the British Empire. He also held the Canadian Forces’ Decoration. His record aboard Haida combined skill in action with the demands of sustaining a ship and crew through repeated combat.\n\nAfter the war he commanded the carriers HMCS Warrior and HMCS Magnificent and served as a senior Canadian military representative in Washington. He was Chief of the Naval Staff from 1956 until his retirement in 1960. His ashes were scattered at sea from HMCS Ville de Québec in 2001. The navy commissioned the Arctic and Offshore Patrol Vessel (AOPV) HMCS Harry DeWolf (430), lead ship of its class, on 26 June 2021.",
       "category": "naval history",
       "priority": "3",
       "collections": [
@@ -39103,15 +39188,26 @@
       "sources": [
         {
           "url": "https://www.canada.ca/en/navy/corporate/fleet-units/surface/harry-dewolf-class/harry-dewolf/biography.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/corporate/fleet-units/surface/harry-dewolf-class.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/leaders/commanders-list/harry-george-dewolf.html"
         }
       ],
-      "review_status": "v1.4.63 editorial addition",
-      "research_notes": "",
+      "review_status": "v1.4.89 editorial revision",
+      "research_notes": "Expanded and sourced the principal AOPV namesake biography.",
       "source_status": "editorial review; see sources",
       "date_precision": "day",
       "end_date": "2000-12-18",
       "display_note": "On This Date",
-      "graphic": "personnel-remembrance"
+      "graphic": "personnel-remembrance",
+      "related_records": [
+        "VP-1197",
+        "VP-U62-007",
+        "VP-0569"
+      ]
     },
     {
       "id": "VP-A80-014",
@@ -39761,7 +39857,7 @@
       "month_day": "01-09",
       "year": "2016",
       "title": "Lieutenant-Commander Margaret Brooke dies",
-      "fact": "Margaret Brooke, MBE, dies in Victoria aged 100. A naval nursing sister, she is decorated for her efforts to save Agnes Wilkie following the sinking of SS Caribou on 14 October 1942. After naval service she becomes a paleontologist. Her namesake ship is commissioned on 28 October 2022.",
+      "fact": "Lieutenant-Commander Margaret Martha Brooke dies in Victoria on 9 January 2016, aged 100. Her naval career began in wartime health care, and the courage she showed aboard a torpedoed ferry became part of the navy’s history.\n\nBrooke was born in Ardath, Saskatchewan, in 1915 and trained as a dietitian. On 9 March 1942 she enrolled as a nursing sister and dietitian with the rank of sub-lieutenant. That October, she and fellow nursing sister Agnes Wilkie were crossing Cabot Strait aboard SS Caribou when U-69 sank the ferry. Both women held onto the ropes of an overturned lifeboat in the dark. Brooke tried to keep Wilkie above the water even after her colleague could no longer hold on. Wilkie died, and Brooke was appointed a Member of the Order of the British Empire for her efforts to save her.\n\nBrooke remained in the navy after the war, reached the rank of lieutenant-commander in 1957 and retired in 1962. She then completed a doctorate in paleontology at the University of Saskatchewan and published scientific research. The Arctic and Offshore Patrol Vessel (AOPV) HMCS Margaret Brooke (431), commissioned on 28 October 2022, commemorates a naval officer whose life embraced both service and science.",
       "category": "naval history",
       "priority": "3",
       "collections": [
@@ -39772,15 +39868,25 @@
       "sources": [
         {
           "url": "https://www.canada.ca/en/navy/corporate/fleet-units/surface/harry-dewolf-class/margaret-brooke/biography.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/corporate/fleet-units/surface/harry-dewolf-class.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/news/2016/01/statement-from-the-commander-of-the-royal-canadian-navy.html"
         }
       ],
-      "review_status": "v1.4.63 editorial addition",
-      "research_notes": "",
+      "review_status": "v1.4.89 editorial revision",
+      "research_notes": "Expanded and sourced the principal AOPV namesake biography.",
       "source_status": "editorial review; see sources",
       "date_precision": "day",
       "end_date": "2016-01-09",
       "display_note": "On This Date",
-      "graphic": "personnel-remembrance"
+      "graphic": "personnel-remembrance",
+      "related_records": [
+        "VP-1198",
+        "VP-U63-009"
+      ]
     },
     {
       "id": "VP-0870",
@@ -39836,7 +39942,7 @@
       "month_day": "05-26",
       "year": "2018",
       "title": "HMCS Haida becomes ceremonial flagship of the RCN",
-      "fact": "At Hamilton, Ontario, HMCS Haida is designated the ceremonial flagship of the Royal Canadian Navy, honouring generations of Canadian sailors. Commissioned on 30 August 1943 under Commander Harry DeWolf, the Tribal-class destroyer served in Arctic convoy operations, the English Channel, the Normandy campaign and the Bay of Biscay. Her record of enemy surface tonnage destroyed earned her a distinctive place in Canadian naval history.\n\nHer wartime career included the destruction of T-29 on 26 April 1944, the rescue of survivors from HMCS Athabaskan on 29 April, and the Battle of Ushant on 9 June. After modernization she completed two Korean tours and continued Cold War duties until paying off in 1963.\n\nPrivate citizens saved the ship from disposal, and she eventually became a national historic site in Hamilton. As the sole surviving Tribal-class destroyer, she preserves the experience of naval service for future generations.\n\nThe ceremony also brings representatives of the Haida Nation aboard their namesake ship and sees the presentation of the Nation’s flag. The modern naval ensign is raised, linking the historic vessel with the serving fleet. DeWolf’s legacy continues in the Arctic and Offshore Patrol Ship class bearing his name.\n\nToday the Haida Sentry Program enables Naval Reservists to share naval history with visitors, linking the wartime ship’s company with the sailors of today. See also 30 August 1943, 27 September 1952, 11 October 1963 and 26 June 2021.\n\nSee 26 June 2021 for the commissioning of HMCS Harry DeWolf.",
+      "fact": "At Hamilton, Ontario, HMCS Haida is designated the ceremonial flagship of the Royal Canadian Navy, honouring generations of Canadian sailors. Commissioned on 30 August 1943 under Commander Harry DeWolf, the Tribal-class destroyer served in Arctic convoy operations, the English Channel, the Normandy campaign and the Bay of Biscay. Her record of enemy surface tonnage destroyed earned her a distinctive place in Canadian naval history.\n\nHer wartime career included the destruction of T-29 on 26 April 1944, the rescue of survivors from HMCS Athabaskan on 29 April, and the Battle of Ushant on 9 June. After modernization she completed two Korean tours and continued Cold War duties until paying off in 1963.\n\nPrivate citizens saved the ship from disposal, and she eventually became a national historic site in Hamilton. As the sole surviving Tribal-class destroyer, she preserves the experience of naval service for future generations.\n\nThe ceremony also brings representatives of the Haida Nation aboard their namesake ship and sees the presentation of the Nation’s flag. The modern naval ensign is raised, linking the historic vessel with the serving fleet. DeWolf’s legacy continues in the Arctic and Offshore Patrol Vessel (AOPV) class bearing his name.\n\nToday the Haida Sentry Program enables Naval Reservists to share naval history with visitors, linking the wartime ship’s company with the sailors of today. See also 30 August 1943, 27 September 1952, 11 October 1963 and 26 June 2021.\n\nSee 26 June 2021 for the commissioning of HMCS Harry DeWolf.",
       "category": "naval history",
       "priority": "1",
       "collections": [
@@ -39856,10 +39962,13 @@
         },
         {
           "url": "https://www.canada.ca/en/navy/services/history/ships-histories/haida.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/corporate/fleet-units/surface/harry-dewolf-class.html"
         }
       ],
-      "review_status": "v1.4.63 editorial revision",
-      "research_notes": "",
+      "review_status": "v1.4.89 editorial revision",
+      "research_notes": "Standardized the full AOPV designation on first reference.",
       "source_status": "editorial review; see sources",
       "date_precision": "day",
       "end_date": "2018-05-26",
@@ -39897,7 +40006,7 @@
       "month_day": "06-26",
       "year": "2021",
       "title": "HMCS Harry DeWolf (430) is commissioned",
-      "fact": "HMCS Harry DeWolf (430) is commissioned on 26 June 2021. The lead ship of the Harry DeWolf class introduced a new Arctic and offshore patrol capability, supporting Canadian sovereignty, surveillance and operations in northern waters.\n\nThe ship and class honour Vice-Admiral Harry DeWolf, first commanding officer of HMCS Haida. See 30 August 1943 and 26 May 2018.\n\nThe ship is affiliated with the Qikiqtani region of Inuit Nunangat, fostering relationships and mutual understanding with northern communities.\n\nVice-Admiral Harry George DeWolf, CBE, DSO, DSC, CD, joins the RCN in 1918. He commands HMCS St. Laurent during the evacuation of troops from France in 1940 and HMCS Haida from her commissioning in 1943, earning distinction in Channel operations and the rescue of Athabaskan survivors. After commanding Canadian aircraft carriers, he becomes Chief of the Naval Staff in 1956 and retires in 1960. He dies on 18 December 2000. See 24 May 1940, 30 August 1943, 29 April 1944 and 26 May 2018.",
+      "fact": "HMCS Harry DeWolf (430) is commissioned on 26 June 2021. As the lead Arctic and Offshore Patrol Vessel (AOPV) of her class, the ship introduces a new patrol capability, supporting Canadian sovereignty, surveillance and operations in northern waters.\n\nThe ship and class honour Vice-Admiral Harry DeWolf, first commanding officer of HMCS Haida. See 30 August 1943 and 26 May 2018.\n\nThe ship is affiliated with the Qikiqtani region of Inuit Nunangat, fostering relationships and mutual understanding with northern communities.\n\nVice-Admiral Harry George DeWolf, CBE, DSO, DSC, CD, joins the RCN in 1918. He commands HMCS St. Laurent during the evacuation of troops from France in 1940 and HMCS Haida from her commissioning in 1943, earning distinction in Channel operations and the rescue of Athabaskan survivors. After commanding Canadian aircraft carriers, he becomes Chief of the Naval Staff in 1956 and retires in 1960. He dies on 18 December 2000. See 24 May 1940, 30 August 1943, 29 April 1944 and 26 May 2018.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -39917,15 +40026,22 @@
         },
         {
           "url": "https://www.canada.ca/en/navy/corporate/fleet-units/surface/harry-dewolf-class/harry-dewolf/biography.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/corporate/fleet-units/surface/harry-dewolf-class.html"
         }
       ],
-      "review_status": "v1.4.63 editorial revision",
-      "research_notes": "Added in the full named HMC ships lifecycle audit. Separate same-name hulls and documented recommissionings are recorded independently; earlier Royal Navy service dates are excluded when they precede RCN service. Existing commissioning date retained; independent confirmation required where not already sourced.",
+      "review_status": "v1.4.89 editorial revision",
+      "research_notes": "Added in the full named HMC ships lifecycle audit. Separate same-name hulls and documented recommissionings are recorded independently; earlier Royal Navy service dates are excluded when they precede RCN service. Existing commissioning date retained; independent confirmation required where not already sourced. | Linked the ship to its principal namesake biography. | Linked the commissioning card to a documented construction or operational milestone. | Standardized the full AOPV designation on first reference.",
       "source_status": "source documented",
       "date_precision": "day",
       "end_date": "2021-06-26",
       "display_note": "On This Date",
-      "graphic": "ships-naval-service"
+      "graphic": "ships-naval-service",
+      "related_records": [
+        "VP-U63-007",
+        "VP-A89-005"
+      ]
     },
     {
       "id": "VP-U22-002",
@@ -39983,7 +40099,7 @@
       "month_day": "10-28",
       "year": "2022",
       "title": "HMCS Margaret Brooke (431) is commissioned",
-      "fact": "HMCS Margaret Brooke (431) is commissioned on 28 October 2022. The Arctic and offshore patrol vessel supports sovereignty patrols, surveillance and operations in Canadian waters, including the Arctic.\n\nThe ship is affiliated with the Nunatsiavut region of Inuit Nunangat, fostering relationships and mutual understanding with northern communities.\n\nLieutenant-Commander Margaret Martha Brooke, MBE, joins the RCN as a nursing sister dietitian in 1942. When SS Caribou sinks on 14 October 1942, she struggles to save fellow nursing sister Agnes Wilkie, who dies despite her efforts. Brooke is appointed MBE for her courage. She serves until 1962 and later earns a doctorate in paleontology. She dies on 9 January 2016 aged 100. See 14 October 1942.",
+      "fact": "HMCS Margaret Brooke (431) is commissioned on 28 October 2022. The Arctic and Offshore Patrol Vessel (AOPV) supports sovereignty patrols, surveillance and operations in Canadian waters, including the Arctic.\n\nThe ship is affiliated with the Nunatsiavut region of Inuit Nunangat, fostering relationships and mutual understanding with northern communities.\n\nLieutenant-Commander Margaret Martha Brooke, MBE, joins the RCN as a nursing sister dietitian in 1942. When SS Caribou sinks on 14 October 1942, she struggles to save fellow nursing sister Agnes Wilkie, who dies despite her efforts. Brooke is appointed MBE for her courage. She serves until 1962 and later earns a doctorate in paleontology. She dies on 9 January 2016 aged 100. See 14 October 1942.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -40000,15 +40116,22 @@
         },
         {
           "url": "https://www.canada.ca/en/navy/corporate/fleet-units/surface/harry-dewolf-class/margaret-brooke/biography.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/corporate/fleet-units/surface/harry-dewolf-class.html"
         }
       ],
-      "review_status": "v1.4.63 editorial revision",
-      "research_notes": "Added in the full named HMC ships lifecycle audit. Separate same-name hulls and documented recommissionings are recorded independently; earlier Royal Navy service dates are excluded when they precede RCN service. Existing commissioning date retained; independent confirmation required where not already sourced.",
+      "review_status": "v1.4.89 editorial revision",
+      "research_notes": "Added in the full named HMC ships lifecycle audit. Separate same-name hulls and documented recommissionings are recorded independently; earlier Royal Navy service dates are excluded when they precede RCN service. Existing commissioning date retained; independent confirmation required where not already sourced. | Linked the ship to its principal namesake biography. | Linked the commissioning card to a documented construction or operational milestone. | Standardized the full AOPV designation on first reference.",
       "source_status": "source documented",
       "date_precision": "day",
       "end_date": "2022-10-28",
       "display_note": "On This Date",
-      "graphic": "ships-naval-service"
+      "graphic": "ships-naval-service",
+      "related_records": [
+        "VP-U63-008",
+        "VP-A89-006"
+      ]
     },
     {
       "id": "VP14-JAN09-04",
@@ -40159,7 +40282,7 @@
       "month_day": "05-03",
       "year": "2024",
       "title": "HMCS Max Bernays (432) is commissioned",
-      "fact": "HMCS Max Bernays (432) is commissioned on 3 May 2024. The Arctic and offshore patrol vessel supports sovereignty patrols, surveillance and operations in Canadian waters, including the Arctic.\n\nThe ship is affiliated with the Kitikmeot region of Inuit Nunangat, fostering relationships and mutual understanding with northern communities.\n\nChief Petty Officer Max Bernays, CGM, serves aboard HMCS Assiniboine during her engagement with U-210 on 6 August 1942. As the ship’s wheelhouse fills with smoke and flames, he remains at his post and carries out orders that help the destroyer defeat the submarine. He receives the Conspicuous Gallantry Medal. See 6 August 1942.",
+      "fact": "HMCS Max Bernays (432) is commissioned on 3 May 2024. The Arctic and Offshore Patrol Vessel (AOPV) supports sovereignty patrols, surveillance and operations in Canadian waters, including the Arctic.\n\nThe ship is affiliated with the Kitikmeot region of Inuit Nunangat, fostering relationships and mutual understanding with northern communities.\n\nChief Petty Officer Max Bernays, CGM, serves aboard HMCS Assiniboine during her engagement with U-210 on 6 August 1942. As the ship’s wheelhouse fills with smoke and flames, he remains at his post and carries out orders that help the destroyer defeat the submarine. He receives the Conspicuous Gallantry Medal. See 6 August 1942.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -40176,15 +40299,21 @@
         },
         {
           "url": "https://www.canada.ca/en/navy/corporate/fleet-units/surface/harry-dewolf-class/max-bernays/biography.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/corporate/fleet-units/surface/harry-dewolf-class.html"
         }
       ],
-      "review_status": "v1.4.63 editorial revision",
-      "research_notes": "Added in the full named HMC ships lifecycle audit. Separate same-name hulls and documented recommissionings are recorded independently; earlier Royal Navy service dates are excluded when they precede RCN service. Existing commissioning date retained; independent confirmation required where not already sourced.",
+      "review_status": "v1.4.89 editorial revision",
+      "research_notes": "Added in the full named HMC ships lifecycle audit. Separate same-name hulls and documented recommissionings are recorded independently; earlier Royal Navy service dates are excluded when they precede RCN service. Existing commissioning date retained; independent confirmation required where not already sourced. | Linked the ship to its principal namesake biography. | Standardized the full AOPV designation on first reference.",
       "source_status": "source documented",
       "date_precision": "day",
       "end_date": "2024-05-03",
       "display_note": "On This Date",
-      "graphic": "ships-naval-service"
+      "graphic": "ships-naval-service",
+      "related_records": [
+        "VP-U63-010"
+      ]
     },
     {
       "id": "VP-1200",
@@ -40192,7 +40321,7 @@
       "month_day": "05-16",
       "year": "2024",
       "title": "HMCS William Hall (433) is commissioned",
-      "fact": "HMCS William Hall (433) is commissioned on 16 May 2024. The Arctic and offshore patrol vessel supports sovereignty patrols, surveillance and operations in Canadian waters, including the Arctic.\n\nThe ship is affiliated with the Kivalliq region of Inuit Nunangat, fostering relationships and mutual understanding with northern communities.\n\nPetty Officer William Hall, VC, is the son of formerly enslaved African Americans who settle in Nova Scotia. He joins the Royal Navy in 1852 and serves in the Crimean War. During the Relief of Lucknow on 16 November 1857 he and Lieutenant Thomas James Young continue serving their gun under intense fire. Hall receives the Victoria Cross in 1859, becoming its first Black recipient and the first Canadian sailor so honoured. He retires in 1876 and dies on 25 August 1904. See 16 November 1857.",
+      "fact": "HMCS William Hall (433) is commissioned on 16 May 2024. The Arctic and Offshore Patrol Vessel (AOPV) supports sovereignty patrols, surveillance and operations in Canadian waters, including the Arctic.\n\nThe ship is affiliated with the Kivalliq region of Inuit Nunangat, fostering relationships and mutual understanding with northern communities.\n\nPetty Officer William Hall, VC, is the son of formerly enslaved African Americans who settle in Nova Scotia. He joins the Royal Navy in 1852 and serves in the Crimean War. During the Relief of Lucknow on 16 November 1857 he and Lieutenant Thomas James Young continue serving their gun under intense fire. Hall receives the Victoria Cross in 1859, becoming its first Black recipient and the first Canadian sailor so honoured. He retires in 1876 and dies on 25 August 1904. See 16 November 1857.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -40209,10 +40338,13 @@
         },
         {
           "url": "https://www.canada.ca/en/navy/corporate/fleet-units/surface/harry-dewolf-class/william-hall/biography.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/corporate/fleet-units/surface/harry-dewolf-class.html"
         }
       ],
-      "review_status": "v1.4.63 editorial revision",
-      "research_notes": "Added in the full named HMC ships lifecycle audit. Separate same-name hulls and documented recommissionings are recorded independently; earlier Royal Navy service dates are excluded when they precede RCN service. Existing commissioning date retained; independent confirmation required where not already sourced.",
+      "review_status": "v1.4.89 editorial revision",
+      "research_notes": "Added in the full named HMC ships lifecycle audit. Separate same-name hulls and documented recommissionings are recorded independently; earlier Royal Navy service dates are excluded when they precede RCN service. Existing commissioning date retained; independent confirmation required where not already sourced. | Linked the ship to its principal namesake biography. | Standardized the full AOPV designation on first reference.",
       "source_status": "source documented",
       "date_precision": "day",
       "end_date": "2024-05-16",
@@ -40253,7 +40385,7 @@
       "month_day": "06-13",
       "year": "2025",
       "title": "HMCS Frédérick Rolette (434) is commissioned",
-      "fact": "HMCS Frédérick Rolette (434) is commissioned on 13 June 2025. The Arctic and offshore patrol vessel supports sovereignty patrols, surveillance and operations in Canadian waters, including the Arctic.\n\nThe ship is affiliated with the Nunavik region of Inuit Nunangat, fostering relationships and mutual understanding with northern communities.\n\nThe ship is named in honour of Lieutenant Frédérick Rolette, who served in the Provincial Marine during the War of 1812. His capture of the American vessel Cuyahoga in July 1812 provided valuable intelligence before the capture of Detroit. He subsequently served in the Lake Erie campaign. His legacy connects the modern Royal Canadian Navy with the maritime defence of Canada before Confederation. See 2 July 1812 and 16 August 1812.",
+      "fact": "HMCS Frédérick Rolette (434) is commissioned on 13 June 2025. The Arctic and Offshore Patrol Vessel (AOPV) supports sovereignty patrols, surveillance and operations in Canadian waters, including the Arctic.\n\nThe ship is affiliated with the Nunavik region of Inuit Nunangat, fostering relationships and mutual understanding with northern communities.\n\nThe ship is named in honour of Lieutenant Frédérick Rolette, who served in the Provincial Marine during the War of 1812. His capture of the American vessel Cuyahoga in July 1812 provided valuable intelligence before the capture of Detroit. He subsequently served in the Lake Erie campaign. His legacy connects the modern Royal Canadian Navy with the maritime defence of Canada before Confederation. See 2 July 1812 and 16 August 1812.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -40270,15 +40402,21 @@
         },
         {
           "url": "https://www.canada.ca/en/navy/corporate/fleet-units/surface/harry-dewolf-class/frederick-rolette/biography.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/corporate/fleet-units/surface/harry-dewolf-class.html"
         }
       ],
-      "review_status": "v1.4.65 editorial revision",
-      "research_notes": "Added in the full named HMC ships lifecycle audit. Separate same-name hulls and documented recommissionings are recorded independently; earlier Royal Navy service dates are excluded when they precede RCN service. Existing commissioning date retained; independent confirmation required where not already sourced.",
+      "review_status": "v1.4.89 editorial revision",
+      "research_notes": "Added in the full named HMC ships lifecycle audit. Separate same-name hulls and documented recommissionings are recorded independently; earlier Royal Navy service dates are excluded when they precede RCN service. Existing commissioning date retained; independent confirmation required where not already sourced. | Linked the ship to its principal namesake biography. | Standardized the full AOPV designation on first reference.",
       "source_status": "source documented",
       "date_precision": "day",
       "end_date": "2025-06-13",
       "display_note": "On This Date",
-      "graphic": "ships-naval-service"
+      "graphic": "ships-naval-service",
+      "related_records": [
+        "VP-U63-014"
+      ]
     },
     {
       "id": "VP-A80-065",
@@ -40392,7 +40530,7 @@
       "month_day": "11-16",
       "year": "2026",
       "title": "HMCS Robert Hampton Gray (435) is commissioned",
-      "fact": "HMCS Robert Hampton Gray (435) is commissioned on 16 November 2026. The Arctic and offshore patrol vessel supports sovereignty patrols, surveillance and operations in Canadian waters, including the Arctic.\n\nThe ship is affiliated with the Inuvialuit region of Inuit Nunangat, fostering relationships and mutual understanding with northern communities.\n\nLieutenant Robert Hampton Gray, VC, DSC, RCNVR, enlists in Calgary in 1940 and serves as a Fleet Air Arm pilot. On 9 August 1945 he leads an attack on Japanese shipping at Onagawa Bay and is killed in action. His gallantry earns a posthumous Victoria Cross. His Calgary Naval Reserve connection is part of the heritage of HMCS Tecumseh. See 2 November 1917 and 9 August 1945.",
+      "fact": "HMCS Robert Hampton Gray (435) is commissioned on 16 November 2026. The Arctic and Offshore Patrol Vessel (AOPV) supports sovereignty patrols, surveillance and operations in Canadian waters, including the Arctic.\n\nThe ship is affiliated with the Inuvialuit region of Inuit Nunangat, fostering relationships and mutual understanding with northern communities.\n\nLieutenant Robert Hampton Gray, VC, DSC, RCNVR, enlists in Calgary in 1940 and serves as a Fleet Air Arm pilot. On 9 August 1945 he leads an attack on Japanese shipping at Onagawa Bay and is killed in action. His gallantry earns a posthumous Victoria Cross. His Calgary Naval Reserve connection is part of the heritage of HMCS Tecumseh. See 2 November 1917 and 9 August 1945.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -40409,10 +40547,13 @@
         },
         {
           "url": "https://www.canada.ca/en/navy/corporate/fleet-units/surface/harry-dewolf-class/robert-hampton-gray/biography.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/corporate/fleet-units/surface/harry-dewolf-class.html"
         }
       ],
-      "review_status": "v1.4.63 editorial revision",
-      "research_notes": "Added in the full named HMC ships lifecycle audit. Separate same-name hulls and documented recommissionings are recorded independently; earlier Royal Navy service dates are excluded when they precede RCN service. Existing commissioning date retained; independent confirmation required where not already sourced.",
+      "review_status": "v1.4.89 editorial revision",
+      "research_notes": "Added in the full named HMC ships lifecycle audit. Separate same-name hulls and documented recommissionings are recorded independently; earlier Royal Navy service dates are excluded when they precede RCN service. Existing commissioning date retained; independent confirmation required where not already sourced. | Linked the commissioning card to a documented construction or operational milestone. | Standardized the full AOPV designation on first reference.",
       "source_status": "source documented",
       "date_precision": "day",
       "end_date": "2026-11-16",
@@ -40420,7 +40561,8 @@
       "graphic": "ships-naval-service",
       "related_records": [
         "VP-0049",
-        "VP-0065"
+        "VP-0065",
+        "VP-A89-004"
       ]
     },
     {
@@ -40454,7 +40596,7 @@
       "month_day": "12-11",
       "year": "2026",
       "title": "Voice Pipe On This Day historical calendar goes live",
-      "fact": "On 11 December 2026, the Voice Pipe On This Day historical calendar became live and functional on the Voice Pipe website. Launched with 766 historical records, the automatically updating feature connects visitors with the history of HMCS Tecumseh, its people, the Naval Reserve, the Royal Canadian Navy and the wider maritime world.",
+      "fact": "On 11 December 2026, the Voice Pipe On This Day historical calendar goes live on the Voice Pipe website.\n\nLaunched with 766 historical records (and currently hosting {{record_count}} records), the automatically updating feature connects visitors with the history of HMCS Tecumseh, its people, the Naval Reserve, the Royal Canadian Navy and the wider maritime world.",
       "category": "institutional history",
       "priority": "1",
       "collections": [
@@ -40470,8 +40612,8 @@
           "description": "Voice Pipe On This Day live deployment, 11 December 2026"
         }
       ],
-      "review_status": "editorially approved",
-      "research_notes": "Project launch and successful desktop/mobile live testing confirmed 11 December 2026.",
+      "review_status": "v1.4.89 editorial revision",
+      "research_notes": "Project launch and successful desktop/mobile live testing confirmed 11 December 2026. | Retained the launch total and inserted the renderer’s current total token.",
       "source_status": "project record",
       "date_precision": "day",
       "end_date": "2026-12-11",
@@ -40940,9 +41082,241 @@
       "related_records": [
         "VP-0498"
       ]
+    },
+    {
+      "id": "VP-A89-001",
+      "date": "1942-02-09",
+      "month_day": "02-09",
+      "year": "1942",
+      "title": "Louis St-Laurent is elected in Québec East",
+      "fact": "Louis St-Laurent wins the Québec East by-election. Prime Minister William Lyon Mackenzie King had brought him into cabinet as minister of justice after Ernest Lapointe’s death in 1941. The vote gives the wartime minister a seat in Parliament and begins the elected career of a future prime minister.\n\nBorn in Compton, Quebec, on 1 February 1882 to a French-speaking father and Irish-Canadian mother, Louis Stephen St-Laurent grew up speaking both French and English. He studied law at Université Laval and became a prominent lawyer in Québec City. After wartime service in cabinet, he became secretary of state for external affairs in 1946. He succeeded King as prime minister on 15 November 1948 and held the office until 1957.\n\nNewfoundland joined Confederation in 1949 under his government. Canada helped found NATO and committed forces to the Korean War under United Nations auspices. At home, his government advanced the Trans-Canada Highway and arranged with the United States to build the modern St. Lawrence Seaway. The latter opened in 1959, after he had left office, linking Great Lakes ports to ocean shipping on a new scale.\n\nSt-Laurent returned to his law practice after politics and became a Companion of the Order of Canada in 1967. He died in Québec City on 25 July 1973, aged 91. The heavy icebreaker CCGS Louis S. St-Laurent entered service in 1969 and became the first Canadian ship to reach the North Pole in 1994. Its name connects his public career with Canadian navigation and scientific work in the Arctic.",
+      "category": "maritime history",
+      "priority": "7",
+      "collections": [
+        "Canadian maritime history",
+        "Canadian Coast Guard"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.biographi.ca/en/bio/7989?revision_id=27659"
+        },
+        {
+          "url": "https://parkscanadahistory.com/publications/stlaurent/louis-s-st-laurent-fr.pdf#page=13"
+        },
+        {
+          "url": "https://www.parcs.canada.ca/lhn-nhs/qc/stlaurent/culture/histoire-history/personnages-people/natcul1d"
+        },
+        {
+          "url": "https://epe.lac-bac.gc.ca/100/205/301/ic/cdc/canspeak/english/lssl/bio.htm?nodisclaimer=1"
+        },
+        {
+          "url": "https://inter-j02.dfo-mpo.gc.ca/fdat/vessels/vessel-details/81"
+        },
+        {
+          "url": "https://science.ised-isde.canada.ca/site/science/en/educational-resources/canadas-extended-continental-shelf-program/past-surveys/2014"
+        }
+      ],
+      "review_status": "v1.4.89 editorial addition",
+      "research_notes": "",
+      "source_status": "source documented",
+      "date_precision": "day",
+      "end_date": "1942-02-09",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-A89-002",
+      "date": "1916-02-23",
+      "month_day": "02-23",
+      "year": "1916",
+      "title": "Myrtle “Molly” Kool — birth",
+      "fact": "Myrtle Kool is born in Alma, New Brunswick, on 23 February 1916. Known as Molly, she grows up aboard her father’s cargo vessel Jean K, carrying freight between ships at anchor and ports on the Bay of Fundy.\n\nKool wanted to qualify for command at a time when the work was almost entirely closed to women. Initially turned away by the merchant marine school in Saint John, she persevered and earned her mate’s certificate in 1937. In 1939 she became the first woman in North America to earn the certificate of Master of a Cargo Steamship in the Home Trade. She took command of Jean K and spent about five years carrying cargo along the East Coast, navigating the Fundy tides and taking the vessel as far south as Boston.\n\nShe later settled in Maine. The Canadian Coast Guard named the medium icebreaker CCGS Captain Molly Kool in her honour. It joined the fleet in December 2018, continuing the association between her name and the work of keeping coastal shipping moving. Kool died at a health care facility in Maine on 25 February 2009, aged 93. Her ashes were scattered on the Bay of Fundy near Alma.",
+      "category": "maritime history",
+      "priority": "7",
+      "collections": [
+        "Canadian maritime history",
+        "Canadian Coast Guard"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/canadian-coast-guard/news/2018/12/captain-molly-kool.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/canadian-coast-guard/news/2019/05/canadian-coast-guard-welcomes-first-coast-guard-icebreaker-in-25-years-ccgs-captain-molly-kool.html"
+        },
+        {
+          "url": "https://www.albertcountymuseum.com/news/molly-kool-birthday"
+        },
+        {
+          "url": "https://www.bangordailynews.com/2009/02/27/obituaries/molly-k-carney/"
+        }
+      ],
+      "review_status": "v1.4.89 editorial addition",
+      "research_notes": "",
+      "source_status": "source documented",
+      "date_precision": "day",
+      "end_date": "1916-02-23",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-A89-003",
+      "date": "1940-06-23",
+      "month_day": "06-23",
+      "year": "1940",
+      "title": "Henry Larsen sails from Vancouver in St. Roch",
+      "fact": "Henry Larsen takes the RCMP schooner St. Roch out of Vancouver on 23 June 1940. Ahead lies a voyage of more than two years, including two winters in the Arctic, and the first crossing of the Northwest Passage from the Pacific to the Atlantic.\n\nBorn in Norway on 30 September 1899, Larsen went to sea young. He became a Canadian citizen in 1927 and joined the Royal Canadian Mounted Police in 1928. St. Roch was built to supply northern detachments and carry out police patrols. Over years of work in the Arctic, Larsen learned how to keep the schooner and her crew operating through long periods in ice.\n\nThe vessel reached the Atlantic in 1942. In 1944 Larsen returned west by a different route and took the schooner through the passage in a single navigation season. A later voyage through the Panama Canal made St. Roch the first ship to circumnavigate North America. Larsen rose to superintendent, received the Royal Canadian Geographical Society’s first Massey Medal and died in Vancouver on 29 October 1964 after a brief illness. The icebreaker CCGS Henry Larsen commemorates his contribution to Arctic navigation.",
+      "category": "maritime history",
+      "priority": "7",
+      "collections": [
+        "Canadian maritime history",
+        "Canadian Coast Guard"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.pc.gc.ca/apps/dfhd/page_nhs_eng.aspx?id=1494"
+        },
+        {
+          "url": "https://www.rcmp.ca/en/history-rcmp/rcmp-north"
+        },
+        {
+          "url": "https://journalhosting.ucalgary.ca/index.php/arctic/article/view/66503"
+        },
+        {
+          "url": "https://nauticapedia.ca/person.php?id=19872&lang=en"
+        },
+        {
+          "url": "https://inter-j02.dfo-mpo.gc.ca/fdat/vessels/vessel-details/70?wbdisable=true"
+        }
+      ],
+      "review_status": "v1.4.89 editorial addition",
+      "research_notes": "",
+      "source_status": "source documented",
+      "date_precision": "day",
+      "end_date": "1940-06-23",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage",
+      "related_records": [
+        "VP-U73-002"
+      ]
+    },
+    {
+      "id": "VP-A89-004",
+      "date": "2022-08-18",
+      "month_day": "08-18",
+      "year": "2022",
+      "title": "Steel-cutting ceremony marks construction of the future HMCS Robert Hampton Gray",
+      "fact": "A steel-cutting ceremony at Irving’s Halifax Shipyard marks construction of the future HMCS Robert Hampton Gray (435), the sixth Royal Canadian Navy Arctic and Offshore Patrol Vessel (AOPV). Federal procurement records date the start of production to 15 August 2022.\n\nThe new ship took the name of a naval aviator who enlisted with Calgary’s Naval Reserve and received the Victoria Cross posthumously for his 1945 action off Japan. The navy took delivery of the ship on 21 August 2025 and commissioned her on 16 November 2026.",
+      "category": "ship lifecycle",
+      "priority": "7",
+      "collections": [
+        "RCN"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/procurement/arctic-offshore-patrol-ships.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/corporate/reports-publications/proactive-disclosure/secd-state-of-caf-08-april-2024/procurement.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/news/2026/11/governor-general-of-canada-presides-over-commissioning-ceremony-of-hmcs-robert-hampton-gray.html"
+        }
+      ],
+      "review_status": "v1.4.89 editorial addition",
+      "research_notes": "",
+      "source_status": "source documented",
+      "date_precision": "day",
+      "end_date": "2022-08-18",
+      "display_note": "On This Date",
+      "graphic": "ships-naval-service",
+      "related_records": [
+        "VP-1202",
+        "VP-0049"
+      ]
+    },
+    {
+      "id": "VP-A89-005",
+      "date": "2021-12-16",
+      "month_day": "12-16",
+      "year": "2021",
+      "title": "HMCS Harry DeWolf completes a circumnavigation of North America",
+      "fact": "HMCS Harry DeWolf (430) returns to Halifax after four months away, completing the first deployment of the Royal Canadian Navy’s lead Arctic and Offshore Patrol Vessel (AOPV). The voyage took the ship through the Northwest Passage and around North America.\n\nThe ship first joined Operation NANOOK, working with partners in Canadian Arctic waters. After completing the passage she continued south and took part in Operation CARIBBE, Canada’s contribution to multinational counter-narcotics patrols. The deployment was an early demonstration of the new class’s ability to work in both Arctic and temperate waters.",
+      "category": "naval operations",
+      "priority": "7",
+      "collections": [
+        "RCN"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/maple-leaf/rcn/2021/12/hmcs-harry-dewolf-crew-returns-home-after-first-deployment.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/operations/military-operations/current-operations/operation-caribbe.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/corporate/fleet-units/surface/harry-dewolf-class.html"
+        }
+      ],
+      "review_status": "v1.4.89 editorial addition",
+      "research_notes": "",
+      "source_status": "source documented",
+      "date_precision": "day",
+      "end_date": "2021-12-16",
+      "display_note": "On This Date",
+      "graphic": "military-operations",
+      "related_records": [
+        "VP-1197",
+        "VP-U63-007",
+        "VP-A89-003"
+      ]
+    },
+    {
+      "id": "VP-A89-006",
+      "date": "2025-01-10",
+      "month_day": "01-10",
+      "year": "2025",
+      "title": "HMCS Margaret Brooke departs for Antarctica",
+      "fact": "HMCS Margaret Brooke (431) sails from Halifax for Operation PROJECTION. The Arctic and Offshore Patrol Vessel (AOPV) is bound for South America and Antarctica on a deployment combining naval engagement and scientific work.\n\nThe voyage became the Royal Canadian Navy’s first visit to Antarctica and its first circumnavigation of South America. The ship supported an all-Canadian scientific expedition, giving researchers access to southern waters from a platform originally designed for northern patrols.",
+      "category": "naval operations",
+      "priority": "7",
+      "collections": [
+        "RCN"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/news/2025/01/hmcs-margaret-brooke-departs-for-operation-projection-2025.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/news/2025/05/hmcs-margaret-brooke-returns-from-historic-operation-projection.html"
+        }
+      ],
+      "review_status": "v1.4.89 editorial addition",
+      "research_notes": "",
+      "source_status": "source documented",
+      "date_precision": "day",
+      "end_date": "2025-01-10",
+      "display_note": "On This Date",
+      "graphic": "military-operations",
+      "related_records": [
+        "VP-1198",
+        "VP-U63-008"
+      ]
     }
   ],
-  "editorial_revision": "v1.4.88",
-  "editorial_note": "MCI-035 River-class frigate audit, anniversary reconciliation and documented ship graphic corrections.",
+  "editorial_revision": "v1.4.89",
+  "editorial_note": "December production improvements: Calgary founding history, AOPV search and biographies, Coast Guard namesakes, dynamic launch-card total and responsive calendar and archive cards.",
   "graphic_revision": "Seven-category graphic audit; Naval Service separated from Ships; Tecumseh restricted to unit-specific history. Pickle is a special-purpose graphic, not a browse category. Personnel birth, service and remembrance records restored to personnel-remembrance where previously assigned Tecumseh. MCI-035 verified four ship lifecycle graphics against the existing rendering contract."
 }
