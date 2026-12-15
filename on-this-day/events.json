@@ -1,5 +1,5 @@
 {
-  "version": "v1.4.89",
+  "version": "v1.4.90",
   "publication_status": "educational editorial edition — all 366 calendar dates covered",
   "days": {
     "01-01": [
@@ -1880,6 +1880,7 @@
       "VP-0736"
     ],
     "12-15": [
+      "VP-A90-001",
       "VP-A80-025",
       "VP-1138"
     ],
@@ -41314,9 +41315,39 @@
         "VP-1198",
         "VP-U63-008"
       ]
+    },
+    {
+      "id": "VP-A90-001",
+      "date": "1964-12-15",
+      "month_day": "12-15",
+      "year": "1964",
+      "title": "Adoption of the National Flag of Canada",
+      "fact": "Following intense parliamentary debate over Canadian national identity, the House of Commons votes 163–78 to adopt the red-and-white maple leaf design.\n\nPrime Minister Lester B. Pearson championed a distinctive Canadian flag, while many Canadians, including veterans, remained attached to the Canadian Red Ensign under which Canadians had served during two world wars.\n\nThe successful design was based on a proposal by George Stanley, Dean of Arts at the Royal Military College of Canada, inspired by the college's own flag.\n\nThe new national flag was officially raised on 15 February 1965, when it also replaced the previous naval ensigns aboard Canadian warships.",
+      "category": "heritage",
+      "priority": "1",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/canadian-heritage/services/flag-canada-history.html"
+        },
+        {
+          "url": "https://parks.canada.ca/culture/designation/evenement-event/drapeau-flag"
+        }
+      ],
+      "review_status": "v1.4.90 editorial addition",
+      "research_notes": "House of Commons approval distinguished from official inauguration on 15 February 1965. Naval transition cross-reference VP-0285.",
+      "source_status": "official sources verified",
+      "date_precision": "day",
+      "end_date": "1964-12-15",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
     }
   ],
-  "editorial_revision": "v1.4.89",
-  "editorial_note": "December production improvements: Calgary founding history, AOPV search and biographies, Coast Guard namesakes, dynamic launch-card total and responsive calendar and archive cards.",
+  "editorial_revision": "v1.4.90",
+  "editorial_note": "Added 15 December 1964 national flag parliamentary approval as featured History & Heritage entry. December production improvements: Calgary founding history, AOPV search and biographies, Coast Guard namesakes, dynamic launch-card total and responsive calendar and archive cards.",
   "graphic_revision": "Seven-category graphic audit; Naval Service separated from Ships; Tecumseh restricted to unit-specific history. Pickle is a special-purpose graphic, not a browse category. Personnel birth, service and remembrance records restored to personnel-remembrance where previously assigned Tecumseh. MCI-035 verified four ship lifecycle graphics against the existing rendering contract."
 }
