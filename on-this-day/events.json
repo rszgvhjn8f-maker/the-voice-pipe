@@ -1,5 +1,5 @@
 {
-  "version": "v1.4.95",
+  "version": "v1.4.96",
   "publication_status": "educational editorial edition — all 366 calendar dates covered",
   "days": {
     "01-01": [
@@ -15,9 +15,11 @@
     ],
     "01-03": [
       "VP-A93-003",
-      "VP-U21-006"
+      "VP-A96-018",
+      "VP-A96-013"
     ],
     "01-04": [
+      "VP-U21-006",
       "VP-0002",
       "VP-1125"
     ],
@@ -83,6 +85,8 @@
       "VP-0240"
     ],
     "01-18": [
+      "VP-A96-022",
+      "VP-A96-021",
       "VP-U31-001"
     ],
     "01-19": [
@@ -91,6 +95,8 @@
       "VP-1096"
     ],
     "01-20": [
+      "VP-A96-019",
+      "VP-A96-020",
       "VP-0246"
     ],
     "01-21": [
@@ -109,14 +115,18 @@
       "VP-0159"
     ],
     "01-24": [
+      "VP-A96-017",
       "VP-0258",
       "VP-0259"
     ],
     "01-25": [
-      "VP-0764"
+      "VP-0764",
+      "VP-A96-016",
+      "VP-A96-015"
     ],
     "01-26": [
-      "VP-0218"
+      "VP-0218",
+      "VP-A96-014"
     ],
     "01-27": [
       "VP-1458-02",
@@ -735,7 +745,6 @@
     ],
     "05-30": [
       "VP-0445",
-      "VP-0446",
       "VP-0447"
     ],
     "05-31": [
@@ -1870,6 +1879,8 @@
       "VP-0736"
     ],
     "12-15": [
+      "VP-A96-001",
+      "VP-A96-002",
       "VP-1138",
       "VP-A90-001"
     ],
@@ -1887,6 +1898,8 @@
     ],
     "12-18": [
       "VP-0742",
+      "VP-A96-003",
+      "VP-A96-004",
       "VP-U63-007"
     ],
     "12-19": [
@@ -1897,6 +1910,8 @@
       "VP-0165"
     ],
     "12-20": [
+      "VP-A96-005",
+      "VP-A96-006",
       "VP-0401",
       "VP-0082"
     ],
@@ -1908,11 +1923,13 @@
     ],
     "12-22": [
       "VP-1047",
-      "VP-0270"
+      "VP-0270",
+      "VP-A96-007"
     ],
     "12-23": [
       "VP-U77-001",
-      "VP-0748"
+      "VP-0748",
+      "VP-A96-008"
     ],
     "12-24": [
       "VP14-DEC24-001",
@@ -1920,6 +1937,7 @@
       "VP-0750"
     ],
     "12-25": [
+      "VP-A96-010",
       "VP14-015"
     ],
     "12-26": [
@@ -1935,13 +1953,16 @@
     ],
     "12-28": [
       "VP-0753",
-      "VP-0856"
+      "VP-0856",
+      "VP-A96-011"
     ],
     "12-29": [
       "VP-M36-096",
+      "VP-A96-012",
       "VP-0085"
     ],
     "12-30": [
+      "VP-A96-009",
       "VP-1097",
       "VP-0755"
     ],
@@ -3761,7 +3782,10 @@
       "date_precision": "day",
       "end_date": "1909-02-23",
       "display_note": "On This Date",
-      "graphic": "maritime-heritage"
+      "graphic": "maritime-heritage",
+      "related_records": [
+        "VP-A96-022"
+      ]
     },
     {
       "id": "VP-U22-009",
@@ -4061,6 +4085,46 @@
       "graphic": "naval-service"
     },
     {
+      "id": "VP-A96-022",
+      "date": "1911-01-18",
+      "month_day": "01-18",
+      "year": "1911",
+      "title": "Eugene Ely demonstrates shipboard aviation",
+      "fact": "American aviation pioneer Eugene Ely lands a Curtiss biplane on a temporary platform aboard the anchored cruiser USS Pennsylvania in San Francisco Bay. He subsequently takes off from the same platform, demonstrating that an aircraft can both land on and depart from a warship at sea.\n\nLess than two years before, J. A. D. McCurdy had made Canada’s first powered airplane flight in the Silver Dart at Baddeck, Nova Scotia, on 23 February 1909. The rapid progress from those early flights to the first successful shipboard landing was remarkable.\n\nThe concept eventually evolved into the aircraft carrier, changing maritime warfare and enabling air power to operate far beyond land bases. The Royal Canadian Navy operated three postwar carriers: HMCS Warrior, HMCS Magnificent and HMCS Bonaventure. The last of these was commissioned on 17 January 1957, forty-six years after Ely’s pioneering demonstration.",
+      "category": "naval aviation",
+      "priority": "1",
+      "collections": [
+        "RCN",
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://airandspace.si.edu/stories/editorial/eugene-ely-and-birth-naval-aviation-january-18-1911"
+        },
+        {
+          "url": "https://www.history.navy.mil/content/history/museums/nmusn/explore/photography/ships-us/ships-usn-p/uss-pennsylvania-armored-cruiser-4-uss-pittsburgh-ca-4.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/air-force/services/history-heritage/royal-flying-corps-canada/timeline.html"
+        }
+      ],
+      "review_status": "v1.4.96 editorial addition",
+      "research_notes": "",
+      "source_status": "date and central narrative checked against cited sources",
+      "date_precision": "day",
+      "end_date": "1911-01-18",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage",
+      "related_records": [
+        "VP-0862",
+        "VP-0240",
+        "VP-0259",
+        "VP-0356"
+      ]
+    },
+    {
       "id": "VP-0244",
       "date": "1911-01-19",
       "month_day": "01-19",
@@ -4180,6 +4244,36 @@
       "end_date": "1911-08-29",
       "display_note": "On This Date",
       "graphic": "naval-service"
+    },
+    {
+      "id": "VP-A96-019",
+      "date": "1914-01-20",
+      "month_day": "01-20",
+      "year": "1914",
+      "title": "International maritime safety convention establishes Ice Patrol",
+      "fact": "Maritime nations sign the first International Convention for the Safety of Life at Sea (SOLAS) in London, responding to the loss of RMS Titanic in 1912. Among its provisions is an international service to observe and monitor the ice hazards of the North Atlantic.\n\nThe International Ice Patrol, administered by the United States, became an important safeguard for transatlantic shipping near Newfoundland and the Grand Banks. Ice observations and warning information helped vessels avoid one of the North Atlantic’s most persistent natural dangers. The convention also established the foundation for later international standards on the safety of merchant ships.",
+      "category": "maritime history",
+      "priority": "1",
+      "collections": [
+        "Canadian maritime history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.imo.org/en/knowledgecentre/conferencesmeetings/pages/solas.aspx"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/GOVPUB-T47-974da2a56da25e2905a58ec839f2ef18/pdf/GOVPUB-T47-974da2a56da25e2905a58ec839f2ef18.pdf#page=13"
+        }
+      ],
+      "review_status": "v1.4.96 editorial addition",
+      "research_notes": "",
+      "source_status": "date and central narrative checked against cited sources",
+      "date_precision": "day",
+      "end_date": "1914-01-20",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
     },
     {
       "id": "VP-0425",
@@ -4540,6 +4634,72 @@
       "end_date": "1914-12-24",
       "display_note": "On This Date",
       "graphic": "military-operations"
+    },
+    {
+      "id": "VP-A96-017",
+      "date": "1915-01-24",
+      "month_day": "01-24",
+      "year": "1915",
+      "title": "Frederic Thornton Peters earns the DSO at Dogger Bank",
+      "fact": "Lieutenant Frederic Thornton “Fritz” Peters, a Canadian serving in the Royal Navy destroyer HMS Meteor, distinguishes himself during the Battle of Dogger Bank in the North Sea. When his ship is badly damaged, he saves two fellow sailors. His courage brings the Distinguished Service Order (DSO), the first awarded to a Canadian in the First World War.\n\nThe engagement also has a direct link to the future Royal Canadian Navy. The British light cruiser HMS Aurora was involved in the opening action of the battle and later transferred to Canada, becoming HMCS Aurora in 1920.\n\nBorn in Charlottetown, Prince Edward Island, Peters returned to service during the Second World War. He was awarded the Victoria Cross and the United States Distinguished Service Cross for his conduct at Oran, Algeria, in November 1942. He died in an aircraft accident shortly afterwards. His record of valour spans both world wars.",
+      "category": "naval history",
+      "priority": "1",
+      "collections": [
+        "RCN",
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://navalandmilitarymuseum.org/archives/articles/local-heroes/captain-frederic-thornton-peters/"
+        },
+        {
+          "url": "https://www.blatherwick.net/documents/Royal%20Canadian%20Navy%20Citations/06%20-%20Canadians%20in%20the%20RCN%20%26%20RN%20-%20WW1.pdf#page=54"
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/aurora.html"
+        }
+      ],
+      "review_status": "v1.4.96 editorial addition",
+      "research_notes": "Action 24 January, DSO gazetted 3 March 1915.",
+      "source_status": "date and central narrative checked against cited sources",
+      "date_precision": "day",
+      "end_date": "1915-01-24",
+      "display_note": "On This Date",
+      "graphic": "victoria-cross",
+      "related_records": [
+        "VP-0634",
+        "VP-0453"
+      ]
+    },
+    {
+      "id": "VP-A96-016",
+      "date": "1915-01-25",
+      "month_day": "01-25",
+      "year": "1915",
+      "title": "HMCS Canada is commissioned for wartime service",
+      "fact": "The former Canadian Government Ship Canada is commissioned as HMCS Canada for patrol and escort duties during the First World War. Built in England and launched in 1904 for fisheries protection, she had also provided training for early Canadian naval officers before the establishment of the Navy in 1910.\n\nShe served through the war as a patrol vessel and was in Halifax during the explosion of 6 December 1917. Slightly damaged herself, her crew assisted with relief ashore. Her naval commission ended in November 1919.",
+      "category": "ship lifecycle",
+      "priority": "3",
+      "collections": [
+        "RCN",
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/canada.html"
+        }
+      ],
+      "review_status": "v1.4.96 editorial addition",
+      "research_notes": "",
+      "source_status": "date and central narrative checked against cited sources",
+      "date_precision": "day",
+      "end_date": "1915-01-25",
+      "display_note": "On This Date",
+      "graphic": "ships-naval-service"
     },
     {
       "id": "VP-0840",
@@ -5117,6 +5277,39 @@
       "graphic": "military-operations"
     },
     {
+      "id": "VP-A96-001",
+      "date": "1916-12-15",
+      "month_day": "12-15",
+      "year": "1916",
+      "title": "Canadian Aeroplanes Limited is established",
+      "fact": "Canadian Aeroplanes Limited is incorporated in Toronto, taking over the former Curtiss aircraft works. The company becomes a foundation of Canada’s emerging wartime aviation industry.\n\nIts Canadian-built JN-4 Canuck trainer, adapted from an American Curtiss design, subsequently equips the Royal Flying Corps Canada training organization. With the establishment of military flying schools in 1917, an aircraft manufacturing industry and an aircrew training system develop together. The experience anticipates the far larger Canadian aviation training and manufacturing effort of the Second World War.",
+      "category": "institutional history",
+      "priority": "4",
+      "collections": [
+        "RCAF",
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/air-force/services/history-heritage/royal-flying-corps-canada/timeline.html"
+        }
+      ],
+      "review_status": "v1.4.96 editorial addition",
+      "research_notes": "",
+      "source_status": "date and central narrative checked against cited sources",
+      "date_precision": "day",
+      "end_date": "1916-12-15",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage",
+      "related_records": [
+        "VP-U77-001",
+        "VP-0862",
+        "VP-A96-015"
+      ]
+    },
+    {
       "id": "VP-U77-001",
       "date": "1916-12-23",
       "month_day": "12-23",
@@ -5149,7 +5342,42 @@
         "VP-U77-002",
         "VP-U77-003",
         "VP-0862",
-        "VP-0861"
+        "VP-0861",
+        "VP-A96-001",
+        "VP-A96-015"
+      ]
+    },
+    {
+      "id": "VP-A96-015",
+      "date": "1917-01-25",
+      "month_day": "01-25",
+      "year": "1917",
+      "title": "Royal Flying Corps Canada is established",
+      "fact": "Lieutenant-Colonel Cuthbert Hoare arrives in Toronto and opens the headquarters of Royal Flying Corps Canada in the Imperial Oil Building on Church Street. The organization was created to recruit and train aircrew and technical personnel for the First World War.\n\nTraining centres were established at Camp Borden and other locations in Ontario, supported by Canadian manufacture of the JN-4 Canuck aircraft. Thousands of recruits entered the program, and more than 3,000 pilots graduated before the end of the war. The experience became an important precedent for Canada’s much larger wartime training program a generation later.",
+      "category": "institutional history",
+      "priority": "1",
+      "collections": [
+        "RCAF",
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/air-force/services/history-heritage/royal-flying-corps-canada/timeline.html"
+        }
+      ],
+      "review_status": "v1.4.96 editorial addition",
+      "research_notes": "",
+      "source_status": "date and central narrative checked against cited sources",
+      "date_precision": "day",
+      "end_date": "1917-01-25",
+      "display_note": "On This Date",
+      "graphic": "military-operations",
+      "related_records": [
+        "VP-A96-001",
+        "VP-U77-001",
+        "VP-0862"
       ]
     },
     {
@@ -6361,6 +6589,63 @@
       "source_status": "editorial research carried forward; independent source recheck pending",
       "date_precision": "day",
       "end_date": "1918-01-03",
+      "display_note": "On This Date",
+      "graphic": "military-operations"
+    },
+    {
+      "id": "VP-A96-018",
+      "date": "1918-01-03",
+      "month_day": "01-03",
+      "year": "1918",
+      "title": "First conscripts report for Canadian military service",
+      "fact": "The first drafts called up under Canada’s Military Service Act are due to report for duty. The legislation had become law in August 1917 after heavy losses on the Western Front made it difficult to maintain the Canadian Expeditionary Force through voluntary recruiting alone.\n\nCompulsory service divided the country and became a central issue in the 1917 federal election. The call-ups began in January 1918, bringing a new source of reinforcements into the Army as the Canadian Corps prepared for the final year of the war.",
+      "category": "institutional history",
+      "priority": "3",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://publications.gc.ca/collections/collection_2017/statcan/11-202/CS11-202-1919-eng.pdf#page=59"
+        },
+        {
+          "url": "https://www.ubcpress.ca/asset/20347/1/9780774835978_Excerpt.pdf#page=5"
+        }
+      ],
+      "review_status": "v1.4.96 editorial addition",
+      "research_notes": "Contemporary Canada Year Book specifies the first drafts were scheduled to report January 3.",
+      "source_status": "date and central narrative checked against cited sources",
+      "date_precision": "day",
+      "end_date": "1918-01-03",
+      "display_note": "On This Date",
+      "graphic": "military-operations"
+    },
+    {
+      "id": "VP-A96-020",
+      "date": "1918-01-20",
+      "month_day": "01-20",
+      "year": "1918",
+      "title": "Canadian railway troops sustain the Western Front",
+      "fact": "The Canadian Railway Operating Company reports that it is dispatching 150 trains each day on the Western Front. Its work moves military stores and personnel towards the front and evacuates wounded soldiers.\n\nCanadian Railway Troops built, repaired and operated railway networks in France and Belgium, drawing on expertise developed in Canada’s railway industry. Their work was essential to sustaining the immense logistical requirements of modern industrial warfare.",
+      "category": "operations",
+      "priority": "3",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.cmea-agmc.ca/en/day-history?page=7"
+        }
+      ],
+      "review_status": "v1.4.96 editorial addition",
+      "research_notes": "",
+      "source_status": "date and central narrative checked against cited sources",
+      "date_precision": "day",
+      "end_date": "1918-01-20",
       "display_note": "On This Date",
       "graphic": "military-operations"
     },
@@ -8205,7 +8490,10 @@
       "date_precision": "day",
       "end_date": "1920-11-01",
       "display_note": "On This Date",
-      "graphic": "ships-naval-service"
+      "graphic": "ships-naval-service",
+      "related_records": [
+        "VP-A96-017"
+      ]
     },
     {
       "id": "VP-0226",
@@ -8328,7 +8616,10 @@
       "date_precision": "day",
       "end_date": "1922-07-01",
       "display_note": "On This Date",
-      "graphic": "ships-naval-service"
+      "graphic": "ships-naval-service",
+      "related_records": [
+        "VP-A96-017"
+      ]
     },
     {
       "id": "VP-0236",
@@ -10274,6 +10565,33 @@
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1939-12-10",
+      "display_note": "On This Date",
+      "graphic": "military-operations"
+    },
+    {
+      "id": "VP-A96-009",
+      "date": "1939-12-30",
+      "month_day": "12-30",
+      "year": "1939",
+      "title": "Second Canadian troop convoy reaches Britain",
+      "fact": "The second major Canadian troop convoy enters the River Clyde in Scotland, completing the initial overseas deployment programme of the Canadian Army during the Second World War. The seven ships had crossed the Atlantic over Christmas.\n\nThe first convoy had reached the Clyde on 17 December. With the arrival of the second group, troops of the 1st Canadian Infantry Division were able to assemble in Britain for further training. The convoy system and its naval escorts were essential to Canada’s growing overseas military commitment.",
+      "category": "operations",
+      "priority": "3",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/content/dam/themes/defence/caf/militaryhistory/dhh/official/book-1948-army-1939-1945-en.pdf#page=24"
+        }
+      ],
+      "review_status": "v1.4.96 editorial addition",
+      "research_notes": "Official Army history anchors the second convoy to 30 December, not the first convoy.",
+      "source_status": "date and central narrative checked against cited sources",
+      "date_precision": "day",
+      "end_date": "1939-12-30",
       "display_note": "On This Date",
       "graphic": "military-operations"
     },
@@ -13914,7 +14232,11 @@
       "date_precision": "day",
       "end_date": "1941-11-18",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "military-operations",
+      "related_records": [
+        "VP-A96-003",
+        "VP-A96-010"
+      ]
     },
     {
       "id": "VP-0978",
@@ -14301,6 +14623,38 @@
       "graphic": "ships-naval-service"
     },
     {
+      "id": "VP-A96-003",
+      "date": "1941-12-18",
+      "month_day": "12-18",
+      "year": "1941",
+      "title": "Japanese forces invade Hong Kong Island",
+      "fact": "Japanese forces cross from the mainland and land on Hong Kong Island, opening the final phase of the colony’s defence. The Royal Rifles of Canada and Winnipeg Grenadiers fight alongside British, Indian and Hong Kong units against a numerically superior force.\n\nThe Canadians had arrived in November aboard the troopship Awatea under escort by HMCS Prince Robert. The defenders resisted under increasingly difficult conditions as Japanese air superiority and reinforcements tipped the balance. Fighting continued until the surrender on Christmas Day.",
+      "category": "operations",
+      "priority": "1",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://veterans.gc.ca/en/remembrance/military-history/second-world-war/defence-hong-kong"
+        }
+      ],
+      "review_status": "v1.4.96 editorial addition",
+      "research_notes": "",
+      "source_status": "date and central narrative checked against cited sources",
+      "date_precision": "day",
+      "end_date": "1941-12-18",
+      "display_note": "On This Date",
+      "graphic": "military-operations",
+      "related_records": [
+        "VP-0672",
+        "VP-U69-043",
+        "VP-A96-010"
+      ]
+    },
+    {
       "id": "VP-U69-043",
       "date": "1941-12-19",
       "month_day": "12-19",
@@ -14329,7 +14683,76 @@
       "end_date": "1941-12-19",
       "display_note": "On This Date",
       "graphic": "victoria-cross",
-      "related_records": []
+      "related_records": [
+        "VP-A96-003",
+        "VP-A96-010"
+      ]
+    },
+    {
+      "id": "VP-A96-005",
+      "date": "1941-12-20",
+      "month_day": "12-20",
+      "year": "1941",
+      "title": "HMCS Adversus (J17) is lost in a blizzard",
+      "fact": "HMCS Adversus (J17), a former Royal Canadian Mounted Police patrol vessel serving with the Royal Canadian Navy, runs aground at McNutt’s Island near Shelburne, Nova Scotia, during a severe winter storm. All aboard survive.\n\nBuilt at Orillia, Ontario, in 1931, she had patrolled both Canadian coasts in RCMP service and was transferred to the Navy in 1939. Her loss illustrates the hazards of wartime coastal patrols even away from enemy action.",
+      "category": "ship history",
+      "priority": "5",
+      "collections": [
+        "RCN",
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/adversus.html"
+        },
+        {
+          "url": "https://www.navalassoc.ca/nac-news-edition-648-hmcs-nonsuch/"
+        }
+      ],
+      "review_status": "v1.4.96 editorial addition",
+      "research_notes": "Official RCN ship history places grounding near Shelburne, not Liverpool. Crew totals vary, so no exact number is asserted.",
+      "source_status": "date and central narrative checked against cited sources",
+      "date_precision": "day",
+      "end_date": "1941-12-20",
+      "display_note": "On This Date",
+      "graphic": "ships-naval-service"
+    },
+    {
+      "id": "VP-A96-010",
+      "date": "1941-12-25",
+      "month_day": "12-25",
+      "year": "1941",
+      "title": "Fall of Hong Kong — Black Christmas",
+      "fact": "The British governor surrenders Hong Kong to Japanese forces on Christmas Day, ending seventeen days of fighting. Canadian soldiers of the Royal Rifles of Canada and Winnipeg Grenadiers had defended the colony alongside other Allied forces.\n\nFor the Canadians who survived the battle, surrender began a prolonged ordeal in captivity. Prisoners suffered severe deprivation, illness and forced labour until liberation in 1945. The defence of Hong Kong was one of Canada’s earliest land engagements of the Second World War and remains a solemn chapter of Canadian military remembrance.",
+      "category": "operations",
+      "priority": "1",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://veterans.gc.ca/en/remembrance/military-history/second-world-war/defence-hong-kong"
+        },
+        {
+          "url": "https://valourcanada.ca/military-history-library/black-christmas-and-kay-christie/"
+        }
+      ],
+      "review_status": "v1.4.96 editorial addition",
+      "research_notes": "",
+      "source_status": "date and central narrative checked against cited sources",
+      "date_precision": "day",
+      "end_date": "1941-12-25",
+      "display_note": "On This Date",
+      "graphic": "military-operations",
+      "related_records": [
+        "VP-A96-003",
+        "VP-0672",
+        "VP-U69-043"
+      ]
     },
     {
       "id": "VP-1097",
@@ -16829,11 +17252,11 @@
     },
     {
       "id": "VP-U21-006",
-      "date": "1943-01-03",
-      "month_day": "01-03",
+      "date": "1943-01-04",
+      "month_day": "01-04",
       "year": "1943",
-      "title": "No. 6 (RCAF) Group begins combat operations",
-      "fact": "Six Wellington bombers of No. 427 Squadron undertake No. 6 (RCAF) Group’s first operational mission, laying mines off the Frisian Islands in the North Sea. All six return; one aircraft sustains anti-aircraft damage.",
+      "title": "No. 6 (RCAF) Group completes its first operational mission",
+      "fact": "No. 6 (RCAF) Group completes its first combat operation during the night of 3–4 January 1943. Six Wellington bombers from No. 427 Squadron undertake a North Sea minelaying mission, marking the beginning of operations by the new Canadian bomber formation.\n\nThe group had been established on 1 January 1943 as a distinct Canadian formation within Royal Air Force Bomber Command. From bases in Yorkshire, its squadrons went on to participate in the sustained night bombing and minelaying campaigns against Germany and occupied Europe. The creation of a Canadian group represented a major step in the development of the RCAF’s wartime identity.",
       "category": "operations",
       "priority": "2",
       "collections": [
@@ -16842,14 +17265,14 @@
       ],
       "sources": [
         {
-          "url": "https://www.bombercommandmuseum.ca/"
+          "url": "https://bombercommandmuseumarchives.ca/s%2Cbombercommand6grouprelations.pdf#page=79"
         }
       ],
-      "review_status": "editorial addition; source confirmation recommended",
-      "research_notes": "Verify mission particulars against squadron operations record.",
-      "source_status": "source-derived; review required",
+      "review_status": "v1.4.96 editorial reconciliation",
+      "research_notes": "Completion date 4 January for operation on night 3–4 January. Existing record moved, not duplicated.",
+      "source_status": "mission night checked against cited historical study",
       "date_precision": "day",
-      "end_date": "1943-01-03",
+      "end_date": "1943-01-04",
       "display_note": "On This Date",
       "graphic": "military-operations"
     },
@@ -19143,6 +19566,68 @@
       "related_records": []
     },
     {
+      "id": "VP-A96-002",
+      "date": "1943-12-15",
+      "month_day": "12-15",
+      "year": "1943",
+      "title": "RCAF begins transatlantic military mail service",
+      "fact": "A Boeing Flying Fortress operated by No. 168 (Heavy Transport) Squadron departs Rockcliffe, Ottawa, for Prestwick, Scotland, inaugurating the RCAF’s overseas servicemen’s mail service. Wing Commander R. B. Middleton pilots the aircraft.\n\nModified bombers carried letters and parcels across the North Atlantic, maintaining a vital connection between Canadians serving overseas and their families. The squadron subsequently operated Liberators as well, carrying passengers and freight alongside military mail. Its work demonstrated the growing importance of long-range military air transport.",
+      "category": "operations",
+      "priority": "4",
+      "collections": [
+        "RCAF",
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.americanairmailsociety.org/wp-content/uploads/2019/10/AMCN1-complete.pdf#page=176"
+        },
+        {
+          "url": "https://publications.gc.ca/Collection/NM97-12-2-5-1999E.pdf#page=28"
+        }
+      ],
+      "review_status": "v1.4.96 editorial addition",
+      "research_notes": "",
+      "source_status": "date and central narrative checked against cited sources",
+      "date_precision": "day",
+      "end_date": "1943-12-15",
+      "display_note": "On This Date",
+      "graphic": "military-operations"
+    },
+    {
+      "id": "VP-A96-006",
+      "date": "1943-12-20",
+      "month_day": "12-20",
+      "year": "1943",
+      "title": "Battle of Ortona begins",
+      "fact": "The 2nd Canadian Infantry Brigade of the 1st Canadian Infantry Division begins its battle for Ortona, an Adriatic port in Italy defended by German paratroopers. The Loyal Edmonton Regiment and Seaforth Highlanders of Canada bear much of the fighting, supported by Canadian armour and engineers.\n\nThe town’s streets and buildings had been turned into a formidable defensive position. The Canadians developed ways to advance through adjoining buildings rather than exposing themselves in the streets. The resulting battle was among the most difficult urban engagements of the Italian Campaign.\n\nThe fighting continued through Christmas until the German withdrawal and Canadian capture of the town on 28 December.",
+      "category": "operations",
+      "priority": "1",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://veterans.gc.ca/en/news-and-media/infographics/battle-ortona-and-italian-campaign"
+        }
+      ],
+      "review_status": "v1.4.96 editorial addition",
+      "research_notes": "",
+      "source_status": "date and central narrative checked against cited sources",
+      "date_precision": "day",
+      "end_date": "1943-12-20",
+      "display_note": "On This Date",
+      "graphic": "military-operations",
+      "related_records": [
+        "VP-1215",
+        "VP-0856"
+      ]
+    },
+    {
       "id": "VP-1047",
       "date": "1943-12-22",
       "month_day": "12-22",
@@ -19253,7 +19738,11 @@
       "date_precision": "day",
       "end_date": "1943-12-26",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "military-operations",
+      "related_records": [
+        "VP-A96-006",
+        "VP-0856"
+      ]
     },
     {
       "id": "VP-1217",
@@ -19318,7 +19807,11 @@
       "date_precision": "day",
       "end_date": "1943-12-28",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "military-operations",
+      "related_records": [
+        "VP-A96-006",
+        "VP-1215"
+      ]
     },
     {
       "id": "VP-M36-096",
@@ -24620,6 +25113,97 @@
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1944-12-27",
+      "display_note": "On This Date",
+      "graphic": "military-operations"
+    },
+    {
+      "id": "VP-A96-012",
+      "date": "1944-12-29",
+      "month_day": "12-29",
+      "year": "1944",
+      "title": "Flight Lieutenant Richard Audet becomes an ace in a day",
+      "fact": "Flight Lieutenant Richard Joseph “Dick” Audet of No. 411 Squadron, RCAF, is credited with five German aircraft destroyed in a single engagement over Germany while flying a Spitfire. The achievement earns him lasting recognition among Canadian fighter pilots.\n\nBorn in Masinasin, Alberta, on 13 March 1922, Audet enlisted in Calgary on 26 August 1941. His wartime service brought him the Distinguished Flying Cross. He was killed on 3 March 1945, aged 22, and is commemorated on the Runnymede Memorial in England.",
+      "category": "military history",
+      "priority": "1",
+      "collections": [
+        "RCAF",
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.veterans.gc.ca/en/remembrance/memorials/canadian-virtual-war-memorial/604356"
+        },
+        {
+          "url": "https://www.rcafassociation.ca/wp-content/uploads/2026/06/RCAF-SECOND-WORLD-WAR-400-SERIES-SQUADRON-HISTORIES-.pdf#page=18"
+        }
+      ],
+      "review_status": "v1.4.96 editorial addition",
+      "research_notes": "No. 411 Squadron history identifies a Spitfire IX, not a Tempest.",
+      "source_status": "date and central narrative checked against cited sources",
+      "date_precision": "day",
+      "end_date": "1944-12-29",
+      "display_note": "On This Date",
+      "graphic": "victoria-cross"
+    },
+    {
+      "id": "VP-A96-013",
+      "date": "1945-01-03",
+      "month_day": "01-03",
+      "year": "1945",
+      "title": "Allied counteroffensive begins in the Ardennes",
+      "fact": "The United States First Army, reinforced by British formations, counterattacks the northern flank of the German salient in the Ardennes. The offensive helps reverse the German advance in the Battle of the Bulge.\n\nThe 1st Canadian Parachute Battalion, serving with Britain’s 6th Airborne Division, had been recalled from rest in Britain and was among the Allied ground forces engaged in the Ardennes campaign. Its winter service in Belgium was a largely overlooked Canadian contribution to the final Allied advance into Germany.",
+      "category": "operations",
+      "priority": "3",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.abmc.gov/wordpress-uploads/EN_ARAC_Brochure_2024_12.pdf#page=2"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/official-military-history-lineages/reports/army-headquarters-1948-1959/1-canadian-parachute-battalion-low-countries-germany.html"
+        }
+      ],
+      "review_status": "v1.4.96 editorial addition",
+      "research_notes": "January 3 anchors Allied counterattack, not a specific Canadian battalion action on that date.",
+      "source_status": "date and central narrative checked against cited sources",
+      "date_precision": "day",
+      "end_date": "1945-01-03",
+      "display_note": "On This Date",
+      "graphic": "military-operations"
+    },
+    {
+      "id": "VP-A96-021",
+      "date": "1945-01-18",
+      "month_day": "01-18",
+      "year": "1945",
+      "title": "Canadian engineers demonstrate a Bailey lift bridge",
+      "fact": "The 4th Equipment and Maintenance Platoon, Royal Canadian Engineers, demonstrates a 30-foot Bailey lift bridge designed for use across canals. The adaptable bridge was developed to meet the demands of operations in a region where canals were important transport routes.\n\nCanadian military engineers used practical ingenuity to restore mobility and maintain communications throughout the campaign in Northwest Europe. A lifting span enabled the crossing to accommodate both road movement and passing water traffic.",
+      "category": "military history",
+      "priority": "4",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.cmea-agmc.ca/en/day-history?page=2"
+        },
+        {
+          "url": "https://cmea-agmc.ca/sites/default/files/Heritage%20Moments%20CME2003%20Compilation.pdf#page=12"
+        }
+      ],
+      "review_status": "v1.4.96 editorial addition",
+      "research_notes": "",
+      "source_status": "date and central narrative checked against cited sources",
+      "date_precision": "day",
+      "end_date": "1945-01-18",
       "display_note": "On This Date",
       "graphic": "military-operations"
     },
@@ -32064,6 +32648,40 @@
       "graphic": "military-operations"
     },
     {
+      "id": "VP-A96-004",
+      "date": "1950-12-18",
+      "month_day": "12-18",
+      "year": "1950",
+      "title": "First Canadian infantry battalion arrives in Korea",
+      "fact": "The 2nd Battalion, Princess Patricia’s Canadian Light Infantry (2 PPCLI), arrives at Pusan (now Busan), South Korea, becoming the first Canadian Army infantry battalion to reach the Korean War theatre. Canadian destroyers and air transport crews had already been supporting the United Nations effort.\n\nChina’s entry into the conflict had transformed the military situation. The battalion trained in Korea before joining the Commonwealth forces at the front in February 1951. Its stand at Kapyong in April became one of the defining Canadian actions of the war, while the rest of the 25th Canadian Infantry Brigade arrived later in 1951.",
+      "category": "operations",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.mpva.go.kr/english/contents.do?key=1298"
+        },
+        {
+          "url": "https://www.lermuseum.org/1945-to-present/korean-war/canadian-participation"
+        }
+      ],
+      "review_status": "v1.4.96 editorial addition",
+      "research_notes": "",
+      "source_status": "date and central narrative checked against cited sources",
+      "date_precision": "day",
+      "end_date": "1950-12-18",
+      "display_note": "On This Date",
+      "graphic": "military-operations",
+      "related_records": [
+        "VP-U24-027",
+        "VP-0497"
+      ]
+    },
+    {
       "id": "VP-A93-007",
       "date": "1951-01-05",
       "month_day": "01-05",
@@ -34583,9 +35201,9 @@
       "month_day": "01-17",
       "year": "1957",
       "title": "HMCS Bonaventure (22), Canada’s last aircraft carrier, is commissioned",
-      "fact": "The Royal Canadian Navy is commissioned HMCS Bonaventure (22), its third and last postwar aircraft carrier. Her angled flight deck and steam catapult allow her to operate a mix of aircraft, including Canadian-built Trackers and Banshee jet fighters. In the Cold War Atlantic, Trackers and anti-submarine helicopters give the fleet a way to search for submarines well beyond the immediate reach of its escorts. Canadian sailors call her the Bonnie. When she is paid off on 3 July 1970, Canada’s era of operating its own aircraft carriers ends.\n\nInherited Battle Honours: {Lowestoft 1665, Four Days Battle 1666, Orfordness 1666, Sole Bay 1672, Schooneveld 1673, Texel 1673, Barfleur 1692, China 1900, Malta Convoys 1941}.",
+      "fact": "The Royal Canadian Navy commissions HMCS Bonaventure (22) at Belfast, Northern Ireland. The third and last Canadian aircraft carrier, known affectionately as the Bonnie, replaces HMCS Magnificent and becomes a centrepiece of Canada’s Cold War naval aviation capability.\n\nOriginally laid down for the Royal Navy as HMS Powerful, the unfinished carrier was acquired by Canada and completed with an angled flight deck, steam catapult and modern landing aids. These improvements allowed the ship to operate Grumman CS2F Tracker anti-submarine aircraft and McDonnell Banshee jet fighters, along with helicopters.\n\nIn the North Atlantic, the carrier extended the fleet’s ability to detect and track submarines far beyond the reach of individual surface escorts. Her embarked aviation units and supporting ship’s company trained and operated with NATO allies. Bonaventure also transported Canadian peacekeeping supplies to Cyprus in 1964.\n\nThe carrier was paid off on 3 July 1970, bringing the era of Canadian aircraft carriers to an end. The naval aviation capability continued aboard Canadian destroyers and frigates, using shipborne helicopters, as well as in shore-based maritime patrol squadrons.\n\nHer commissioning links Halifax-based Canadian naval aviation to a technological revolution begun decades earlier: see the 18 January 1911 shipboard landing by Eugene Ely.\n\nInherited Battle Honours: {Lowestoft 1665, Four Days Battle 1666, Orfordness 1666, Sole Bay 1672, Schooneveld 1673, Texel 1673, Barfleur 1692, China 1900, Malta Convoys 1941}.",
       "category": "ship lifecycle",
-      "priority": "8",
+      "priority": "1",
       "collections": [
         "RCN"
       ],
@@ -34607,15 +35225,25 @@
         },
         {
           "url": "https://www.carpentersbc.org/Navy/HMCS_BONAVENTURE_CVL22.htm"
+        },
+        {
+          "url": "https://www.canada.ca/content/dam/themes/defence/caf/militaryhistory/dhh/official/book-1965-naval-aviation-en.pdf#page=110"
         }
       ],
-      "review_status": "v1.4.83 — editorial presentation pass; historical verification pending",
-      "research_notes": "",
-      "source_status": "source documented",
+      "review_status": "v1.4.96 editorial reconciliation",
+      "research_notes": "Official 1965 naval aviation history confirms 17 January commissioning ceremony. A separate museum-hosted ship history gives 21 January. Inherited honours preserved unchanged pending existing register resolution.",
+      "source_status": "commissioning ceremony verified in official naval aviation history",
       "date_precision": "day",
       "end_date": "1957-01-17",
       "display_note": "On This Date",
-      "graphic": "ships-naval-service"
+      "graphic": "ships-naval-service",
+      "related_records": [
+        "VP-A96-022",
+        "VP-0259",
+        "VP-0356",
+        "VP-0241",
+        "VP-0330"
+      ]
     },
     {
       "id": "VP-0343",
@@ -35520,6 +36148,37 @@
       "graphic": "naval-service"
     },
     {
+      "id": "VP-A96-011",
+      "date": "1961-12-28",
+      "month_day": "12-28",
+      "year": "1961",
+      "title": "First RCAF Bomarc missile squadron is formed",
+      "fact": "No. 446 (Surface/Air Missile) Squadron is formed at RCAF Station North Bay, Ontario, as Canada’s first Bomarc missile unit. The Cold War continental air-defence system was designed to intercept hostile bombers in cooperation with the United States.\n\nA second squadron was established at La Macaza, Québec. The nuclear-capable missiles became the focus of Canadian political debate over the introduction of nuclear warheads, which arrived in 1963. Both units were disbanded in 1972 as the strategic threat evolved.",
+      "category": "institutional history",
+      "priority": "6",
+      "collections": [
+        "RCAF",
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.candemuseum.org/sites/default/files/archives/Pinetreeline/misc/bomarc/bomarc1d.html"
+        },
+        {
+          "url": "https://publications.gc.ca/collections/collection_2024/mdn-dnd/D2-658-2024-eng.pdf#page=126"
+        }
+      ],
+      "review_status": "v1.4.96 editorial addition",
+      "research_notes": "Formation date 28 December, distinct from full operational status 31 December.",
+      "source_status": "date and central narrative checked against cited sources",
+      "date_precision": "day",
+      "end_date": "1961-12-28",
+      "display_note": "On This Date",
+      "graphic": "military-operations"
+    },
+    {
       "id": "VP14-009",
       "date": "1961-12-31",
       "year": "1961",
@@ -35549,6 +36208,35 @@
       "display_note": "Late 1961",
       "graphic": "naval-service",
       "month_day": "12-31"
+    },
+    {
+      "id": "VP-A96-014",
+      "date": "1962-01-26",
+      "month_day": "01-26",
+      "year": "1962",
+      "title": "Canadian Coast Guard is established",
+      "fact": "Minister of Transport Léon Balcer establishes the Canadian Coast Guard (CCG), uniting the functions of the federal Marine Service under a recognizable national maritime institution. Its roots extend to the fisheries patrols, navigation aids, lifesaving stations and government vessels administered after Confederation.\n\nThe Coast Guard’s responsibilities include icebreaking, maritime search and rescue, aids to navigation and marine communications and traffic services. Its distinctive red-and-white ships support safe navigation from Canada’s southern waterways to the Arctic. The institution also developed its own training academy for seagoing officers.\n\nCanada’s naval and civilian maritime services share a long history of cooperation. Captain Mike Mirtle, HMCS Tecumseh’s Unit Historian, served as a Communications Officer with the Canadian Coast Guard from 1990 to 2005.",
+      "category": "institutional history",
+      "priority": "1",
+      "collections": [
+        "Canadian maritime history",
+        "Canadian Coast Guard",
+        "Tecumseh"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/canadian-coast-guard/corporate/about-us/who-we-are/history.html"
+        }
+      ],
+      "review_status": "v1.4.96 editorial addition",
+      "research_notes": "Personal service detail supplied directly by Captain Mirtle.",
+      "source_status": "date and central narrative checked against cited sources",
+      "date_precision": "day",
+      "end_date": "1962-01-26",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
     },
     {
       "id": "VP-U1-012",
@@ -36147,43 +36835,12 @@
       "graphic": "military-operations"
     },
     {
-      "id": "VP-0446",
-      "date": "1964-05-30",
-      "month_day": "05-30",
-      "year": "1964",
-      "title": "HMCS Nipigon (266) is commissioned",
-      "fact": "HMCS Nipigon (266), an Annapolis-class destroyer escort and the first completed in the helicopter-carrying DDH configuration, is commissioned on 30 May 1964. She is paid off on 1 July 1998.",
-      "category": "ship lifecycle",
-      "priority": "8",
-      "collections": [
-        "RCN"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "file": "05-May-RCN-Historical-Events.pdf",
-          "page": 6
-        },
-        {
-          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/nipigon.html"
-        }
-      ],
-      "review_status": "editorially revised",
-      "research_notes": "Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material.",
-      "source_status": "source-derived; review required",
-      "date_precision": "day",
-      "end_date": "1964-05-30",
-      "display_note": "On This Date",
-      "graphic": "ships-naval-service"
-    },
-    {
       "id": "VP-0447",
       "date": "1964-05-30",
       "month_day": "05-30",
       "year": "1964",
       "title": "HMCS Nipigon (266) is commissioned",
-      "fact": "HMCS Nipigon (266), an Annapolis-class destroyer escort, is commissioned on 30 May 1964. One of two ships of the class designed to operate a large anti-submarine helicopter, she helped establish the RCN’s shipborne helicopter capability. She was paid off on 1 July 1998.",
+      "fact": "HMCS Nipigon (266), an Annapolis-class destroyer escort built at Sorel, Québec, is commissioned on 30 May 1964. She and HMCS Annapolis were the two ships of their class designed from the outset to operate a large anti-submarine helicopter. Based at Halifax, she participated in Canadian and NATO operations throughout the Cold War, and later served as a sonar test ship. She was paid off on 1 July 1998.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -36200,9 +36857,9 @@
           "url": "https://www.canada.ca/en/navy/services/history/ships-histories/nipigon.html"
         }
       ],
-      "review_status": "v1.4.87 — historical/editorial revision",
-      "research_notes": "Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material. | Implemented the verified Batch 19 anniversary and repaired the associated narrative.",
-      "source_status": "source-derived; review required",
+      "review_status": "v1.4.96 editorial reconciliation",
+      "research_notes": "Consolidated duplicate VP-0446 into VP-0447. Official RCN history confirms commissioning and paying-off dates and helicopter capability.",
+      "source_status": "RCN official ship history checked",
       "date_precision": "day",
       "end_date": "1964-05-30",
       "display_note": "On This Date",
@@ -38063,6 +38720,34 @@
       "graphic": "ships-naval-service"
     },
     {
+      "id": "VP-A96-007",
+      "date": "1977-12-22",
+      "month_day": "12-22",
+      "year": "1977",
+      "title": "Cabinet approves first six Canadian patrol frigates",
+      "fact": "The federal Cabinet approves construction of six general-purpose frigates as part of plans to renew Canada’s aging destroyer fleet. The decision establishes the basis for the Canadian Patrol Frigate Project and the future Halifax class.\n\nThe new warships were intended to meet both Canadian maritime sovereignty responsibilities and collective defence commitments during the Cold War. The initial building contract followed in 1983, and a second group of six ships was authorized later. The twelve Halifax-class frigates entered service in the 1990s, transforming Canada’s surface fleet.",
+      "category": "institutional history",
+      "priority": "1",
+      "collections": [
+        "RCN",
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/naval-service-1910-2010/maturity.html"
+        }
+      ],
+      "review_status": "v1.4.96 editorial addition",
+      "research_notes": "Cabinet approval in 1977, distinct from contract award in 1983.",
+      "source_status": "date and central narrative checked against cited sources",
+      "date_precision": "day",
+      "end_date": "1977-12-22",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
+    },
+    {
       "id": "VP-U24-050",
       "date": "1979-10-31",
       "month_day": "10-31",
@@ -38411,7 +39096,10 @@
       "date_precision": "day",
       "end_date": "1990-08-24",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "military-operations",
+      "related_records": [
+        "VP-A92-001"
+      ]
     },
     {
       "id": "VP-0738",
@@ -38515,7 +39203,7 @@
       "month_day": "01-16",
       "year": "1991",
       "title": "Operation DESERT STORM begins",
-      "fact": "Coalition air operations against Iraq begin on 16 January 1991 in North American time (17 January in the Persian Gulf), opening Operation DESERT STORM after Iraq refused to withdraw from Kuwait.\n\nCanada participates under Operation FRICTION. HMCS Athabaskan, HMCS Terra Nova and HMCS Protecteur support coalition maritime operations, while Canadian CF-18 fighters based in Qatar fly combat missions. A Canadian field hospital in Saudi Arabia treats wounded personnel.\n\nThe Canadian naval task group, which had deployed from Halifax in August 1990, shifts from enforcing United Nations sanctions to supporting and protecting coalition forces. Coalition combat operations end on 28 February 1991.",
+      "fact": "Coalition air operations against Iraq begin on 16 January 1991 in North American time (17 January in the Persian Gulf), opening Operation DESERT STORM after Iraq refused to withdraw from Kuwait. For Canada, the Gulf War marks a return to major coalition combat operations after decades of Cold War and peacekeeping commitments.\n\nIraq had invaded Kuwait on 2 August 1990. The United Nations demanded withdrawal and authorized military action if negotiations and sanctions failed. Canada’s contribution, Operation FRICTION, began with a naval task group that departed Halifax on 24 August. HMCS Athabaskan, HMCS Terra Nova and HMCS Protecteur enforced maritime sanctions and later supported coalition forces at sea. Their Sea King helicopters supplemented the ships’ surveillance and support capabilities.\n\nCanadian CF-18 fighters, based in Qatar, initially flew defensive patrols and provided air cover for coalition shipping. During the offensive they undertook escort and strike missions, including Canada’s first air-to-surface combat operations since the Korean War. Canadian transport and support crews helped sustain the deployed force. A joint Canadian headquarters in Bahrain coordinated the naval and air components.\n\nThe Canadian Army’s principal contribution was 1 Canadian Field Hospital in Saudi Arabia, supported by infantry personnel. The hospital provided care to wounded and sick patients during the war. More than 4,000 Canadian military personnel served in the Gulf region during 1990–91, and the conflict was the first in which Canadian women served in active combat roles.\n\nCoalition ground operations began on 24 February. Kuwait was liberated and offensive operations ended on 28 February 1991. Canadian personnel continued postwar peacekeeping and sanctions enforcement. Operation FRICTION demonstrated the ability of the unified Canadian Armed Forces to deploy and sustain naval, air and land elements together in a multinational operation.",
       "category": "operations",
       "priority": "1",
       "collections": [
@@ -38531,15 +39219,25 @@
         {
           "file": "08-Aug-RCN-Historical-Events.pdf",
           "page": 4
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/past-operations/middle-east/friction.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/army/corporate/history/history.html"
         }
       ],
-      "review_status": "v1.4.92 editorial addition",
-      "research_notes": "North American calendar date distinguished from Gulf local date. Related context VP-0557 and VP-U26-004.",
-      "source_status": "existing database sources recorded; opening date not independently rechecked",
+      "review_status": "v1.4.96 editorial reconciliation",
+      "research_notes": "Intentional singleton feature. North American date and Gulf local date explicit. Combat role and participation verified against VAC and official DND operational history.",
+      "source_status": "official DND and VAC sources checked",
       "date_precision": "day",
       "end_date": "1991-01-16",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "military-operations",
+      "related_records": [
+        "VP-0557",
+        "VP-U26-004"
+      ]
     },
     {
       "id": "VP-U26-004",
@@ -38566,7 +39264,10 @@
       "date_precision": "day",
       "end_date": "1991-02-28",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "military-operations",
+      "related_records": [
+        "VP-A92-001"
+      ]
     },
     {
       "id": "VP-0163",
@@ -39938,6 +40639,36 @@
       "end_date": "1998-12-05",
       "display_note": "On This Date",
       "graphic": "ships-naval-service"
+    },
+    {
+      "id": "VP-A96-008",
+      "date": "1998-12-23",
+      "month_day": "12-23",
+      "year": "1998",
+      "title": "Operation CENTRAL concludes in Honduras",
+      "fact": "Canadian Armed Forces conclude Operation CENTRAL, a humanitarian mission launched after Hurricane Mitch devastated Central America. Canada’s Disaster Assistance Response Team (DART) deployed to La Ceiba, Honduras, in November.\n\nThe team’s medical, engineering, security and logistics personnel treated thousands of patients and produced safe drinking water in communities where flooding and damaged infrastructure had created an urgent public-health crisis. The deployment was the DART’s first operational mission and demonstrated Canada’s growing ability to respond rapidly to international disasters.",
+      "category": "operations",
+      "priority": "3",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/past-operations/central-america/central.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/operations/military-operations/types/dart/deployments.html"
+        }
+      ],
+      "review_status": "v1.4.96 editorial addition",
+      "research_notes": "",
+      "source_status": "date and central narrative checked against cited sources",
+      "date_precision": "day",
+      "end_date": "1998-12-23",
+      "display_note": "On This Date",
+      "graphic": "military-operations"
     },
     {
       "id": "VP-A93-004",
@@ -41697,7 +42428,7 @@
       "graphic": "tecumseh"
     }
   ],
-  "editorial_revision": "v1.4.95",
-  "editorial_note": "Calendar balance: approved deletions and consolidations, Niobe principal history, Naval Reserve terminology, Tecumseh featured graphic and Anticosti alternative anniversary.",
+  "editorial_revision": "v1.4.96",
+  "editorial_note": "December–January calendar balance: verified historical additions, No. 6 Group date reconciliation, expanded Gulf War and Bonaventure features, HMCS Nipigon duplicate consolidation, and intentional low-count exceptions.",
   "graphic_revision": "Seven-category graphic audit; Naval Service separated from Ships; Tecumseh restricted to unit-specific history. Pickle is a special-purpose graphic, not a browse category. Personnel birth, service and remembrance records restored to personnel-remembrance where previously assigned Tecumseh. MCI-035 verified four ship lifecycle graphics against the existing rendering contract."
 }
