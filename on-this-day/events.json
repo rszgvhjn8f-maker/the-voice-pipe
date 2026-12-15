@@ -1,5 +1,5 @@
 {
-  "version": "v1.4.92",
+  "version": "v1.4.93",
   "publication_status": "educational editorial edition — all 366 calendar dates covered",
   "days": {
     "01-01": [
@@ -9,9 +9,12 @@
       "VP14-008"
     ],
     "01-02": [
-      "VP-U21-005"
+      "VP-U21-005",
+      "VP-A93-001",
+      "VP-A93-002"
     ],
     "01-03": [
+      "VP-A93-003",
       "VP-U21-006"
     ],
     "01-04": [
@@ -19,14 +22,16 @@
       "VP-1125"
     ],
     "01-05": [
+      "VP-U24-016",
       "VP-0229",
-      "VP-U24-016"
+      "VP-A93-007"
     ],
     "01-06": [
       "VP-0823"
     ],
     "01-07": [
-      "VP-U21-007"
+      "VP-U21-007",
+      "VP-A93-008"
     ],
     "01-08": [
       "VP-0230",
@@ -38,10 +43,10 @@
       "VP14-JAN09-03",
       "VP14-JAN09-01",
       "VP14-JAN09-02",
+      "VP-A88-007",
       "VP-U26-001",
       "VP-U63-008",
-      "VP14-JAN09-04",
-      "VP-A88-007"
+      "VP14-JAN09-04"
     ],
     "01-10": [
       "VP-U21-008",
@@ -64,7 +69,8 @@
     "01-14": [
       "VP-1212",
       "VP-1211",
-      "VP-0615"
+      "VP-0615",
+      "VP-A93-004"
     ],
     "01-15": [
       "VP-0236",
@@ -123,9 +129,9 @@
       "VP-0348"
     ],
     "01-29": [
+      "VP-A88-002",
       "VP-U62-004",
-      "VP-0263",
-      "VP-A88-002"
+      "VP-0263"
     ],
     "01-30": [
       "VP-0265",
@@ -152,9 +158,9 @@
       "VP-0274"
     ],
     "02-05": [
+      "VP-0261",
       "VP-0275",
-      "VP-0461",
-      "VP-0261"
+      "VP-0461"
     ],
     "02-06": [
       "VP-0008-015",
@@ -174,9 +180,9 @@
       "VP-U1-009"
     ],
     "02-09": [
+      "VP-A89-001",
       "VP-U22-001",
-      "VP-A80-026",
-      "VP-A89-001"
+      "VP-A80-026"
     ],
     "02-10": [
       "VP-0009",
@@ -285,8 +291,8 @@
     ],
     "03-06": [
       "VP-0935",
-      "VP-0315",
-      "VP-0256"
+      "VP-0256",
+      "VP-0315"
     ],
     "03-07": [
       "VP-0316",
@@ -419,8 +425,8 @@
       "VP-0163"
     ],
     "04-05": [
-      "VP-0353",
-      "VP-0930"
+      "VP-0930",
+      "VP-0353"
     ],
     "04-06": [
       "VP-0354"
@@ -446,10 +452,10 @@
     "04-11": [
       "VP-U23-002",
       "VP-U23-003",
+      "VP-A88-004",
       "VP-U23-004",
       "VP-U23-005",
-      "VP-U23-006",
-      "VP-A88-004"
+      "VP-U23-006"
     ],
     "04-12": [
       "VP-0845",
@@ -477,8 +483,8 @@
       "VP-0368"
     ],
     "04-17": [
-      "VP-0371",
-      "VP-1169"
+      "VP-1169",
+      "VP-0371"
     ],
     "04-18": [
       "VP-0372",
@@ -594,8 +600,8 @@
       "VP-1025"
     ],
     "05-10": [
-      "VP-0411",
-      "VP-0166"
+      "VP-0166",
+      "VP-0411"
     ],
     "05-11": [
       "VP-0412",
@@ -605,15 +611,15 @@
     "05-12": [
       "VP-0413",
       "VP-0416",
-      "VP-0417",
-      "VP-A88-005"
+      "VP-A88-005",
+      "VP-0417"
     ],
     "05-13": [
       "VP-0418",
       "VP-U63-001",
       "VP-U63-002",
-      "VP-U63-003",
-      "VP-A88-006"
+      "VP-A88-006",
+      "VP-U63-003"
     ],
     "05-14": [
       "VP-U23-017",
@@ -683,8 +689,8 @@
     "05-26": [
       "VP-0444",
       "VP14-004",
-      "VP-U62-007",
-      "VP-A87-006"
+      "VP-A87-006",
+      "VP-U62-007"
     ],
     "05-27": [
       "VP-U23-026",
@@ -764,8 +770,8 @@
     ],
     "06-10": [
       "VP-U23-039",
-      "VP-U61-001",
-      "VP-0730"
+      "VP-0730",
+      "VP-U61-001"
     ],
     "06-11": [
       "VP-0172",
@@ -819,8 +825,8 @@
     ],
     "06-20": [
       "VP-1013",
-      "VP-A80-065",
-      "VP-0488"
+      "VP-0488",
+      "VP-A80-065"
     ],
     "06-21": [
       "VP-U65-001",
@@ -832,9 +838,9 @@
       "VP-1180"
     ],
     "06-23": [
-      "VP-1196",
+      "VP-A89-003",
       "VP-0673",
-      "VP-A89-003"
+      "VP-1196"
     ],
     "06-24": [
       "VP-U62-002",
@@ -850,8 +856,8 @@
     ],
     "06-26": [
       "VP-0034",
-      "VP-1197",
-      "VP-A87-007"
+      "VP-A87-007",
+      "VP-1197"
     ],
     "06-27": [
       "VP-U24-022",
@@ -892,10 +898,10 @@
       "VP-A80-066"
     ],
     "07-03": [
+      "VP-U63-014",
       "VP-0458",
       "VP-0157",
-      "VP-0241",
-      "VP-U63-014"
+      "VP-0241"
     ],
     "07-04": [
       "VP-0459",
@@ -919,10 +925,10 @@
       "VP-U65-003"
     ],
     "07-08": [
+      "VP-A87-008",
       "VP-0470",
       "VP-0904",
       "VP-1119",
-      "VP-A87-008",
       "VP-A87-002"
     ],
     "07-09": [
@@ -948,8 +954,8 @@
       "VP-0388",
       "VP-0910",
       "VP-1188",
-      "VP-0476",
-      "VP-A87-004"
+      "VP-A87-004",
+      "VP-0476"
     ],
     "07-13": [
       "VP-U24-029",
@@ -969,9 +975,9 @@
     ],
     "07-16": [
       "VP-0040",
+      "VP-0519",
       "VP-1167",
-      "VP-0593",
-      "VP-0519"
+      "VP-0593"
     ],
     "07-17": [
       "VP-0480",
@@ -992,9 +998,9 @@
       "VP-0482"
     ],
     "07-20": [
+      "VP-A88-003",
       "VP-1103",
-      "VP-A87-005",
-      "VP-A88-003"
+      "VP-A87-005"
     ],
     "07-21": [
       "VP-0484",
@@ -1186,9 +1192,9 @@
       "VP-0557"
     ],
     "08-25": [
+      "VP-0732",
       "VP-0558",
-      "VP-U62-005",
-      "VP-0732"
+      "VP-U62-005"
     ],
     "08-26": [
       "VP-U67-004",
@@ -1241,7 +1247,8 @@
       "VP-0093"
     ],
     "09-03": [
-      "VP-0095"
+      "VP-0095",
+      "VP-A93-005"
     ],
     "09-04": [
       "VP-U68-001",
@@ -1258,8 +1265,9 @@
       "VP-0098",
       "VP-0099",
       "VP-0933",
+      "VP-A87-003",
       "VP-0989",
-      "VP-A87-003"
+      "VP-A93-006"
     ],
     "09-07": [
       "VP-0100",
@@ -1290,8 +1298,8 @@
     ],
     "09-12": [
       "VP-0113",
-      "VP-U1-025",
-      "VP-0160"
+      "VP-0160",
+      "VP-U1-025"
     ],
     "09-13": [
       "VP-0114",
@@ -1316,8 +1324,8 @@
       "VP-0123"
     ],
     "09-17": [
-      "VP-0125",
-      "VP-0164"
+      "VP-0164",
+      "VP-0125"
     ],
     "09-18": [
       "VP-0126",
@@ -1371,11 +1379,11 @@
     ],
     "09-27": [
       "VP-U69-034",
+      "VP-A88-009",
       "VP-0141",
       "VP-0142",
       "VP-A84-006",
-      "VP14-017",
-      "VP-A88-009"
+      "VP14-017"
     ],
     "09-28": [
       "VP-U69-035",
@@ -1523,21 +1531,21 @@
       "VP-U63-005"
     ],
     "10-23": [
+      "VP-0973",
       "VP-0980",
-      "VP-0620",
-      "VP-0973"
+      "VP-0620"
     ],
     "10-24": [
+      "VP-0469",
       "VP-0621",
-      "VP-0699",
       "VP-0698",
-      "VP-0469"
+      "VP-0699"
     ],
     "10-25": [
       "VP-0622",
+      "VP-0624",
       "VP-0063",
       "VP-0623",
-      "VP-0624",
       "VP-1074"
     ],
     "10-26": [
@@ -1613,8 +1621,8 @@
     "11-07": [
       "VP-U69-002",
       "VP-0643",
-      "VP-0644",
-      "VP-A88-001"
+      "VP-A88-001",
+      "VP-0644"
     ],
     "11-08": [
       "VP-0647",
@@ -1658,8 +1666,8 @@
     "11-15": [
       "VP-0668",
       "VP-0669",
-      "VP-0670",
-      "VP-1022"
+      "VP-1022",
+      "VP-0670"
     ],
     "11-16": [
       "VP-U63-011",
@@ -1698,8 +1706,7 @@
       "VP-U24-055",
       "VP-0600",
       "VP-U24-056",
-      "VP-U24-057",
-      "VP-U24-058"
+      "VP-U24-057"
     ],
     "11-24": [
       "VP-0073-005",
@@ -1732,8 +1739,8 @@
       "VP-0693"
     ],
     "11-29": [
-      "VP-0494",
-      "VP-0243"
+      "VP-0243",
+      "VP-0494"
     ],
     "11-30": [
       "VP-U64-003",
@@ -1810,9 +1817,9 @@
       "VP-0736"
     ],
     "12-15": [
-      "VP-A90-001",
       "VP-A80-025",
-      "VP-1138"
+      "VP-1138",
+      "VP-A90-001"
     ],
     "12-16": [
       "VP-A80-044",
@@ -1821,10 +1828,10 @@
       "VP-A89-005"
     ],
     "12-17": [
+      "VP-A87-010",
       "VP-U21-001",
       "VP-U21-003",
-      "VP-U21-002",
-      "VP-A87-010"
+      "VP-U21-002"
     ],
     "12-18": [
       "VP-0742",
@@ -2982,6 +2989,27 @@
       "end_date": "1866-03-26",
       "display_note": "On This Date",
       "graphic": "naval-service"
+    },
+    {
+      "id": "VP-A93-008",
+      "date": "1867-01-07",
+      "month_day": "01-07",
+      "year": "1867",
+      "title": "Private Timothy O’Hea — Valour Without an Enemy",
+      "fact": "According to the Dictionary of Canadian Biography, Private Timothy O’Hea of the British Army’s Rifle Brigade is awarded the Victoria Cross at Quebec for an extraordinary act of courage.\n\nOn 9 June 1866, during the Fenian crisis, O’Hea was escorting ammunition aboard a train carrying civilian passengers. At Danville, Quebec, fire broke out in the ammunition wagon. O’Hea fought the blaze, risking his life to protect others.\n\nHis decoration was announced in the London Gazette on 1 January 1867 under a provision recognizing exceptional bravery outside combat. His remains the only Victoria Cross earned for an action on Canadian soil. A memorial cairn in Danville commemorates his courage.",
+      "category": "operations",
+      "priority": "1",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [],
+      "review_status": "v1.4.93 editorial addition",
+      "research_notes": "Dictionary of Canadian Biography gives January 7 award date; alternate investiture date April 26 reported. Original sources require recheck.",
+      "source_status": "editorial research carried forward; independent source recheck pending",
+      "date_precision": "day",
+      "end_date": "1867-01-07",
+      "display_note": "On This Date",
+      "graphic": "victoria-cross"
     },
     {
       "id": "VP-0190",
@@ -4821,6 +4849,43 @@
       "graphic": "military-operations"
     },
     {
+      "id": "VP-A89-002",
+      "date": "1916-02-23",
+      "month_day": "02-23",
+      "year": "1916",
+      "title": "Myrtle “Molly” Kool — birth",
+      "fact": "Myrtle Kool is born in Alma, New Brunswick, on 23 February 1916. Known as Molly, she grows up aboard her father’s cargo vessel Jean K, carrying freight between ships at anchor and ports on the Bay of Fundy.\n\nKool wanted to qualify for command at a time when the work was almost entirely closed to women. Initially turned away by the merchant marine school in Saint John, she persevered and earned her mate’s certificate in 1937. In 1939 she became the first woman in North America to earn the certificate of Master of a Cargo Steamship in the Home Trade. She took command of Jean K and spent about five years carrying cargo along the East Coast, navigating the Fundy tides and taking the vessel as far south as Boston.\n\nShe later settled in Maine. The Canadian Coast Guard named the medium icebreaker CCGS Captain Molly Kool in her honour. It joined the fleet in December 2018, continuing the association between her name and the work of keeping coastal shipping moving. Kool died at a health care facility in Maine on 25 February 2009, aged 93. Her ashes were scattered on the Bay of Fundy near Alma.",
+      "category": "maritime history",
+      "priority": "7",
+      "collections": [
+        "Canadian maritime history",
+        "Canadian Coast Guard"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/canadian-coast-guard/news/2018/12/captain-molly-kool.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/canadian-coast-guard/news/2019/05/canadian-coast-guard-welcomes-first-coast-guard-icebreaker-in-25-years-ccgs-captain-molly-kool.html"
+        },
+        {
+          "url": "https://www.albertcountymuseum.com/news/molly-kool-birthday"
+        },
+        {
+          "url": "https://www.bangordailynews.com/2009/02/27/obituaries/molly-k-carney/"
+        }
+      ],
+      "review_status": "v1.4.89 editorial addition",
+      "research_notes": "",
+      "source_status": "source documented",
+      "date_precision": "day",
+      "end_date": "1916-02-23",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
+    },
+    {
       "id": "VP-0841",
       "date": "1916-06-02",
       "month_day": "06-02",
@@ -6081,6 +6146,31 @@
       "end_date": "1917-12-06",
       "display_note": "On This Date",
       "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-A93-003",
+      "date": "1918-01-03",
+      "month_day": "01-03",
+      "year": "1918",
+      "title": "Canadian Corps Holds the Line at Lens",
+      "fact": "Reports from Canadian headquarters in France describe Canadian troops resisting German trench raids at the opening of 1918. Four raids had been repulsed along the Canadian Corps front over the New Year. Among the units engaged was the 54th Battalion (Kootenay), Canadian Expeditionary Force.\n\nAlthough the major offensives of 1917 had ended, winter brought little respite. Artillery bombardments, raids and patrols continued while units behind the front maintained their readiness. The war diary of the 3rd (Toronto) Battalion records gas-defence testing, military instruction, engineering exercises and personnel proceeding on leave.\n\nUnder Lieutenant-General Sir Arthur Currie, the Canadian Corps was preparing for the final year of the war, which would bring the German Spring Offensive and Canada’s Hundred Days.",
+      "category": "operations",
+      "priority": "1",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [
+        {
+          "url": "https://qormuseum.org/history/timeline-1900-1924/the-first-world-war/perpetuated-battalions/3rd-toronto-battalion-canadian-expeditionary-force/3rd-battalion-war-diaries-1918/"
+        }
+      ],
+      "review_status": "v1.4.93 editorial addition",
+      "research_notes": "Date anchored to correspondent report, not raids; newspaper reference requires recheck.",
+      "source_status": "editorial research carried forward; independent source recheck pending",
+      "date_precision": "day",
+      "end_date": "1918-01-03",
+      "display_note": "On This Date",
+      "graphic": "military-operations"
     },
     {
       "id": "VP-U61-003",
@@ -9482,6 +9572,28 @@
       "graphic": "military-operations"
     },
     {
+      "id": "VP-A93-001",
+      "date": "1940-01-02",
+      "month_day": "01-02",
+      "year": "1940",
+      "title": "First Canadian Air Gallantry Awards of the Second World War",
+      "fact": "The award of the Distinguished Flying Cross to Wing Commander J. F. Griffiths and Pilot Officer S. R. Henderson, Canadians serving with the Royal Air Force, is announced. Their decorations are among the earliest Canadian gallantry awards of the Second World War.",
+      "category": "operations",
+      "priority": "1",
+      "collections": [
+        "RCAF",
+        "Canadian military history"
+      ],
+      "sources": [],
+      "review_status": "v1.4.93 editorial addition",
+      "research_notes": "Original Gazette citation and full names require confirmation.",
+      "source_status": "editorial research carried forward; independent source recheck pending",
+      "date_precision": "day",
+      "end_date": "1940-01-02",
+      "display_note": "On This Date",
+      "graphic": "victoria-cross"
+    },
+    {
       "id": "VP-0230",
       "date": "1940-01-08",
       "month_day": "01-08",
@@ -9664,6 +9776,49 @@
       "end_date": "1940-06-19",
       "display_note": "On This Date",
       "graphic": "military-operations"
+    },
+    {
+      "id": "VP-A89-003",
+      "date": "1940-06-23",
+      "month_day": "06-23",
+      "year": "1940",
+      "title": "Henry Larsen sails from Vancouver in St. Roch",
+      "fact": "Henry Larsen takes the RCMP schooner St. Roch out of Vancouver on 23 June 1940. Ahead lies a voyage of more than two years, including two winters in the Arctic, and the first crossing of the Northwest Passage from the Pacific to the Atlantic.\n\nBorn in Norway on 30 September 1899, Larsen went to sea young. He became a Canadian citizen in 1927 and joined the Royal Canadian Mounted Police in 1928. St. Roch was built to supply northern detachments and carry out police patrols. Over years of work in the Arctic, Larsen learned how to keep the schooner and her crew operating through long periods in ice.\n\nThe vessel reached the Atlantic in 1942. In 1944 Larsen returned west by a different route and took the schooner through the passage in a single navigation season. A later voyage through the Panama Canal made St. Roch the first ship to circumnavigate North America. Larsen rose to superintendent, received the Royal Canadian Geographical Society’s first Massey Medal and died in Vancouver on 29 October 1964 after a brief illness. The icebreaker CCGS Henry Larsen commemorates his contribution to Arctic navigation.",
+      "category": "maritime history",
+      "priority": "7",
+      "collections": [
+        "Canadian maritime history",
+        "Canadian Coast Guard"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.pc.gc.ca/apps/dfhd/page_nhs_eng.aspx?id=1494"
+        },
+        {
+          "url": "https://www.rcmp.ca/en/history-rcmp/rcmp-north"
+        },
+        {
+          "url": "https://journalhosting.ucalgary.ca/index.php/arctic/article/view/66503"
+        },
+        {
+          "url": "https://nauticapedia.ca/person.php?id=19872&lang=en"
+        },
+        {
+          "url": "https://inter-j02.dfo-mpo.gc.ca/fdat/vessels/vessel-details/70?wbdisable=true"
+        }
+      ],
+      "review_status": "v1.4.89 editorial addition",
+      "research_notes": "",
+      "source_status": "source documented",
+      "date_precision": "day",
+      "end_date": "1940-06-23",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage",
+      "related_records": [
+        "VP-U73-002"
+      ]
     },
     {
       "id": "VP-0290",
@@ -13025,8 +13180,8 @@
     {
       "id": "VP14-BIO-B025",
       "date": "1942-01-08",
-      "title": "Lieutenant Kenneth Lloyd Keith — Distinguished Service Cross",
-      "fact": "The posthumous award of the Distinguished Service Cross to Kenneth Lloyd Keith is announced. Born in Alberta in 1915, Keith earned a private pilot’s licence in Calgary in 1935 and became a Fleet Air Arm pilot. He died in captivity in Libya on 26 June 1941.",
+      "title": "Naval Gallantry Recognized — Battle of Crete",
+      "fact": "The London Gazette announces honours and decorations recognizing the gallantry, fortitude and resolution of Royal Navy personnel during the Battle of Crete in May 1941.\n\nRear-Admiral Henry Bernard Rawlings and Captain John Anthony Vere Morse, DSO, are appointed Companions of the Order of the Bath (CB). Among the recipients of the Distinguished Service Cross is Lieutenant Kenneth Lloyd Keith, a Calgary naval aviator serving with the Fleet Air Arm.\n\nThe Royal Navy played a critical role in preventing German seaborne reinforcements from reaching Crete and subsequently evacuating Allied troops. Operating under sustained air attack, the fleet suffered severe losses.\n\nBorn in Alberta in 1915, Keith earned his private pilot’s licence in Calgary in 1935. He did not live to receive his decoration, dying on 26 June 1941. He is commemorated on the Lee-on-Solent Memorial, in Canada’s Second World War Book of Remembrance and on HMCS Tecumseh’s Roll of Honour.",
       "category": "personnel history",
       "priority": "1",
       "collections": [
@@ -13043,13 +13198,13 @@
           "profile": "/book-of-remembrance/profiles/025.html"
         }
       ],
-      "review_status": "v1.4.76 calendar placement",
-      "research_notes": "Award announcement date from preceding editorial research; original birth year retained in narrative. Exact birth date unknown.",
+      "review_status": "v1.4.93 editorial expansion",
+      "research_notes": "Award announcement date from preceding editorial research; original birth year retained in narrative. Exact birth date unknown. London Gazette supplement 35409, 8 January 1942, collective citation. Individual recommendation and operational discrepancies remain unresolved.",
       "source_status": "profile-derived; editorially expanded",
       "date_precision": "day",
       "end_date": "1942-01-08",
       "display_note": "On This Date",
-      "graphic": "personnel-remembrance",
+      "graphic": "victoria-cross",
       "year": "1942",
       "month_day": "01-08",
       "related_records": [
@@ -13162,6 +13317,49 @@
       "end_date": "1942-01-22",
       "display_note": "On This Date",
       "graphic": "ships-naval-service"
+    },
+    {
+      "id": "VP-A89-001",
+      "date": "1942-02-09",
+      "month_day": "02-09",
+      "year": "1942",
+      "title": "Louis St-Laurent is elected in Québec East",
+      "fact": "Louis St-Laurent wins the Québec East by-election. Prime Minister William Lyon Mackenzie King had brought him into cabinet as minister of justice after Ernest Lapointe’s death in 1941. The vote gives the wartime minister a seat in Parliament and begins the elected career of a future prime minister.\n\nBorn in Compton, Quebec, on 1 February 1882 to a French-speaking father and Irish-Canadian mother, Louis Stephen St-Laurent grew up speaking both French and English. He studied law at Université Laval and became a prominent lawyer in Québec City. After wartime service in cabinet, he became secretary of state for external affairs in 1946. He succeeded King as prime minister on 15 November 1948 and held the office until 1957.\n\nNewfoundland joined Confederation in 1949 under his government. Canada helped found NATO and committed forces to the Korean War under United Nations auspices. At home, his government advanced the Trans-Canada Highway and arranged with the United States to build the modern St. Lawrence Seaway. The latter opened in 1959, after he had left office, linking Great Lakes ports to ocean shipping on a new scale.\n\nSt-Laurent returned to his law practice after politics and became a Companion of the Order of Canada in 1967. He died in Québec City on 25 July 1973, aged 91. The heavy icebreaker CCGS Louis S. St-Laurent entered service in 1969 and became the first Canadian ship to reach the North Pole in 1994. Its name connects his public career with Canadian navigation and scientific work in the Arctic.",
+      "category": "maritime history",
+      "priority": "7",
+      "collections": [
+        "Canadian maritime history",
+        "Canadian Coast Guard"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.biographi.ca/en/bio/7989?revision_id=27659"
+        },
+        {
+          "url": "https://parkscanadahistory.com/publications/stlaurent/louis-s-st-laurent-fr.pdf#page=13"
+        },
+        {
+          "url": "https://www.parcs.canada.ca/lhn-nhs/qc/stlaurent/culture/histoire-history/personnages-people/natcul1d"
+        },
+        {
+          "url": "https://epe.lac-bac.gc.ca/100/205/301/ic/cdc/canspeak/english/lssl/bio.htm?nodisclaimer=1"
+        },
+        {
+          "url": "https://inter-j02.dfo-mpo.gc.ca/fdat/vessels/vessel-details/81"
+        },
+        {
+          "url": "https://science.ised-isde.canada.ca/site/science/en/educational-resources/canadas-extended-continental-shelf-program/past-surveys/2014"
+        }
+      ],
+      "review_status": "v1.4.89 editorial addition",
+      "research_notes": "",
+      "source_status": "source documented",
+      "date_precision": "day",
+      "end_date": "1942-02-09",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
     },
     {
       "id": "VP-0009",
@@ -15252,6 +15450,46 @@
       "graphic": "ships-naval-service"
     },
     {
+      "id": "VP-0261",
+      "date": "1943-02-05",
+      "month_day": "02-05",
+      "year": "1943",
+      "title": "The future HMCS Ettrick (K254) is launched",
+      "fact": "The future HMCS Ettrick (K254), a River-class frigate, is launched on 5 February 1943. Her builder was John Crown & Sons Ltd., Sunderland, UK.\n\nAs a Royal Navy ship she served with Canadian Escort Group C-1. The RCN took her over during a refit at Halifax. She subsequently served with mid-ocean Escort Group C-3 and with Escort Group 27 before being returned to the Royal Navy at Southampton.\n\nShe was commissioned at Halifax on 29 January 1944. Her Canadian service ended on 30 May 1945. The Royal Navy converted her into a combined-operations headquarters ship. She was laid up and eventually broken up at Grays, Essex, in 1953. DHH’s unit-level Atlantic dates include her Royal Navy service in 1943.\n\nEarned Battle Honours: {Atlantic 1943–45, Gulf of St. Lawrence 1944}.",
+      "category": "ship lifecycle",
+      "priority": "8",
+      "collections": [
+        "RCN"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "file": "01-Jan-RCN-Historical-Events.pdf",
+          "page": 4
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/ettrick.html"
+        },
+        {
+          "url": "https://uboat.net/allies/warships/ship/5692.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/atlantic.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/gulf-st-lawrence.html"
+        }
+      ],
+      "review_status": "v1.4.88 — River-class audit",
+      "research_notes": " | Consolidated VP-0262: Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material. | Reconciled the principal River-class history for K254.",
+      "source_status": "source documented",
+      "date_precision": "day",
+      "end_date": "1943-02-05",
+      "display_note": "On This Date",
+      "graphic": "ships-naval-service"
+    },
+    {
       "id": "VP-0008-015",
       "date": "1943-02-06",
       "month_day": "02-06",
@@ -15564,6 +15802,43 @@
       "end_date": "1943-03-04",
       "display_note": "On This Date",
       "graphic": "military-operations"
+    },
+    {
+      "id": "VP-0256",
+      "date": "1943-03-06",
+      "month_day": "03-06",
+      "year": "1943",
+      "title": "The future HMCS Wentworth (K331) is launched",
+      "fact": "The future HMCS Wentworth (K331), a River-class frigate, is launched on 6 March 1943. Her builder was Yarrows Ltd., Esquimalt, British Columbia.\n\nShe joined Escort Group C-4 and became its Senior Officer’s ship in August 1944. She served continuously on Atlantic convoy duty until a long refit at Shelburne in 1945.\n\nShe was commissioned at Victoria on 7 December 1943. She was paid off on 10 October 1945. She went into reserve at Halifax and was broken up at Sydney, Nova Scotia, in 1947.\n\nEarned Battle Honours: {Atlantic 1944–45}.",
+      "category": "ship lifecycle",
+      "priority": "8",
+      "collections": [
+        "RCN"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "file": "01-Jan-RCN-Historical-Events.pdf",
+          "page": 3
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/wentworth.html"
+        },
+        {
+          "url": "https://uboat.net/allies/warships/ship/162.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/atlantic.html"
+        }
+      ],
+      "review_status": "v1.4.88 — River-class audit",
+      "research_notes": "Secondary date extracted from primary entry; verify vessel and date.; September–November lifecycle entry standardized to the established format; narrative retained or expanded from the project’s existing source material. | Consolidated VP-0255: Calendar date corrected from 1944-01-23 using the RCN ship history.; Reformatted to the agreed commissioning-entry style using information already in the calendar. | Reconciled the principal River-class history for K331.",
+      "source_status": "source documented",
+      "date_precision": "day",
+      "end_date": "1943-03-06",
+      "display_note": "On This Date",
+      "graphic": "ships-naval-service"
     },
     {
       "id": "VP-0323",
@@ -16115,6 +16390,55 @@
       "graphic": "military-operations"
     },
     {
+      "id": "VP-0732",
+      "date": "1943-08-25",
+      "month_day": "08-25",
+      "year": "1943",
+      "title": "The future HMCS Saint John (K456) is launched",
+      "fact": "The future HMCS Saint John (K456), a River-class frigate, is launched on 25 August 1943. Her builder was Canadian Vickers Ltd., Montréal, Québec.\n\nShe joined Escort Group 9, supported Normandy and sank U-247 with Swansea in September 1944. She escorted Arctic convoys JW.62 and RA.62 and later sank U-309 in the Moray Firth.\n\nShe was commissioned at Montréal on 13 December 1943. She was paid off on 27 November 1945. She was sold for scrap at Sydney, Nova Scotia, in 1947.\n\nEarned Battle Honours: {Atlantic 1944, Arctic 1944, Normandy 1944, English Channel 1944, North Sea 1945}.",
+      "category": "ship lifecycle",
+      "priority": "8",
+      "collections": [
+        "RCN"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "file": "12-Dec-RCN-Historical-Events.pdf",
+          "page": 4
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/saint-john.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/north-sea.html"
+        },
+        {
+          "url": "https://uboat.net/allies/warships/ship/172.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/atlantic.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/arctic.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/normandy-1944.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/english-channel.html"
+        }
+      ],
+      "review_status": "v1.4.88 — River-class audit",
+      "research_notes": "Reformatted to the agreed commissioning-entry style using information already in the calendar. | Reconciled the principal River-class history for K456.",
+      "source_status": "source documented",
+      "date_precision": "day",
+      "end_date": "1943-08-25",
+      "display_note": "On This Date",
+      "graphic": "ships-naval-service"
+    },
+    {
       "id": "VP-0569",
       "date": "1943-08-30",
       "month_day": "08-30",
@@ -16246,6 +16570,52 @@
       "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1943-09-11",
+      "display_note": "On This Date",
+      "graphic": "ships-naval-service"
+    },
+    {
+      "id": "VP-A80-052",
+      "date": "1943-09-18",
+      "month_day": "09-18",
+      "year": "1943",
+      "title": "The future HMCS Toronto (K538) is launched",
+      "fact": "The future HMCS Toronto (K538), a River-class frigate, is launched on 18 September 1943. Her builder was Davie Shipbuilding and Repairing Co. Ltd. (Lauzon, Quebec, Canada).\n\nShe served with Escort Group 16 and Halifax Force, then trained personnel at HMCS Cornwallis. After her Prestonian conversion she recommissioned in November 1953.\n\nShe was commissioned at Lévis on 6 May 1944. She was paid off on 27 November 1945. She was recommissioned on 26 November 1953 as a Prestonian-class escort, pennant 319. She was finally paid off on 14 April 1956. Norway took her on loan in 1956 as Garm and acquired her outright in 1958. She later became the depot ship Valkyrien and was disposed of in the late 1970s.\n\nEarned Battle Honours: {Gulf of St. Lawrence 1944}.",
+      "category": "ship lifecycle",
+      "priority": "2",
+      "collections": [
+        "RCN"
+      ],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/official-military-history-lineages/lineages/list-commissioned-ships/toronto.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/toronto.html"
+        },
+        {
+          "url": "https://uboat.net/allies/warships/ship/177.html"
+        },
+        {
+          "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%20392/v392.pdf#page=400"
+        },
+        {
+          "url": "https://www.navypedia.org/ships/norway/no_es_draug.htm"
+        },
+        {
+          "url": "https://norskubaatforening.org/wp-content/uploads/2024/09/Marinens-beredskap-1960-1990.pdf#page=87"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/gulf-st-lawrence.html"
+        },
+        {
+          "url": "https://publications.gc.ca/collections/collection_2015/mdn-dnd/D12-21-19-1-eng.pdf#page=11"
+        }
+      ],
+      "review_status": "v1.4.88 — River-class audit",
+      "research_notes": "MCI-015; carried forward from Master Change Index v1.5 audit evidence. | Consolidated VP-A80-053: MCI-015; carried forward from Master Change Index v1.5 audit evidence. | Reconciled the principal River-class history for K538.",
+      "source_status": "official source recorded in research audit",
+      "date_precision": "day",
+      "end_date": "1943-09-18",
       "display_note": "On This Date",
       "graphic": "ships-naval-service"
     },
@@ -16563,6 +16933,55 @@
       "end_date": "1943-10-21",
       "display_note": "On This Date",
       "graphic": "military-operations"
+    },
+    {
+      "id": "VP-0624",
+      "date": "1943-10-25",
+      "month_day": "10-25",
+      "year": "1943",
+      "title": "HMCS Cape Breton (K350) is commissioned",
+      "fact": "HMCS Cape Breton (K350), a River-class frigate, is commissioned at Québec City on 25 October 1943.\n\nShe joined Escort Group 6 at Londonderry, returned from northern Russia with Arctic convoy RA.59 and was present on D-Day. After an extended Canadian refit she escorted HX.354 in May 1945 and continued to the Pacific coast. Her intended Pacific refit was cancelled after Japan surrendered.\n\nShe was paid off on 26 January 1946. Her hull was expended as a British Columbia breakwater in 1948, reportedly at Kelsey Bay. The repair ship Cape Breton (ARE 100) was a separate commission.\n\nEarned Battle Honours: {Atlantic 1944–45, Arctic 1944, Normandy 1944}.",
+      "category": "ship lifecycle",
+      "priority": "8",
+      "collections": [
+        "RCN"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "file": "10-Oct-RCN-Historical-Activities.pdf",
+          "page": 5
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/cape-breton.html"
+        },
+        {
+          "url": "https://uboat.net/allies/warships/ship/157.html"
+        },
+        {
+          "url": "https://www.bccarpentersunion.ca/Navy/HMCS_CAPE_BRETON_K350.htm"
+        },
+        {
+          "url": "https://navalandmilitarymuseum.org/archives/articles/ship-histories/hmcs-cape-breton/"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/atlantic.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/arctic.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/normandy-1944.html"
+        }
+      ],
+      "review_status": "v1.4.88 — River-class audit",
+      "research_notes": "September–November lifecycle entry standardized to the established format; narrative retained or expanded from the project’s existing source material. | Reconciled the principal River-class history for K350.",
+      "source_status": "source-derived; review required",
+      "date_precision": "day",
+      "end_date": "1943-10-25",
+      "display_note": "On This Date",
+      "graphic": "ships-naval-service"
     },
     {
       "id": "VP-A80-059",
@@ -17046,55 +17465,6 @@
       "graphic": "maritime-heritage"
     },
     {
-      "id": "VP-0732",
-      "date": "1943-08-25",
-      "month_day": "08-25",
-      "year": "1943",
-      "title": "The future HMCS Saint John (K456) is launched",
-      "fact": "The future HMCS Saint John (K456), a River-class frigate, is launched on 25 August 1943. Her builder was Canadian Vickers Ltd., Montréal, Québec.\n\nShe joined Escort Group 9, supported Normandy and sank U-247 with Swansea in September 1944. She escorted Arctic convoys JW.62 and RA.62 and later sank U-309 in the Moray Firth.\n\nShe was commissioned at Montréal on 13 December 1943. She was paid off on 27 November 1945. She was sold for scrap at Sydney, Nova Scotia, in 1947.\n\nEarned Battle Honours: {Atlantic 1944, Arctic 1944, Normandy 1944, English Channel 1944, North Sea 1945}.",
-      "category": "ship lifecycle",
-      "priority": "8",
-      "collections": [
-        "RCN"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "file": "12-Dec-RCN-Historical-Events.pdf",
-          "page": 4
-        },
-        {
-          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/saint-john.html"
-        },
-        {
-          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/north-sea.html"
-        },
-        {
-          "url": "https://uboat.net/allies/warships/ship/172.html"
-        },
-        {
-          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/atlantic.html"
-        },
-        {
-          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/arctic.html"
-        },
-        {
-          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/normandy-1944.html"
-        },
-        {
-          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/english-channel.html"
-        }
-      ],
-      "review_status": "v1.4.88 — River-class audit",
-      "research_notes": "Reformatted to the agreed commissioning-entry style using information already in the calendar. | Reconciled the principal River-class history for K456.",
-      "source_status": "source documented",
-      "date_precision": "day",
-      "end_date": "1943-08-25",
-      "display_note": "On This Date",
-      "graphic": "ships-naval-service"
-    },
-    {
       "id": "VP-U69-045",
       "date": "1943-12-14",
       "month_day": "12-14",
@@ -17304,6 +17674,35 @@
       "graphic": "military-operations"
     },
     {
+      "id": "VP-A93-002",
+      "date": "1944-01-02",
+      "month_day": "01-02",
+      "year": "1944",
+      "title": "Canadian Airmen Lost in Operations and Training",
+      "fact": "A Lancaster of No. 405 Squadron, RCAF, fails to return from a bombing mission against Berlin. The squadron served with the Pathfinder Force, whose crews located and marked targets for Bomber Command.\n\nCanadian airmen also lost their lives when a Wellington of No. 82 Operational Training Unit crashed in Yorkshire. The incidents illustrate the dangers faced by aircrew in both operations and wartime training.",
+      "category": "operations",
+      "priority": "2",
+      "collections": [
+        "RCAF",
+        "Canadian military history"
+      ],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/maple-leaf/rcaf/migration/2016/air-force-family-remembers-fallen-uncle.html"
+        },
+        {
+          "url": "https://www.warhistoryonline.com/war-articles/yorkshire-county-adopts-six-deceased-canadian-servicemen-sons.html"
+        }
+      ],
+      "review_status": "v1.4.93 editorial addition",
+      "research_notes": "",
+      "source_status": "editorial research carried forward; independent source recheck pending",
+      "date_precision": "day",
+      "end_date": "1944-01-02",
+      "display_note": "On This Date",
+      "graphic": "military-operations"
+    },
+    {
       "id": "VP-0002",
       "date": "1944-01-04",
       "month_day": "01-04",
@@ -17495,46 +17894,6 @@
       "display_note": "On This Date",
       "graphic": "personnel-remembrance",
       "related_records": []
-    },
-    {
-      "id": "VP-0261",
-      "date": "1943-02-05",
-      "month_day": "02-05",
-      "year": "1943",
-      "title": "The future HMCS Ettrick (K254) is launched",
-      "fact": "The future HMCS Ettrick (K254), a River-class frigate, is launched on 5 February 1943. Her builder was John Crown & Sons Ltd., Sunderland, UK.\n\nAs a Royal Navy ship she served with Canadian Escort Group C-1. The RCN took her over during a refit at Halifax. She subsequently served with mid-ocean Escort Group C-3 and with Escort Group 27 before being returned to the Royal Navy at Southampton.\n\nShe was commissioned at Halifax on 29 January 1944. Her Canadian service ended on 30 May 1945. The Royal Navy converted her into a combined-operations headquarters ship. She was laid up and eventually broken up at Grays, Essex, in 1953. DHH’s unit-level Atlantic dates include her Royal Navy service in 1943.\n\nEarned Battle Honours: {Atlantic 1943–45, Gulf of St. Lawrence 1944}.",
-      "category": "ship lifecycle",
-      "priority": "8",
-      "collections": [
-        "RCN"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "file": "01-Jan-RCN-Historical-Events.pdf",
-          "page": 4
-        },
-        {
-          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/ettrick.html"
-        },
-        {
-          "url": "https://uboat.net/allies/warships/ship/5692.html"
-        },
-        {
-          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/atlantic.html"
-        },
-        {
-          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/gulf-st-lawrence.html"
-        }
-      ],
-      "review_status": "v1.4.88 — River-class audit",
-      "research_notes": " | Consolidated VP-0262: Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material. | Reconciled the principal River-class history for K254.",
-      "source_status": "source documented",
-      "date_precision": "day",
-      "end_date": "1943-02-05",
-      "display_note": "On This Date",
-      "graphic": "ships-naval-service"
     },
     {
       "id": "VP-0275",
@@ -18163,6 +18522,49 @@
       "graphic": "ships-naval-service"
     },
     {
+      "id": "VP-0528",
+      "date": "1944-03-28",
+      "month_day": "03-28",
+      "year": "1944",
+      "title": "The future HMCS Hallowell (K666) is launched",
+      "fact": "The future HMCS Hallowell (K666), a River-class frigate, is launched on 28 March 1944. Her builder was Canadian Vickers Ltd., Montréal, Quebec.\n\nShe became Senior Officer’s ship of Escort Group C-1 and escorted Atlantic convoys, beginning with HX.322. She carried troops from Newfoundland after the European war.\n\nShe was commissioned at Montréal on 8 August 1944. She was paid off on 7 November 1945. After commercial service as Sharon she served as Misnak in the Israeli Navy and as Gajabahu in the Sri Lankan Navy. She was discarded in 1978.\n\nEarned Battle Honours: {Atlantic 1944–45}.",
+      "category": "ship lifecycle",
+      "priority": "8",
+      "collections": [
+        "RCN"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "file": "08-Aug-RCN-Historical-Events.pdf",
+          "page": 3
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/hallowell.html"
+        },
+        {
+          "url": "https://uboat.net/allies/warships/ship/198.html"
+        },
+        {
+          "url": "https://www.seaforces.org/marint/Israeli-Navy/ships.htm"
+        },
+        {
+          "url": "https://seapower.navy.gov.au/sites/default/files/2023-02/PIAMA02_0.pdf#page=217"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/atlantic.html"
+        }
+      ],
+      "review_status": "v1.4.88 — River-class audit",
+      "research_notes": "Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material. | Reconciled the principal River-class history for K666.",
+      "source_status": "source-derived; review required",
+      "date_precision": "day",
+      "end_date": "1944-03-28",
+      "display_note": "On This Date",
+      "graphic": "ships-naval-service"
+    },
+    {
       "id": "VP-U61-004",
       "date": "1944-03-30",
       "month_day": "03-30",
@@ -18419,6 +18821,57 @@
       "graphic": "ships-naval-service"
     },
     {
+      "id": "VP-0636",
+      "date": "1944-04-28",
+      "month_day": "04-28",
+      "year": "1944",
+      "title": "The future HMCS Buckingham (K685) is launched",
+      "fact": "The future HMCS Buckingham (K685), a River-class frigate, is launched on 28 April 1944. Her builder was Davie Shipbuilding and Repairing Co. Ltd., Lauzon, Quebec.\n\nShe served with Escort Group 28 out of Halifax and escorted the surrendered U-889 into Shelburne in May 1945. Rebuilt as a Prestonian-class escort, she returned to service for training in 1954. A temporary flight deck allowed her to conduct helicopter trials in late 1956 that informed the RCN’s destroyer helicopter programme.\n\nShe was commissioned at Québec City on 2 November 1944. She was paid off on 16 November 1945. She was recommissioned on 25 June 1954 as a Prestonian-class escort, pennant 314. She was finally paid off on 23 March 1965. She was broken up at La Spezia in 1966.\n\nEarned Battle Honours: {Atlantic 1945}.",
+      "category": "ship lifecycle",
+      "priority": "8",
+      "collections": [
+        "RCN"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "file": "11-Nov-RCN-Historical-Events.pdf",
+          "page": 1
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/buckingham.html"
+        },
+        {
+          "url": "https://uboat.net/allies/warships/ship/205.html"
+        },
+        {
+          "url": "https://www.forposterityssake.ca/Navy/HMCS_BUCKINGHAM_K685_314.htm"
+        },
+        {
+          "url": "https://navalandmilitarymuseum.org/wp-content/uploads/2021/08/CFB-Esquimalt-Museum-Crowsnest-Volume06-Number-10-Aug-1954.pdf#page=4"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/atlantic.html"
+        },
+        {
+          "url": "https://publications.gc.ca/collections/collection_2015/mdn-dnd/D12-21-19-1-eng.pdf#page=11"
+        }
+      ],
+      "review_status": "v1.4.88 — River-class audit",
+      "research_notes": "September–November lifecycle entry standardized to the established format; narrative retained or expanded from the project’s existing source material. | Reconciled the principal River-class history for K685.",
+      "source_status": "source-derived; review required",
+      "date_precision": "day",
+      "end_date": "1944-04-28",
+      "display_note": "On This Date",
+      "graphic": "ships-naval-service",
+      "related_records": [
+        "VP-A88-006",
+        "VP-0673",
+        "VP-A88-008"
+      ]
+    },
+    {
       "id": "VP-0022-002",
       "date": "1944-04-29",
       "month_day": "04-29",
@@ -18564,52 +19017,6 @@
         "VP-0022-002",
         "VP-0022-029"
       ]
-    },
-    {
-      "id": "VP-A80-052",
-      "date": "1943-09-18",
-      "month_day": "09-18",
-      "year": "1943",
-      "title": "The future HMCS Toronto (K538) is launched",
-      "fact": "The future HMCS Toronto (K538), a River-class frigate, is launched on 18 September 1943. Her builder was Davie Shipbuilding and Repairing Co. Ltd. (Lauzon, Quebec, Canada).\n\nShe served with Escort Group 16 and Halifax Force, then trained personnel at HMCS Cornwallis. After her Prestonian conversion she recommissioned in November 1953.\n\nShe was commissioned at Lévis on 6 May 1944. She was paid off on 27 November 1945. She was recommissioned on 26 November 1953 as a Prestonian-class escort, pennant 319. She was finally paid off on 14 April 1956. Norway took her on loan in 1956 as Garm and acquired her outright in 1958. She later became the depot ship Valkyrien and was disposed of in the late 1970s.\n\nEarned Battle Honours: {Gulf of St. Lawrence 1944}.",
-      "category": "ship lifecycle",
-      "priority": "2",
-      "collections": [
-        "RCN"
-      ],
-      "sources": [
-        {
-          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/official-military-history-lineages/lineages/list-commissioned-ships/toronto.html"
-        },
-        {
-          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/toronto.html"
-        },
-        {
-          "url": "https://uboat.net/allies/warships/ship/177.html"
-        },
-        {
-          "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%20392/v392.pdf#page=400"
-        },
-        {
-          "url": "https://www.navypedia.org/ships/norway/no_es_draug.htm"
-        },
-        {
-          "url": "https://norskubaatforening.org/wp-content/uploads/2024/09/Marinens-beredskap-1960-1990.pdf#page=87"
-        },
-        {
-          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/gulf-st-lawrence.html"
-        },
-        {
-          "url": "https://publications.gc.ca/collections/collection_2015/mdn-dnd/D12-21-19-1-eng.pdf#page=11"
-        }
-      ],
-      "review_status": "v1.4.88 — River-class audit",
-      "research_notes": "MCI-015; carried forward from Master Change Index v1.5 audit evidence. | Consolidated VP-A80-053: MCI-015; carried forward from Master Change Index v1.5 audit evidence. | Reconciled the principal River-class history for K538.",
-      "source_status": "official source recorded in research audit",
-      "date_precision": "day",
-      "end_date": "1943-09-18",
-      "display_note": "On This Date",
-      "graphic": "ships-naval-service"
     },
     {
       "id": "VP-0025",
@@ -19335,6 +19742,46 @@
       ]
     },
     {
+      "id": "VP-0730",
+      "date": "1944-06-10",
+      "month_day": "06-10",
+      "year": "1944",
+      "title": "The future HMCS Lauzon (K671) is launched",
+      "fact": "The future HMCS Lauzon (K671), a River-class frigate, is launched on 10 June 1944. Her builder was George T. Davie & Sons Ltd., Lauzon, Quebec.\n\nWith Escort Group C-6 she served as a mid-ocean escort and after the European war carried troops between St. John’s and Québec City. Reacquired in 1951 and converted to a Prestonian-class escort, she returned to commission for Atlantic training.\n\nShe was commissioned at Québec City on 30 August 1944. She was paid off on 7 November 1945. She was recommissioned on 12 December 1953 as a Prestonian-class escort, pennant 322. She was finally paid off on 24 May 1963. She was sold in 1964, reportedly for scrap.\n\nEarned Battle Honours: {Atlantic 1944–45}.",
+      "category": "ship lifecycle",
+      "priority": "8",
+      "collections": [
+        "RCN"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "file": "12-Dec-RCN-Historical-Events.pdf",
+          "page": 4
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/lauzon.html"
+        },
+        {
+          "url": "https://uboat.net/allies/warships/ship/208.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/atlantic.html"
+        },
+        {
+          "url": "https://publications.gc.ca/collections/collection_2015/mdn-dnd/D12-21-19-1-eng.pdf#page=11"
+        }
+      ],
+      "review_status": "v1.4.88 — River-class audit",
+      "research_notes": "Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material. | Reconciled the principal River-class history for K671.",
+      "source_status": "source-derived; review required",
+      "date_precision": "day",
+      "end_date": "1944-06-10",
+      "display_note": "On This Date",
+      "graphic": "ships-naval-service"
+    },
+    {
       "id": "VP-U61-001",
       "date": "1944-06-10",
       "month_day": "06-10",
@@ -19881,6 +20328,77 @@
       "related_records": []
     },
     {
+      "id": "VP-A88-003",
+      "date": "1944-07-20",
+      "year": "1944",
+      "month_day": "07-20",
+      "title": "HMCS Matane (K444) is damaged by a glider bomb off Brest",
+      "fact": "A German glider bomb badly damages HMCS Matane off Brest. HMCS Meon takes her in tow for Plymouth, and HMCS Stormont helps bring the damaged frigate to safety.\n\nMatane had led Escort Group 9 off Normandy and had taken part in the D-Day operation. Repairs at Dunstaffnage took more than eight months. She returned to operations in May 1945.",
+      "category": "naval operations",
+      "priority": "8",
+      "collections": [
+        "RCN"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.blatherwick.net/documents/Royal%20Canadian%20Navy%20Citations/B%20-%20RCN%20-%20WW2.pdf#page=62"
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/matane.html"
+        },
+        {
+          "url": "https://uboat.net/allies/warships/ship/165.html"
+        },
+        {
+          "url": "https://www.navalassoc.ca/nac-news-edition-k521/"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/atlantic.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/arctic.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/normandy-1944.html"
+        },
+        {
+          "url": "https://uboat.net/allies/warships/ship/5693.html"
+        },
+        {
+          "url": "https://forposterityssake.ca/Navy/HMCS_MEON_K269.htm"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/maple-leaf/rcaf/2019/06/d-day-canada-s-three-services-on-operation-overlord.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/gulf-st-lawrence.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/english-channel.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/stormont.html"
+        },
+        {
+          "url": "https://uboat.net/allies/warships/ship/169.html"
+        }
+      ],
+      "source_status": "source documented",
+      "date_precision": "day",
+      "end_date": "1944-07-20",
+      "display_note": "On This Date",
+      "graphic": "military-operations",
+      "review_status": "v1.4.88 — River-class audit",
+      "research_notes": "Added the verified operation anniversary.",
+      "related_records": [
+        "VP-0619",
+        "VP-0277",
+        "VP-0690"
+      ]
+    },
+    {
       "id": "VP-0484",
       "date": "1944-07-21",
       "month_day": "07-21",
@@ -20109,49 +20627,6 @@
       "end_date": "1944-08-06",
       "display_note": "On This Date",
       "graphic": "military-operations"
-    },
-    {
-      "id": "VP-0528",
-      "date": "1944-03-28",
-      "month_day": "03-28",
-      "year": "1944",
-      "title": "The future HMCS Hallowell (K666) is launched",
-      "fact": "The future HMCS Hallowell (K666), a River-class frigate, is launched on 28 March 1944. Her builder was Canadian Vickers Ltd., Montréal, Quebec.\n\nShe became Senior Officer’s ship of Escort Group C-1 and escorted Atlantic convoys, beginning with HX.322. She carried troops from Newfoundland after the European war.\n\nShe was commissioned at Montréal on 8 August 1944. She was paid off on 7 November 1945. After commercial service as Sharon she served as Misnak in the Israeli Navy and as Gajabahu in the Sri Lankan Navy. She was discarded in 1978.\n\nEarned Battle Honours: {Atlantic 1944–45}.",
-      "category": "ship lifecycle",
-      "priority": "8",
-      "collections": [
-        "RCN"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "file": "08-Aug-RCN-Historical-Events.pdf",
-          "page": 3
-        },
-        {
-          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/hallowell.html"
-        },
-        {
-          "url": "https://uboat.net/allies/warships/ship/198.html"
-        },
-        {
-          "url": "https://www.seaforces.org/marint/Israeli-Navy/ships.htm"
-        },
-        {
-          "url": "https://seapower.navy.gov.au/sites/default/files/2023-02/PIAMA02_0.pdf#page=217"
-        },
-        {
-          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/atlantic.html"
-        }
-      ],
-      "review_status": "v1.4.88 — River-class audit",
-      "research_notes": "Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material. | Reconciled the principal River-class history for K666.",
-      "source_status": "source-derived; review required",
-      "date_precision": "day",
-      "end_date": "1944-03-28",
-      "display_note": "On This Date",
-      "graphic": "ships-naval-service"
     },
     {
       "id": "VP-0530",
@@ -21545,55 +22020,6 @@
       ]
     },
     {
-      "id": "VP-0624",
-      "date": "1943-10-25",
-      "month_day": "10-25",
-      "year": "1943",
-      "title": "HMCS Cape Breton (K350) is commissioned",
-      "fact": "HMCS Cape Breton (K350), a River-class frigate, is commissioned at Québec City on 25 October 1943.\n\nShe joined Escort Group 6 at Londonderry, returned from northern Russia with Arctic convoy RA.59 and was present on D-Day. After an extended Canadian refit she escorted HX.354 in May 1945 and continued to the Pacific coast. Her intended Pacific refit was cancelled after Japan surrendered.\n\nShe was paid off on 26 January 1946. Her hull was expended as a British Columbia breakwater in 1948, reportedly at Kelsey Bay. The repair ship Cape Breton (ARE 100) was a separate commission.\n\nEarned Battle Honours: {Atlantic 1944–45, Arctic 1944, Normandy 1944}.",
-      "category": "ship lifecycle",
-      "priority": "8",
-      "collections": [
-        "RCN"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "file": "10-Oct-RCN-Historical-Activities.pdf",
-          "page": 5
-        },
-        {
-          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/cape-breton.html"
-        },
-        {
-          "url": "https://uboat.net/allies/warships/ship/157.html"
-        },
-        {
-          "url": "https://www.bccarpentersunion.ca/Navy/HMCS_CAPE_BRETON_K350.htm"
-        },
-        {
-          "url": "https://navalandmilitarymuseum.org/archives/articles/ship-histories/hmcs-cape-breton/"
-        },
-        {
-          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/atlantic.html"
-        },
-        {
-          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/arctic.html"
-        },
-        {
-          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/normandy-1944.html"
-        }
-      ],
-      "review_status": "v1.4.88 — River-class audit",
-      "research_notes": "September–November lifecycle entry standardized to the established format; narrative retained or expanded from the project’s existing source material. | Reconciled the principal River-class history for K350.",
-      "source_status": "source-derived; review required",
-      "date_precision": "day",
-      "end_date": "1943-10-25",
-      "display_note": "On This Date",
-      "graphic": "ships-naval-service"
-    },
-    {
       "id": "VP-0626",
       "date": "1944-10-27",
       "month_day": "10-27",
@@ -21701,57 +22127,6 @@
       "end_date": "1944-10-31",
       "display_note": "On This Date",
       "graphic": "military-operations"
-    },
-    {
-      "id": "VP-0636",
-      "date": "1944-04-28",
-      "month_day": "04-28",
-      "year": "1944",
-      "title": "The future HMCS Buckingham (K685) is launched",
-      "fact": "The future HMCS Buckingham (K685), a River-class frigate, is launched on 28 April 1944. Her builder was Davie Shipbuilding and Repairing Co. Ltd., Lauzon, Quebec.\n\nShe served with Escort Group 28 out of Halifax and escorted the surrendered U-889 into Shelburne in May 1945. Rebuilt as a Prestonian-class escort, she returned to service for training in 1954. A temporary flight deck allowed her to conduct helicopter trials in late 1956 that informed the RCN’s destroyer helicopter programme.\n\nShe was commissioned at Québec City on 2 November 1944. She was paid off on 16 November 1945. She was recommissioned on 25 June 1954 as a Prestonian-class escort, pennant 314. She was finally paid off on 23 March 1965. She was broken up at La Spezia in 1966.\n\nEarned Battle Honours: {Atlantic 1945}.",
-      "category": "ship lifecycle",
-      "priority": "8",
-      "collections": [
-        "RCN"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "file": "11-Nov-RCN-Historical-Events.pdf",
-          "page": 1
-        },
-        {
-          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/buckingham.html"
-        },
-        {
-          "url": "https://uboat.net/allies/warships/ship/205.html"
-        },
-        {
-          "url": "https://www.forposterityssake.ca/Navy/HMCS_BUCKINGHAM_K685_314.htm"
-        },
-        {
-          "url": "https://navalandmilitarymuseum.org/wp-content/uploads/2021/08/CFB-Esquimalt-Museum-Crowsnest-Volume06-Number-10-Aug-1954.pdf#page=4"
-        },
-        {
-          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/atlantic.html"
-        },
-        {
-          "url": "https://publications.gc.ca/collections/collection_2015/mdn-dnd/D12-21-19-1-eng.pdf#page=11"
-        }
-      ],
-      "review_status": "v1.4.88 — River-class audit",
-      "research_notes": "September–November lifecycle entry standardized to the established format; narrative retained or expanded from the project’s existing source material. | Reconciled the principal River-class history for K685.",
-      "source_status": "source-derived; review required",
-      "date_precision": "day",
-      "end_date": "1944-04-28",
-      "display_note": "On This Date",
-      "graphic": "ships-naval-service",
-      "related_records": [
-        "VP-A88-006",
-        "VP-0673",
-        "VP-A88-008"
-      ]
     },
     {
       "id": "VP-0068",
@@ -23141,6 +23516,48 @@
       "graphic": "military-operations"
     },
     {
+      "id": "VP-A88-004",
+      "date": "1945-04-11",
+      "year": "1945",
+      "month_day": "04-11",
+      "title": "A premature explosion kills six aboard HMCS Strathadam (K682)",
+      "fact": "A Hedgehog projectile explodes prematurely aboard HMCS Strathadam as she prepares to attack a suspected submarine. Six crew members die, including Leading Stores Assistant Alfred George Shimmin of Winnipeg.\n\nStrathadam was serving with Escort Group 25 in British waters. In March the frigate had shared in the destruction of U-1302 with La Hulloise and Thetford Mines.",
+      "category": "naval operations",
+      "priority": "8",
+      "collections": [
+        "RCN"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.forposterityssake.ca/RCN-DOCS/RCND1005-SHIMMIN_Alfred_V45064_RCNVR.pdf#page=19"
+        },
+        {
+          "url": "https://www.canada.ca/content/canadasite/en/navy/services/history/ships-histories/strathadam"
+        },
+        {
+          "url": "https://uboat.net/allies/warships/ship/197.html"
+        },
+        {
+          "url": "https://www.seaforces.org/marint/Israeli-Navy/ships.htm"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/atlantic.html"
+        }
+      ],
+      "source_status": "source documented",
+      "date_precision": "day",
+      "end_date": "1945-04-11",
+      "display_note": "On This Date",
+      "graphic": "military-operations",
+      "review_status": "v1.4.88 — River-class audit",
+      "research_notes": "Added the verified operation anniversary.",
+      "related_records": [
+        "VP-0145"
+      ]
+    },
+    {
       "id": "VP-U23-004",
       "date": "1945-04-11",
       "month_day": "04-11",
@@ -23607,6 +24024,137 @@
       "end_date": "1945-05-08",
       "display_note": "On This Date",
       "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-A88-005",
+      "date": "1945-05-12",
+      "year": "1945",
+      "month_day": "05-12",
+      "title": "HMCS Victoriaville and HMCS Thorlock receive the surrender of U-190",
+      "fact": "HMCS Victoriaville (K684) and HMCS Thorlock (K394), both escorting convoy ON.300, formally receive the surrender of German submarine U-190. A Canadian boarding party takes control and the ships escort the submarine to Bay Bulls, Newfoundland.\n\nThe surrender followed initial contact late on 11 May. U-190 had sunk HMCS Esquimalt off Halifax in April and later served under the Canadian flag.",
+      "category": "naval operations",
+      "priority": "8",
+      "collections": [
+        "RCN"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.uboatarchive.net/U-190A/U-190INT.htm"
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/thorlock.html"
+        },
+        {
+          "url": "https://www.hmcsojibwamuseum.ca/short-history-cdn-subs.html"
+        },
+        {
+          "url": "https://www.warmuseum.ca/cwm/exhibitions/navy/print_description-e.aspx%40source%3Dexplore%26section%3D2-E-2-g%26h_number%3D4-A-1-u%26img_file%3De-20030014-094.html"
+        },
+        {
+          "url": "https://www.canada.ca/content/canadasite/en/navy/services/history/ships-histories/victoriaville"
+        },
+        {
+          "url": "https://uboat.net/allies/warships/ship/210.html"
+        },
+        {
+          "url": "https://forposterityssake.ca/Navy/HMCS_VICTORIAVILLE_K684_320.htm"
+        },
+        {
+          "url": "https://mail.forposterityssake.ca/Navy/HMCS_GRANDBY-FDUA.htm"
+        },
+        {
+          "url": "https://nauticapedia.ca/vessel.php?id=18858"
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/granby.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/official-military-history-lineages/lineages/extant-commissioned-ships.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/atlantic.html"
+        },
+        {
+          "url": "https://publications.gc.ca/collections/collection_2015/mdn-dnd/D12-21-19-1-eng.pdf#page=11"
+        }
+      ],
+      "source_status": "source documented",
+      "date_precision": "day",
+      "end_date": "1945-05-12",
+      "display_note": "On This Date",
+      "graphic": "military-operations",
+      "review_status": "v1.4.88 — River-class audit",
+      "research_notes": "Added the verified operation anniversary.",
+      "related_records": [
+        "VP-0658",
+        "VP-1134",
+        "VP-0368",
+        "VP-A88-006"
+      ]
+    },
+    {
+      "id": "VP-A88-006",
+      "date": "1945-05-13",
+      "year": "1945",
+      "month_day": "05-13",
+      "title": "HMCS Buckingham and HMCS Inch Arran escort U-889 to surrender",
+      "fact": "HMCS Buckingham (K685) and HMCS Inch Arran (K667) bring German submarine U-889 to the approaches to Shelburne, Nova Scotia. A Canadian boarding party takes formal possession and raises the White Ensign.\n\nAn RCAF aircraft had spotted U-889 flying a black surrender flag on 10 May. The frigates relieved the corvettes Dunvegan and Rockcliffe the next day. Rough weather delayed boarding until the submarine reached Shelburne.",
+      "category": "naval operations",
+      "priority": "8",
+      "collections": [
+        "RCN"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://navalmarinearchive.com/collections/pdf_argo/argo_35_4.pdf#page=8"
+        },
+        {
+          "url": "https://www.uboatarchive.net/U-889A/U-889.htm"
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/buckingham.html"
+        },
+        {
+          "url": "https://uboat.net/allies/warships/ship/205.html"
+        },
+        {
+          "url": "https://www.forposterityssake.ca/Navy/HMCS_BUCKINGHAM_K685_314.htm"
+        },
+        {
+          "url": "https://navalandmilitarymuseum.org/wp-content/uploads/2021/08/CFB-Esquimalt-Museum-Crowsnest-Volume06-Number-10-Aug-1954.pdf#page=4"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/atlantic.html"
+        },
+        {
+          "url": "https://publications.gc.ca/collections/collection_2015/mdn-dnd/D12-21-19-1-eng.pdf#page=11"
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/inch-arran.html"
+        },
+        {
+          "url": "https://uboat.net/allies/warships/ship/155.html"
+        },
+        {
+          "url": "https://navalandmilitarymuseum.org/archives/articles/hmcs-inch-arran/"
+        }
+      ],
+      "source_status": "source documented",
+      "date_precision": "day",
+      "end_date": "1945-05-13",
+      "display_note": "On This Date",
+      "graphic": "military-operations",
+      "review_status": "v1.4.88 — River-class audit",
+      "research_notes": "Added the verified operation anniversary.",
+      "related_records": [
+        "VP-0636",
+        "VP-0673",
+        "VP-A88-005"
+      ]
     },
     {
       "id": "VP-U23-031",
@@ -26733,43 +27281,6 @@
       "graphic": "ships-naval-service"
     },
     {
-      "id": "VP-0256",
-      "date": "1943-03-06",
-      "month_day": "03-06",
-      "year": "1943",
-      "title": "The future HMCS Wentworth (K331) is launched",
-      "fact": "The future HMCS Wentworth (K331), a River-class frigate, is launched on 6 March 1943. Her builder was Yarrows Ltd., Esquimalt, British Columbia.\n\nShe joined Escort Group C-4 and became its Senior Officer’s ship in August 1944. She served continuously on Atlantic convoy duty until a long refit at Shelburne in 1945.\n\nShe was commissioned at Victoria on 7 December 1943. She was paid off on 10 October 1945. She went into reserve at Halifax and was broken up at Sydney, Nova Scotia, in 1947.\n\nEarned Battle Honours: {Atlantic 1944–45}.",
-      "category": "ship lifecycle",
-      "priority": "8",
-      "collections": [
-        "RCN"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "file": "01-Jan-RCN-Historical-Events.pdf",
-          "page": 3
-        },
-        {
-          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/wentworth.html"
-        },
-        {
-          "url": "https://uboat.net/allies/warships/ship/162.html"
-        },
-        {
-          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/atlantic.html"
-        }
-      ],
-      "review_status": "v1.4.88 — River-class audit",
-      "research_notes": "Secondary date extracted from primary entry; verify vessel and date.; September–November lifecycle entry standardized to the established format; narrative retained or expanded from the project’s existing source material. | Consolidated VP-0255: Calendar date corrected from 1944-01-23 using the RCN ship history.; Reformatted to the agreed commissioning-entry style using information already in the calendar. | Reconciled the principal River-class history for K331.",
-      "source_status": "source documented",
-      "date_precision": "day",
-      "end_date": "1943-03-06",
-      "display_note": "On This Date",
-      "graphic": "ships-naval-service"
-    },
-    {
       "id": "VP-0972",
       "date": "1945-10-13",
       "month_day": "10-13",
@@ -26976,6 +27487,49 @@
       "graphic": "ships-naval-service"
     },
     {
+      "id": "VP-0469",
+      "date": "1945-10-24",
+      "month_day": "10-24",
+      "year": "1945",
+      "title": "HMCS Lanark (K669) is paid off",
+      "fact": "HMCS Lanark (K669) is paid off on 24 October 1945. She was first commissioned on 6 July 1944.\n\nShe served with Escort Group C-7, often as Senior Officer’s ship, on Atlantic convoys. She later returned to naval service as pennant 321.\n\nEarned Battle Honours: {Atlantic 1944–45}.",
+      "category": "ship lifecycle",
+      "priority": "8",
+      "collections": [
+        "RCN"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "file": "07-July-RCN-Historical-Events.pdf",
+          "page": 2
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/lanark.html"
+        },
+        {
+          "url": "https://uboat.net/allies/warships/ship/193.html"
+        },
+        {
+          "url": "https://www.forposterityssake.ca/Navy/HMCS_LANARK_K669_321.htm"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/atlantic.html"
+        },
+        {
+          "url": "https://publications.gc.ca/collections/collection_2015/mdn-dnd/D12-21-19-1-eng.pdf#page=11"
+        }
+      ],
+      "review_status": "v1.4.88 — River-class audit",
+      "research_notes": "Secondary date extracted from primary entry; verify vessel and date.; September–November lifecycle entry standardized to the established format; narrative retained or expanded from the project’s existing source material. | Reconciled the retained independent or date-preserving lifecycle record for K669.",
+      "source_status": "source-derived; review required",
+      "date_precision": "day",
+      "end_date": "1945-10-24",
+      "display_note": "On This Date",
+      "graphic": "ships-naval-service"
+    },
+    {
       "id": "VP-0364",
       "date": "1945-10-26",
       "month_day": "10-26",
@@ -27114,6 +27668,54 @@
       "end_date": "1945-11-06",
       "display_note": "On This Date",
       "graphic": "ships-naval-service"
+    },
+    {
+      "id": "VP-A88-001",
+      "date": "1945-11-07",
+      "year": "1945",
+      "month_day": "11-07",
+      "title": "HMCS Port Colborne (K326) is paid off",
+      "fact": "HMCS Port Colborne (K326), a River-class frigate, is paid off on 7 November 1945.\n\nShe served with Escort Group 9, supported the Normandy landings and escorted Arctic convoys JW.62 and RA.62. She returned to Canada in February 1945 and underwent a long refit at Liverpool, Nova Scotia.\n\nShe was commissioned at Victoria on 15 November 1943. She was broken up at Sydney, Nova Scotia, in 1947.\n\nEarned Battle Honours: {Atlantic 1944–45, Arctic 1944, Normandy 1944, English Channel 1944, North Sea 1945}.",
+      "category": "ship lifecycle",
+      "priority": "8",
+      "collections": [
+        "RCN"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/port-colborne.html"
+        },
+        {
+          "url": "https://uboat.net/allies/warships/ship/163.html"
+        },
+        {
+          "url": "https://www.bccarpentersunion.ca/Navy/HMCS_PORT_COLBORNE_K326.htm"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/atlantic.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/arctic.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/normandy-1944.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/english-channel.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/north-sea.html"
+        }
+      ],
+      "source_status": "source documented",
+      "date_precision": "day",
+      "end_date": "1945-11-07",
+      "display_note": "On This Date",
+      "graphic": "ships-naval-service",
+      "review_status": "v1.4.88 — River-class audit",
+      "research_notes": "Reconciled the principal River-class history for K326."
     },
     {
       "id": "VP-0162",
@@ -27734,49 +28336,6 @@
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1945-11-28",
-      "display_note": "On This Date",
-      "graphic": "ships-naval-service"
-    },
-    {
-      "id": "VP-0469",
-      "date": "1945-10-24",
-      "month_day": "10-24",
-      "year": "1945",
-      "title": "HMCS Lanark (K669) is paid off",
-      "fact": "HMCS Lanark (K669) is paid off on 24 October 1945. She was first commissioned on 6 July 1944.\n\nShe served with Escort Group C-7, often as Senior Officer’s ship, on Atlantic convoys. She later returned to naval service as pennant 321.\n\nEarned Battle Honours: {Atlantic 1944–45}.",
-      "category": "ship lifecycle",
-      "priority": "8",
-      "collections": [
-        "RCN"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "file": "07-July-RCN-Historical-Events.pdf",
-          "page": 2
-        },
-        {
-          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/lanark.html"
-        },
-        {
-          "url": "https://uboat.net/allies/warships/ship/193.html"
-        },
-        {
-          "url": "https://www.forposterityssake.ca/Navy/HMCS_LANARK_K669_321.htm"
-        },
-        {
-          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/atlantic.html"
-        },
-        {
-          "url": "https://publications.gc.ca/collections/collection_2015/mdn-dnd/D12-21-19-1-eng.pdf#page=11"
-        }
-      ],
-      "review_status": "v1.4.88 — River-class audit",
-      "research_notes": "Secondary date extracted from primary entry; verify vessel and date.; September–November lifecycle entry standardized to the established format; narrative retained or expanded from the project’s existing source material. | Reconciled the retained independent or date-preserving lifecycle record for K669.",
-      "source_status": "source-derived; review required",
-      "date_precision": "day",
-      "end_date": "1945-10-24",
       "display_note": "On This Date",
       "graphic": "ships-naval-service"
     },
@@ -28483,6 +29042,54 @@
       "end_date": "1946-01-28",
       "display_note": "On This Date",
       "graphic": "ships-naval-service"
+    },
+    {
+      "id": "VP-A88-002",
+      "date": "1946-01-29",
+      "year": "1946",
+      "month_day": "01-29",
+      "title": "HMCS Waskesiu (K330) is paid off",
+      "fact": "HMCS Waskesiu (K330), a River-class frigate, is paid off on 29 January 1946.\n\nThe first River-class frigate completed on the Pacific coast, she served with Escort Group 6. She sank U-257 in February 1944, escorted Arctic convoy RA.59 and supported the Normandy invasion. The war ended before her intended Pacific refit was completed.\n\nShe was commissioned at Victoria on 16 June 1943. She was sold to India and converted to the pilot vessel Hooghly.\n\nEarned Battle Honours: {Atlantic 1943–45, Arctic 1944, Normandy 1944}.",
+      "category": "ship lifecycle",
+      "priority": "8",
+      "collections": [
+        "RCN"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/waskesiu.html"
+        },
+        {
+          "url": "https://uboat.net/allies/warships/ship/159.html"
+        },
+        {
+          "url": "https://navalandmilitarymuseum.org/archives/articles/ship-histories/hmcs-waskesiu/"
+        },
+        {
+          "url": "https://navalmarinearchive.com/collections/pdf_argo/argo_11_01.pdf#page=19"
+        },
+        {
+          "url": "https://forposterityssake.ca/Navy/HMCS_WASKESIU_K330.htm"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/atlantic.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/arctic.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/normandy-1944.html"
+        }
+      ],
+      "source_status": "source documented",
+      "date_precision": "day",
+      "end_date": "1946-01-29",
+      "display_note": "On This Date",
+      "graphic": "ships-naval-service",
+      "review_status": "v1.4.88 — River-class audit",
+      "research_notes": "Reconciled the principal River-class history for K330."
     },
     {
       "id": "VP-0461",
@@ -29200,6 +29807,42 @@
       "graphic": "ships-naval-service"
     },
     {
+      "id": "VP-A88-009",
+      "date": "1947-09-27",
+      "year": "1947",
+      "month_day": "09-27",
+      "title": "HMCS St. Stephen (323) is recommissioned as a weather ship",
+      "fact": "The Royal Canadian Navy recommissions HMCS St. Stephen for ocean weather duties as pennant 323. The former River-class escort K454 takes up station between Labrador and Greenland.\n\nThe navy paid her off on 31 August 1950 and loaned her to the Department of Transport, which bought her in 1958.",
+      "category": "ship lifecycle",
+      "priority": "8",
+      "collections": [
+        "RCN"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/st-stephen.html"
+        },
+        {
+          "url": "https://uboat.net/allies/warships/ship/195.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/atlantic.html"
+        }
+      ],
+      "source_status": "source documented",
+      "date_precision": "day",
+      "end_date": "1947-09-27",
+      "display_note": "On This Date",
+      "graphic": "ships-naval-service",
+      "review_status": "v1.4.88 — River-class audit",
+      "research_notes": "Added the verified recommissioning anniversary.",
+      "related_records": [
+        "VP-0498"
+      ]
+    },
+    {
       "id": "VP-0607",
       "date": "1947-10-20",
       "month_day": "10-20",
@@ -29653,6 +30296,28 @@
       "graphic": "military-operations"
     },
     {
+      "id": "VP-A93-007",
+      "date": "1951-01-05",
+      "month_day": "01-05",
+      "year": "1951",
+      "title": "Canadian Destroyers Support the Evacuation of Incheon",
+      "fact": "United Nations forces abandon the South Korean port of Incheon following a major Chinese offensive that forced Allied troops to withdraw south of Seoul.\n\nLess than four months earlier, the amphibious landings at Incheon under General Douglas MacArthur had dramatically reversed the course of the Korean War. HMC Ships Cayuga, Sioux and Athabaskan had supported that operation.\n\nCayuga and Athabaskan were present during the latter stages of the evacuation. Canadian sailors provided assistance to civilian refugees enduring the bitter Korean winter.\n\nThe operations demonstrated the importance of naval power in sustaining United Nations forces through the rapidly changing fortunes of the Korean conflict.",
+      "category": "operations",
+      "priority": "1",
+      "collections": [
+        "RCN",
+        "Canadian military history"
+      ],
+      "sources": [],
+      "review_status": "v1.4.93 editorial addition",
+      "research_notes": "Canadian Naval Operations in Korean Waters, 1950–1955, p. 41, as identified in editorial discussion; original reference requires recheck.",
+      "source_status": "editorial research carried forward; independent source recheck pending",
+      "date_precision": "day",
+      "end_date": "1951-01-05",
+      "display_note": "On This Date",
+      "graphic": "military-operations"
+    },
+    {
       "id": "VP-U26-002",
       "date": "1951-01-11",
       "month_day": "01-11",
@@ -29852,16 +30517,23 @@
       "date": "1951-11-23",
       "month_day": "11-23",
       "year": "1951",
-      "title": "Royal 22e Régiment Repels Assault Near Hill 355",
-      "fact": "Chinese forces attack Canadian positions held by the 2nd Battalion, Royal 22e Régiment, near Hill 355 during the Korean War. Canadian troops withstand repeated assaults amid intense fighting.",
+      "title": "Royal 22e Régiment Holds the Line at Little Gibraltar",
+      "fact": "Chinese forces launch a major assault against positions defended by the 2nd Battalion, Royal 22e Régiment, near Hill 355 during the Korean War.\n\nKnown as Little Gibraltar, Hill 355 stood approximately 40 kilometres north of Seoul. Its commanding elevation made it strategically important to the defence of the surrounding front.\n\nWhen Chinese forces temporarily captured Hill 355 from American troops, the Canadians became particularly vulnerable to enemy fire. Despite bombardment, repeated assaults and bitter winter conditions, the Royal 22e Régiment maintained its defensive line until American forces secured Hill 355 on 25 November.\n\nCaptain Réal Liboiron received the Distinguished Service Order for his leadership. Corporal Léo Major earned a Bar to the Distinguished Conduct Medal he had received during the Second World War. Lance-Corporal Joseph Paul André Harvey also received the Distinguished Conduct Medal.\n\nVeterans Affairs Canada records Canadian losses during the battle as 16 killed, 44 wounded and three taken prisoner. Hill 355 remained strategically important throughout the war.",
       "category": "operations",
       "priority": "1",
       "collections": [
         "Canadian military history"
       ],
-      "sources": [],
-      "review_status": "v1.4.24 conservative audit — accepted",
-      "research_notes": "Date checked against prior research; see audit evidence",
+      "sources": [
+        {
+          "url": "https://www.veterans.gc.ca/en/remembrance/military-history/korean-war/battle-hill-355"
+        },
+        {
+          "url": "https://www.canada.ca/content/dam/themes/defence/caf/militaryhistory/dhh/reports/ahq-reports/ahq062.pdf"
+        }
+      ],
+      "review_status": "v1.4.93 editorial expansion",
+      "research_notes": "Date checked against prior research; see audit evidence Earlier Army Headquarters report gives 14 killed and 37 wounded; discrepancy pending source reconciliation.",
       "source_status": "previous research review; independently reconfirm before publication",
       "date_precision": "day",
       "end_date": "1951-11-23",
@@ -30335,6 +31007,48 @@
       "end_date": "1952-12-17",
       "display_note": "On This Date",
       "graphic": "military-operations"
+    },
+    {
+      "id": "VP-A88-007",
+      "date": "1953-01-09",
+      "year": "1953",
+      "month_day": "01-09",
+      "title": "HMCS New Waterford (K321) is recommissioned as a tender",
+      "fact": "HMCS New Waterford is recommissioned as a tender to HMCS Naden at Esquimalt. The former Atlantic convoy escort serves as an accommodation ship during this commission, which ends on 28 August 1953.\n\nThe navy kept her in reserve after wartime convoy duty. She subsequently entered Yarrows for reconstruction and recommissioned as Prestonian-class escort 304 on 31 January 1958.",
+      "category": "ship lifecycle",
+      "priority": "8",
+      "collections": [
+        "RCN"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/new-waterford.html"
+        },
+        {
+          "url": "https://uboat.net/allies/warships/ship/167.html"
+        },
+        {
+          "url": "https://navalandmilitarymuseum.org/archives/articles/ship-histories/hmcs-new-waterford/"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/atlantic.html"
+        },
+        {
+          "url": "https://publications.gc.ca/collections/collection_2015/mdn-dnd/D12-21-19-1-eng.pdf#page=11"
+        }
+      ],
+      "source_status": "source documented",
+      "date_precision": "day",
+      "end_date": "1953-01-09",
+      "display_note": "On This Date",
+      "graphic": "ships-naval-service",
+      "review_status": "v1.4.88 — River-class audit",
+      "research_notes": "Added the verified recommissioning anniversary.",
+      "related_records": [
+        "VP-0248"
+      ]
     },
     {
       "id": "VP-U62-004",
@@ -30988,6 +31702,51 @@
       "graphic": "ships-naval-service"
     },
     {
+      "id": "VP-A88-008",
+      "date": "1954-06-25",
+      "year": "1954",
+      "month_day": "06-25",
+      "title": "HMCS Buckingham (314) is recommissioned",
+      "fact": "HMCS Buckingham is recommissioned at Montréal as Prestonian-class escort 314 after reconstruction of the former River-class frigate K685.\n\nThe rebuilt ship later received a temporary flight deck for helicopter trials in 1956. The trials helped the RCN develop the procedures and equipment needed to operate helicopters from escorts.",
+      "category": "ship lifecycle",
+      "priority": "8",
+      "collections": [
+        "RCN"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/buckingham.html"
+        },
+        {
+          "url": "https://uboat.net/allies/warships/ship/205.html"
+        },
+        {
+          "url": "https://www.forposterityssake.ca/Navy/HMCS_BUCKINGHAM_K685_314.htm"
+        },
+        {
+          "url": "https://navalandmilitarymuseum.org/wp-content/uploads/2021/08/CFB-Esquimalt-Museum-Crowsnest-Volume06-Number-10-Aug-1954.pdf#page=4"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/atlantic.html"
+        },
+        {
+          "url": "https://publications.gc.ca/collections/collection_2015/mdn-dnd/D12-21-19-1-eng.pdf#page=11"
+        }
+      ],
+      "source_status": "source documented",
+      "date_precision": "day",
+      "end_date": "1954-06-25",
+      "display_note": "On This Date",
+      "graphic": "ships-naval-service",
+      "review_status": "v1.4.88 — River-class audit",
+      "research_notes": "Added the verified recommissioning anniversary.",
+      "related_records": [
+        "VP-0636"
+      ]
+    },
+    {
       "id": "VP-0455",
       "date": "1954-07-01",
       "month_day": "07-01",
@@ -31442,48 +32201,6 @@
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1955-10-29",
-      "display_note": "On This Date",
-      "graphic": "ships-naval-service"
-    },
-    {
-      "id": "VP-1109",
-      "date": "1967-01-30",
-      "month_day": "01-30",
-      "year": "1967",
-      "title": "HMCS Ste. Thérèse (K366, later 309) is paid off",
-      "fact": "HMCS Ste. Thérèse (K366, later 309) is paid off on 30 January 1967 after service as a River-class frigate and Prestonian-class escort.\n\nShe crossed with HX.317 and joined Escort Group 25 at Londonderry before returning to Halifax-based Escort Group 28. The RCN converted her into a Prestonian-class ocean escort and recommissioned her in January 1955 for a career spent largely in training.\n\nShe was commissioned at Lévis on 28 May 1944. She was paid off into reserve in November 1945. She was recommissioned in January 1955 as a Prestonian-class escort, pennant 309. She left Canadian naval service in 1967. Later private use is reported.\n\nEarned Battle Honours: {Atlantic 1945, Gulf of St. Lawrence 1944, North Sea 1945}.",
-      "category": "ship lifecycle",
-      "priority": "8",
-      "collections": [
-        "RCN"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/ste-therese.html"
-        },
-        {
-          "url": "https://uboat.net/allies/warships/ship/179.html"
-        },
-        {
-          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/atlantic.html"
-        },
-        {
-          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/gulf-st-lawrence.html"
-        },
-        {
-          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/north-sea.html"
-        },
-        {
-          "url": "https://publications.gc.ca/collections/collection_2015/mdn-dnd/D12-21-19-1-eng.pdf#page=11"
-        }
-      ],
-      "review_status": "v1.4.88 — River-class audit",
-      "research_notes": "Added in the full named HMC ships lifecycle audit. Separate same-name hulls and documented recommissionings are recorded independently; earlier Royal Navy service dates are excluded when they precede RCN service. | Consolidated VP-1106: Added in the full named HMC ships lifecycle audit. Separate same-name hulls and documented recommissionings are recorded independently; earlier Royal Navy service dates are excluded when they precede RCN service. | Consolidated VP-1107: Added in the full named HMC ships lifecycle audit. Separate same-name hulls and documented recommissionings are recorded independently; earlier Royal Navy service dates are excluded when they precede RCN service. | Consolidated VP-1108: Added in the full named HMC ships lifecycle audit. Separate same-name hulls and documented recommissionings are recorded independently; earlier Royal Navy service dates are excluded when they precede RCN service. | Reconciled the principal River-class history for K366.",
-      "source_status": "source documented",
-      "date_precision": "day",
-      "end_date": "1967-01-30",
       "display_note": "On This Date",
       "graphic": "ships-naval-service"
     },
@@ -32961,46 +33678,6 @@
       "graphic": "ships-naval-service"
     },
     {
-      "id": "VP-0730",
-      "date": "1944-06-10",
-      "month_day": "06-10",
-      "year": "1944",
-      "title": "The future HMCS Lauzon (K671) is launched",
-      "fact": "The future HMCS Lauzon (K671), a River-class frigate, is launched on 10 June 1944. Her builder was George T. Davie & Sons Ltd., Lauzon, Quebec.\n\nWith Escort Group C-6 she served as a mid-ocean escort and after the European war carried troops between St. John’s and Québec City. Reacquired in 1951 and converted to a Prestonian-class escort, she returned to commission for Atlantic training.\n\nShe was commissioned at Québec City on 30 August 1944. She was paid off on 7 November 1945. She was recommissioned on 12 December 1953 as a Prestonian-class escort, pennant 322. She was finally paid off on 24 May 1963. She was sold in 1964, reportedly for scrap.\n\nEarned Battle Honours: {Atlantic 1944–45}.",
-      "category": "ship lifecycle",
-      "priority": "8",
-      "collections": [
-        "RCN"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "file": "12-Dec-RCN-Historical-Events.pdf",
-          "page": 4
-        },
-        {
-          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/lauzon.html"
-        },
-        {
-          "url": "https://uboat.net/allies/warships/ship/208.html"
-        },
-        {
-          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/atlantic.html"
-        },
-        {
-          "url": "https://publications.gc.ca/collections/collection_2015/mdn-dnd/D12-21-19-1-eng.pdf#page=11"
-        }
-      ],
-      "review_status": "v1.4.88 — River-class audit",
-      "research_notes": "Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material. | Reconciled the principal River-class history for K671.",
-      "source_status": "source-derived; review required",
-      "date_precision": "day",
-      "end_date": "1944-06-10",
-      "display_note": "On This Date",
-      "graphic": "ships-naval-service"
-    },
-    {
       "id": "VP-U1-013",
       "date": "1963-09-14",
       "month_day": "09-14",
@@ -33533,6 +34210,36 @@
       "end_date": "1964-11-30",
       "display_note": "On This Date",
       "graphic": "naval-service"
+    },
+    {
+      "id": "VP-A90-001",
+      "date": "1964-12-15",
+      "month_day": "12-15",
+      "year": "1964",
+      "title": "Parliament Adopts New Flag Design",
+      "fact": "Following intense parliamentary debate over Canadian national identity, the House of Commons votes 163–78 to adopt the red-and-white maple leaf design.\n\nPrime Minister Lester B. Pearson championed a distinctive Canadian flag, while many Canadians, including veterans, remained attached to the Canadian Red Ensign under which Canadians had served during two world wars.\n\nThe successful design was based on a proposal by George Stanley, Dean of Arts at the Royal Military College of Canada, inspired by the college's own flag.\n\nThe new national flag was officially raised on 15 February 1965, when it also replaced the previous naval ensigns aboard Canadian warships.",
+      "category": "heritage",
+      "priority": "1",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/canadian-heritage/services/flag-canada-history.html"
+        },
+        {
+          "url": "https://parks.canada.ca/culture/designation/evenement-event/drapeau-flag"
+        }
+      ],
+      "review_status": "v1.4.92 headline revision",
+      "research_notes": "House of Commons approval distinguished from official inauguration on 15 February 1965. Naval transition cross-reference VP-0285.",
+      "source_status": "official sources verified",
+      "date_precision": "day",
+      "end_date": "1964-12-15",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
     },
     {
       "id": "VP-0744",
@@ -34176,6 +34883,48 @@
       ],
       "review_status": "v1.4.88 — River-class audit",
       "research_notes": "Secondary date extracted from primary entry; verify vessel and date.; Reviewed for December–April paying-off format: explicit paid-off date, commissioning context, hull identifier where applicable, and terminal brace-formatted honours. | Reconciled the retained independent or date-preserving lifecycle record for K320.",
+      "source_status": "source documented",
+      "date_precision": "day",
+      "end_date": "1967-01-30",
+      "display_note": "On This Date",
+      "graphic": "ships-naval-service"
+    },
+    {
+      "id": "VP-1109",
+      "date": "1967-01-30",
+      "month_day": "01-30",
+      "year": "1967",
+      "title": "HMCS Ste. Thérèse (K366, later 309) is paid off",
+      "fact": "HMCS Ste. Thérèse (K366, later 309) is paid off on 30 January 1967 after service as a River-class frigate and Prestonian-class escort.\n\nShe crossed with HX.317 and joined Escort Group 25 at Londonderry before returning to Halifax-based Escort Group 28. The RCN converted her into a Prestonian-class ocean escort and recommissioned her in January 1955 for a career spent largely in training.\n\nShe was commissioned at Lévis on 28 May 1944. She was paid off into reserve in November 1945. She was recommissioned in January 1955 as a Prestonian-class escort, pennant 309. She left Canadian naval service in 1967. Later private use is reported.\n\nEarned Battle Honours: {Atlantic 1945, Gulf of St. Lawrence 1944, North Sea 1945}.",
+      "category": "ship lifecycle",
+      "priority": "8",
+      "collections": [
+        "RCN"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/ste-therese.html"
+        },
+        {
+          "url": "https://uboat.net/allies/warships/ship/179.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/atlantic.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/gulf-st-lawrence.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/north-sea.html"
+        },
+        {
+          "url": "https://publications.gc.ca/collections/collection_2015/mdn-dnd/D12-21-19-1-eng.pdf#page=11"
+        }
+      ],
+      "review_status": "v1.4.88 — River-class audit",
+      "research_notes": "Added in the full named HMC ships lifecycle audit. Separate same-name hulls and documented recommissionings are recorded independently; earlier Royal Navy service dates are excluded when they precede RCN service. | Consolidated VP-1106: Added in the full named HMC ships lifecycle audit. Separate same-name hulls and documented recommissionings are recorded independently; earlier Royal Navy service dates are excluded when they precede RCN service. | Consolidated VP-1107: Added in the full named HMC ships lifecycle audit. Separate same-name hulls and documented recommissionings are recorded independently; earlier Royal Navy service dates are excluded when they precede RCN service. | Consolidated VP-1108: Added in the full named HMC ships lifecycle audit. Separate same-name hulls and documented recommissionings are recorded independently; earlier Royal Navy service dates are excluded when they precede RCN service. | Reconciled the principal River-class history for K366.",
       "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1967-01-30",
@@ -35669,6 +36418,38 @@
       "related_records": []
     },
     {
+      "id": "VP-A92-001",
+      "date": "1991-01-16",
+      "month_day": "01-16",
+      "year": "1991",
+      "title": "Operation DESERT STORM begins",
+      "fact": "Coalition air operations against Iraq begin on 16 January 1991 in North American time (17 January in the Persian Gulf), opening Operation DESERT STORM after Iraq refused to withdraw from Kuwait.\n\nCanada participates under Operation FRICTION. HMCS Athabaskan, HMCS Terra Nova and HMCS Protecteur support coalition maritime operations, while Canadian CF-18 fighters based in Qatar fly combat missions. A Canadian field hospital in Saudi Arabia treats wounded personnel.\n\nThe Canadian naval task group, which had deployed from Halifax in August 1990, shifts from enforcing United Nations sanctions to supporting and protecting coalition forces. Coalition combat operations end on 28 February 1991.",
+      "category": "operations",
+      "priority": "1",
+      "collections": [
+        "RCN",
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.veterans.gc.ca/en/remembrance/military-history/gulf-war?wbdisable=true"
+        },
+        {
+          "file": "08-Aug-RCN-Historical-Events.pdf",
+          "page": 4
+        }
+      ],
+      "review_status": "v1.4.92 editorial addition",
+      "research_notes": "North American calendar date distinguished from Gulf local date. Related context VP-0557 and VP-U26-004.",
+      "source_status": "existing database sources recorded; opening date not independently rechecked",
+      "date_precision": "day",
+      "end_date": "1991-01-16",
+      "display_note": "On This Date",
+      "graphic": "military-operations"
+    },
+    {
       "id": "VP-U26-004",
       "date": "1991-02-28",
       "month_day": "02-28",
@@ -37157,6 +37938,31 @@
       "graphic": "ships-naval-service"
     },
     {
+      "id": "VP-A93-004",
+      "date": "1999-01-14",
+      "month_day": "01-14",
+      "year": "1999",
+      "title": "Canadian Army Comes to Toronto’s Aid",
+      "fact": "Canadian soldiers deploy to Toronto after successive winter storms overwhelm municipal services. The first major storm on 2 January had deposited approximately 40 centimetres of snow. By mid-January accumulated snowfall exceeded one metre.\n\nPersonnel from CFB Petawawa assisted civil authorities with emergency access and transportation, using military vehicles including Bison armoured vehicles. Although the deployment became the subject of national humour, it demonstrated the ability of the Canadian Armed Forces to support domestic emergency response in a major urban centre.",
+      "category": "operations",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [
+        {
+          "url": "https://www.cbc.ca/archives/when-toronto-declared-war-on-snow-and-called-in-the-army-1.4950600"
+        }
+      ],
+      "review_status": "v1.4.93 editorial addition",
+      "research_notes": "",
+      "source_status": "editorial research carried forward; independent source recheck pending",
+      "date_precision": "day",
+      "end_date": "1999-01-14",
+      "display_note": "On This Date",
+      "graphic": "military-operations"
+    },
+    {
       "id": "VP-1192",
       "date": "1999-07-18",
       "month_day": "07-18",
@@ -37785,6 +38591,31 @@
       ]
     },
     {
+      "id": "VP-A93-005",
+      "date": "2006-09-03",
+      "month_day": "09-03",
+      "year": "2006",
+      "title": "Corporal Clinton Orr — Courage Under Fire",
+      "fact": "During combat operations in Pashmul, Afghanistan, Corporal Clinton John Orr risks his life to recover a disabled Canadian armoured vehicle under enemy fire. His courage and determination in support of fellow soldiers are recognized with the Medal of Military Valour.",
+      "category": "operations",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/content/dam/themes/defence/caf/militaryhistory/dhh/honours/military-valour-decorations-1993-2018.pdf"
+        }
+      ],
+      "review_status": "v1.4.93 editorial addition",
+      "research_notes": "Individual citation and award dates require recheck.",
+      "source_status": "editorial research carried forward; independent source recheck pending",
+      "date_precision": "day",
+      "end_date": "2006-09-03",
+      "display_note": "On This Date",
+      "graphic": "victoria-cross"
+    },
+    {
       "id": "VP-U68-002",
       "date": "2006-09-04",
       "month_day": "09-04",
@@ -37860,6 +38691,27 @@
       "end_date": "2009-04-13",
       "display_note": "On This Date",
       "graphic": "personnel-remembrance"
+    },
+    {
+      "id": "VP-A93-006",
+      "date": "2009-09-06",
+      "month_day": "09-06",
+      "year": "2009",
+      "title": "Major Yannick Pépin and Corporal Jean-François Drouin Remembered",
+      "fact": "Major Yannick Pépin and Corporal Jean-François Drouin are killed by an improvised explosive device while serving in Afghanistan. Their deaths reflect the dangers faced by Canadian personnel during the mission in Kandahar province.",
+      "category": "operations",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "sources": [],
+      "review_status": "v1.4.93 editorial addition",
+      "research_notes": "Official casualty reference requires recheck.",
+      "source_status": "editorial research carried forward; independent source recheck pending",
+      "date_precision": "day",
+      "end_date": "2009-09-06",
+      "display_note": "On This Date",
+      "graphic": "military-operations"
     },
     {
       "id": "VP-U65-003",
@@ -38178,6 +39030,44 @@
       ]
     },
     {
+      "id": "VP-A89-005",
+      "date": "2021-12-16",
+      "month_day": "12-16",
+      "year": "2021",
+      "title": "HMCS Harry DeWolf completes a circumnavigation of North America",
+      "fact": "HMCS Harry DeWolf (430) returns to Halifax after four months away, completing the first deployment of the Royal Canadian Navy’s lead Arctic and Offshore Patrol Vessel (AOPV). The voyage took the ship through the Northwest Passage and around North America.\n\nThe ship first joined Operation NANOOK, working with partners in Canadian Arctic waters. After completing the passage she continued south and took part in Operation CARIBBE, Canada’s contribution to multinational counter-narcotics patrols. The deployment was an early demonstration of the new class’s ability to work in both Arctic and temperate waters.",
+      "category": "naval operations",
+      "priority": "7",
+      "collections": [
+        "RCN"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/maple-leaf/rcn/2021/12/hmcs-harry-dewolf-crew-returns-home-after-first-deployment.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/operations/military-operations/current-operations/operation-caribbe.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/corporate/fleet-units/surface/harry-dewolf-class.html"
+        }
+      ],
+      "review_status": "v1.4.89 editorial addition",
+      "research_notes": "",
+      "source_status": "source documented",
+      "date_precision": "day",
+      "end_date": "2021-12-16",
+      "display_note": "On This Date",
+      "graphic": "military-operations",
+      "related_records": [
+        "VP-1197",
+        "VP-U63-007",
+        "VP-A89-003"
+      ]
+    },
+    {
       "id": "VP-U22-002",
       "date": "2022-02-13",
       "month_day": "02-13",
@@ -38226,6 +39116,43 @@
       "end_date": "2022-05-16",
       "display_note": "On This Date",
       "graphic": "ships-naval-service"
+    },
+    {
+      "id": "VP-A89-004",
+      "date": "2022-08-18",
+      "month_day": "08-18",
+      "year": "2022",
+      "title": "Steel-cutting ceremony marks construction of the future HMCS Robert Hampton Gray",
+      "fact": "A steel-cutting ceremony at Irving’s Halifax Shipyard marks construction of the future HMCS Robert Hampton Gray (435), the sixth Royal Canadian Navy Arctic and Offshore Patrol Vessel (AOPV). Federal procurement records date the start of production to 15 August 2022.\n\nThe new ship took the name of a naval aviator who enlisted with Calgary’s Naval Reserve and received the Victoria Cross posthumously for his 1945 action off Japan. The navy took delivery of the ship on 21 August 2025 and commissioned her on 16 November 2026.",
+      "category": "ship lifecycle",
+      "priority": "7",
+      "collections": [
+        "RCN"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/procurement/arctic-offshore-patrol-ships.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/corporate/reports-publications/proactive-disclosure/secd-state-of-caf-08-april-2024/procurement.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/news/2026/11/governor-general-of-canada-presides-over-commissioning-ceremony-of-hmcs-robert-hampton-gray.html"
+        }
+      ],
+      "review_status": "v1.4.89 editorial addition",
+      "research_notes": "",
+      "source_status": "source documented",
+      "date_precision": "day",
+      "end_date": "2022-08-18",
+      "display_note": "On This Date",
+      "graphic": "ships-naval-service",
+      "related_records": [
+        "VP-1202",
+        "VP-0049"
+      ]
     },
     {
       "id": "VP-1198",
@@ -38515,6 +39442,40 @@
       "graphic": "ships-naval-service"
     },
     {
+      "id": "VP-A89-006",
+      "date": "2025-01-10",
+      "month_day": "01-10",
+      "year": "2025",
+      "title": "HMCS Margaret Brooke departs for Antarctica",
+      "fact": "HMCS Margaret Brooke (431) sails from Halifax for Operation PROJECTION. The Arctic and Offshore Patrol Vessel (AOPV) is bound for South America and Antarctica on a deployment combining naval engagement and scientific work.\n\nThe voyage became the Royal Canadian Navy’s first visit to Antarctica and its first circumnavigation of South America. The ship supported an all-Canadian scientific expedition, giving researchers access to southern waters from a platform originally designed for northern patrols.",
+      "category": "naval operations",
+      "priority": "7",
+      "collections": [
+        "RCN"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/news/2025/01/hmcs-margaret-brooke-departs-for-operation-projection-2025.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/news/2025/05/hmcs-margaret-brooke-returns-from-historic-operation-projection.html"
+        }
+      ],
+      "review_status": "v1.4.89 editorial addition",
+      "research_notes": "",
+      "source_status": "source documented",
+      "date_precision": "day",
+      "end_date": "2025-01-10",
+      "display_note": "On This Date",
+      "graphic": "military-operations",
+      "related_records": [
+        "VP-1198",
+        "VP-U63-008"
+      ]
+    },
+    {
       "id": "VP-1201",
       "date": "2025-06-13",
       "month_day": "06-13",
@@ -38700,31 +39661,6 @@
       ]
     },
     {
-      "id": "VP-U24-058",
-      "date": "2026-11-23",
-      "month_day": "11-23",
-      "year": "2026",
-      "title": "Canadian Armed Forces Lead Exercise ACTIVE SKIES",
-      "fact": "A four-person Canadian Armed Forces team begins leading the multinational Exercise ACTIVE SKIES at Prestwick, Scotland, under the Treaty on Open Skies. The exercise runs through November 27.",
-      "category": "peacekeeping",
-      "priority": "2",
-      "collections": [
-        "Canadian military history"
-      ],
-      "sources": [
-        {
-          "url": "https://www.canada.ca/en/department-national-defence/maple-leaf/defence/2026/12/caf-lead-excercise-active-skies-uk.html"
-        }
-      ],
-      "review_status": "v1.4.24 conservative audit — accepted",
-      "research_notes": "Date checked against prior research; see audit evidence",
-      "source_status": "officially corroborated",
-      "date_precision": "day",
-      "end_date": "2026-11-23",
-      "display_note": "On This Date",
-      "graphic": "military-operations"
-    },
-    {
       "id": "VP-0900",
       "date": "2026-12-11",
       "month_day": "12-11",
@@ -38753,766 +39689,9 @@
       "end_date": "2026-12-11",
       "display_note": "On This Date",
       "graphic": "tecumseh"
-    },
-    {
-      "id": "VP-A88-001",
-      "date": "1945-11-07",
-      "year": "1945",
-      "month_day": "11-07",
-      "title": "HMCS Port Colborne (K326) is paid off",
-      "fact": "HMCS Port Colborne (K326), a River-class frigate, is paid off on 7 November 1945.\n\nShe served with Escort Group 9, supported the Normandy landings and escorted Arctic convoys JW.62 and RA.62. She returned to Canada in February 1945 and underwent a long refit at Liverpool, Nova Scotia.\n\nShe was commissioned at Victoria on 15 November 1943. She was broken up at Sydney, Nova Scotia, in 1947.\n\nEarned Battle Honours: {Atlantic 1944–45, Arctic 1944, Normandy 1944, English Channel 1944, North Sea 1945}.",
-      "category": "ship lifecycle",
-      "priority": "8",
-      "collections": [
-        "RCN"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/port-colborne.html"
-        },
-        {
-          "url": "https://uboat.net/allies/warships/ship/163.html"
-        },
-        {
-          "url": "https://www.bccarpentersunion.ca/Navy/HMCS_PORT_COLBORNE_K326.htm"
-        },
-        {
-          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/atlantic.html"
-        },
-        {
-          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/arctic.html"
-        },
-        {
-          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/normandy-1944.html"
-        },
-        {
-          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/english-channel.html"
-        },
-        {
-          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/north-sea.html"
-        }
-      ],
-      "source_status": "source documented",
-      "date_precision": "day",
-      "end_date": "1945-11-07",
-      "display_note": "On This Date",
-      "graphic": "ships-naval-service",
-      "review_status": "v1.4.88 — River-class audit",
-      "research_notes": "Reconciled the principal River-class history for K326."
-    },
-    {
-      "id": "VP-A88-002",
-      "date": "1946-01-29",
-      "year": "1946",
-      "month_day": "01-29",
-      "title": "HMCS Waskesiu (K330) is paid off",
-      "fact": "HMCS Waskesiu (K330), a River-class frigate, is paid off on 29 January 1946.\n\nThe first River-class frigate completed on the Pacific coast, she served with Escort Group 6. She sank U-257 in February 1944, escorted Arctic convoy RA.59 and supported the Normandy invasion. The war ended before her intended Pacific refit was completed.\n\nShe was commissioned at Victoria on 16 June 1943. She was sold to India and converted to the pilot vessel Hooghly.\n\nEarned Battle Honours: {Atlantic 1943–45, Arctic 1944, Normandy 1944}.",
-      "category": "ship lifecycle",
-      "priority": "8",
-      "collections": [
-        "RCN"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/waskesiu.html"
-        },
-        {
-          "url": "https://uboat.net/allies/warships/ship/159.html"
-        },
-        {
-          "url": "https://navalandmilitarymuseum.org/archives/articles/ship-histories/hmcs-waskesiu/"
-        },
-        {
-          "url": "https://navalmarinearchive.com/collections/pdf_argo/argo_11_01.pdf#page=19"
-        },
-        {
-          "url": "https://forposterityssake.ca/Navy/HMCS_WASKESIU_K330.htm"
-        },
-        {
-          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/atlantic.html"
-        },
-        {
-          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/arctic.html"
-        },
-        {
-          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/normandy-1944.html"
-        }
-      ],
-      "source_status": "source documented",
-      "date_precision": "day",
-      "end_date": "1946-01-29",
-      "display_note": "On This Date",
-      "graphic": "ships-naval-service",
-      "review_status": "v1.4.88 — River-class audit",
-      "research_notes": "Reconciled the principal River-class history for K330."
-    },
-    {
-      "id": "VP-A88-003",
-      "date": "1944-07-20",
-      "year": "1944",
-      "month_day": "07-20",
-      "title": "HMCS Matane (K444) is damaged by a glider bomb off Brest",
-      "fact": "A German glider bomb badly damages HMCS Matane off Brest. HMCS Meon takes her in tow for Plymouth, and HMCS Stormont helps bring the damaged frigate to safety.\n\nMatane had led Escort Group 9 off Normandy and had taken part in the D-Day operation. Repairs at Dunstaffnage took more than eight months. She returned to operations in May 1945.",
-      "category": "naval operations",
-      "priority": "8",
-      "collections": [
-        "RCN"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "url": "https://www.blatherwick.net/documents/Royal%20Canadian%20Navy%20Citations/B%20-%20RCN%20-%20WW2.pdf#page=62"
-        },
-        {
-          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/matane.html"
-        },
-        {
-          "url": "https://uboat.net/allies/warships/ship/165.html"
-        },
-        {
-          "url": "https://www.navalassoc.ca/nac-news-edition-k521/"
-        },
-        {
-          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/atlantic.html"
-        },
-        {
-          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/arctic.html"
-        },
-        {
-          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/normandy-1944.html"
-        },
-        {
-          "url": "https://uboat.net/allies/warships/ship/5693.html"
-        },
-        {
-          "url": "https://forposterityssake.ca/Navy/HMCS_MEON_K269.htm"
-        },
-        {
-          "url": "https://www.canada.ca/en/department-national-defence/maple-leaf/rcaf/2019/06/d-day-canada-s-three-services-on-operation-overlord.html"
-        },
-        {
-          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/gulf-st-lawrence.html"
-        },
-        {
-          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/english-channel.html"
-        },
-        {
-          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/stormont.html"
-        },
-        {
-          "url": "https://uboat.net/allies/warships/ship/169.html"
-        }
-      ],
-      "source_status": "source documented",
-      "date_precision": "day",
-      "end_date": "1944-07-20",
-      "display_note": "On This Date",
-      "graphic": "military-operations",
-      "review_status": "v1.4.88 — River-class audit",
-      "research_notes": "Added the verified operation anniversary.",
-      "related_records": [
-        "VP-0619",
-        "VP-0277",
-        "VP-0690"
-      ]
-    },
-    {
-      "id": "VP-A88-004",
-      "date": "1945-04-11",
-      "year": "1945",
-      "month_day": "04-11",
-      "title": "A premature explosion kills six aboard HMCS Strathadam (K682)",
-      "fact": "A Hedgehog projectile explodes prematurely aboard HMCS Strathadam as she prepares to attack a suspected submarine. Six crew members die, including Leading Stores Assistant Alfred George Shimmin of Winnipeg.\n\nStrathadam was serving with Escort Group 25 in British waters. In March the frigate had shared in the destruction of U-1302 with La Hulloise and Thetford Mines.",
-      "category": "naval operations",
-      "priority": "8",
-      "collections": [
-        "RCN"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "url": "https://www.forposterityssake.ca/RCN-DOCS/RCND1005-SHIMMIN_Alfred_V45064_RCNVR.pdf#page=19"
-        },
-        {
-          "url": "https://www.canada.ca/content/canadasite/en/navy/services/history/ships-histories/strathadam"
-        },
-        {
-          "url": "https://uboat.net/allies/warships/ship/197.html"
-        },
-        {
-          "url": "https://www.seaforces.org/marint/Israeli-Navy/ships.htm"
-        },
-        {
-          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/atlantic.html"
-        }
-      ],
-      "source_status": "source documented",
-      "date_precision": "day",
-      "end_date": "1945-04-11",
-      "display_note": "On This Date",
-      "graphic": "military-operations",
-      "review_status": "v1.4.88 — River-class audit",
-      "research_notes": "Added the verified operation anniversary.",
-      "related_records": [
-        "VP-0145"
-      ]
-    },
-    {
-      "id": "VP-A88-005",
-      "date": "1945-05-12",
-      "year": "1945",
-      "month_day": "05-12",
-      "title": "HMCS Victoriaville and HMCS Thorlock receive the surrender of U-190",
-      "fact": "HMCS Victoriaville (K684) and HMCS Thorlock (K394), both escorting convoy ON.300, formally receive the surrender of German submarine U-190. A Canadian boarding party takes control and the ships escort the submarine to Bay Bulls, Newfoundland.\n\nThe surrender followed initial contact late on 11 May. U-190 had sunk HMCS Esquimalt off Halifax in April and later served under the Canadian flag.",
-      "category": "naval operations",
-      "priority": "8",
-      "collections": [
-        "RCN"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "url": "https://www.uboatarchive.net/U-190A/U-190INT.htm"
-        },
-        {
-          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/thorlock.html"
-        },
-        {
-          "url": "https://www.hmcsojibwamuseum.ca/short-history-cdn-subs.html"
-        },
-        {
-          "url": "https://www.warmuseum.ca/cwm/exhibitions/navy/print_description-e.aspx%40source%3Dexplore%26section%3D2-E-2-g%26h_number%3D4-A-1-u%26img_file%3De-20030014-094.html"
-        },
-        {
-          "url": "https://www.canada.ca/content/canadasite/en/navy/services/history/ships-histories/victoriaville"
-        },
-        {
-          "url": "https://uboat.net/allies/warships/ship/210.html"
-        },
-        {
-          "url": "https://forposterityssake.ca/Navy/HMCS_VICTORIAVILLE_K684_320.htm"
-        },
-        {
-          "url": "https://mail.forposterityssake.ca/Navy/HMCS_GRANDBY-FDUA.htm"
-        },
-        {
-          "url": "https://nauticapedia.ca/vessel.php?id=18858"
-        },
-        {
-          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/granby.html"
-        },
-        {
-          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/official-military-history-lineages/lineages/extant-commissioned-ships.html"
-        },
-        {
-          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/atlantic.html"
-        },
-        {
-          "url": "https://publications.gc.ca/collections/collection_2015/mdn-dnd/D12-21-19-1-eng.pdf#page=11"
-        }
-      ],
-      "source_status": "source documented",
-      "date_precision": "day",
-      "end_date": "1945-05-12",
-      "display_note": "On This Date",
-      "graphic": "military-operations",
-      "review_status": "v1.4.88 — River-class audit",
-      "research_notes": "Added the verified operation anniversary.",
-      "related_records": [
-        "VP-0658",
-        "VP-1134",
-        "VP-0368",
-        "VP-A88-006"
-      ]
-    },
-    {
-      "id": "VP-A88-006",
-      "date": "1945-05-13",
-      "year": "1945",
-      "month_day": "05-13",
-      "title": "HMCS Buckingham and HMCS Inch Arran escort U-889 to surrender",
-      "fact": "HMCS Buckingham (K685) and HMCS Inch Arran (K667) bring German submarine U-889 to the approaches to Shelburne, Nova Scotia. A Canadian boarding party takes formal possession and raises the White Ensign.\n\nAn RCAF aircraft had spotted U-889 flying a black surrender flag on 10 May. The frigates relieved the corvettes Dunvegan and Rockcliffe the next day. Rough weather delayed boarding until the submarine reached Shelburne.",
-      "category": "naval operations",
-      "priority": "8",
-      "collections": [
-        "RCN"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "url": "https://navalmarinearchive.com/collections/pdf_argo/argo_35_4.pdf#page=8"
-        },
-        {
-          "url": "https://www.uboatarchive.net/U-889A/U-889.htm"
-        },
-        {
-          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/buckingham.html"
-        },
-        {
-          "url": "https://uboat.net/allies/warships/ship/205.html"
-        },
-        {
-          "url": "https://www.forposterityssake.ca/Navy/HMCS_BUCKINGHAM_K685_314.htm"
-        },
-        {
-          "url": "https://navalandmilitarymuseum.org/wp-content/uploads/2021/08/CFB-Esquimalt-Museum-Crowsnest-Volume06-Number-10-Aug-1954.pdf#page=4"
-        },
-        {
-          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/atlantic.html"
-        },
-        {
-          "url": "https://publications.gc.ca/collections/collection_2015/mdn-dnd/D12-21-19-1-eng.pdf#page=11"
-        },
-        {
-          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/inch-arran.html"
-        },
-        {
-          "url": "https://uboat.net/allies/warships/ship/155.html"
-        },
-        {
-          "url": "https://navalandmilitarymuseum.org/archives/articles/hmcs-inch-arran/"
-        }
-      ],
-      "source_status": "source documented",
-      "date_precision": "day",
-      "end_date": "1945-05-13",
-      "display_note": "On This Date",
-      "graphic": "military-operations",
-      "review_status": "v1.4.88 — River-class audit",
-      "research_notes": "Added the verified operation anniversary.",
-      "related_records": [
-        "VP-0636",
-        "VP-0673",
-        "VP-A88-005"
-      ]
-    },
-    {
-      "id": "VP-A88-007",
-      "date": "1953-01-09",
-      "year": "1953",
-      "month_day": "01-09",
-      "title": "HMCS New Waterford (K321) is recommissioned as a tender",
-      "fact": "HMCS New Waterford is recommissioned as a tender to HMCS Naden at Esquimalt. The former Atlantic convoy escort serves as an accommodation ship during this commission, which ends on 28 August 1953.\n\nThe navy kept her in reserve after wartime convoy duty. She subsequently entered Yarrows for reconstruction and recommissioned as Prestonian-class escort 304 on 31 January 1958.",
-      "category": "ship lifecycle",
-      "priority": "8",
-      "collections": [
-        "RCN"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/new-waterford.html"
-        },
-        {
-          "url": "https://uboat.net/allies/warships/ship/167.html"
-        },
-        {
-          "url": "https://navalandmilitarymuseum.org/archives/articles/ship-histories/hmcs-new-waterford/"
-        },
-        {
-          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/atlantic.html"
-        },
-        {
-          "url": "https://publications.gc.ca/collections/collection_2015/mdn-dnd/D12-21-19-1-eng.pdf#page=11"
-        }
-      ],
-      "source_status": "source documented",
-      "date_precision": "day",
-      "end_date": "1953-01-09",
-      "display_note": "On This Date",
-      "graphic": "ships-naval-service",
-      "review_status": "v1.4.88 — River-class audit",
-      "research_notes": "Added the verified recommissioning anniversary.",
-      "related_records": [
-        "VP-0248"
-      ]
-    },
-    {
-      "id": "VP-A88-008",
-      "date": "1954-06-25",
-      "year": "1954",
-      "month_day": "06-25",
-      "title": "HMCS Buckingham (314) is recommissioned",
-      "fact": "HMCS Buckingham is recommissioned at Montréal as Prestonian-class escort 314 after reconstruction of the former River-class frigate K685.\n\nThe rebuilt ship later received a temporary flight deck for helicopter trials in 1956. The trials helped the RCN develop the procedures and equipment needed to operate helicopters from escorts.",
-      "category": "ship lifecycle",
-      "priority": "8",
-      "collections": [
-        "RCN"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/buckingham.html"
-        },
-        {
-          "url": "https://uboat.net/allies/warships/ship/205.html"
-        },
-        {
-          "url": "https://www.forposterityssake.ca/Navy/HMCS_BUCKINGHAM_K685_314.htm"
-        },
-        {
-          "url": "https://navalandmilitarymuseum.org/wp-content/uploads/2021/08/CFB-Esquimalt-Museum-Crowsnest-Volume06-Number-10-Aug-1954.pdf#page=4"
-        },
-        {
-          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/atlantic.html"
-        },
-        {
-          "url": "https://publications.gc.ca/collections/collection_2015/mdn-dnd/D12-21-19-1-eng.pdf#page=11"
-        }
-      ],
-      "source_status": "source documented",
-      "date_precision": "day",
-      "end_date": "1954-06-25",
-      "display_note": "On This Date",
-      "graphic": "ships-naval-service",
-      "review_status": "v1.4.88 — River-class audit",
-      "research_notes": "Added the verified recommissioning anniversary.",
-      "related_records": [
-        "VP-0636"
-      ]
-    },
-    {
-      "id": "VP-A88-009",
-      "date": "1947-09-27",
-      "year": "1947",
-      "month_day": "09-27",
-      "title": "HMCS St. Stephen (323) is recommissioned as a weather ship",
-      "fact": "The Royal Canadian Navy recommissions HMCS St. Stephen for ocean weather duties as pennant 323. The former River-class escort K454 takes up station between Labrador and Greenland.\n\nThe navy paid her off on 31 August 1950 and loaned her to the Department of Transport, which bought her in 1958.",
-      "category": "ship lifecycle",
-      "priority": "8",
-      "collections": [
-        "RCN"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/st-stephen.html"
-        },
-        {
-          "url": "https://uboat.net/allies/warships/ship/195.html"
-        },
-        {
-          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/atlantic.html"
-        }
-      ],
-      "source_status": "source documented",
-      "date_precision": "day",
-      "end_date": "1947-09-27",
-      "display_note": "On This Date",
-      "graphic": "ships-naval-service",
-      "review_status": "v1.4.88 — River-class audit",
-      "research_notes": "Added the verified recommissioning anniversary.",
-      "related_records": [
-        "VP-0498"
-      ]
-    },
-    {
-      "id": "VP-A89-001",
-      "date": "1942-02-09",
-      "month_day": "02-09",
-      "year": "1942",
-      "title": "Louis St-Laurent is elected in Québec East",
-      "fact": "Louis St-Laurent wins the Québec East by-election. Prime Minister William Lyon Mackenzie King had brought him into cabinet as minister of justice after Ernest Lapointe’s death in 1941. The vote gives the wartime minister a seat in Parliament and begins the elected career of a future prime minister.\n\nBorn in Compton, Quebec, on 1 February 1882 to a French-speaking father and Irish-Canadian mother, Louis Stephen St-Laurent grew up speaking both French and English. He studied law at Université Laval and became a prominent lawyer in Québec City. After wartime service in cabinet, he became secretary of state for external affairs in 1946. He succeeded King as prime minister on 15 November 1948 and held the office until 1957.\n\nNewfoundland joined Confederation in 1949 under his government. Canada helped found NATO and committed forces to the Korean War under United Nations auspices. At home, his government advanced the Trans-Canada Highway and arranged with the United States to build the modern St. Lawrence Seaway. The latter opened in 1959, after he had left office, linking Great Lakes ports to ocean shipping on a new scale.\n\nSt-Laurent returned to his law practice after politics and became a Companion of the Order of Canada in 1967. He died in Québec City on 25 July 1973, aged 91. The heavy icebreaker CCGS Louis S. St-Laurent entered service in 1969 and became the first Canadian ship to reach the North Pole in 1994. Its name connects his public career with Canadian navigation and scientific work in the Arctic.",
-      "category": "maritime history",
-      "priority": "7",
-      "collections": [
-        "Canadian maritime history",
-        "Canadian Coast Guard"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "url": "https://www.biographi.ca/en/bio/7989?revision_id=27659"
-        },
-        {
-          "url": "https://parkscanadahistory.com/publications/stlaurent/louis-s-st-laurent-fr.pdf#page=13"
-        },
-        {
-          "url": "https://www.parcs.canada.ca/lhn-nhs/qc/stlaurent/culture/histoire-history/personnages-people/natcul1d"
-        },
-        {
-          "url": "https://epe.lac-bac.gc.ca/100/205/301/ic/cdc/canspeak/english/lssl/bio.htm?nodisclaimer=1"
-        },
-        {
-          "url": "https://inter-j02.dfo-mpo.gc.ca/fdat/vessels/vessel-details/81"
-        },
-        {
-          "url": "https://science.ised-isde.canada.ca/site/science/en/educational-resources/canadas-extended-continental-shelf-program/past-surveys/2014"
-        }
-      ],
-      "review_status": "v1.4.89 editorial addition",
-      "research_notes": "",
-      "source_status": "source documented",
-      "date_precision": "day",
-      "end_date": "1942-02-09",
-      "display_note": "On This Date",
-      "graphic": "maritime-heritage"
-    },
-    {
-      "id": "VP-A89-002",
-      "date": "1916-02-23",
-      "month_day": "02-23",
-      "year": "1916",
-      "title": "Myrtle “Molly” Kool — birth",
-      "fact": "Myrtle Kool is born in Alma, New Brunswick, on 23 February 1916. Known as Molly, she grows up aboard her father’s cargo vessel Jean K, carrying freight between ships at anchor and ports on the Bay of Fundy.\n\nKool wanted to qualify for command at a time when the work was almost entirely closed to women. Initially turned away by the merchant marine school in Saint John, she persevered and earned her mate’s certificate in 1937. In 1939 she became the first woman in North America to earn the certificate of Master of a Cargo Steamship in the Home Trade. She took command of Jean K and spent about five years carrying cargo along the East Coast, navigating the Fundy tides and taking the vessel as far south as Boston.\n\nShe later settled in Maine. The Canadian Coast Guard named the medium icebreaker CCGS Captain Molly Kool in her honour. It joined the fleet in December 2018, continuing the association between her name and the work of keeping coastal shipping moving. Kool died at a health care facility in Maine on 25 February 2009, aged 93. Her ashes were scattered on the Bay of Fundy near Alma.",
-      "category": "maritime history",
-      "priority": "7",
-      "collections": [
-        "Canadian maritime history",
-        "Canadian Coast Guard"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "url": "https://www.canada.ca/en/canadian-coast-guard/news/2018/12/captain-molly-kool.html"
-        },
-        {
-          "url": "https://www.canada.ca/en/canadian-coast-guard/news/2019/05/canadian-coast-guard-welcomes-first-coast-guard-icebreaker-in-25-years-ccgs-captain-molly-kool.html"
-        },
-        {
-          "url": "https://www.albertcountymuseum.com/news/molly-kool-birthday"
-        },
-        {
-          "url": "https://www.bangordailynews.com/2009/02/27/obituaries/molly-k-carney/"
-        }
-      ],
-      "review_status": "v1.4.89 editorial addition",
-      "research_notes": "",
-      "source_status": "source documented",
-      "date_precision": "day",
-      "end_date": "1916-02-23",
-      "display_note": "On This Date",
-      "graphic": "maritime-heritage"
-    },
-    {
-      "id": "VP-A89-003",
-      "date": "1940-06-23",
-      "month_day": "06-23",
-      "year": "1940",
-      "title": "Henry Larsen sails from Vancouver in St. Roch",
-      "fact": "Henry Larsen takes the RCMP schooner St. Roch out of Vancouver on 23 June 1940. Ahead lies a voyage of more than two years, including two winters in the Arctic, and the first crossing of the Northwest Passage from the Pacific to the Atlantic.\n\nBorn in Norway on 30 September 1899, Larsen went to sea young. He became a Canadian citizen in 1927 and joined the Royal Canadian Mounted Police in 1928. St. Roch was built to supply northern detachments and carry out police patrols. Over years of work in the Arctic, Larsen learned how to keep the schooner and her crew operating through long periods in ice.\n\nThe vessel reached the Atlantic in 1942. In 1944 Larsen returned west by a different route and took the schooner through the passage in a single navigation season. A later voyage through the Panama Canal made St. Roch the first ship to circumnavigate North America. Larsen rose to superintendent, received the Royal Canadian Geographical Society’s first Massey Medal and died in Vancouver on 29 October 1964 after a brief illness. The icebreaker CCGS Henry Larsen commemorates his contribution to Arctic navigation.",
-      "category": "maritime history",
-      "priority": "7",
-      "collections": [
-        "Canadian maritime history",
-        "Canadian Coast Guard"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "url": "https://www.pc.gc.ca/apps/dfhd/page_nhs_eng.aspx?id=1494"
-        },
-        {
-          "url": "https://www.rcmp.ca/en/history-rcmp/rcmp-north"
-        },
-        {
-          "url": "https://journalhosting.ucalgary.ca/index.php/arctic/article/view/66503"
-        },
-        {
-          "url": "https://nauticapedia.ca/person.php?id=19872&lang=en"
-        },
-        {
-          "url": "https://inter-j02.dfo-mpo.gc.ca/fdat/vessels/vessel-details/70?wbdisable=true"
-        }
-      ],
-      "review_status": "v1.4.89 editorial addition",
-      "research_notes": "",
-      "source_status": "source documented",
-      "date_precision": "day",
-      "end_date": "1940-06-23",
-      "display_note": "On This Date",
-      "graphic": "maritime-heritage",
-      "related_records": [
-        "VP-U73-002"
-      ]
-    },
-    {
-      "id": "VP-A89-004",
-      "date": "2022-08-18",
-      "month_day": "08-18",
-      "year": "2022",
-      "title": "Steel-cutting ceremony marks construction of the future HMCS Robert Hampton Gray",
-      "fact": "A steel-cutting ceremony at Irving’s Halifax Shipyard marks construction of the future HMCS Robert Hampton Gray (435), the sixth Royal Canadian Navy Arctic and Offshore Patrol Vessel (AOPV). Federal procurement records date the start of production to 15 August 2022.\n\nThe new ship took the name of a naval aviator who enlisted with Calgary’s Naval Reserve and received the Victoria Cross posthumously for his 1945 action off Japan. The navy took delivery of the ship on 21 August 2025 and commissioned her on 16 November 2026.",
-      "category": "ship lifecycle",
-      "priority": "7",
-      "collections": [
-        "RCN"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "url": "https://www.canada.ca/en/department-national-defence/services/procurement/arctic-offshore-patrol-ships.html"
-        },
-        {
-          "url": "https://www.canada.ca/en/department-national-defence/corporate/reports-publications/proactive-disclosure/secd-state-of-caf-08-april-2024/procurement.html"
-        },
-        {
-          "url": "https://www.canada.ca/en/department-national-defence/news/2026/11/governor-general-of-canada-presides-over-commissioning-ceremony-of-hmcs-robert-hampton-gray.html"
-        }
-      ],
-      "review_status": "v1.4.89 editorial addition",
-      "research_notes": "",
-      "source_status": "source documented",
-      "date_precision": "day",
-      "end_date": "2022-08-18",
-      "display_note": "On This Date",
-      "graphic": "ships-naval-service",
-      "related_records": [
-        "VP-1202",
-        "VP-0049"
-      ]
-    },
-    {
-      "id": "VP-A89-005",
-      "date": "2021-12-16",
-      "month_day": "12-16",
-      "year": "2021",
-      "title": "HMCS Harry DeWolf completes a circumnavigation of North America",
-      "fact": "HMCS Harry DeWolf (430) returns to Halifax after four months away, completing the first deployment of the Royal Canadian Navy’s lead Arctic and Offshore Patrol Vessel (AOPV). The voyage took the ship through the Northwest Passage and around North America.\n\nThe ship first joined Operation NANOOK, working with partners in Canadian Arctic waters. After completing the passage she continued south and took part in Operation CARIBBE, Canada’s contribution to multinational counter-narcotics patrols. The deployment was an early demonstration of the new class’s ability to work in both Arctic and temperate waters.",
-      "category": "naval operations",
-      "priority": "7",
-      "collections": [
-        "RCN"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "url": "https://www.canada.ca/en/department-national-defence/maple-leaf/rcn/2021/12/hmcs-harry-dewolf-crew-returns-home-after-first-deployment.html"
-        },
-        {
-          "url": "https://www.canada.ca/en/department-national-defence/services/operations/military-operations/current-operations/operation-caribbe.html"
-        },
-        {
-          "url": "https://www.canada.ca/en/navy/corporate/fleet-units/surface/harry-dewolf-class.html"
-        }
-      ],
-      "review_status": "v1.4.89 editorial addition",
-      "research_notes": "",
-      "source_status": "source documented",
-      "date_precision": "day",
-      "end_date": "2021-12-16",
-      "display_note": "On This Date",
-      "graphic": "military-operations",
-      "related_records": [
-        "VP-1197",
-        "VP-U63-007",
-        "VP-A89-003"
-      ]
-    },
-    {
-      "id": "VP-A89-006",
-      "date": "2025-01-10",
-      "month_day": "01-10",
-      "year": "2025",
-      "title": "HMCS Margaret Brooke departs for Antarctica",
-      "fact": "HMCS Margaret Brooke (431) sails from Halifax for Operation PROJECTION. The Arctic and Offshore Patrol Vessel (AOPV) is bound for South America and Antarctica on a deployment combining naval engagement and scientific work.\n\nThe voyage became the Royal Canadian Navy’s first visit to Antarctica and its first circumnavigation of South America. The ship supported an all-Canadian scientific expedition, giving researchers access to southern waters from a platform originally designed for northern patrols.",
-      "category": "naval operations",
-      "priority": "7",
-      "collections": [
-        "RCN"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "url": "https://www.canada.ca/en/department-national-defence/news/2025/01/hmcs-margaret-brooke-departs-for-operation-projection-2025.html"
-        },
-        {
-          "url": "https://www.canada.ca/en/department-national-defence/news/2025/05/hmcs-margaret-brooke-returns-from-historic-operation-projection.html"
-        }
-      ],
-      "review_status": "v1.4.89 editorial addition",
-      "research_notes": "",
-      "source_status": "source documented",
-      "date_precision": "day",
-      "end_date": "2025-01-10",
-      "display_note": "On This Date",
-      "graphic": "military-operations",
-      "related_records": [
-        "VP-1198",
-        "VP-U63-008"
-      ]
-    },
-    {
-      "id": "VP-A90-001",
-      "date": "1964-12-15",
-      "month_day": "12-15",
-      "year": "1964",
-      "title": "Parliament Adopts New Flag Design",
-      "fact": "Following intense parliamentary debate over Canadian national identity, the House of Commons votes 163–78 to adopt the red-and-white maple leaf design.\n\nPrime Minister Lester B. Pearson championed a distinctive Canadian flag, while many Canadians, including veterans, remained attached to the Canadian Red Ensign under which Canadians had served during two world wars.\n\nThe successful design was based on a proposal by George Stanley, Dean of Arts at the Royal Military College of Canada, inspired by the college's own flag.\n\nThe new national flag was officially raised on 15 February 1965, when it also replaced the previous naval ensigns aboard Canadian warships.",
-      "category": "heritage",
-      "priority": "1",
-      "collections": [
-        "Canadian military history"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "url": "https://www.canada.ca/en/canadian-heritage/services/flag-canada-history.html"
-        },
-        {
-          "url": "https://parks.canada.ca/culture/designation/evenement-event/drapeau-flag"
-        }
-      ],
-      "review_status": "v1.4.92 headline revision",
-      "research_notes": "House of Commons approval distinguished from official inauguration on 15 February 1965. Naval transition cross-reference VP-0285.",
-      "source_status": "official sources verified",
-      "date_precision": "day",
-      "end_date": "1964-12-15",
-      "display_note": "On This Date",
-      "graphic": "maritime-heritage"
-    },
-    {
-      "id": "VP-A92-001",
-      "date": "1991-01-16",
-      "month_day": "01-16",
-      "year": "1991",
-      "title": "Operation DESERT STORM begins",
-      "fact": "Coalition air operations against Iraq begin on 16 January 1991 in North American time (17 January in the Persian Gulf), opening Operation DESERT STORM after Iraq refused to withdraw from Kuwait.\n\nCanada participates under Operation FRICTION. HMCS Athabaskan, HMCS Terra Nova and HMCS Protecteur support coalition maritime operations, while Canadian CF-18 fighters based in Qatar fly combat missions. A Canadian field hospital in Saudi Arabia treats wounded personnel.\n\nThe Canadian naval task group, which had deployed from Halifax in August 1990, shifts from enforcing United Nations sanctions to supporting and protecting coalition forces. Coalition combat operations end on 28 February 1991.",
-      "category": "operations",
-      "priority": "1",
-      "collections": [
-        "RCN",
-        "Canadian military history"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "url": "https://www.veterans.gc.ca/en/remembrance/military-history/gulf-war?wbdisable=true"
-        },
-        {
-          "file": "08-Aug-RCN-Historical-Events.pdf",
-          "page": 4
-        }
-      ],
-      "review_status": "v1.4.92 editorial addition",
-      "research_notes": "North American calendar date distinguished from Gulf local date. Related context VP-0557 and VP-U26-004.",
-      "source_status": "existing database sources recorded; opening date not independently rechecked",
-      "date_precision": "day",
-      "end_date": "1991-01-16",
-      "display_note": "On This Date",
-      "graphic": "military-operations"
     }
   ],
-  "editorial_revision": "v1.4.92",
-  "editorial_note": "MCI-040 follow-up: restore explicit featured priority beneath principal remembrance, revise flag headline and add Operation DESERT STORM on 16 January.",
+  "editorial_revision": "v1.4.93",
+  "editorial_note": "Eight additions, two feature expansions, one deletion, Valour filter expansion. Source rechecks outstanding.",
   "graphic_revision": "Seven-category graphic audit; Naval Service separated from Ships; Tecumseh restricted to unit-specific history. Pickle is a special-purpose graphic, not a browse category. Personnel birth, service and remembrance records restored to personnel-remembrance where previously assigned Tecumseh. MCI-035 verified four ship lifecycle graphics against the existing rendering contract."
 }

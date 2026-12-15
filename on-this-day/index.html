@@ -281,7 +281,7 @@ const browseSummary=document.getElementById('browseSummary');
 const browseResults=archiveCards;
 const browseLoadMore=document.getElementById('archiveLoadMore');
 let browseGraphic='',browseVisible=20,browseActivated=false;
-const graphicChoices=[['','All events'],['tecumseh','Tecumseh'],['personnel-remembrance','Personnel & Remembrance'],['ships-naval-service','Ships'],['naval-service','Naval Service'],['military-operations','Military Operations'],['maritime-heritage','History & Heritage'],['victoria-cross','Victoria Cross']];
+const graphicChoices=[['','All events'],['tecumseh','Tecumseh'],['personnel-remembrance','Personnel & Remembrance'],['ships-naval-service','Ships'],['naval-service','Naval Service'],['military-operations','Military Operations'],['maritime-heritage','History & Heritage'],['victoria-cross','Valour']];
 for(const [key,label] of graphicChoices){
  const button=document.createElement('button');button.type='button';button.className='browse-category';button.dataset.graphic=key;button.setAttribute('aria-pressed',String(key===browseGraphic));
  if(key){const img=document.createElement('img');img.src=graphicSrc(key);img.alt='';img.loading='lazy';button.append(img)}
