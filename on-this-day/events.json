@@ -1,5 +1,5 @@
 {
-  "version": "v1.4.98",
+  "version": "1.4.99",
   "publication_status": "educational editorial edition — all 366 calendar dates covered",
   "days": {
     "01-01": [
@@ -460,7 +460,9 @@
       "VP-M36-120"
     ],
     "04-03": [
-      "VP-0352"
+      "VP-0352",
+      "VP-A99-002",
+      "VP-A99-001"
     ],
     "04-04": [
       "VP-U23-037",
@@ -471,7 +473,9 @@
       "VP-0353"
     ],
     "04-06": [
-      "VP-0354"
+      "VP-A99-003",
+      "VP-0354",
+      "VP-A99-004"
     ],
     "04-07": [
       "VP-0332",
@@ -712,7 +716,9 @@
       "VP-U23-025"
     ],
     "05-20": [
-      "VP-0430"
+      "VP-0430",
+      "VP-A99-006",
+      "VP-A99-005"
     ],
     "05-21": [
       "VP-U23-038",
@@ -1572,6 +1578,8 @@
       "VP-0912"
     ],
     "10-18": [
+      "VP-A99-008",
+      "VP-A99-007",
       "VP-0601"
     ],
     "10-19": [
@@ -1778,7 +1786,9 @@
       "VP-0680"
     ],
     "11-22": [
-      "VP-1105"
+      "VP-1105",
+      "VP-A99-010",
+      "VP-A99-009"
     ],
     "11-23": [
       "VP-U24-055",
@@ -1865,7 +1875,9 @@
       "VP-0722"
     ],
     "12-08": [
-      "VP-A80-050"
+      "VP-A80-050",
+      "VP-A99-011",
+      "VP-A99-012"
     ],
     "12-09": [
       "VP-0195",
@@ -3479,7 +3491,10 @@
       "date_precision": "day",
       "end_date": "1899-10-03",
       "display_note": "On This Date",
-      "graphic": "maritime-heritage"
+      "graphic": "maritime-heritage",
+      "related_records": [
+        "VP-A99-008"
+      ]
     },
     {
       "id": "VP-U21-008",
@@ -3597,7 +3612,10 @@
       "date_precision": "day",
       "end_date": "1900-02-12",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "military-operations",
+      "related_records": [
+        "VP-A99-008"
+      ]
     },
     {
       "id": "VP-0837",
@@ -3709,7 +3727,10 @@
       "date_precision": "day",
       "end_date": "1900-03-16",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "military-operations",
+      "related_records": [
+        "VP-A99-003"
+      ]
     },
     {
       "id": "VP-U23-011",
@@ -5555,7 +5576,8 @@
       "display_note": "On This Date",
       "graphic": "military-operations",
       "related_records": [
-        "VP-U21-012"
+        "VP-U21-012",
+        "VP-A99-004"
       ]
     },
     {
@@ -5579,7 +5601,10 @@
       "date_precision": "day",
       "end_date": "1917-02-13",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "military-operations",
+      "related_records": [
+        "VP-A99-001"
+      ]
     },
     {
       "id": "VP-U60-006",
@@ -5660,7 +5685,10 @@
       "date_precision": "day",
       "end_date": "1917-04-09",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "military-operations",
+      "related_records": [
+        "VP-A99-001"
+      ]
     },
     {
       "id": "VP-U69-011",
@@ -10200,7 +10228,10 @@
       "date_precision": "day",
       "end_date": "1939-09-10",
       "display_note": "On This Date",
-      "graphic": "maritime-heritage"
+      "graphic": "maritime-heritage",
+      "related_records": [
+        "VP-A99-008"
+      ]
     },
     {
       "id": "VP14-005",
@@ -14442,7 +14473,8 @@
       "graphic": "military-operations",
       "related_records": [
         "VP-A96-003",
-        "VP-A96-010"
+        "VP-A96-010",
+        "VP-A99-011"
       ]
     },
     {
@@ -14858,7 +14890,8 @@
       "related_records": [
         "VP-0672",
         "VP-U69-043",
-        "VP-A96-010"
+        "VP-A96-010",
+        "VP-A99-011"
       ]
     },
     {
@@ -14958,7 +14991,8 @@
       "related_records": [
         "VP-A96-003",
         "VP-0672",
-        "VP-U69-043"
+        "VP-U69-043",
+        "VP-A99-011"
       ]
     },
     {
@@ -26591,7 +26625,10 @@
       "date_precision": "day",
       "end_date": "1945-05-08",
       "display_note": "On This Date",
-      "graphic": "maritime-heritage"
+      "graphic": "maritime-heritage",
+      "related_records": [
+        "VP-A99-002"
+      ]
     },
     {
       "id": "VP-A88-005",
@@ -31146,7 +31183,10 @@
       "date_precision": "day",
       "end_date": "1945-12-10",
       "display_note": "On This Date",
-      "graphic": "ships-naval-service"
+      "graphic": "ships-naval-service",
+      "related_records": [
+        "VP-A99-011"
+      ]
     },
     {
       "id": "VP-0548",
@@ -33268,7 +33308,10 @@
       "date_precision": "day",
       "end_date": "1951-11-23",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "military-operations",
+      "related_records": [
+        "VP-A99-010"
+      ]
     },
     {
       "id": "VP-0074",
@@ -33964,7 +34007,10 @@
       "date_precision": "day",
       "end_date": "1953-07-27",
       "display_note": "On This Date",
-      "graphic": "maritime-heritage"
+      "graphic": "maritime-heritage",
+      "related_records": [
+        "VP-A99-010"
+      ]
     },
     {
       "id": "VP-M36-134",
@@ -41023,7 +41069,10 @@
       "date_precision": "day",
       "end_date": "1998-12-05",
       "display_note": "On This Date",
-      "graphic": "ships-naval-service"
+      "graphic": "ships-naval-service",
+      "related_records": [
+        "VP-A99-006"
+      ]
     },
     {
       "id": "VP-A96-008",
@@ -41338,7 +41387,10 @@
       "date_precision": "range",
       "end_date": "2002-02-03",
       "display_note": "2–3 February 2002",
-      "graphic": "military-operations"
+      "graphic": "military-operations",
+      "related_records": [
+        "VP-A99-012"
+      ]
     },
     {
       "id": "VP14-017",
@@ -42712,7 +42764,10 @@
       "date_precision": "day",
       "end_date": "2025-09-29",
       "display_note": "On This Date",
-      "graphic": "ships-naval-service"
+      "graphic": "ships-naval-service",
+      "related_records": [
+        "VP-A99-006"
+      ]
     },
     {
       "id": "VP-A80-032",
@@ -43092,7 +43147,10 @@
       "date_precision": "day",
       "end_date": "1999-03-23",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "military-operations",
+      "related_records": [
+        "VP-A99-004"
+      ]
     },
     {
       "id": "VP-A98-010",
@@ -43123,9 +43181,389 @@
       "related_records": [
         "VP-0582"
       ]
+    },
+    {
+      "id": "VP-A99-001",
+      "date": "2003-04-03",
+      "month_day": "04-03",
+      "year": "2003",
+      "title": "Remembering Vimy — Canada establishes a national day of remembrance",
+      "fact": "On 3 April 2003, the Vimy Ridge Day Act receives Royal Assent, establishing 9 April as an annual day of remembrance throughout Canada.\n\nThe legislation commemorates the 1917 battle in which all four divisions of the Canadian Corps fought together. It also requires the Canadian flag on Parliament’s Peace Tower to be flown at half-mast each 9 April. Vimy Ridge Day is not a legal holiday.\n\nThe Act connects the battlefield legacy of Vimy with a continuing national practice of remembrance and education.",
+      "category": "remembrance",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://laws.justice.gc.ca/eng/AnnualStatutes/2003_6/FullText.html"
+        }
+      ],
+      "review_status": "v1.4.99 editorial addition",
+      "research_notes": "",
+      "source_status": "date anchor reconfirmed against cited source in final editorial review",
+      "date_precision": "day",
+      "end_date": "2003-04-03",
+      "display_note": "On This Date",
+      "graphic": "personnel-remembrance",
+      "related_records": [
+        "VP-0844",
+        "VP-A97-006"
+      ]
+    },
+    {
+      "id": "VP-A99-002",
+      "date": "1945-04-03",
+      "month_day": "04-03",
+      "year": "1945",
+      "title": "When will the war end? — Ross Munro’s remarkable prediction",
+      "fact": "On 3 April 1945, thirteen Canadian war correspondents at First Canadian Army Headquarters make a friendly wager on the date the European war will end. The prize is an engraved portable typewriter.\n\nCanadian Press correspondent Ross Munro chooses 8 May, his second wedding anniversary. When that date becomes Victory in Europe Day, he wins. Munro attributes his prediction to his experience reporting on Dieppe, Sicily, D-Day and the Rhineland rather than sentiment.\n\nThe episode offers a glimpse of optimism in the final weeks of the European war and recalls the contribution of journalists whose reporting helped Canadians understand the conflict and left a valuable historical record.",
+      "category": "military history",
+      "priority": "3",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://valourcanada.ca/military-history-library/v-e-day-ross-munros-bet/"
+        }
+      ],
+      "review_status": "v1.4.99 editorial addition",
+      "research_notes": "",
+      "source_status": "date anchor reconfirmed against cited source in final editorial review",
+      "date_precision": "day",
+      "end_date": "1945-04-03",
+      "display_note": "On This Date",
+      "graphic": "military-operations",
+      "related_records": [
+        "VP-0407"
+      ]
+    },
+    {
+      "id": "VP-A99-003",
+      "date": "1918-04-06",
+      "month_day": "04-06",
+      "year": "1918",
+      "title": "From the Prairies to the Western Front — The Mounted Police go to war",
+      "fact": "On 6 April 1918, Ottawa authorizes members of the Royal North-West Mounted Police to volunteer for overseas service reinforcing the Canadian Cavalry Brigade. Commissioner Aylesworth Bowen Perry had pressed for permission, threatening resignation according to the RCMP’s official history.\n\nDuring the war the force had been needed at home, especially in Western Canada, to protect infrastructure and support domestic security. Changing conditions, including American entry into the war, allowed the government to reconsider.\n\nThe decision continued a tradition of military service dating back to the South African War and illustrates the competing demands of domestic policing and overseas military commitments.",
+      "category": "military history",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://rcmp.ca/en/history-rcmp/military-connections?wbdisable=true"
+        }
+      ],
+      "review_status": "v1.4.99 editorial addition",
+      "research_notes": "",
+      "source_status": "date anchor reconfirmed against cited source in final editorial review",
+      "date_precision": "day",
+      "end_date": "1918-04-06",
+      "display_note": "On This Date",
+      "graphic": "military-operations",
+      "related_records": [
+        "VP-U22-008"
+      ]
+    },
+    {
+      "id": "VP-A99-004",
+      "date": "1999-04-06",
+      "month_day": "04-06",
+      "year": "1999",
+      "title": "Operation PARASOL — Providing refuge from war",
+      "fact": "On 6 April 1999, the Canadian Forces issue a Warning Order to prepare for refugees displaced by the Kosovo conflict. Borden, Trenton, Kingston, Petawawa and Meaford are given three days to prepare for approximately 5,000 people, with Valcartier as backup.\n\nBy 9 April the military is ready and facilities at Greenwood, Aldershot, Gagetown and Halifax have joined the effort. Citizenship and Immigration Canada leads the mission, supported by military accommodation, transport, food and medical services and civilian volunteers. The first flights arrive on 2 May.\n\nBy the end of August more than 5,500 refugees have been processed. About one-third eventually return to Kosovo, while others remain in Canada. The mission illustrates the adaptability of military logistics in humanitarian service, alongside Canada’s NATO air operations overseas.",
+      "category": "operations",
+      "priority": "1",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/past-operations/europe/parasol.html"
+        }
+      ],
+      "review_status": "v1.4.99 editorial addition",
+      "research_notes": "Protected feature. Warning Order on April 6 precedes formal mission start April 9.",
+      "source_status": "date anchor reconfirmed against cited source in final editorial review",
+      "date_precision": "day",
+      "end_date": "1999-04-06",
+      "display_note": "On This Date",
+      "graphic": "military-operations",
+      "related_records": [
+        "VP-A98-009",
+        "VP-A97-003"
+      ]
+    },
+    {
+      "id": "VP-A99-005",
+      "date": "2025-05-20",
+      "month_day": "05-20",
+      "year": "2025",
+      "title": "Serving Canada’s North — The Canadian Rangers respond to a water crisis",
+      "fact": "On 20 May 2025, the Canadian Armed Forces respond to a request for federal assistance after a damaged pipe disrupts drinking water supplies in Puvirnituq, an Inuit community in northern Quebec.\n\nSeven Canadian Rangers assist local and provincial authorities with water and supply distribution, temporary pipe installation and community service centres under Operation LENTUS 25-01.\n\nThe Rangers are part of the Canadian Army Reserve, providing a military presence in remote and isolated regions. Their local knowledge and ability to work within their communities are particularly valuable in domestic emergencies. This small deployment demonstrates how specialized local military capability can support civilian authorities.",
+      "category": "operations",
+      "priority": "1",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/operations/military-operations/current-operations/operation-lentus.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/operations/military-operations/current-operations/operation-lentus/operation-lentus-infographic-gallery.html"
+        }
+      ],
+      "review_status": "v1.4.99 editorial addition",
+      "research_notes": "Protected feature. Official narrative ends June 4, infographic June 3. Exact conclusion omitted.",
+      "source_status": "date anchor reconfirmed against cited source in final editorial review",
+      "date_precision": "day",
+      "end_date": "2025-05-20",
+      "display_note": "On This Date",
+      "graphic": "military-operations",
+      "related_records": []
+    },
+    {
+      "id": "VP-A99-006",
+      "date": "2021-05-20",
+      "month_day": "05-20",
+      "year": "2021",
+      "title": "Operation CARIBBE — Canada’s contribution to maritime law enforcement",
+      "fact": "On 20 May 2021, HMCS Brandon (710) and HMCS Saskatoon (709) conclude a deployment on Operation CARIBBE that began on 18 February. Together with embarked United States Coast Guard law enforcement detachments, the ships contribute to the seizure of 6,436 kilograms of cocaine and the detention of 15 people. Saskatoon also seizes 45 kilograms of marijuana.\n\nCanada has contributed ships and aircraft to multinational counter-narcotics operations since 2006. A 2010 agreement permits American law enforcement detachments to operate aboard Canadian warships, combining naval surveillance and maritime support with law enforcement authority.\n\nThe deployment demonstrates the operational versatility of the Kingston class, originally developed with a substantial Naval Reserve role.",
+      "category": "naval operations",
+      "priority": "2",
+      "collections": [
+        "RCN",
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/navy/corporate/navy-news/your-navy-today/volume-5-issue-1.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/operations/military-operations/current-operations/operation-caribbe.html"
+        }
+      ],
+      "review_status": "v1.4.99 editorial addition",
+      "research_notes": "",
+      "source_status": "date anchor reconfirmed against cited source in final editorial review",
+      "date_precision": "day",
+      "end_date": "2021-05-20",
+      "display_note": "On This Date",
+      "graphic": "military-operations",
+      "related_records": [
+        "VP-A80-037",
+        "VP-A80-040"
+      ]
+    },
+    {
+      "id": "VP-A99-007",
+      "date": "1914-10-18",
+      "month_day": "10-18",
+      "year": "1914",
+      "title": "The four-legged soldiers — Canada’s military veterinary service",
+      "fact": "On 18 October 1914, No. 3 Section, Canadian Army Veterinary Corps, mobilizes at Montreal under Captain T. C. Evans. It sails aboard Megantic on 6 November, reaches England on 15 November and is reorganized as No. 1 Section. It arrives in France on 4 April 1915 and becomes No. 1 Veterinary Hospital at Le Havre on 10 April.\n\nHorses and mules remain essential to artillery, cavalry, ambulances and supply transport throughout the First World War. Disease, exhaustion and injury threaten both animal welfare and the army’s ability to move supplies. Veterinary sections and hospitals provide treatment and preventive care.\n\nThe hospital returns to England on 4 April 1919, four years after reaching France. Its history illustrates the often overlooked importance of military veterinary services.",
+      "category": "military history",
+      "priority": "1",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.bac-lac.gc.ca/eng/discover/military-heritage/first-world-war/Documents/canadian%20army%20veterinary%20corps.pdf#page=14"
+        }
+      ],
+      "review_status": "v1.4.99 editorial addition",
+      "research_notes": "Protected feature.",
+      "source_status": "date anchor reconfirmed against cited source in final editorial review",
+      "date_precision": "day",
+      "end_date": "1914-10-18",
+      "display_note": "On This Date",
+      "graphic": "military-operations",
+      "related_records": []
+    },
+    {
+      "id": "VP-A99-008",
+      "date": "1899-10-18",
+      "month_day": "10-18",
+      "year": "1899",
+      "title": "Who decides when Canada goes to war? — Henri Bourassa’s resignation",
+      "fact": "On 18 October 1899, Liberal MP Henri Bourassa resigns his seat after Prime Minister Wilfrid Laurier authorizes Canadian volunteers for the South African War without consulting Parliament.\n\nThe decision exposes competing views of Canada’s place in the British Empire. Supporters see military assistance as an expression of imperial solidarity, while opponents question the obligation to participate in overseas imperial conflicts. Bourassa argues that the decision sets a troubling constitutional precedent and calls for parliamentary and public consultation.\n\nHe returns to Parliament by acclamation as an independent in January 1900. Forty years later, Canada issues its own declaration of war against Germany after parliamentary debate. The resignation illustrates the evolving debate over Canadian autonomy and military commitments.",
+      "category": "military history",
+      "priority": "1",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.biographi.ca/en/bio/bourassa_henri_18E.html"
+        }
+      ],
+      "review_status": "v1.4.99 editorial addition",
+      "research_notes": "Protected feature.",
+      "source_status": "date anchor reconfirmed against cited source in final editorial review",
+      "date_precision": "day",
+      "end_date": "1899-10-18",
+      "display_note": "On This Date",
+      "graphic": "military-operations",
+      "related_records": [
+        "VP-U24-044",
+        "VP-0106",
+        "VP-A97-004"
+      ]
+    },
+    {
+      "id": "VP-A99-009",
+      "date": "2024-11-22",
+      "month_day": "11-22",
+      "year": "2024",
+      "title": "Defending the skies — Canada’s contribution to Ukrainian air defence",
+      "fact": "On 22 November 2024, Minister of National Defence Bill Blair announces in Halifax that Canada’s donated National Advanced Surface-to-Air Missile System (NASAMS) has arrived in Ukraine.\n\nThe system strengthens Ukraine’s ability to defend military facilities, civilian infrastructure and population centres against aerial attacks following Russia’s full-scale invasion in 2022.\n\nThe donation complements Canadian training under Operation UNIFIER, equipment and ammunition assistance, and Royal Canadian Air Force transport of military aid from Canada and its partners. It illustrates the multinational nature of contemporary military assistance and defence procurement.",
+      "category": "operations",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/news/2024/11/canadas-donation-of-new-air-defence-system-arrives-in-ukraine.html"
+        }
+      ],
+      "review_status": "v1.4.99 editorial addition",
+      "research_notes": "Announcement date, not delivery date. Unreconfirmed cost and training totals omitted.",
+      "source_status": "date anchor reconfirmed against cited source in final editorial review",
+      "date_precision": "day",
+      "end_date": "2024-11-22",
+      "display_note": "On This Date",
+      "graphic": "military-operations",
+      "related_records": []
+    },
+    {
+      "id": "VP-A99-010",
+      "date": "1951-11-22",
+      "month_day": "11-22",
+      "year": "1951",
+      "title": "Little Gibraltar — The battle for Hill 355 begins",
+      "fact": "On 22 November 1951, Canadian troops from the Royal Canadian Regiment, Princess Patricia’s Canadian Light Infantry and Royal 22e Régiment move into a new sector of the Korean front near Hill 355. Chinese artillery begins a sustained bombardment as the Canadians settle into their positions.\n\nKnown as Kowang San and nicknamed Little Gibraltar, the hill dominates the surrounding terrain and supply routes. Its strategic importance makes the area a recurring focus of fighting. The bombardment continues into 23 November, when the Royal 22e Régiment faces a major infantry assault.\n\nThe battle continues until 25 November. Canadian troops return to the area in later rotations, including another major engagement in October 1952. The November 23 entry describes the defence and individual acts of courage in greater detail.",
+      "category": "operations",
+      "priority": "1",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.veterans.gc.ca/en/remembrance/military-history/korean-war/battle-hill-355"
+        }
+      ],
+      "review_status": "v1.4.99 editorial addition",
+      "research_notes": "Protected feature. Opening bombardment distinct from November 23 assault. Casualty discrepancy retained in existing record.",
+      "source_status": "date anchor reconfirmed against cited source in final editorial review",
+      "date_precision": "day",
+      "end_date": "1951-11-22",
+      "display_note": "On This Date",
+      "graphic": "military-operations",
+      "related_records": [
+        "VP-U24-057",
+        "VP-0497"
+      ]
+    },
+    {
+      "id": "VP-A99-011",
+      "date": "1941-12-08",
+      "month_day": "12-08",
+      "year": "1941",
+      "title": "Hong Kong — Seventy years from battle to apology",
+      "fact": "On 8 December 1941, Japanese forces invade Hong Kong. Canada’s C Force, principally the Winnipeg Grenadiers and Royal Rifles of Canada under Brigadier John K. Lawson, joins the multinational defence of the colony. Nearly 2,000 Canadians had travelled from Vancouver aboard Awatea and with the armed merchant cruiser HMCS Prince Robert (F56).\n\nThe defenders surrender on Christmas Day after seventeen days of fighting. Hundreds of Canadians die during the battle and subsequent captivity. Survivors endure forced labour, starvation, disease and mistreatment until liberation in 1945.\n\nOn 8 December 2011, seventy years after the invasion, Japanese minister Toshiyuki Kato delivers a formal apology to three Canadian Hong Kong veterans in Tokyo. The apology follows decades of advocacy by veterans and the War Amps. It acknowledges the suffering of Canadian prisoners of war, while individual veterans remain free to decide what the apology means to them.",
+      "category": "operations",
+      "priority": "1",
+      "collections": [
+        "RCN",
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://veterans.gc.ca/en/remembrance/military-history/second-world-war/defence-hong-kong"
+        },
+        {
+          "url": "https://waramps.ca/media/news-releases/2011/2011-12-08/"
+        },
+        {
+          "url": "https://www.hkvca.ca/submissions/apology/index.htm"
+        }
+      ],
+      "review_status": "v1.4.99 editorial addition",
+      "research_notes": "Protected combined 1941/2011 feature. VAC gives November 16 arrival versus inherited November 18 record. Exact arrival date omitted pending reconciliation.",
+      "source_status": "date anchor reconfirmed against cited source in final editorial review",
+      "date_precision": "day",
+      "end_date": "1941-12-08",
+      "display_note": "On This Date",
+      "graphic": "military-operations",
+      "related_records": [
+        "VP-0672",
+        "VP-A96-003",
+        "VP-A96-010",
+        "VP-0503"
+      ]
+    },
+    {
+      "id": "VP-A99-012",
+      "date": "2003-12-08",
+      "month_day": "12-08",
+      "year": "2003",
+      "title": "Recognizing exceptional service — The Patricias in Afghanistan",
+      "fact": "On 8 December 2003, Chief of the Defence Staff General Raymond Hénault presents the Commander-in-Chief Unit Commendation to the 3rd Battalion, Princess Patricia’s Canadian Light Infantry Battle Group in Edmonton. Canadian soldiers also receive American Bronze Star awards.\n\nThe Edmonton-based battle group served in Afghanistan during Operation APOLLO in 2002. Its deployment included combat operations alongside American forces and was marked by the Tarnak Farm friendly-fire tragedy, which killed Sergeant Marc Léger, Corporal Ainsworth Dyer, Private Richard Green and Private Nathan Smith.\n\nCreated in 2002, the Commander-in-Chief Unit Commendation recognizes exceptional collective service under dangerous operational conditions. The ceremony honours the battle group’s contribution and illustrates the distinction between individual decorations and recognition of an entire unit.",
+      "category": "military history",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/news/archive/2003/12/chief-defence-staff-present-commander-chief-unit-commendation-meritorious-service-decoration.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/ombudsman-national-defence-forces/reports-news-statistics/investigative-reports/snipers-battle/report.html"
+        }
+      ],
+      "review_status": "v1.4.99 editorial addition",
+      "research_notes": "Corrected ceremony year 2003. Bronze Star total and posthumous award claims omitted.",
+      "source_status": "date anchor reconfirmed against cited source in final editorial review",
+      "date_precision": "day",
+      "end_date": "2003-12-08",
+      "display_note": "On This Date",
+      "graphic": "military-operations",
+      "related_records": [
+        "VP-U25-001"
+      ]
     }
   ],
-  "editorial_revision": "v1.4.98",
-  "editorial_note": "March singleton audit: 10 new records, Warrior and existing Arrow histories expanded, White Ensign added on December 16. March 25 retains two distinct records. April singleton audit next.",
+  "editorial_revision": "v1.4.99",
+  "editorial_note": "Final actionable singleton audit: 12 additions across April 3, April 6, May 20, October 18, November 22 and December 8. April 19 and July 7 approved standalone exceptions. Hill 355 opening and assault linked. Hong Kong battle and apology combined. Source discrepancies noted in relevant records.",
   "graphic_revision": "Seven-category graphic audit; Naval Service separated from Ships; Tecumseh restricted to unit-specific history. Pickle is a special-purpose graphic, not a browse category. Personnel birth, service and remembrance records restored to personnel-remembrance where previously assigned Tecumseh. MCI-035 verified four ship lifecycle graphics against the existing rendering contract."
 }
