@@ -1,5 +1,5 @@
 {
-  "version": "v1.4.97",
+  "version": "v1.4.98",
   "publication_status": "educational editorial edition — all 366 calendar dates covered",
   "days": {
     "01-01": [
@@ -303,17 +303,22 @@
       "VP14-012"
     ],
     "03-02": [
+      "VP-A98-001",
       "VP-U22-004"
     ],
     "03-03": [
-      "VP-0313"
+      "VP-A98-003",
+      "VP-0313",
+      "VP-A98-002"
     ],
     "03-04": [
       "VP-0314",
       "VP-U77-003"
     ],
     "03-05": [
-      "VP-U22-005"
+      "VP-A98-006",
+      "VP-U22-005",
+      "VP-A98-005"
     ],
     "03-06": [
       "VP-0935",
@@ -331,6 +336,7 @@
       "VP-1066"
     ],
     "03-09": [
+      "VP-A98-007",
       "VP-U22-006"
     ],
     "03-10": [
@@ -394,16 +400,19 @@
       "VP-0406"
     ],
     "03-22": [
-      "VP-1214"
+      "VP-1214",
+      "VP-A98-008"
     ],
     "03-23": [
-      "VP-0260"
+      "VP-0260",
+      "VP-A98-009"
     ],
     "03-24": [
       "VP-0337",
       "VP-U69-052"
     ],
     "03-25": [
+      "VP-A98-010",
       "VP-U21-012"
     ],
     "03-26": [
@@ -1896,6 +1905,7 @@
       "VP-A90-001"
     ],
     "12-16": [
+      "VP-A98-004",
       "VP-A80-044",
       "VP-0247",
       "VP-0740",
@@ -3991,7 +4001,10 @@
       "date_precision": "day",
       "end_date": "1910-05-04",
       "display_note": "On This Date",
-      "graphic": "naval-service"
+      "graphic": "naval-service",
+      "related_records": [
+        "VP-A98-007"
+      ]
     },
     {
       "id": "VP-0515",
@@ -5540,7 +5553,10 @@
       "date_precision": "day",
       "end_date": "1917-02-04",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "military-operations",
+      "related_records": [
+        "VP-U21-012"
+      ]
     },
     {
       "id": "VP-A97-006",
@@ -9212,7 +9228,11 @@
       "date_precision": "day",
       "end_date": "1924-04-22",
       "display_note": "On This Date",
-      "graphic": "ships-naval-service"
+      "graphic": "ships-naval-service",
+      "related_records": [
+        "VP-A98-004",
+        "VP-0285"
+      ]
     },
     {
       "id": "VP-0561",
@@ -14176,7 +14196,10 @@
       "date_precision": "day",
       "end_date": "1941-10-06",
       "display_note": "On This Date",
-      "graphic": "ships-naval-service"
+      "graphic": "ships-naval-service",
+      "related_records": [
+        "VP-A98-010"
+      ]
     },
     {
       "id": "VP-1154",
@@ -25702,7 +25725,11 @@
       "date_precision": "day",
       "end_date": "1945-03-02",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "military-operations",
+      "related_records": [
+        "VP-A98-008",
+        "VP-1214"
+      ]
     },
     {
       "id": "VP-0316",
@@ -26019,7 +26046,11 @@
       "date_precision": "day",
       "end_date": "1945-03-22",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "military-operations",
+      "related_records": [
+        "VP-A98-008",
+        "VP-U22-004"
+      ]
     },
     {
       "id": "VP-U69-052",
@@ -31643,7 +31674,10 @@
       "date_precision": "day",
       "end_date": "1946-01-24",
       "display_note": "On This Date",
-      "graphic": "ships-naval-service"
+      "graphic": "ships-naval-service",
+      "related_records": [
+        "VP-0260"
+      ]
     },
     {
       "id": "VP-0348",
@@ -32597,8 +32631,8 @@
       "date": "1948-03-23",
       "month_day": "03-23",
       "year": "1948",
-      "title": "HMCS Warrior (31) is paid off and returned to the Royal Navy",
-      "fact": "HMCS Warrior (31), Canada’s first aircraft carrier, is paid off and returns to the Royal Navy on 23 March 1948. Commissioned into the RCN on 24 January 1946, she gave Canadian sailors and aircrew practical experience operating fixed-wing aircraft at sea. HMCS Magnificent succeeded her in 1948.",
+      "title": "HMCS Warrior (31) — Canada’s first fleet aircraft carrier",
+      "fact": "HMCS Warrior (31), a Colossus-class light fleet aircraft carrier, is paid off at Belfast on 23 March 1948 and returned to the Royal Navy. She was commissioned into the RCN on 24 January 1946 and arrived at Halifax on 31 March with Canadian naval air squadrons.\n\nWarrior provided practical experience in operating and maintaining a fleet carrier, training sailors and aircrew and integrating embarked aircraft with fleet operations. Her design was poorly suited to Canadian winter conditions and she served for a period on the Pacific coast before returning to the Atlantic. HMCS Magnificent succeeded her in 1948.\n\nWarrior subsequently served in the Royal Navy and was sold to Argentina in 1958, becoming ARA Independencia. Her Canadian service helped establish the foundation for carrier aviation continued by Magnificent and Bonaventure.",
       "category": "ship lifecycle",
       "priority": "8",
       "collections": [
@@ -32627,13 +32661,16 @@
           "url": "https://www.canada.ca/content/dam/themes/defence/caf/militaryhistory/dhh/official/book-1962-naval-service-2-en.pdf"
         }
       ],
-      "review_status": "editorially revised against cited ship history",
-      "research_notes": "Secondary date extracted from primary entry; verify vessel and date. Reviewed 2026-12-13: lifecycle narrative expanded; hull, dates and honours checked against cited ship histories where available.; Reviewed for December–April paying-off format: explicit paid-off date, commissioning context, hull identifier where applicable, and terminal brace-formatted honours.",
+      "review_status": "v1.4.98 expanded existing history",
+      "research_notes": "Secondary date extracted from primary entry; verify vessel and date. Reviewed 2026-12-13: lifecycle narrative expanded; hull, dates and honours checked against cited ship histories where available.; Reviewed for December–April paying-off format: explicit paid-off date, commissioning context, hull identifier where applicable, and terminal brace-formatted honours. | March 23 1946 fleet assignment not substantiated and omitted.",
       "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1948-03-23",
       "display_note": "On This Date",
-      "graphic": "ships-naval-service"
+      "graphic": "ships-naval-service",
+      "related_records": [
+        "VP-0259"
+      ]
     },
     {
       "id": "VP-0356",
@@ -35698,7 +35735,12 @@
       "date_precision": "day",
       "end_date": "1957-10-04",
       "display_note": "On This Date",
-      "graphic": "maritime-heritage"
+      "graphic": "maritime-heritage",
+      "related_records": [
+        "VP-U21-012",
+        "VP-U21-013",
+        "VP-U21-014"
+      ]
     },
     {
       "id": "VP-0579",
@@ -35925,10 +35967,10 @@
       "date": "1958-03-25",
       "month_day": "03-25",
       "year": "1958",
-      "title": "Avro Arrow makes its first flight",
-      "fact": "Test pilot Janusz Żurakowski flies the Avro Canada CF-105 Arrow prototype RL-201 for the first time at Malton, Ontario, beginning the flight-test phase of Canada’s supersonic interceptor program.",
+      "title": "The Avro Arrow — Canada’s supersonic ambition",
+      "fact": "On 25 March 1958, test pilot Janusz Żurakowski flies the first Avro Canada CF-105 Arrow, RL-201, at Malton, Ontario. The flight represents a major achievement for Canadian aerospace engineering.\n\nThe Cold War threat from Soviet long-range bombers drives the requirement for a high-performance interceptor. Development begins in 1953. The aircraft incorporates a delta wing, advanced flight controls and systems intended for continental air defence. The first Arrow is unveiled on 4 October 1957, the day Sputnik 1 is launched.\n\nAvro Canada’s engineers, technicians and skilled tradespeople develop five flying prototypes powered by Pratt & Whitney J75 engines. The planned Mk. 2 is intended to use the Canadian-designed Orenda Iroquois engine. Flight testing approaches Mach 2.\n\nOn 20 February 1959 the government cancels the Arrow and Iroquois programmes amid cost pressures and changing defence requirements. Completed aircraft and much associated equipment are destroyed. Many workers lose their jobs and some aerospace specialists pursue careers abroad, including in the American space programme. The RCAF later acquires CF-101 Voodoo interceptors.\n\nThe Arrow never enters operational service, but remains a symbol of Canadian engineering and industrial ambition. Its cancellation continues to prompt debate about procurement, technological independence and domestic military aerospace capability.",
       "category": "military history",
-      "priority": "2",
+      "priority": "1",
       "collections": [
         "RCAF",
         "Canadian military history"
@@ -35938,13 +35980,19 @@
           "url": "https://canadianaviationmuseum.ca/first-flight-of-the-avro-arrow-25-march-1958/"
         }
       ],
-      "review_status": "editorial addition",
-      "research_notes": "v1.4.21 editorial intake",
+      "review_status": "v1.4.98 expanded existing history",
+      "research_notes": "v1.4.21 editorial intake | Protected feature expanded in place to avoid duplicate maiden-flight record.",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1958-03-25",
       "display_note": "On This Date",
-      "graphic": "maritime-heritage"
+      "graphic": "maritime-heritage",
+      "related_records": [
+        "VP-U21-011",
+        "VP-U21-013",
+        "VP-U21-014",
+        "VP-A97-003"
+      ]
     },
     {
       "id": "VP-0578",
@@ -36095,7 +36143,12 @@
       "date_precision": "day",
       "end_date": "1959-02-19",
       "display_note": "On This Date",
-      "graphic": "maritime-heritage"
+      "graphic": "maritime-heritage",
+      "related_records": [
+        "VP-U21-012",
+        "VP-U21-011",
+        "VP-U21-014"
+      ]
     },
     {
       "id": "VP-U21-014",
@@ -36121,7 +36174,12 @@
       "date_precision": "day",
       "end_date": "1959-02-20",
       "display_note": "On This Date",
-      "graphic": "maritime-heritage"
+      "graphic": "maritime-heritage",
+      "related_records": [
+        "VP-U21-012",
+        "VP-U21-011",
+        "VP-U21-013"
+      ]
     },
     {
       "id": "VP-U77-003",
@@ -37326,7 +37384,11 @@
       "date_precision": "day",
       "end_date": "1965-02-15",
       "display_note": "On This Date",
-      "graphic": "naval-service"
+      "graphic": "naval-service",
+      "related_records": [
+        "VP-A98-004",
+        "VP-A84-011"
+      ]
     },
     {
       "id": "VP-0370",
@@ -39522,7 +39584,8 @@
         "VP-0557",
         "VP-U26-004",
         "VP-A97-009",
-        "VP-A97-010"
+        "VP-A97-010",
+        "VP-A98-002"
       ]
     },
     {
@@ -39556,7 +39619,9 @@
       "graphic": "military-operations",
       "related_records": [
         "VP-A97-009",
-        "VP-A92-001"
+        "VP-A92-001",
+        "VP-A98-001",
+        "VP-A98-002"
       ]
     },
     {
@@ -42746,9 +42811,321 @@
       "end_date": "2026-12-11",
       "display_note": "On This Date",
       "graphic": "tecumseh"
+    },
+    {
+      "id": "VP-A98-001",
+      "date": "1709-03-02",
+      "month_day": "03-02",
+      "year": "1709",
+      "title": "Protecting the lifeline — Three centuries of convoy warfare",
+      "fact": "On 2 March 1709, during the War of the Spanish Succession, Royal Navy escorts under Commodore Tollet fight a French squadron commanded by René Duguay-Trouin in defence of a merchant convoy. Joseph Allen’s naval history identifies the escorts as Assurance, Hampshire and Assistance. The escorts survive, but five merchant vessels are captured.\n\nThe engagement illustrates a lasting naval responsibility: protecting the shipping entrusted to an escort, rather than simply seeking battle. During the age of sail, convoy instructions, signals and collective organization developed as means of protecting commerce. Steam, wireless, submarines and aircraft subsequently changed the methods of protection.\n\nIn 1917 escorted ocean convoys helped counter unrestricted submarine warfare. During the Second World War, the RCN became a major Allied escort force, with many Naval Reserve sailors serving in corvettes, frigates and destroyers. Escort groups, training, radar, ASDIC and air support helped sustain the Atlantic lifeline. Canadian warships again protected maritime logistics during the 1991 Gulf War. The underlying mission remains recognizable across three centuries.",
+      "category": "naval history",
+      "priority": "1",
+      "collections": [
+        "RCN",
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Battles_of_the_British_Navy_%28IA_bub_gb_PVE2AAAAMAAJ%29.pdf#page=154"
+        },
+        {
+          "url": "https://nmmc.co.uk/2023/11/the-history-and-value-of-convoys-at-sea/"
+        }
+      ],
+      "review_status": "v1.4.98 editorial addition",
+      "research_notes": "Protected thematic feature. Earlier research identifies Allen as the event source. Exact location and direct doctrinal influence not established.",
+      "source_status": "editorial research; see cited sources and qualifications",
+      "date_precision": "day",
+      "end_date": "1709-03-02",
+      "display_note": "On This Date",
+      "graphic": "ships-naval-service",
+      "related_records": [
+        "VP-A97-010"
+      ]
+    },
+    {
+      "id": "VP-A98-002",
+      "date": "1991-03-03",
+      "month_day": "03-03",
+      "year": "1991",
+      "title": "From liberation to reconstruction — Canada’s Gulf War mission continues",
+      "fact": "On 3 March 1991, Coalition and Iraqi military representatives meet at Safwan to establish ceasefire arrangements following the liberation of Kuwait. Canada’s military work in the region continues beyond the end of offensive operations.\n\nOperation NECESSITY begins on this day. Technicians from 1 Canadian Field Hospital help restore the damaged Canadian Embassy and ambassador’s residence in Kuwait, including essential utilities and communications. The mission ends on 7 March.\n\nUnder Operation MAGNOLIA, Canadian military engineers subsequently assist with mines and unexploded munitions in Kuwait from 17 March to 8 April. Canadian naval personnel continue supporting international sanctions enforcement and later Canadian missions contribute to observation and disarmament. These operations illustrate the transition from combat to reconstruction and international security.",
+      "category": "operations",
+      "priority": "3",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/past-operations.html"
+        },
+        {
+          "url": "https://www.veterans.gc.ca/en/remembrance/military-history/gulf-war"
+        }
+      ],
+      "review_status": "v1.4.98 editorial addition",
+      "research_notes": "",
+      "source_status": "editorial research; see cited sources and qualifications",
+      "date_precision": "day",
+      "end_date": "1991-03-03",
+      "display_note": "On This Date",
+      "graphic": "military-operations",
+      "related_records": [
+        "VP-A92-001",
+        "VP-A97-010"
+      ]
+    },
+    {
+      "id": "VP-A98-003",
+      "date": "1915-03-03",
+      "month_day": "03-03",
+      "year": "1915",
+      "title": "Canada takes its place on the Western Front",
+      "fact": "On 3 March 1915, Major-General Edwin Alderson’s 1st Canadian Division assumes responsibility for approximately 5.85 kilometres of front near Fleurbaix, France, after instruction alongside experienced British formations. The division serves with the British First Army.\n\nInfantry, artillery, engineers and medical personnel maintain the Canadian sector. The high water table makes raised defensive breastworks particularly useful. The handover also includes an unusual detail recorded in the Royal Montreal Regiment’s war diary: three cows left by the Grenadier Guards.\n\nWithin weeks the Canadians move into the Ypres Salient, where they face their first major battle in April 1915, including German chlorine gas attacks.",
+      "category": "operations",
+      "priority": "3",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://friends-amis.org/wp-content/uploads/2020/10/04-March-1915.pdf#page=4"
+        }
+      ],
+      "review_status": "v1.4.98 editorial addition",
+      "research_notes": "Cow anecdote from earlier research of 14th Battalion diary, not independently reopened in final pass.",
+      "source_status": "editorial research; see cited sources and qualifications",
+      "date_precision": "day",
+      "end_date": "1915-03-03",
+      "display_note": "On This Date",
+      "graphic": "military-operations"
+    },
+    {
+      "id": "VP-A98-004",
+      "date": "1911-12-16",
+      "month_day": "12-16",
+      "year": "1911",
+      "title": "The Colours We Wear — The evolution of Canadian naval flags",
+      "fact": "On 16 December 1911, Order-in-Council PC 2843 authorizes Canadian warships to wear the Royal Navy White Ensign, the Canadian Blue Ensign as jack and a white commissioning pennant. The order follows the establishment of the Naval Service in 1910 and the adoption of the Royal Canadian Navy name in August 1911.\n\nThe ensign identifies the nationality and status of a warship. The jack is worn at the bow when alongside, moored or at anchor. The commissioning pennant identifies a commissioned ship and symbolizes the authority of its captain, subject to displacement by an appropriate senior distinguishing flag. Together these form the ship’s suit of colours. Colours and Sunset are naval traditions marking the daily raising and lowering of flags when applicable.\n\nThe Blue Jack evolves as Canadian heraldry changes. On 15 February 1965 the Maple Leaf replaces both ensign and jack. A distinctive naval jack appears in 1968, and a Canadian-designed commissioning pennant replaces the British-style pennant in the early 1990s. In 2013 the former naval jack becomes the Canadian Naval Ensign and the national flag becomes the jack, restoring customary Commonwealth practice. These changes reflect the evolution of Canadian naval identity while retaining longstanding maritime traditions.",
+      "category": "naval history",
+      "priority": "1",
+      "collections": [
+        "RCN"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/naval-flags-uniforms/history-canadian-naval-flags.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/naval-flags-uniforms/diplay-naval-flags.html"
+        }
+      ],
+      "review_status": "v1.4.98 editorial addition",
+      "research_notes": "Protected feature. Authorization date confirmed in official RCN history.",
+      "source_status": "editorial research; see cited sources and qualifications",
+      "date_precision": "day",
+      "end_date": "1911-12-16",
+      "display_note": "On This Date",
+      "graphic": "ships-naval-service",
+      "related_records": [
+        "VP-0285",
+        "VP-A84-011"
+      ]
+    },
+    {
+      "id": "VP-A98-005",
+      "date": "1960-03-05",
+      "month_day": "03-05",
+      "year": "1960",
+      "title": "Mercy mission to Morocco — The RCAF responds to the Agadir earthquake",
+      "fact": "On 5 March 1960, the RCAF begins an emergency humanitarian airlift following the devastating earthquake at Agadir, Morocco, on 29 February. The disaster destroys much of the city and claims thousands of lives. Moroccan and international personnel undertake rescue and relief work.\n\nCanada dispatches a Canadair North Star transport carrying military medical personnel and emergency medical supplies. The mission runs from 5 to 7 March. The airlift illustrates the growing importance of Canadian military transport aviation in international disaster relief. Later in 1960 Canadian aircraft also support relief following the earthquakes in Chile. These early missions anticipate the humanitarian responsibilities of the modern Canadian Armed Forces.",
+      "category": "operations",
+      "priority": "3",
+      "collections": [
+        "RCAF",
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/past-operations.html"
+        }
+      ],
+      "review_status": "v1.4.98 editorial addition",
+      "research_notes": "Exact personnel and cargo totals from earlier parliamentary research not repeated because the source was not reopened.",
+      "source_status": "editorial research; see cited sources and qualifications",
+      "date_precision": "day",
+      "end_date": "1960-03-05",
+      "display_note": "On This Date",
+      "graphic": "military-operations"
+    },
+    {
+      "id": "VP-A98-006",
+      "date": "1813-03-05",
+      "month_day": "03-05",
+      "year": "1813",
+      "title": "Sir Casimir Gzowski — Soldier, engineer and builder of Canada",
+      "fact": "On 5 March 1813, Casimir Stanislaus Gzowski is born in St. Petersburg, Russia, into a Polish family with a military tradition. He enters the Imperial Corps of Engineers at seventeen and joins the Polish uprising of 1830–31. After its defeat and imprisonment in Austria, he emigrates to North America.\n\nSettling in Canada in the 1840s, Gzowski builds a distinguished engineering career, including railway construction and the International Railway Bridge across the Niagara River. He maintains an interest in military preparedness and helps establish the Dominion Rifle Association, promoting marksmanship among citizen-soldiers. He serves in the Canadian Militia, becomes an honorary aide-de-camp to Queen Victoria and serves on the Board of Visitors of the Royal Military College. He is knighted in 1890.\n\nThe Gzowski Medal commemorates his engineering legacy. His career illustrates the relationship between civilian expertise, public service and military preparedness that remains central to Canada’s Reserve Force. Sir Casimir Gzowski dies in Toronto on 24 August 1898, aged 85.",
+      "category": "birth",
+      "priority": "1",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.biographi.ca/en/bio.php?id_nbr=6135"
+        }
+      ],
+      "review_status": "v1.4.98 editorial addition",
+      "research_notes": "Protected biographical feature.",
+      "source_status": "editorial research; see cited sources and qualifications",
+      "date_precision": "day",
+      "end_date": "1813-03-05",
+      "display_note": "On This Date",
+      "graphic": "military-operations"
+    },
+    {
+      "id": "VP-A98-007",
+      "date": "1862-03-09",
+      "month_day": "03-09",
+      "year": "1862",
+      "title": "The end of the wooden warship — The Battle of Hampton Roads",
+      "fact": "On 9 March 1862, during the American Civil War, USS Monitor and CSS Virginia fight the first engagement between ironclad warships. Neither achieves a decisive victory, but the action demonstrates the value of armour and the declining effectiveness of traditional wooden warships.\n\nThe technological revolution is already underway. France launches Gloire in 1859 and Britain launches the iron-hulled HMS Warrior in 1860. Monitor’s rotating turret illustrates another departure from broadside armament. Over the following decades steam propulsion, steel construction, improved artillery and new ship designs transform naval warfare. HMS Dreadnought introduces a new battleship standard in 1906.\n\nBritish naval forces operating from Halifax and Esquimalt provide maritime defence during this period. When Canada establishes its naval service in 1910, HMCS Niobe and HMCS Rainbow are steel-hulled steam cruisers, products of the same technological transformation. Hampton Roads is a milestone in the emergence of the modern warship.",
+      "category": "naval history",
+      "priority": "1",
+      "collections": [
+        "RCN",
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.history.navy.mil/today-in-history/march-9.html"
+        },
+        {
+          "url": "https://monitor.noaa.gov/shipwrecks/uss_monitor.html"
+        }
+      ],
+      "review_status": "v1.4.98 editorial addition",
+      "research_notes": "Protected thematic feature. No direct causal link to Halifax squadron asserted.",
+      "source_status": "editorial research; see cited sources and qualifications",
+      "date_precision": "day",
+      "end_date": "1862-03-09",
+      "display_note": "On This Date",
+      "graphic": "ships-naval-service",
+      "related_records": [
+        "VP-0199"
+      ]
+    },
+    {
+      "id": "VP-A98-008",
+      "date": "1945-03-22",
+      "month_day": "03-22",
+      "year": "1945",
+      "title": "Beyond the Rhine — The final Allied offensive into Germany",
+      "fact": "On 22 March 1945, the United States Third Army begins an assault crossing of the Rhine near Oppenheim, preceding Montgomery’s offensive farther north. First Canadian Army has helped clear the approaches through Operations VERITABLE and BLOCKBUSTER.\n\nOperation PLUNDER begins on 23 March. The 9th Canadian Infantry Brigade participates in the crossing under British command. On 24 March, Operation VARSITY brings Allied airborne formations east of the Rhine, including the 1st Canadian Parachute Battalion with the British 6th Airborne Division. Canadian medical orderly Corporal Frederick George Topham earns the Victoria Cross for his bravery in treating and rescuing wounded soldiers.\n\nNaval landing craft, military engineers and air forces contribute to the Allied crossings and the movement of supplies. The offensive opens the way to the final liberation of the Netherlands and the advance into northern Germany. Victory in Europe follows in May.",
+      "category": "operations",
+      "priority": "3",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.veterans.gc.ca/en/remembrance/military-history/second-world-war/liberation-netherlands"
+        }
+      ],
+      "review_status": "v1.4.98 editorial addition",
+      "research_notes": "March 22 anchor is the American crossing, not PLUNDER or VARSITY. Earlier US naval history research not independently reopened.",
+      "source_status": "editorial research; see cited sources and qualifications",
+      "date_precision": "day",
+      "end_date": "1945-03-22",
+      "display_note": "On This Date",
+      "graphic": "military-operations",
+      "related_records": [
+        "VP-U22-004",
+        "VP-1214"
+      ]
+    },
+    {
+      "id": "VP-A98-009",
+      "date": "1999-03-23",
+      "month_day": "03-23",
+      "year": "1999",
+      "title": "From diplomacy to combat — Canada and the Kosovo crisis",
+      "fact": "On 23 March 1999, the North Atlantic Council authorizes Operation ALLIED FORCE following unsuccessful diplomatic efforts to resolve the Kosovo crisis. NATO air operations begin the next day.\n\nCanada’s Operation ECHO initially contributes six CF-18 Hornets based at Aviano, Italy. The contingent later expands to eighteen aircraft and approximately 300 personnel. Canadians also support NATO airborne early warning. The air campaign seeks an end to violence and repression in Kosovo and the safe return of refugees. Bombing is suspended on 10 June following a military agreement.\n\nCanada’s wider involvement includes ceasefire verification under KIMONO, support to an extraction force under JOINT GUARANTOR, assistance to refugees in Canada under PARASOL and contributions to the NATO-led Kosovo Force under KINETIC. The crisis illustrates the range of Canadian military contributions, from combat aviation to humanitarian assistance and peace support.",
+      "category": "operations",
+      "priority": "1",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/past-operations/europe/naewf.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/past-operations/europe/kinetic.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/past-operations.html"
+        }
+      ],
+      "review_status": "v1.4.98 editorial addition",
+      "research_notes": "Protected feature. Authorization and start of air operations distinguished.",
+      "source_status": "editorial research; see cited sources and qualifications",
+      "date_precision": "day",
+      "end_date": "1999-03-23",
+      "display_note": "On This Date",
+      "graphic": "military-operations"
+    },
+    {
+      "id": "VP-A98-010",
+      "date": "1944-03-25",
+      "month_day": "03-25",
+      "year": "1944",
+      "title": "From the Aleutians to the Atlantic — HMCS Dawson (K104)",
+      "fact": "On 25 March 1944, HMCS Dawson (K104), a Flower-class corvette, arrives at Halifax and joins Escort Group W-7 of the Western Escort Force.\n\nCommissioned at Victoria on 6 October 1941, she initially served with Esquimalt Force and subsequently operated in Alaskan waters under United States operational control during the Aleutian campaign. Following a major refit at Vancouver, including a forecastle extension, she departed the Pacific coast on 14 February 1944. Her transfer illustrates the RCN’s contribution in both maritime theatres. She was paid off at Sorel on 19 June 1945.\n\nBattle Honours: {Atlantic 1944–45, Gulf of St. Lawrence 1944, Aleutians 1942–43}.",
+      "category": "naval history",
+      "priority": "3",
+      "collections": [
+        "RCN"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/dawson.html"
+        }
+      ],
+      "review_status": "v1.4.98 editorial addition",
+      "research_notes": "Independent operational milestone, not a duplicate lifecycle card.",
+      "source_status": "editorial research; see cited sources and qualifications",
+      "date_precision": "day",
+      "end_date": "1944-03-25",
+      "display_note": "On This Date",
+      "graphic": "ships-naval-service",
+      "related_records": [
+        "VP-0582"
+      ]
     }
   ],
-  "editorial_revision": "v1.4.97",
-  "editorial_note": "January 6 relocation and February singleton audit; 12 additions, one consolidation, six approved low-count dates. March singleton audit next.",
+  "editorial_revision": "v1.4.98",
+  "editorial_note": "March singleton audit: 10 new records, Warrior and existing Arrow histories expanded, White Ensign added on December 16. March 25 retains two distinct records. April singleton audit next.",
   "graphic_revision": "Seven-category graphic audit; Naval Service separated from Ships; Tecumseh restricted to unit-specific history. Pickle is a special-purpose graphic, not a browse category. Personnel birth, service and remembrance records restored to personnel-remembrance where previously assigned Tecumseh. MCI-035 verified four ship lifecycle graphics against the existing rendering contract."
 }
