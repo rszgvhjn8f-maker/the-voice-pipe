@@ -1,5 +1,5 @@
 {
-  "version": "1.4.99",
+  "version": "1.4.991",
   "publication_status": "educational editorial edition — all 366 calendar dates covered",
   "days": {
     "01-01": [
@@ -1981,7 +1981,6 @@
     ],
     "12-27": [
       "VP-0751",
-      "VP-0752",
       "VP-M36-097"
     ],
     "12-28": [
@@ -9859,7 +9858,10 @@
       "date_precision": "day",
       "end_date": "1937-02-17",
       "display_note": "On This Date",
-      "graphic": "ships-naval-service"
+      "graphic": "ships-naval-service",
+      "related_records": [
+        "VP-0751"
+      ]
     },
     {
       "id": "VP-0395",
@@ -17491,10 +17493,10 @@
       "date": "1942-12-27",
       "month_day": "12-27",
       "year": "1942",
-      "title": "HMCS St. Laurent — naval operations",
-      "fact": "Canadian ships HMCS St. Laurent (H83), HMCS Battleford (K165), HMCS Chilliwack (K130), HMCS Calgary (K231), and HMCS Napanee (K118) sink submarine U-356.",
+      "title": "Two years that turned the tide — The Battle of the Atlantic",
+      "fact": "On 27 December 1942 and again on 27 December 1944, Canadian warships destroy German submarines while protecting North Atlantic convoys. The two engagements illustrate how the Battle of the Atlantic changes over the intervening years.\n\n1942 — Fighting against the odds\n\nHMCS St. Laurent (H83) and other Canadian escorts protect westbound convoy ONS-154. Operating in the mid-Atlantic air gap, the convoy faces concentrated German submarine attacks. The destruction of U-356 is credited retrospectively to Canadian escorts, but the convoy suffers severe merchant shipping losses. The experience exposes shortcomings in escort equipment, training and resources. Canadian mid-ocean escort groups are temporarily withdrawn for training and modernization in early 1943.\n\n1943 — Turning the tide\n\nImproved radar, underwater detection, radio direction finding, anti-submarine weapons, intelligence and long-range air patrols strengthen Allied convoy protection. Better training and coordination, together with increasing numbers of escorts and aircraft, help reverse the strategic balance. By May 1943, mounting submarine losses force German naval command to temporarily withdraw its wolfpacks from the principal North Atlantic convoy routes.\n\n1944 — A more capable fighting force\n\nOn 27 December 1944, HMCS St. Thomas (K488) and other Canadian escorts engage U-877 while protecting eastbound convoy HX-327. The submarine is destroyed. German submarines remain dangerous, but Canadian escorts are now more experienced, better equipped and operating within a mature Allied anti-submarine warfare organization.\n\nFrom survival to sea control\n\nThe two engagements illustrate the transformation of the Royal Canadian Navy from a rapidly expanded wartime force into an experienced ocean escort navy. Success is measured not simply in submarines destroyed, but in the safe arrival of merchant ships, personnel and supplies. The experience helps establish an enduring Canadian specialization in anti-submarine warfare.",
       "category": "naval history",
-      "priority": "4",
+      "priority": "1",
       "collections": [
         "RCN"
       ],
@@ -17506,13 +17508,17 @@
           "page": 5
         }
       ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
-      "source_status": "source-derived; review required",
+      "review_status": "v1.4.991 — editorial consolidation",
+      "research_notes": "Merged VP-0752. Exact U-356 escort attribution, U-877 assisting ship and survivor total remain unresolved and are omitted. December 27 approved two-card editorial exception.",
+      "source_status": "Inherited source plus editorial synthesis; attribution reconciliation pending",
       "date_precision": "day",
       "end_date": "1942-12-27",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "military-operations",
+      "related_records": [
+        "VP-0289",
+        "VP-0631"
+      ]
     },
     {
       "id": "VP-U21-006",
@@ -25349,34 +25355,6 @@
       "source_status": "RCN history",
       "date_precision": "day",
       "end_date": "1944-12-24",
-      "display_note": "On This Date",
-      "graphic": "military-operations"
-    },
-    {
-      "id": "VP-0752",
-      "date": "1944-12-27",
-      "month_day": "12-27",
-      "year": "1944",
-      "title": "HMCS St. Thomas — naval operations",
-      "fact": "The corvettes HMCS St. Thomas (K488) and HMCS Edmundston (K106) sink submarine U-877 while on North Atlantic convoy duty.",
-      "category": "naval history",
-      "priority": "4",
-      "collections": [
-        "RCN"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "file": "12-Dec-RCN-Historical-Events.pdf",
-          "page": 5
-        }
-      ],
-      "review_status": "editorial baseline",
-      "research_notes": "",
-      "source_status": "source-derived; review required",
-      "date_precision": "day",
-      "end_date": "1944-12-27",
       "display_note": "On This Date",
       "graphic": "military-operations"
     },
@@ -35142,7 +35120,10 @@
       "date_precision": "day",
       "end_date": "1955-10-29",
       "display_note": "On This Date",
-      "graphic": "ships-naval-service"
+      "graphic": "ships-naval-service",
+      "related_records": [
+        "VP-0751"
+      ]
     },
     {
       "id": "VP-0731",
@@ -43563,7 +43544,7 @@
       ]
     }
   ],
-  "editorial_revision": "v1.4.99",
-  "editorial_note": "Final actionable singleton audit: 12 additions across April 3, April 6, May 20, October 18, November 22 and December 8. April 19 and July 7 approved standalone exceptions. Hill 355 opening and assault linked. Hong Kong battle and apology combined. Source discrepancies noted in relevant records.",
+  "editorial_revision": "1.4.991",
+  "editorial_note": "December 27 consolidated Atlantic feature; approved two-card exception. Attribution details pending reconciliation.",
   "graphic_revision": "Seven-category graphic audit; Naval Service separated from Ships; Tecumseh restricted to unit-specific history. Pickle is a special-purpose graphic, not a browse category. Personnel birth, service and remembrance records restored to personnel-remembrance where previously assigned Tecumseh. MCI-035 verified four ship lifecycle graphics against the existing rendering contract."
 }
