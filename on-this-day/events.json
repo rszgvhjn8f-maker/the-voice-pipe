@@ -1,5 +1,5 @@
 {
-  "version": "1.4.991",
+  "version": "1.5.01",
   "publication_status": "educational editorial edition — all 366 calendar dates covered",
   "days": {
     "01-01": [
@@ -1487,7 +1487,8 @@
     "10-01": [
       "VP-0190",
       "VP-U69-037",
-      "VP-A84-016"
+      "VP-A84-016",
+      "VP-B501-001"
     ],
     "10-02": [
       "VP-A80-020",
@@ -1718,7 +1719,8 @@
       "VP-M36-022",
       "VP-0606",
       "VP-0652",
-      "VP-0653"
+      "VP-0653",
+      "VP-B501-002"
     ],
     "11-11": [
       "VP-0657",
@@ -2005,6 +2007,40 @@
     ]
   },
   "records": [
+    {
+      "id": "VP-A98-001",
+      "date": "1709-03-02",
+      "month_day": "03-02",
+      "year": "1709",
+      "title": "Protecting the lifeline — Three centuries of convoy warfare",
+      "fact": "On 2 March 1709, during the War of the Spanish Succession, Royal Navy escorts under Commodore Tollet fight a French squadron commanded by René Duguay-Trouin in defence of a merchant convoy. Joseph Allen’s naval history identifies the escorts as Assurance, Hampshire and Assistance. The escorts survive, but five merchant vessels are captured.\n\nThe engagement illustrates a lasting naval responsibility: protecting the shipping entrusted to an escort, rather than simply seeking battle. During the age of sail, convoy instructions, signals and collective organization developed as means of protecting commerce. Steam, wireless, submarines and aircraft subsequently changed the methods of protection.\n\nIn 1917 escorted ocean convoys helped counter unrestricted submarine warfare. During the Second World War, the RCN became a major Allied escort force, with many Naval Reserve sailors serving in corvettes, frigates and destroyers. Escort groups, training, radar, ASDIC and air support helped sustain the Atlantic lifeline. Canadian warships again protected maritime logistics during the 1991 Gulf War. The underlying mission remains recognizable across three centuries.",
+      "category": "naval history",
+      "priority": "1",
+      "collections": [
+        "RCN",
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Battles_of_the_British_Navy_%28IA_bub_gb_PVE2AAAAMAAJ%29.pdf#page=154"
+        },
+        {
+          "url": "https://nmmc.co.uk/2023/11/the-history-and-value-of-convoys-at-sea/"
+        }
+      ],
+      "review_status": "v1.4.98 editorial addition",
+      "research_notes": "Protected thematic feature. Earlier research identifies Allen as the event source. Exact location and direct doctrinal influence not established.",
+      "source_status": "editorial research; see cited sources and qualifications",
+      "date_precision": "day",
+      "end_date": "1709-03-02",
+      "display_note": "On This Date",
+      "graphic": "ships-naval-service",
+      "related_records": [
+        "VP-A97-010"
+      ]
+    },
     {
       "id": "VP-U24-012",
       "date": "1745-06-17",
@@ -2332,12 +2368,12 @@
         }
       ],
       "review_status": "v1.4.97 editorial addition",
-      "research_notes": "Intentional two-card leap-day exception. Proclamation, not entry into force.",
+      "research_notes": "Intentional two-card leap-day exception. Proclamation, not entry into force. | v1.5.01: Graphic classification. Diplomacy, institution, biography, technology, broadcasting or remembrance is the principal subject",
       "source_status": "editorial research from preceding discussion; external links not rechecked in production pass",
       "date_precision": "day",
       "end_date": "1796-02-29",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "maritime-heritage"
     },
     {
       "id": "VP12-0833",
@@ -2641,6 +2677,33 @@
       "graphic": "military-operations"
     },
     {
+      "id": "VP-A98-006",
+      "date": "1813-03-05",
+      "month_day": "03-05",
+      "year": "1813",
+      "title": "Sir Casimir Gzowski — Soldier, engineer and builder of Canada",
+      "fact": "On 5 March 1813, Casimir Stanislaus Gzowski is born in St. Petersburg, Russia, into a Polish family with a military tradition. He enters the Imperial Corps of Engineers at seventeen and joins the Polish uprising of 1830–31. After its defeat and imprisonment in Austria, he emigrates to North America.\n\nSettling in Canada in the 1840s, Gzowski builds a distinguished engineering career, including railway construction and the International Railway Bridge across the Niagara River. He maintains an interest in military preparedness and helps establish the Dominion Rifle Association, promoting marksmanship among citizen-soldiers. He serves in the Canadian Militia, becomes an honorary aide-de-camp to Queen Victoria and serves on the Board of Visitors of the Royal Military College. He is knighted in 1890.\n\nThe Gzowski Medal commemorates his engineering legacy. His career illustrates the relationship between civilian expertise, public service and military preparedness that remains central to Canada’s Reserve Force. Sir Casimir Gzowski dies in Toronto on 24 August 1898, aged 85.",
+      "category": "birth",
+      "priority": "1",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.biographi.ca/en/bio.php?id_nbr=6135"
+        }
+      ],
+      "review_status": "v1.4.98 editorial addition",
+      "research_notes": "Protected biographical feature. | v1.5.01: Graphic classification. Diplomacy, institution, biography, technology, broadcasting or remembrance is the principal subject",
+      "source_status": "editorial research; see cited sources and qualifications",
+      "date_precision": "day",
+      "end_date": "1813-03-05",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
+    },
+    {
       "id": "VP-0835",
       "date": "1813-05-05",
       "month_day": "05-05",
@@ -2660,12 +2723,26 @@
         }
       ],
       "review_status": "v1.4.63 editorial revision",
-      "research_notes": "",
+      "research_notes": "v1.5.01: Verified inline calendar cross-reference",
       "source_status": "editorial addition; source review required",
       "date_precision": "day",
       "end_date": "1813-05-05",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "military-operations",
+      "inline_date_links": [
+        {
+          "paragraph": 2,
+          "offset": 379,
+          "label": "16 August 1812",
+          "event_id": "VP-0833"
+        },
+        {
+          "paragraph": 2,
+          "offset": 398,
+          "label": "5 October 1813",
+          "event_id": "VP-0836"
+        }
+      ]
     },
     {
       "id": "VP-U23-026",
@@ -2733,12 +2810,20 @@
       "links": [],
       "sources": [],
       "review_status": "v1.4.65 editorial addition",
-      "research_notes": "Narrative approved in chronological review; independent source verification outstanding.",
+      "research_notes": "Narrative approved in chronological review; independent source verification outstanding. | v1.5.01: Verified inline calendar cross-reference",
       "source_status": "editorial review",
       "date_precision": "day",
       "end_date": "1813-06-21",
       "display_note": "On This Date",
-      "graphic": "maritime-heritage"
+      "graphic": "maritime-heritage",
+      "inline_date_links": [
+        {
+          "paragraph": 2,
+          "offset": 295,
+          "label": "13 October 1812",
+          "event_id": "VP-0834"
+        }
+      ]
     },
     {
       "id": "VP-0836",
@@ -3025,6 +3110,40 @@
       "end_date": "1858-11-19",
       "display_note": "On This Date",
       "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-A98-007",
+      "date": "1862-03-09",
+      "month_day": "03-09",
+      "year": "1862",
+      "title": "The end of the wooden warship — The Battle of Hampton Roads",
+      "fact": "On 9 March 1862, during the American Civil War, USS Monitor and CSS Virginia fight the first engagement between ironclad warships. Neither achieves a decisive victory, but the action demonstrates the value of armour and the declining effectiveness of traditional wooden warships.\n\nThe technological revolution is already underway. France launches Gloire in 1859 and Britain launches the iron-hulled HMS Warrior in 1860. Monitor’s rotating turret illustrates another departure from broadside armament. Over the following decades steam propulsion, steel construction, improved artillery and new ship designs transform naval warfare. HMS Dreadnought introduces a new battleship standard in 1906.\n\nBritish naval forces operating from Halifax and Esquimalt provide maritime defence during this period. When Canada establishes its naval service in 1910, HMCS Niobe and HMCS Rainbow are steel-hulled steam cruisers, products of the same technological transformation. Hampton Roads is a milestone in the emergence of the modern warship.",
+      "category": "naval history",
+      "priority": "1",
+      "collections": [
+        "RCN",
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.history.navy.mil/today-in-history/march-9.html"
+        },
+        {
+          "url": "https://monitor.noaa.gov/shipwrecks/uss_monitor.html"
+        }
+      ],
+      "review_status": "v1.4.98 editorial addition",
+      "research_notes": "Protected thematic feature. No direct causal link to Halifax squadron asserted.",
+      "source_status": "editorial research; see cited sources and qualifications",
+      "date_precision": "day",
+      "end_date": "1862-03-09",
+      "display_note": "On This Date",
+      "graphic": "ships-naval-service",
+      "related_records": [
+        "VP-0199"
+      ]
     },
     {
       "id": "VP-0183",
@@ -3464,12 +3583,20 @@
         }
       ],
       "review_status": "v1.4.61 editorial revision",
-      "research_notes": "Contemporary interview preferred over plaque service dates; exact February day retained from baseline, not independently confirmed.",
+      "research_notes": "Contemporary interview preferred over plaque service dates; exact February day retained from baseline, not independently confirmed. | v1.5.01: Verified inline calendar cross-reference",
       "source_status": "editorial revision; independent source review pending",
       "date_precision": "day",
       "end_date": "1894-02-12",
       "display_note": "On This Date",
-      "graphic": "personnel-remembrance"
+      "graphic": "personnel-remembrance",
+      "inline_date_links": [
+        {
+          "paragraph": 2,
+          "offset": 9,
+          "label": "1 April 1919",
+          "event_id": "VP14-002"
+        }
+      ]
     },
     {
       "id": "VP-U24-044",
@@ -3493,6 +3620,38 @@
       "graphic": "maritime-heritage",
       "related_records": [
         "VP-A99-008"
+      ]
+    },
+    {
+      "id": "VP-A99-008",
+      "date": "1899-10-18",
+      "month_day": "10-18",
+      "year": "1899",
+      "title": "Who decides when Canada goes to war? — Henri Bourassa’s resignation",
+      "fact": "On 18 October 1899, Liberal MP Henri Bourassa resigns his seat after Prime Minister Wilfrid Laurier authorizes Canadian volunteers for the South African War without consulting Parliament.\n\nThe decision exposes competing views of Canada’s place in the British Empire. Supporters see military assistance as an expression of imperial solidarity, while opponents question the obligation to participate in overseas imperial conflicts. Bourassa argues that the decision sets a troubling constitutional precedent and calls for parliamentary and public consultation.\n\nHe returns to Parliament by acclamation as an independent in January 1900. Forty years later, Canada issues its own declaration of war against Germany after parliamentary debate. The resignation illustrates the evolving debate over Canadian autonomy and military commitments.",
+      "category": "military history",
+      "priority": "1",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.biographi.ca/en/bio/bourassa_henri_18E.html"
+        }
+      ],
+      "review_status": "v1.4.99 editorial addition",
+      "research_notes": "Protected feature. | v1.5.01: Graphic classification. Diplomacy, institution, biography, technology, broadcasting or remembrance is the principal subject",
+      "source_status": "date anchor reconfirmed against cited source in final editorial review",
+      "date_precision": "day",
+      "end_date": "1899-10-18",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage",
+      "related_records": [
+        "VP-U24-044",
+        "VP-0106",
+        "VP-A97-004"
       ]
     },
     {
@@ -4050,12 +4209,20 @@
         }
       ],
       "review_status": "v1.4.66 editorial revision",
-      "research_notes": "Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material.",
+      "research_notes": "Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material. | v1.5.01: Verified inline calendar cross-reference",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1910-08-04",
       "display_note": "On This Date",
-      "graphic": "ships-naval-service"
+      "graphic": "ships-naval-service",
+      "inline_date_links": [
+        {
+          "paragraph": 0,
+          "offset": 381,
+          "label": "18 May 1914",
+          "event_id": "VP-0425"
+        }
+      ]
     },
     {
       "id": "VP-0609",
@@ -4147,12 +4314,26 @@
         }
       ],
       "review_status": "v1.4.63 editorial revision",
-      "research_notes": "",
+      "research_notes": "v1.5.01: Verified inline calendar cross-reference",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1910-11-07",
       "display_note": "On This Date",
-      "graphic": "naval-service"
+      "graphic": "naval-service",
+      "inline_date_links": [
+        {
+          "paragraph": 1,
+          "offset": 81,
+          "label": "4 August 1910",
+          "event_id": "VP-0515"
+        },
+        {
+          "paragraph": 1,
+          "offset": 99,
+          "label": "18 May 1914",
+          "event_id": "VP-0425"
+        }
+      ]
     },
     {
       "id": "VP-0650",
@@ -4344,6 +4525,40 @@
       "graphic": "naval-service"
     },
     {
+      "id": "VP-A98-004",
+      "date": "1911-12-16",
+      "month_day": "12-16",
+      "year": "1911",
+      "title": "The Colours We Wear — The evolution of Canadian naval flags",
+      "fact": "On 16 December 1911, Order-in-Council PC 2843 authorizes Canadian warships to wear the Royal Navy White Ensign, the Canadian Blue Ensign as jack and a white commissioning pennant. The order follows the establishment of the Naval Service in 1910 and the adoption of the Royal Canadian Navy name in August 1911.\n\nThe ensign identifies the nationality and status of a warship. The jack is worn at the bow when alongside, moored or at anchor. The commissioning pennant identifies a commissioned ship and symbolizes the authority of its captain, subject to displacement by an appropriate senior distinguishing flag. Together these form the ship’s suit of colours. Colours and Sunset are naval traditions marking the daily raising and lowering of flags when applicable.\n\nThe Blue Jack evolves as Canadian heraldry changes. On 15 February 1965 the Maple Leaf replaces both ensign and jack. A distinctive naval jack appears in 1968, and a Canadian-designed commissioning pennant replaces the British-style pennant in the early 1990s. In 2013 the former naval jack becomes the Canadian Naval Ensign and the national flag becomes the jack, restoring customary Commonwealth practice. These changes reflect the evolution of Canadian naval identity while retaining longstanding maritime traditions.",
+      "category": "naval history",
+      "priority": "1",
+      "collections": [
+        "RCN"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/naval-flags-uniforms/history-canadian-naval-flags.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/naval-flags-uniforms/diplay-naval-flags.html"
+        }
+      ],
+      "review_status": "v1.4.98 editorial addition",
+      "research_notes": "Protected feature. Authorization date confirmed in official RCN history.",
+      "source_status": "editorial research; see cited sources and qualifications",
+      "date_precision": "day",
+      "end_date": "1911-12-16",
+      "display_note": "On This Date",
+      "graphic": "ships-naval-service",
+      "related_records": [
+        "VP-0285",
+        "VP-A84-011"
+      ]
+    },
+    {
       "id": "VP-A96-019",
       "date": "1914-01-20",
       "month_day": "01-20",
@@ -4395,12 +4610,32 @@
         }
       ],
       "review_status": "v1.4.63 editorial revision",
-      "research_notes": " No dedicated Naval Reserve graphic in current schema; retain existing Tecumseh graphic.",
+      "research_notes": "No dedicated Naval Reserve graphic in current schema; retain existing Tecumseh graphic. | v1.5.01: Verified inline calendar cross-reference",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1914-05-18",
       "display_note": "On This Date",
-      "graphic": "naval-service"
+      "graphic": "naval-service",
+      "inline_date_links": [
+        {
+          "paragraph": 2,
+          "offset": 300,
+          "label": "4 May 1910",
+          "event_id": "VP-0199"
+        },
+        {
+          "paragraph": 2,
+          "offset": 312,
+          "label": "19 April 1922",
+          "event_id": "VP-0827"
+        },
+        {
+          "paragraph": 2,
+          "offset": 330,
+          "label": "31 January 1923",
+          "event_id": "VP-0205"
+        }
+      ]
     },
     {
       "id": "VP-0510",
@@ -4685,6 +4920,34 @@
       "graphic": "military-operations"
     },
     {
+      "id": "VP-A99-007",
+      "date": "1914-10-18",
+      "month_day": "10-18",
+      "year": "1914",
+      "title": "The four-legged soldiers — Canada’s military veterinary service",
+      "fact": "On 18 October 1914, No. 3 Section, Canadian Army Veterinary Corps, mobilizes at Montreal under Captain T. C. Evans. It sails aboard Megantic on 6 November, reaches England on 15 November and is reorganized as No. 1 Section. It arrives in France on 4 April 1915 and becomes No. 1 Veterinary Hospital at Le Havre on 10 April.\n\nHorses and mules remain essential to artillery, cavalry, ambulances and supply transport throughout the First World War. Disease, exhaustion and injury threaten both animal welfare and the army’s ability to move supplies. Veterinary sections and hospitals provide treatment and preventive care.\n\nThe hospital returns to England on 4 April 1919, four years after reaching France. Its history illustrates the often overlooked importance of military veterinary services.",
+      "category": "military history",
+      "priority": "1",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.bac-lac.gc.ca/eng/discover/military-heritage/first-world-war/Documents/canadian%20army%20veterinary%20corps.pdf#page=14"
+        }
+      ],
+      "review_status": "v1.4.99 editorial addition",
+      "research_notes": "Protected feature. | v1.5.01: Graphic classification. Diplomacy, institution, biography, technology, broadcasting or remembrance is the principal subject",
+      "source_status": "date anchor reconfirmed against cited source in final editorial review",
+      "date_precision": "day",
+      "end_date": "1914-10-18",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage",
+      "related_records": []
+    },
+    {
       "id": "VP-0633",
       "date": "1914-11-01",
       "month_day": "11-01",
@@ -4822,10 +5085,37 @@
         }
       ],
       "review_status": "v1.4.97 editorial addition",
-      "research_notes": "",
+      "research_notes": "v1.5.01: Graphic classification. Diplomacy, institution, biography, technology, broadcasting or remembrance is the principal subject",
       "source_status": "editorial research from preceding discussion; external links not rechecked in production pass",
       "date_precision": "day",
       "end_date": "1915-02-04",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
+    },
+    {
+      "id": "VP-A98-003",
+      "date": "1915-03-03",
+      "month_day": "03-03",
+      "year": "1915",
+      "title": "Canada takes its place on the Western Front",
+      "fact": "On 3 March 1915, Major-General Edwin Alderson’s 1st Canadian Division assumes responsibility for approximately 5.85 kilometres of front near Fleurbaix, France, after instruction alongside experienced British formations. The division serves with the British First Army.\n\nInfantry, artillery, engineers and medical personnel maintain the Canadian sector. The high water table makes raised defensive breastworks particularly useful. The handover also includes an unusual detail recorded in the Royal Montreal Regiment’s war diary: three cows left by the Grenadier Guards.\n\nWithin weeks the Canadians move into the Ypres Salient, where they face their first major battle in April 1915, including German chlorine gas attacks.",
+      "category": "operations",
+      "priority": "3",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://friends-amis.org/wp-content/uploads/2020/10/04-March-1915.pdf#page=4"
+        }
+      ],
+      "review_status": "v1.4.98 editorial addition",
+      "research_notes": "Cow anecdote from earlier research of 14th Battalion diary, not independently reopened in final pass.",
+      "source_status": "editorial research; see cited sources and qualifications",
+      "date_precision": "day",
+      "end_date": "1915-03-03",
       "display_note": "On This Date",
       "graphic": "military-operations"
     },
@@ -5496,12 +5786,12 @@
         }
       ],
       "review_status": "v1.4.96 editorial addition",
-      "research_notes": "",
+      "research_notes": "v1.5.01: Graphic classification. Diplomacy, institution, biography, technology, broadcasting or remembrance is the principal subject",
       "source_status": "date and central narrative checked against cited sources",
       "date_precision": "day",
       "end_date": "1917-01-25",
       "display_note": "On This Date",
-      "graphic": "military-operations",
+      "graphic": "maritime-heritage",
       "related_records": [
         "VP-A96-001",
         "VP-U77-001",
@@ -5568,12 +5858,12 @@
         }
       ],
       "review_status": "v1.4.97 editorial addition",
-      "research_notes": "Protected feature. Naval Reserve basic training period and Tecumseh connection supplied by project owner. Exact course dates not independently established.",
+      "research_notes": "Protected feature. Naval Reserve basic training period and Tecumseh connection supplied by project owner. Exact course dates not independently established. | v1.5.01: Graphic classification. Diplomacy, institution, biography, technology, broadcasting or remembrance is the principal subject",
       "source_status": "editorial research from preceding discussion; external links not rechecked in production pass",
       "date_precision": "day",
       "end_date": "1917-02-04",
       "display_note": "On This Date",
-      "graphic": "military-operations",
+      "graphic": "maritime-heritage",
       "related_records": [
         "VP-U21-012",
         "VP-A99-004"
@@ -5620,13 +5910,21 @@
       ],
       "sources": [],
       "review_status": "v1.4.61 editorial revision",
-      "research_notes": "",
+      "research_notes": "v1.5.01: Verified inline calendar cross-reference",
       "source_status": "editorial revision; independent source review pending",
       "date_precision": "day",
       "end_date": "1917-03-20",
       "display_note": "On This Date",
       "memorial_ids": [],
-      "links": []
+      "links": [],
+      "inline_date_links": [
+        {
+          "paragraph": 1,
+          "offset": 4,
+          "label": "9 April 1917",
+          "event_id": "VP-0844"
+        }
+      ]
     },
     {
       "id": "VP-U69-010",
@@ -5679,7 +5977,7 @@
         }
       ],
       "review_status": "v1.4.61 editorial revision",
-      "research_notes": "",
+      "research_notes": "v1.5.01: Verified inline calendar cross-reference",
       "source_status": "editorial revision; independent source review pending",
       "date_precision": "day",
       "end_date": "1917-04-09",
@@ -5687,6 +5985,14 @@
       "graphic": "military-operations",
       "related_records": [
         "VP-A99-001"
+      ],
+      "inline_date_links": [
+        {
+          "paragraph": 1,
+          "offset": 482,
+          "label": "20 March 1917",
+          "event_id": "VP-U60-006"
+        }
       ]
     },
     {
@@ -5796,12 +6102,20 @@
         }
       ],
       "review_status": "v1.4.61 editorial revision",
-      "research_notes": "",
+      "research_notes": "v1.5.01: Verified inline calendar cross-reference",
       "source_status": "editorial revision; independent source review pending",
       "date_precision": "day",
       "end_date": "1917-04-12",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "military-operations",
+      "inline_date_links": [
+        {
+          "paragraph": 1,
+          "offset": 4,
+          "label": "9 April 1917",
+          "event_id": "VP-0844"
+        }
+      ]
     },
     {
       "id": "VP-U23-007",
@@ -6541,9 +6855,9 @@
       "month_day": "11-10",
       "year": "1917",
       "title": "Battle of Passchendaele — victory at a terrible cost",
-      "fact": "The Canadian Corps completes its final assault at Passchendaele, securing the remaining high ground and bringing the Third Battle of Ypres to a conclusion. The battle becomes an enduring symbol of Canadian courage, endurance and sacrifice.\n\n**The road to Passchendaele**\n\nThe Allied offensive began on 31 July 1917. Its objectives included breaking German defences in Flanders and advancing towards the Belgian coast, where German naval bases supported submarine operations. Artillery bombardment destroyed drainage systems and heavy rain turned the battlefield into mud and flooded shell craters. British, Australian and New Zealand troops had already suffered heavily when the Canadian Corps was called upon to complete the offensive.\n\nLieutenant-General Sir Arthur Currie opposed the operation, estimating that it could cost 16,000 Canadian casualties. Overruled, he insisted on preparations. Engineers improved tracks and roads, artillery positions were established and arrangements made for moving supplies and evacuating wounded personnel.\n\n**The Canadian offensive**\n\nBeginning on 26 October, successive attacks secure limited objectives. German concrete defensive positions dominate the approaches, and infantrymen and stretcher-bearers struggle through deep mud. Crest Farm is captured on 30 October, the village on 6 November, and the remaining objectives on 10 November.\n\n**Courage and sacrifice**\n\nNine Canadians earn the Victoria Cross during the battle: Thomas William Holmes, Christopher Patrick John O’Kelly, George Harry Mullin, George Randolph Pearkes, James Peter Robertson, Colin Fraser Barron, Cecil John Kinross, Hugh McKenzie and Robert Shankland. McKenzie and Robertson die during their actions.\n\nCurrie's casualty estimate proves remarkably accurate: approximately 16,000 Canadians are killed or wounded, including around 4,000 dead. Although the Canadian Corps achieves its assigned objectives, the wider offensive fails to achieve its original strategic ambitions. Much of the ground is relinquished during the German offensives of 1918.\n\nToday the Passchendaele Canadian Memorial at Crest Farm overlooks the battlefield. Passchendaele remains a testament to the fighting effectiveness of Canadian soldiers and a reminder of the terrible human cost of tactical success.",
+      "fact": "The Canadian Corps completes its final assault at Passchendaele, securing the remaining high ground and bringing the Third Battle of Ypres to a conclusion. The battle becomes an enduring symbol of Canadian courage, endurance and sacrifice.\n\nThe road to Passchendaele\n\nThe Allied offensive began on 31 July 1917. Its objectives included breaking German defences in Flanders and advancing towards the Belgian coast, where German naval bases supported submarine operations. Artillery bombardment destroyed drainage systems and heavy rain turned the battlefield into mud and flooded shell craters. British, Australian and New Zealand troops had already suffered heavily when the Canadian Corps was called upon to complete the offensive.\n\nLieutenant-General Sir Arthur Currie opposed the operation, estimating that it could cost 16,000 Canadian casualties. Overruled, he insisted on preparations. Engineers improved tracks and roads, artillery positions were established and arrangements made for moving supplies and evacuating wounded personnel.\n\nThe Canadian offensive\n\nBeginning on 26 October, successive attacks secure limited objectives. German concrete defensive positions dominate the approaches, and infantrymen and stretcher-bearers struggle through deep mud. Crest Farm is captured on 30 October, the village on 6 November, and the remaining objectives on 10 November.\n\nCourage and sacrifice\n\nNine Canadians earn the Victoria Cross during the battle: Thomas William Holmes, Christopher Patrick John O’Kelly, George Harry Mullin, George Randolph Pearkes, James Peter Robertson, Colin Fraser Barron, Cecil John Kinross, Hugh McKenzie and Robert Shankland. McKenzie and Robertson die during their actions.\n\nCurrie's casualty estimate proves remarkably accurate: approximately 16,000 Canadians are killed or wounded, including around 4,000 dead. Although the Canadian Corps achieves its assigned objectives, the wider offensive fails to achieve its original strategic ambitions. Much of the ground is relinquished during the German offensives of 1918.\n\nToday the Passchendaele Canadian Memorial at Crest Farm overlooks the battlefield. Passchendaele remains a testament to the fighting effectiveness of Canadian soldiers and a reminder of the terrible human cost of tactical success.",
       "category": "military history",
-      "priority": "2",
+      "priority": "1",
       "collections": [
         "Canadian military history"
       ],
@@ -6552,10 +6866,13 @@
       "sources": [
         {
           "url": "https://www.canada.ca/en/services/defence/caf/militaryhistory/military-history-heritage/timelines-military-history.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/passchendaele.html"
         }
       ],
       "review_status": "v1.4.73 editorial revision",
-      "research_notes": "",
+      "research_notes": "v1.5.01: Owner-directed Featured Story and readable plain-text subheads",
       "source_status": "editorial addition; source review required",
       "date_precision": "day",
       "end_date": "1917-11-10",
@@ -6812,12 +7129,12 @@
         }
       ],
       "review_status": "v1.4.96 editorial addition",
-      "research_notes": "Contemporary Canada Year Book specifies the first drafts were scheduled to report January 3.",
+      "research_notes": "Contemporary Canada Year Book specifies the first drafts were scheduled to report January 3. | v1.5.01: Graphic classification. Diplomacy, institution, biography, technology, broadcasting or remembrance is the principal subject",
       "source_status": "date and central narrative checked against cited sources",
       "date_precision": "day",
       "end_date": "1918-01-03",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "maritime-heritage"
     },
     {
       "id": "VP-A96-020",
@@ -6929,6 +7246,36 @@
       "display_note": "On This Date",
       "graphic": "victoria-cross",
       "related_records": []
+    },
+    {
+      "id": "VP-A99-003",
+      "date": "1918-04-06",
+      "month_day": "04-06",
+      "year": "1918",
+      "title": "From the Prairies to the Western Front — The Mounted Police go to war",
+      "fact": "On 6 April 1918, Ottawa authorizes members of the Royal North-West Mounted Police to volunteer for overseas service reinforcing the Canadian Cavalry Brigade. Commissioner Aylesworth Bowen Perry had pressed for permission, threatening resignation according to the RCMP’s official history.\n\nDuring the war the force had been needed at home, especially in Western Canada, to protect infrastructure and support domestic security. Changing conditions, including American entry into the war, allowed the government to reconsider.\n\nThe decision continued a tradition of military service dating back to the South African War and illustrates the competing demands of domestic policing and overseas military commitments.",
+      "category": "military history",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://rcmp.ca/en/history-rcmp/military-connections?wbdisable=true"
+        }
+      ],
+      "review_status": "v1.4.99 editorial addition",
+      "research_notes": "v1.5.01: Graphic classification. Diplomacy, institution, biography, technology, broadcasting or remembrance is the principal subject",
+      "source_status": "date anchor reconfirmed against cited source in final editorial review",
+      "date_precision": "day",
+      "end_date": "1918-04-06",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage",
+      "related_records": [
+        "VP-U22-008"
+      ]
     },
     {
       "id": "VP-0361",
@@ -8009,12 +8356,12 @@
         }
       ],
       "review_status": "v1.4.73 editorial revision",
-      "research_notes": "Official RCN ship history says Barkley Sound; contemporary announcement and museum account locate distress near Cape St James. Published complement totals differ.",
+      "research_notes": "Official RCN ship history says Barkley Sound; contemporary announcement and museum account locate distress near Cape St James. Published complement totals differ. | v1.5.01: Graphic classification. Individual vessel accident, loss or disposition is the main event",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1918-10-30",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "ships-naval-service"
     },
     {
       "id": "VP-U69-042",
@@ -8310,12 +8657,20 @@
         }
       ],
       "review_status": "v1.4.61 editorial revision",
-      "research_notes": "April 1 exact retirement day requires independent verification; March 1950 Crowsnest p. 8 supports year.",
+      "research_notes": "April 1 exact retirement day requires independent verification; March 1950 Crowsnest p. 8 supports year. | v1.5.01: Verified inline calendar cross-reference",
       "source_status": "editorial revision; independent source review pending",
       "date_precision": "day",
       "end_date": "1919-04-01",
       "display_note": "On This Date",
-      "graphic": "personnel-remembrance"
+      "graphic": "personnel-remembrance",
+      "inline_date_links": [
+        {
+          "paragraph": 1,
+          "offset": 485,
+          "label": "12 February 1894",
+          "event_id": "VP14-001"
+        }
+      ]
     },
     {
       "id": "VP-M36-005",
@@ -8625,12 +8980,12 @@
         }
       ],
       "review_status": "editorial baseline",
-      "research_notes": "",
+      "research_notes": "v1.5.01: Graphic classification. Transfer policy, organization or mobilization notice rather than a ship action",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1920-05-26",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "naval-service"
     },
     {
       "id": "VP-U63-015",
@@ -8651,13 +9006,33 @@
         }
       ],
       "review_status": "v1.4.76 calendar placement",
-      "research_notes": "Final paying-off date from preceding editorial research; not independently rechecked in this build.",
+      "research_notes": "Final paying-off date from preceding editorial research; not independently rechecked in this build. | v1.5.01: Verified inline calendar cross-reference",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1920-06-01",
       "display_note": "On This Date",
       "graphic": "ships-naval-service",
-      "month_day": "06-01"
+      "month_day": "06-01",
+      "inline_date_links": [
+        {
+          "paragraph": 0,
+          "offset": 639,
+          "label": "4 August 1910",
+          "event_id": "VP-0515"
+        },
+        {
+          "paragraph": 0,
+          "offset": 654,
+          "label": "7 November 1910",
+          "event_id": "VP-0643"
+        },
+        {
+          "paragraph": 0,
+          "offset": 674,
+          "label": "18 May 1914",
+          "event_id": "VP-0425"
+        }
+      ]
     },
     {
       "id": "VP-0203",
@@ -8807,12 +9182,32 @@
         }
       ],
       "review_status": "v1.4.62 editorial revision",
-      "research_notes": "Previously proposed or gap-filling candidate; verify exact date and source.",
+      "research_notes": "Previously proposed or gap-filling candidate; verify exact date and source. | v1.5.01: Verified inline calendar cross-reference",
       "source_status": "editorial addition; source review required",
       "date_precision": "day",
       "end_date": "1922-04-19",
       "display_note": "On This Date",
-      "graphic": "naval-service"
+      "graphic": "naval-service",
+      "inline_date_links": [
+        {
+          "paragraph": 3,
+          "offset": 9,
+          "label": "24 March 1920",
+          "event_id": "VP-0337"
+        },
+        {
+          "paragraph": 3,
+          "offset": 40,
+          "label": "15 January 1923",
+          "event_id": "VP-0236"
+        },
+        {
+          "paragraph": 3,
+          "offset": 67,
+          "label": "31 January 1923",
+          "event_id": "VP-0205"
+        }
+      ]
     },
     {
       "id": "VP-0453",
@@ -9791,12 +10186,20 @@
         }
       ],
       "review_status": "v1.4.61 editorial revision",
-      "research_notes": "",
+      "research_notes": "v1.5.01: Verified inline calendar cross-reference",
       "source_status": "editorial revision; independent source review pending",
       "date_precision": "day",
       "end_date": "1936-07-26",
       "display_note": "On This Date",
-      "graphic": "maritime-heritage"
+      "graphic": "maritime-heritage",
+      "inline_date_links": [
+        {
+          "paragraph": 1,
+          "offset": 4,
+          "label": "9 April 1917",
+          "event_id": "VP-0844"
+        }
+      ]
     },
     {
       "id": "VP-0682",
@@ -10056,12 +10459,26 @@
         }
       ],
       "review_status": "v1.4.63 editorial revision",
-      "research_notes": "",
+      "research_notes": "v1.5.01: Verified inline calendar cross-reference",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1939-05-30",
       "display_note": "On This Date",
-      "graphic": "naval-service"
+      "graphic": "naval-service",
+      "inline_date_links": [
+        {
+          "paragraph": 2,
+          "offset": 148,
+          "label": "26 May 1939",
+          "event_id": "VP14-004"
+        },
+        {
+          "paragraph": 2,
+          "offset": 164,
+          "label": "1 August 1959",
+          "event_id": "VP-0512"
+        }
+      ]
     },
     {
       "id": "VP-0573",
@@ -10186,12 +10603,12 @@
         }
       ],
       "review_status": "v1.4.28 — narrative expanded",
-      "research_notes": "",
+      "research_notes": "v1.5.01: Graphic classification. Transfer policy, organization or mobilization notice rather than a ship action",
       "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1939-09-07",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "naval-service"
     },
     {
       "id": "VP-0106",
@@ -10617,12 +11034,26 @@
         }
       ],
       "review_status": "v1.4.83 — editorial presentation pass; historical verification pending",
-      "research_notes": "September–November lifecycle entry standardized to the established format; narrative retained or expanded from the project’s existing source material.",
+      "research_notes": "September–November lifecycle entry standardized to the established format; narrative retained or expanded from the project’s existing source material. | v1.5.01: Verified inline calendar cross-reference",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1939-10-19",
       "display_note": "On This Date",
-      "graphic": "ships-naval-service"
+      "graphic": "ships-naval-service",
+      "inline_date_links": [
+        {
+          "paragraph": 1,
+          "offset": 4,
+          "label": "6 August 1942",
+          "event_id": "VP-U63-010"
+        },
+        {
+          "paragraph": 1,
+          "offset": 55,
+          "label": "3 May 2024",
+          "event_id": "VP-1199"
+        }
+      ]
     },
     {
       "id": "VP-0603",
@@ -10987,12 +11418,12 @@
         }
       ],
       "review_status": "v1.4.94 — MCI-036 hull audit",
-      "research_notes": "MCI-036 independent operational event.",
+      "research_notes": "MCI-036 independent operational event. | v1.5.01: Graphic classification. Individual vessel accident, loss or disposition is the main event",
       "source_status": "source-derived, audited",
       "date_precision": "day",
       "end_date": "1940-05-12",
       "display_note": "On This Date",
-      "graphic": "military-operations",
+      "graphic": "ships-naval-service",
       "related_records": [
         "VP-M36-022"
       ]
@@ -11043,12 +11474,20 @@
         }
       ],
       "review_status": "v1.4.63 editorial revision",
-      "research_notes": "",
+      "research_notes": "v1.5.01: Verified inline calendar cross-reference",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1940-05-24",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "military-operations",
+      "inline_date_links": [
+        {
+          "paragraph": 0,
+          "offset": 649,
+          "label": "26 June 2021",
+          "event_id": "VP-1197"
+        }
+      ]
     },
     {
       "id": "VP-U24-018",
@@ -11591,12 +12030,12 @@
         }
       ],
       "review_status": "v1.4.94 — MCI-036 loss-card chronology",
-      "research_notes": "MCI-036 distinguishes the requisition and commissioning dates given in the RCN ship history.",
+      "research_notes": "MCI-036 distinguishes the requisition and commissioning dates given in the RCN ship history. | v1.5.01: Graphic classification. Individual vessel accident, loss or disposition is the main event",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1940-10-19",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "ships-naval-service"
     },
     {
       "id": "VP-0061",
@@ -12369,12 +12808,12 @@
         }
       ],
       "review_status": "v1.4.61 editorial revision",
-      "research_notes": "Precise cause of initial fire not established.",
+      "research_notes": "Precise cause of initial fire not established. | v1.5.01: Graphic classification. Individual vessel accident, loss or disposition is the main event",
       "source_status": "editorial revision; independent source review pending",
       "date_precision": "day",
       "end_date": "1941-03-26",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "ships-naval-service"
     },
     {
       "id": "VP-0346",
@@ -14700,12 +15139,12 @@
         }
       ],
       "review_status": "v1.4.87 — Flower-class audit",
-      "research_notes": "Principal history reconciled with RCN, DHH and specialist sources.",
+      "research_notes": "Principal history reconciled with RCN, DHH and specialist sources. | v1.5.01: Graphic classification. Individual vessel accident, loss or disposition is the main event",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1941-12-07",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "ships-naval-service"
     },
     {
       "id": "VP-A80-050",
@@ -14743,6 +15182,46 @@
       "end_date": "1941-12-08",
       "display_note": "On This Date",
       "graphic": "ships-naval-service"
+    },
+    {
+      "id": "VP-A99-011",
+      "date": "1941-12-08",
+      "month_day": "12-08",
+      "year": "1941",
+      "title": "Hong Kong — Seventy years from battle to apology",
+      "fact": "On 8 December 1941, Japanese forces invade Hong Kong. Canada’s C Force, principally the Winnipeg Grenadiers and Royal Rifles of Canada under Brigadier John K. Lawson, joins the multinational defence of the colony. Nearly 2,000 Canadians had travelled from Vancouver aboard Awatea and with the armed merchant cruiser HMCS Prince Robert (F56).\n\nThe defenders surrender on Christmas Day after seventeen days of fighting. Hundreds of Canadians die during the battle and subsequent captivity. Survivors endure forced labour, starvation, disease and mistreatment until liberation in 1945.\n\nOn 8 December 2011, seventy years after the invasion, Japanese minister Toshiyuki Kato delivers a formal apology to three Canadian Hong Kong veterans in Tokyo. The apology follows decades of advocacy by veterans and the War Amps. It acknowledges the suffering of Canadian prisoners of war, while individual veterans remain free to decide what the apology means to them.",
+      "category": "operations",
+      "priority": "1",
+      "collections": [
+        "RCN",
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://veterans.gc.ca/en/remembrance/military-history/second-world-war/defence-hong-kong"
+        },
+        {
+          "url": "https://waramps.ca/media/news-releases/2011/2011-12-08/"
+        },
+        {
+          "url": "https://www.hkvca.ca/submissions/apology/index.htm"
+        }
+      ],
+      "review_status": "v1.4.99 editorial addition",
+      "research_notes": "Protected combined 1941/2011 feature. VAC gives November 16 arrival versus inherited November 18 record. Exact arrival date omitted pending reconciliation.",
+      "source_status": "date anchor reconfirmed against cited source in final editorial review",
+      "date_precision": "day",
+      "end_date": "1941-12-08",
+      "display_note": "On This Date",
+      "graphic": "military-operations",
+      "related_records": [
+        "VP-0672",
+        "VP-A96-003",
+        "VP-A96-010",
+        "VP-0503"
+      ]
     },
     {
       "id": "VP-0980",
@@ -15382,12 +15861,12 @@
       "links": [],
       "sources": [],
       "review_status": "v1.4.97 editorial addition",
-      "research_notes": "Protected feature. Manitoba Historical Society and Bank of Canada Museum identified in editorial research; exact URLs unavailable.",
+      "research_notes": "Protected feature. Manitoba Historical Society and Bank of Canada Museum identified in editorial research; exact URLs unavailable. | v1.5.01: Graphic classification. Diplomacy, institution, biography, technology, broadcasting or remembrance is the principal subject",
       "source_status": "editorial research from preceding discussion; external links not rechecked in production pass",
       "date_precision": "day",
       "end_date": "1942-02-19",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "maritime-heritage"
     },
     {
       "id": "VP-0908",
@@ -15564,12 +16043,20 @@
         }
       ],
       "review_status": "v1.4.61 editorial revision",
-      "research_notes": "Conservative integration review, 2026-12-12; date qualifications preserved in narrative where necessary.",
+      "research_notes": "Conservative integration review, 2026-12-12; date qualifications preserved in narrative where necessary. | v1.5.01: Verified inline calendar cross-reference",
       "source_status": "editorial revision; independent source review pending",
       "date_precision": "day",
       "end_date": "1942-04-02",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "military-operations",
+      "inline_date_links": [
+        {
+          "paragraph": 3,
+          "offset": 353,
+          "label": "4 April 1942",
+          "event_id": "VP-U23-037"
+        }
+      ]
     },
     {
       "id": "VP-M36-033",
@@ -15628,12 +16115,20 @@
         }
       ],
       "review_status": "v1.4.61 editorial revision",
-      "research_notes": "Date-corrected follow-up from April 2 arrival",
+      "research_notes": "Date-corrected follow-up from April 2 arrival | v1.5.01: Verified inline calendar cross-reference",
       "source_status": "editorial revision; independent source review pending",
       "date_precision": "day",
       "end_date": "1942-04-04",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "military-operations",
+      "inline_date_links": [
+        {
+          "paragraph": 0,
+          "offset": 451,
+          "label": "2 April 1942",
+          "event_id": "VP-U22-012"
+        }
+      ]
     },
     {
       "id": "VP-0018",
@@ -18333,7 +18828,7 @@
       "month_day": "05-13",
       "year": "1943",
       "title": "No. 6 (RCAF) Group attacks Bochum",
-      "fact": "On the night of 13–14 May, Halifax and Wellington bombers of No. 6 (RCAF) Group participate in a major RAF Bomber Command raid against Bochum in the Ruhr. The raid forms part of the Battle of the Ruhr, a sustained campaign against German industrial capacity. The Canadian group, established in January 1943, brings Canadian bomber squadrons together under Canadian group-level command within Bomber Command. The campaign exacts heavy losses among aircrews. See also 3 January 1943.",
+      "fact": "On the night of 13–14 May, Halifax and Wellington bombers of No. 6 (RCAF) Group participate in a major RAF Bomber Command raid against Bochum in the Ruhr. The raid forms part of the Battle of the Ruhr, a sustained campaign against German industrial capacity. The Canadian group, established in January 1943, brings Canadian bomber squadrons together under Canadian group-level command within Bomber Command. The campaign exacts heavy losses among aircrews. See also 4 January 1943.",
       "category": "military history",
       "priority": "3",
       "collections": [
@@ -18343,12 +18838,20 @@
       "links": [],
       "sources": [],
       "review_status": "v1.4.63 editorial addition",
-      "research_notes": "Not the first Canadian bombing raid; detailed aircraft totals require independent verification.",
+      "research_notes": "Not the first Canadian bombing raid; detailed aircraft totals require independent verification. | v1.5.01: Corrected cross-reference to the established completion anniversary; Verified inline calendar cross-reference",
       "source_status": "source review required",
       "date_precision": "day",
       "end_date": "1943-05-13",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "military-operations",
+      "inline_date_links": [
+        {
+          "paragraph": 0,
+          "offset": 466,
+          "label": "4 January 1943",
+          "event_id": "VP-U21-006"
+        }
+      ]
     },
     {
       "id": "VP-U63-002",
@@ -18774,12 +19277,20 @@
         }
       ],
       "review_status": "v1.4.83 — editorial presentation pass; historical verification pending",
-      "research_notes": "Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material. Battle honours reconciled against working register v0.6; outstanding source discrepancies retained in register.",
+      "research_notes": "Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material. Battle honours reconciled against working register v0.6; outstanding source discrepancies retained in register. | v1.5.01: Verified inline calendar cross-reference",
       "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1943-08-30",
       "display_note": "On This Date",
-      "graphic": "ships-naval-service"
+      "graphic": "ships-naval-service",
+      "inline_date_links": [
+        {
+          "paragraph": 0,
+          "offset": 446,
+          "label": "26 May 2018",
+          "event_id": "VP-U62-007"
+        }
+      ]
     },
     {
       "id": "VP-0096",
@@ -19174,6 +19685,49 @@
       "graphic": "ships-naval-service"
     },
     {
+      "id": "VP-B501-001",
+      "date": "1943-10-01",
+      "month_day": "10-01",
+      "year": "1943",
+      "title": "New naval barracks announced for Calgary",
+      "fact": "On 1 October 1943, the Calgary Herald reports plans for new naval barracks for HMCS Tecumseh, a wartime project described at the time as costing $250,000. Calgary’s expanding naval establishment needed more room to house and train sailors.\n\nThe official naval history dates construction from May 1943 to January 1945. The complex had beds for 200 sailors, could feed 200 and had space to train 375. It formed part of a wartime expansion of naval shore establishments across Canada. Calgary’s Naval Reserve division moved into the purpose-built complex in 1945.\n\nThe main building was rebuilt after a fire in 1981. The site at 1820 24th Street SW remains home to HMCS Tecumseh.",
+      "category": "institutional history",
+      "priority": "1",
+      "collections": [
+        "HMCS Tecumseh",
+        "Naval Reserve"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "reference": "Project owner’s supplied research, Calgary Herald, 1 October 1943. Original newspaper page pending inspection."
+        },
+        {
+          "url": "https://www.canada.ca/content/dam/themes/defence/caf/militaryhistory/dhh/official/book-1952-naval-service-2-en.pdf#page=553",
+          "page": 537
+        },
+        {
+          "url": "https://www.lipad.ca/full/1945/11/12/15/"
+        },
+        {
+          "url": "https://hdp-ca-prod-app-cgy-engage-files.s3.ca-central-1.amazonaws.com/9916/4669/0200/Westbrook_Additional_History.pdf#page=2",
+          "page": 2
+        }
+      ],
+      "review_status": "v1.5.01 B501-001 editorial addition",
+      "research_notes": "Owner authorized the 1 October announcement card before the Herald page could be inspected. The announcement date and reported $250,000 figure are from owner-supplied research. Front-page placement, street boundaries and the 35-, 15- and five-acre figures await verification. Official naval history Vol. II, printed p. 537, gives May 1943 through January 1945 and capacities of 200 sleeping, 200 messing and 375 training. Commons proceedings, 12 November 1945, record the 21 March 1944 contract with W. C. Wells of Wilkie, Saskatchewan, at $132,474.50 plus $3,095.25 in allowed extras. The contract amount is recorded separately from the reported project figure. The City’s March 2022 Westbrook history supports the 1945 move, the address and the rebuilding after the 1981 fire.",
+      "source_status": "Official naval history, Commons and City sources checked. Announcement from owner-supplied research.",
+      "date_precision": "day",
+      "end_date": "1943-10-01",
+      "display_note": "On This Date",
+      "graphic": "tecumseh",
+      "related_records": [
+        "VP14-006",
+        "VP14-010"
+      ]
+    },
+    {
       "id": "VP-0575",
       "date": "1943-10-04",
       "month_day": "10-04",
@@ -19240,12 +19794,12 @@
         }
       ],
       "review_status": "editorial baseline",
-      "research_notes": "",
+      "research_notes": "v1.5.01: Graphic classification. Individual vessel accident, loss or disposition is the main event",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1943-10-21",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "ships-naval-service"
     },
     {
       "id": "VP-0624",
@@ -20042,12 +20596,26 @@
         }
       ],
       "review_status": "v1.4.62 editorial revision",
-      "research_notes": "The RCN history confirms the three Tribal-class destroyers were part of the covering force for JW 55B, but explicitly states they were not directly involved in the action against Scharnhorst.",
+      "research_notes": "The RCN history confirms the three Tribal-class destroyers were part of the covering force for JW 55B, but explicitly states they were not directly involved in the action against Scharnhorst. | v1.5.01: Verified inline calendar cross-reference",
       "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1943-12-26",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "military-operations",
+      "inline_date_links": [
+        {
+          "paragraph": 0,
+          "offset": 375,
+          "label": "26 April 1944",
+          "event_id": "VP-0382"
+        },
+        {
+          "paragraph": 0,
+          "offset": 393,
+          "label": "26 May 2018",
+          "event_id": "VP-U62-007"
+        }
+      ]
     },
     {
       "id": "VP-0856",
@@ -20965,6 +21533,36 @@
       "graphic": "ships-naval-service"
     },
     {
+      "id": "VP-A98-010",
+      "date": "1944-03-25",
+      "month_day": "03-25",
+      "year": "1944",
+      "title": "From the Aleutians to the Atlantic — HMCS Dawson (K104)",
+      "fact": "On 25 March 1944, HMCS Dawson (K104), a Flower-class corvette, arrives at Halifax and joins Escort Group W-7 of the Western Escort Force.\n\nCommissioned at Victoria on 6 October 1941, she initially served with Esquimalt Force and subsequently operated in Alaskan waters under United States operational control during the Aleutian campaign. Following a major refit at Vancouver, including a forecastle extension, she departed the Pacific coast on 14 February 1944. Her transfer illustrates the RCN’s contribution in both maritime theatres. She was paid off at Sorel on 19 June 1945.\n\nBattle Honours: {Atlantic 1944–45, Gulf of St. Lawrence 1944, Aleutians 1942–43}.",
+      "category": "naval history",
+      "priority": "3",
+      "collections": [
+        "RCN"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/dawson.html"
+        }
+      ],
+      "review_status": "v1.4.98 editorial addition",
+      "research_notes": "Independent operational milestone, not a duplicate lifecycle card.",
+      "source_status": "editorial research; see cited sources and qualifications",
+      "date_precision": "day",
+      "end_date": "1944-03-25",
+      "display_note": "On This Date",
+      "graphic": "ships-naval-service",
+      "related_records": [
+        "VP-0582"
+      ]
+    },
+    {
       "id": "VP-0528",
       "date": "1944-03-28",
       "month_day": "03-28",
@@ -21246,12 +21844,32 @@
         }
       ],
       "review_status": "v1.4.62 editorial revision",
-      "research_notes": "",
+      "research_notes": "v1.5.01: Verified inline calendar cross-reference",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1944-04-26",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "military-operations",
+      "inline_date_links": [
+        {
+          "paragraph": 1,
+          "offset": 326,
+          "label": "29 April",
+          "event_id": "VP-0390"
+        },
+        {
+          "paragraph": 1,
+          "offset": 336,
+          "label": "9 June",
+          "event_id": "VP-0408"
+        },
+        {
+          "paragraph": 1,
+          "offset": 347,
+          "label": "26 May 2018",
+          "event_id": "VP-U62-007"
+        }
+      ]
     },
     {
       "id": "VP-0386",
@@ -21450,12 +22068,26 @@
         }
       ],
       "review_status": "v1.4.62 editorial revision",
-      "research_notes": "",
+      "research_notes": "v1.5.01: Verified inline calendar cross-reference",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1944-04-29",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "military-operations",
+      "inline_date_links": [
+        {
+          "paragraph": 0,
+          "offset": 378,
+          "label": "this date",
+          "event_id": "VP-0390"
+        },
+        {
+          "paragraph": 0,
+          "offset": 392,
+          "label": "26 April 1944",
+          "event_id": "VP-0382"
+        }
+      ]
     },
     {
       "id": "VP-0390",
@@ -21483,7 +22115,7 @@
         }
       ],
       "review_status": "v1.4.62 editorial revision",
-      "research_notes": "2026-12-12: Book of Remembrance intake 1; Book of Remembrance profile cross-links added.",
+      "research_notes": "2026-12-12: Book of Remembrance intake 1; Book of Remembrance profile cross-links added. | v1.5.01: Verified inline calendar cross-reference",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1944-04-29",
@@ -21492,6 +22124,20 @@
       "related_records": [
         "VP-0022-002",
         "VP-0022-029"
+      ],
+      "inline_date_links": [
+        {
+          "paragraph": 1,
+          "offset": 38,
+          "label": "this date",
+          "event_id": "VP-0389"
+        },
+        {
+          "paragraph": 1,
+          "offset": 56,
+          "label": "26 April",
+          "event_id": "VP-0382"
+        }
       ]
     },
     {
@@ -22206,7 +22852,7 @@
         }
       ],
       "review_status": "v1.4.62 editorial revision",
-      "research_notes": "Moved from erroneous May 9 date to June 9 per official RCN ship history.",
+      "research_notes": "Moved from erroneous May 9 date to June 9 per official RCN ship history. | v1.5.01: Verified inline calendar cross-reference",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1944-06-09",
@@ -22215,6 +22861,26 @@
       "related_records": [
         "VP-0857",
         "VP-0032"
+      ],
+      "inline_date_links": [
+        {
+          "paragraph": 0,
+          "offset": 374,
+          "label": "26 April",
+          "event_id": "VP-0382"
+        },
+        {
+          "paragraph": 0,
+          "offset": 387,
+          "label": "29 April 1944",
+          "event_id": "VP-0390"
+        },
+        {
+          "paragraph": 0,
+          "offset": 406,
+          "label": "26 May 2018",
+          "event_id": "VP-U62-007"
+        }
       ]
     },
     {
@@ -22272,13 +22938,21 @@
       ],
       "sources": [],
       "review_status": "v1.4.61 editorial addition",
-      "research_notes": "",
+      "research_notes": "v1.5.01: Verified inline calendar cross-reference",
       "source_status": "editorial addition; independent source review pending",
       "date_precision": "day",
       "end_date": "1944-06-10",
       "display_note": "On This Date",
       "memorial_ids": [],
-      "links": []
+      "links": [],
+      "inline_date_links": [
+        {
+          "paragraph": 0,
+          "offset": 454,
+          "label": "that date",
+          "event_id": "VP-0342"
+        }
+      ]
     },
     {
       "id": "VP-U64-004",
@@ -22446,12 +23120,32 @@
         }
       ],
       "review_status": "v1.4.62 editorial addition",
-      "research_notes": "",
+      "research_notes": "v1.5.01: Verified inline calendar cross-reference",
       "source_status": "editorial review; see sources",
       "date_precision": "day",
       "end_date": "1944-06-24",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "military-operations",
+      "inline_date_links": [
+        {
+          "paragraph": 0,
+          "offset": 331,
+          "label": "9 June",
+          "event_id": "VP-0408"
+        },
+        {
+          "paragraph": 0,
+          "offset": 342,
+          "label": "6 August 1944",
+          "event_id": "VP-0523"
+        },
+        {
+          "paragraph": 0,
+          "offset": 361,
+          "label": "26 May 2018",
+          "event_id": "VP-U62-007"
+        }
+      ]
     },
     {
       "id": "VP-U69-047",
@@ -23163,12 +23857,26 @@
         }
       ],
       "review_status": "v1.4.62 editorial revision",
-      "research_notes": "",
+      "research_notes": "v1.5.01: Verified inline calendar cross-reference",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1944-08-06",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "military-operations",
+      "inline_date_links": [
+        {
+          "paragraph": 0,
+          "offset": 359,
+          "label": "24 June 1944",
+          "event_id": "VP-U62-002"
+        },
+        {
+          "paragraph": 0,
+          "offset": 376,
+          "label": "26 May 2018",
+          "event_id": "VP-U62-007"
+        }
+      ]
     },
     {
       "id": "VP-0530",
@@ -24527,12 +25235,12 @@
         }
       ],
       "review_status": "v1.4.83 — editorial presentation pass; historical verification pending",
-      "research_notes": "2026-12-12: Book of Remembrance intake 1; Book of Remembrance profile cross-links added.",
+      "research_notes": "2026-12-12: Book of Remembrance intake 1; Book of Remembrance profile cross-links added. | v1.5.01: Graphic classification. Individual vessel accident, loss or disposition is the main event",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1944-10-25",
       "display_note": "On This Date",
-      "graphic": "military-operations",
+      "graphic": "ships-naval-service",
       "related_records": [
         "VP-0063"
       ]
@@ -25676,12 +26384,12 @@
       "links": [],
       "sources": [],
       "review_status": "v1.4.97 editorial addition",
-      "research_notes": "Protected feature. CBC institutional history, Canada Year Book 1948–49 and contemporary broadcasting publication dated 24 February 1945 identified in editorial research. Exact URLs unavailable.",
+      "research_notes": "Protected feature. CBC institutional history, Canada Year Book 1948–49 and contemporary broadcasting publication dated 24 February 1945 identified in editorial research. Exact URLs unavailable. | v1.5.01: Graphic classification. Diplomacy, institution, biography, technology, broadcasting or remembrance is the principal subject",
       "source_status": "editorial research from preceding discussion; external links not rechecked in production pass",
       "date_precision": "day",
       "end_date": "1945-02-25",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "maritime-heritage"
     },
     {
       "id": "VP-U69-051",
@@ -25793,12 +26501,12 @@
         }
       ],
       "review_status": "v1.4.66 editorial revision",
-      "research_notes": "Conservative integration review, 2026-12-12; date qualifications preserved in narrative where necessary. The harbour arrival is documented on 10 March; this calendar entry retains the requested 9 March placement for the two-day passage.",
+      "research_notes": "Conservative integration review, 2026-12-12; date qualifications preserved in narrative where necessary. The harbour arrival is documented on 10 March; this calendar entry retains the requested 9 March placement for the two-day passage. | v1.5.01: Graphic classification. Single-ship voyage, circumnavigation or return from a deployment",
       "source_status": "verified against cited source",
       "date_precision": "day",
       "end_date": "1945-03-09",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "ships-naval-service"
     },
     {
       "id": "VP-U22-010",
@@ -26022,12 +26730,20 @@
         }
       ],
       "review_status": "v1.4.61 editorial revision",
-      "research_notes": "Accounts differ on March 20 versus 21 and deliberate ramming versus collision. Retain existing March 21 index pending independent verification; neutral wording.",
+      "research_notes": "Accounts differ on March 20 versus 21 and deliberate ramming versus collision. Retain existing March 21 index pending independent verification; neutral wording. | v1.5.01: Verified inline calendar cross-reference",
       "source_status": "editorial revision; independent source review pending",
       "date_precision": "day",
       "end_date": "1945-03-21",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "military-operations",
+      "inline_date_links": [
+        {
+          "paragraph": 2,
+          "offset": 100,
+          "label": "7 March 1945",
+          "event_id": "VP-0316"
+        }
+      ]
     },
     {
       "id": "VP-1214",
@@ -26062,6 +26778,37 @@
       "related_records": [
         "VP-A98-008",
         "VP-U22-004"
+      ]
+    },
+    {
+      "id": "VP-A98-008",
+      "date": "1945-03-22",
+      "month_day": "03-22",
+      "year": "1945",
+      "title": "Beyond the Rhine — The final Allied offensive into Germany",
+      "fact": "On 22 March 1945, the United States Third Army begins an assault crossing of the Rhine near Oppenheim, preceding Montgomery’s offensive farther north. First Canadian Army has helped clear the approaches through Operations VERITABLE and BLOCKBUSTER.\n\nOperation PLUNDER begins on 23 March. The 9th Canadian Infantry Brigade participates in the crossing under British command. On 24 March, Operation VARSITY brings Allied airborne formations east of the Rhine, including the 1st Canadian Parachute Battalion with the British 6th Airborne Division. Canadian medical orderly Corporal Frederick George Topham earns the Victoria Cross for his bravery in treating and rescuing wounded soldiers.\n\nNaval landing craft, military engineers and air forces contribute to the Allied crossings and the movement of supplies. The offensive opens the way to the final liberation of the Netherlands and the advance into northern Germany. Victory in Europe follows in May.",
+      "category": "operations",
+      "priority": "3",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.veterans.gc.ca/en/remembrance/military-history/second-world-war/liberation-netherlands"
+        }
+      ],
+      "review_status": "v1.4.98 editorial addition",
+      "research_notes": "March 22 anchor is the American crossing, not PLUNDER or VARSITY. Earlier US naval history research not independently reopened.",
+      "source_status": "editorial research; see cited sources and qualifications",
+      "date_precision": "day",
+      "end_date": "1945-03-22",
+      "display_note": "On This Date",
+      "graphic": "military-operations",
+      "related_records": [
+        "VP-U22-004",
+        "VP-1214"
       ]
     },
     {
@@ -26116,12 +26863,50 @@
         }
       ],
       "review_status": "v1.4.61 editorial revision",
-      "research_notes": "Conflicting submarine attributions: U-246 in Canadian naval histories; U-315 in other research. Omitted pending resolution.",
+      "research_notes": "Conflicting submarine attributions: U-246 in Canadian naval histories; U-315 in other research. Omitted pending resolution. | v1.5.01: Verified inline calendar cross-reference",
       "source_status": "editorial revision; independent source review pending",
       "date_precision": "day",
       "end_date": "1945-03-29",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "military-operations",
+      "inline_date_links": [
+        {
+          "paragraph": 2,
+          "offset": 432,
+          "label": "10 June 1944",
+          "event_id": "VP-U61-001"
+        }
+      ]
+    },
+    {
+      "id": "VP-A99-002",
+      "date": "1945-04-03",
+      "month_day": "04-03",
+      "year": "1945",
+      "title": "When will the war end? — Ross Munro’s remarkable prediction",
+      "fact": "On 3 April 1945, thirteen Canadian war correspondents at First Canadian Army Headquarters make a friendly wager on the date the European war will end. The prize is an engraved portable typewriter.\n\nCanadian Press correspondent Ross Munro chooses 8 May, his second wedding anniversary. When that date becomes Victory in Europe Day, he wins. Munro attributes his prediction to his experience reporting on Dieppe, Sicily, D-Day and the Rhineland rather than sentiment.\n\nThe episode offers a glimpse of optimism in the final weeks of the European war and recalls the contribution of journalists whose reporting helped Canadians understand the conflict and left a valuable historical record.",
+      "category": "military history",
+      "priority": "3",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://valourcanada.ca/military-history-library/v-e-day-ross-munros-bet/"
+        }
+      ],
+      "review_status": "v1.4.99 editorial addition",
+      "research_notes": "v1.5.01: Graphic classification. Diplomacy, institution, biography, technology, broadcasting or remembrance is the principal subject",
+      "source_status": "date anchor reconfirmed against cited source in final editorial review",
+      "date_precision": "day",
+      "end_date": "1945-04-03",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage",
+      "related_records": [
+        "VP-0407"
+      ]
     },
     {
       "id": "VP-A88-004",
@@ -26757,12 +27542,12 @@
         }
       ],
       "review_status": "v1.4.23 editorial integration",
-      "research_notes": "confirmed",
+      "research_notes": "confirmed | v1.5.01: Graphic classification. Transfer policy, organization or mobilization notice rather than a ship action",
       "source_status": "source supplied in research review; final audit",
       "date_precision": "day",
       "end_date": "1945-05-28",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "naval-service"
     },
     {
       "id": "VP-U23-035",
@@ -28455,12 +29240,12 @@
         }
       ],
       "review_status": "editorial baseline",
-      "research_notes": "",
+      "research_notes": "v1.5.01: Graphic classification. Individual vessel accident, loss or disposition is the main event",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1945-07-14",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "ships-naval-service"
     },
     {
       "id": "VP-0962",
@@ -30518,8 +31303,8 @@
       "date": "1945-11-10",
       "month_day": "11-10",
       "year": "1945",
-      "title": "HMCS Assiniboine",
-      "fact": "The destroyer HMCS Assiniboine (D18 later I18) is wrecked off Prince Edward Island while being towed to the breaker’s yard. She is broken up in situ in 1952.",
+      "title": "HMCS Assiniboine (D18, later I18) is wrecked off Prince Edward Island",
+      "fact": "The former destroyer HMCS Assiniboine (D18, later I18) breaks her tow near East Point, Prince Edward Island, while bound for Baltimore to be scrapped. Her remains were broken up in place in 1952. The wreck followed her paying off on 8 August 1945 after wartime Atlantic convoy service.",
       "category": "naval history",
       "priority": "4",
       "collections": [
@@ -30531,15 +31316,22 @@
         {
           "file": "11-Nov-RCN-Historical-Events.pdf",
           "page": 2
+        },
+        {
+          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/assiniboine.html"
         }
       ],
       "review_status": "editorial baseline",
-      "research_notes": "",
+      "research_notes": "v1.5.01: Retained independent loss milestone and added official details and related same-hull records",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1945-11-10",
       "display_note": "On This Date",
-      "graphic": "ships-naval-service"
+      "graphic": "ships-naval-service",
+      "related_records": [
+        "VP-0602",
+        "VP-U63-010"
+      ]
     },
     {
       "id": "VP-0486",
@@ -31110,12 +31902,12 @@
         }
       ],
       "review_status": "v1.4.87 — Flower-class audit",
-      "research_notes": "September–November lifecycle entry standardized to the established format; narrative retained or expanded from the project’s existing source material. | Principal history reconciled with RCN, DHH and specialist sources. Wreck remains the principal anniversary. RCN chronology corrects the previously stated January 1945 commissioning and 10 July paying off in the calendar card.",
+      "research_notes": "September–November lifecycle entry standardized to the established format; narrative retained or expanded from the project’s existing source material. | Principal history reconciled with RCN, DHH and specialist sources. Wreck remains the principal anniversary. RCN chronology corrects the previously stated January 1945 commissioning and 10 July paying off in the calendar card. | v1.5.01: Graphic classification. Individual vessel accident, loss or disposition is the main event",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1945-11-30",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "ships-naval-service"
     },
     {
       "id": "VP-0503",
@@ -32419,12 +33211,12 @@
         }
       ],
       "review_status": "v1.4.97 editorial addition",
-      "research_notes": "Canada Treaty Series 1947/43 and House of Commons Debates 12 February 1947 identified in editorial research.",
+      "research_notes": "Canada Treaty Series 1947/43 and House of Commons Debates 12 February 1947 identified in editorial research. | v1.5.01: Graphic classification. Diplomacy, institution, biography, technology, broadcasting or remembrance is the principal subject",
       "source_status": "editorial research from preceding discussion; external links not rechecked in production pass",
       "date_precision": "day",
       "end_date": "1947-02-12",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "maritime-heritage"
     },
     {
       "id": "VP-0376",
@@ -32891,12 +33683,12 @@
       ],
       "sources": [],
       "review_status": "v1.4.24 conservative audit — accepted",
-      "research_notes": "Date checked against prior research; see audit evidence",
+      "research_notes": "Date checked against prior research; see audit evidence | v1.5.01: Graphic classification. Diplomacy, institution, biography, technology, broadcasting or remembrance is the principal subject",
       "source_status": "previous research review; independently reconfirm before publication",
       "date_precision": "day",
       "end_date": "1950-06-28",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "maritime-heritage"
     },
     {
       "id": "VP-0463",
@@ -32947,12 +33739,12 @@
         }
       ],
       "review_status": "editorial baseline",
-      "research_notes": "",
+      "research_notes": "v1.5.01: Graphic classification. Individual ship sailing for service, with deployment history as context",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1950-11-25",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "ships-naval-service"
     },
     {
       "id": "VP-0714",
@@ -33226,12 +34018,12 @@
         }
       ],
       "review_status": "editorial baseline",
-      "research_notes": "",
+      "research_notes": "v1.5.01: Graphic classification. Individual ship sailing for service, with deployment history as context",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1951-08-02",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "ships-naval-service"
     },
     {
       "id": "VP-0943",
@@ -33259,6 +34051,37 @@
       "end_date": "1951-11-12",
       "display_note": "On This Date",
       "graphic": "ships-naval-service"
+    },
+    {
+      "id": "VP-A99-010",
+      "date": "1951-11-22",
+      "month_day": "11-22",
+      "year": "1951",
+      "title": "Little Gibraltar — The battle for Hill 355 begins",
+      "fact": "On 22 November 1951, Canadian troops from the Royal Canadian Regiment, Princess Patricia’s Canadian Light Infantry and Royal 22e Régiment move into a new sector of the Korean front near Hill 355. Chinese artillery begins a sustained bombardment as the Canadians settle into their positions.\n\nKnown as Kowang San and nicknamed Little Gibraltar, the hill dominates the surrounding terrain and supply routes. Its strategic importance makes the area a recurring focus of fighting. The bombardment continues into 23 November, when the Royal 22e Régiment faces a major infantry assault.\n\nThe battle continues until 25 November. Canadian troops return to the area in later rotations, including another major engagement in October 1952. The November 23 entry describes the defence and individual acts of courage in greater detail.",
+      "category": "operations",
+      "priority": "1",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.veterans.gc.ca/en/remembrance/military-history/korean-war/battle-hill-355"
+        }
+      ],
+      "review_status": "v1.4.99 editorial addition",
+      "research_notes": "Protected feature. Opening bombardment distinct from November 23 assault. Casualty discrepancy retained in existing record.",
+      "source_status": "date anchor reconfirmed against cited source in final editorial review",
+      "date_precision": "day",
+      "end_date": "1951-11-22",
+      "display_note": "On This Date",
+      "graphic": "military-operations",
+      "related_records": [
+        "VP-U24-057",
+        "VP-0497"
+      ]
     },
     {
       "id": "VP-U24-057",
@@ -33449,12 +34272,26 @@
         }
       ],
       "review_status": "v1.4.83 — editorial presentation pass; historical verification pending",
-      "research_notes": " Battle honours reconciled against working register v0.6; outstanding source discrepancies retained in register.",
+      "research_notes": "Battle honours reconciled against working register v0.6; outstanding source discrepancies retained in register. | v1.5.01: Verified inline calendar cross-reference",
       "source_status": "editorial review; see sources",
       "date_precision": "day",
       "end_date": "1952-03-11",
       "display_note": "On This Date",
-      "graphic": "ships-naval-service"
+      "graphic": "ships-naval-service",
+      "inline_date_links": [
+        {
+          "paragraph": 0,
+          "offset": 317,
+          "label": "27 September 1952",
+          "event_id": "VP-0141"
+        },
+        {
+          "paragraph": 0,
+          "offset": 339,
+          "label": "29 January 1953",
+          "event_id": "VP-U62-004"
+        }
+      ]
     },
     {
       "id": "VP-0375",
@@ -33505,12 +34342,12 @@
         }
       ],
       "review_status": "editorial baseline",
-      "research_notes": "",
+      "research_notes": "v1.5.01: Graphic classification. Individual ship sailing for service, with deployment history as context",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1952-05-25",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "ships-naval-service"
     },
     {
       "id": "VP-0705",
@@ -33703,12 +34540,26 @@
         }
       ],
       "review_status": "v1.4.62 editorial revision",
-      "research_notes": "",
+      "research_notes": "v1.5.01: Graphic classification. Individual ship sailing for service, with deployment history as context; Verified inline calendar cross-reference",
       "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1952-09-27",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "ships-naval-service",
+      "inline_date_links": [
+        {
+          "paragraph": 0,
+          "offset": 275,
+          "label": "29 January 1953",
+          "event_id": "VP-U62-004"
+        },
+        {
+          "paragraph": 0,
+          "offset": 295,
+          "label": "26 May 2018",
+          "event_id": "VP-U62-007"
+        }
+      ]
     },
     {
       "id": "VP-0586",
@@ -33794,12 +34645,12 @@
         }
       ],
       "review_status": "editorial baseline",
-      "research_notes": "",
+      "research_notes": "v1.5.01: Graphic classification. Individual ship sailing for service, with deployment history as context",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1952-10-29",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "ships-naval-service"
     },
     {
       "id": "VP-U21-002",
@@ -33819,12 +34670,12 @@
         }
       ],
       "review_status": "editorial addition; source confirmation recommended",
-      "research_notes": "Confirm precise circumnavigation claim against Crowsnest.",
+      "research_notes": "Confirm precise circumnavigation claim against Crowsnest. | v1.5.01: Graphic classification. Single-ship voyage, circumnavigation or return from a deployment",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1952-12-17",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "ships-naval-service"
     },
     {
       "id": "VP-A88-007",
@@ -33891,12 +34742,26 @@
         }
       ],
       "review_status": "v1.4.62 editorial addition",
-      "research_notes": "",
+      "research_notes": "v1.5.01: Verified inline calendar cross-reference",
       "source_status": "editorial review; see sources",
       "date_precision": "day",
       "end_date": "1953-01-29",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "military-operations",
+      "inline_date_links": [
+        {
+          "paragraph": 0,
+          "offset": 339,
+          "label": "27 September 1952",
+          "event_id": "VP-0141"
+        },
+        {
+          "paragraph": 0,
+          "offset": 361,
+          "label": "26 May 2018",
+          "event_id": "VP-U62-007"
+        }
+      ]
     },
     {
       "id": "VP-M36-127",
@@ -34122,12 +34987,12 @@
         }
       ],
       "review_status": "editorial baseline",
-      "research_notes": "Verify year before publication.",
+      "research_notes": "Verify year before publication. | v1.5.01: Graphic classification. Single-ship voyage, circumnavigation or return from a deployment",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1953-09-27",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "ships-naval-service"
     },
     {
       "id": "VP-0601",
@@ -34178,12 +35043,12 @@
         }
       ],
       "review_status": "editorial baseline",
-      "research_notes": "",
+      "research_notes": "v1.5.01: Graphic classification. Individual ship sailing for service, with deployment history as context",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1953-11-25",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "ships-naval-service"
     },
     {
       "id": "VP-0687",
@@ -34361,12 +35226,12 @@
         }
       ],
       "review_status": "editorial baseline",
-      "research_notes": "",
+      "research_notes": "v1.5.01: Graphic classification. Single-ship voyage, circumnavigation or return from a deployment",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1953-12-14",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "ships-naval-service"
     },
     {
       "id": "VP-1138",
@@ -34741,12 +35606,12 @@
         }
       ],
       "review_status": "editorial baseline",
-      "research_notes": "",
+      "research_notes": "v1.5.01: Graphic classification. Individual ship sailing for service, with deployment history as context",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1954-08-01",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "ships-naval-service"
     },
     {
       "id": "VP-0554",
@@ -34864,12 +35729,12 @@
         }
       ],
       "review_status": "editorial baseline",
-      "research_notes": "",
+      "research_notes": "v1.5.01: Graphic classification. Single-ship voyage, circumnavigation or return from a deployment",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1954-11-21",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "ships-naval-service"
     },
     {
       "id": "VP-0693",
@@ -35087,12 +35952,12 @@
         }
       ],
       "review_status": "v1.4.28 — narrative expanded",
-      "research_notes": "",
+      "research_notes": "v1.5.01: Graphic classification. Single-ship voyage, circumnavigation or return from a deployment",
       "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1955-09-24",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "ships-naval-service"
     },
     {
       "id": "VP-0631",
@@ -35547,7 +36412,7 @@
         }
       ],
       "review_status": "v1.4.96 editorial reconciliation",
-      "research_notes": "Official 1965 naval aviation history confirms 17 January commissioning ceremony. A separate museum-hosted ship history gives 21 January. Inherited honours preserved unchanged pending existing register resolution.",
+      "research_notes": "Official 1965 naval aviation history confirms 17 January commissioning ceremony. A separate museum-hosted ship history gives 21 January. Inherited honours preserved unchanged pending existing register resolution. | v1.5.01: Verified inline calendar cross-reference",
       "source_status": "commissioning ceremony verified in official naval aviation history",
       "date_precision": "day",
       "end_date": "1957-01-17",
@@ -35559,6 +36424,14 @@
         "VP-0356",
         "VP-0241",
         "VP-0330"
+      ],
+      "inline_date_links": [
+        {
+          "paragraph": 4,
+          "offset": 123,
+          "label": "18 January 1911",
+          "event_id": "VP-A96-022"
+        }
       ]
     },
     {
@@ -36453,6 +37326,34 @@
       "graphic": "ships-naval-service"
     },
     {
+      "id": "VP-A98-005",
+      "date": "1960-03-05",
+      "month_day": "03-05",
+      "year": "1960",
+      "title": "Mercy mission to Morocco — The RCAF responds to the Agadir earthquake",
+      "fact": "On 5 March 1960, the RCAF begins an emergency humanitarian airlift following the devastating earthquake at Agadir, Morocco, on 29 February. The disaster destroys much of the city and claims thousands of lives. Moroccan and international personnel undertake rescue and relief work.\n\nCanada dispatches a Canadair North Star transport carrying military medical personnel and emergency medical supplies. The mission runs from 5 to 7 March. The airlift illustrates the growing importance of Canadian military transport aviation in international disaster relief. Later in 1960 Canadian aircraft also support relief following the earthquakes in Chile. These early missions anticipate the humanitarian responsibilities of the modern Canadian Armed Forces.",
+      "category": "operations",
+      "priority": "3",
+      "collections": [
+        "RCAF",
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/past-operations.html"
+        }
+      ],
+      "review_status": "v1.4.98 editorial addition",
+      "research_notes": "Exact personnel and cargo totals from earlier parliamentary research not repeated because the source was not reopened.",
+      "source_status": "editorial research; see cited sources and qualifications",
+      "date_precision": "day",
+      "end_date": "1960-03-05",
+      "display_note": "On This Date",
+      "graphic": "military-operations"
+    },
+    {
       "id": "VP-0779",
       "date": "1961-03-12",
       "month_day": "03-12",
@@ -36508,12 +37409,12 @@
         }
       ],
       "review_status": "v1.4.96 editorial addition",
-      "research_notes": "Formation date 28 December, distinct from full operational status 31 December.",
+      "research_notes": "Formation date 28 December, distinct from full operational status 31 December. | v1.5.01: Graphic classification. Diplomacy, institution, biography, technology, broadcasting or remembrance is the principal subject",
       "source_status": "date and central narrative checked against cited sources",
       "date_precision": "day",
       "end_date": "1961-12-28",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "maritime-heritage"
     },
     {
       "id": "VP14-009",
@@ -36870,12 +37771,32 @@
         }
       ],
       "review_status": "v1.4.83 — editorial presentation pass; historical verification pending",
-      "research_notes": "Secondary date extracted from primary entry; verify vessel and date.; September–November lifecycle entry standardized to the established format; narrative retained or expanded from the project’s existing source material. Battle honours reconciled against working register v0.6; outstanding source discrepancies retained in register.",
+      "research_notes": "Secondary date extracted from primary entry; verify vessel and date.; September–November lifecycle entry standardized to the established format; narrative retained or expanded from the project’s existing source material. Battle honours reconciled against working register v0.6; outstanding source discrepancies retained in register. | v1.5.01: Verified inline calendar cross-reference",
       "source_status": "source documented",
       "date_precision": "day",
       "end_date": "1963-10-11",
       "display_note": "On This Date",
-      "graphic": "ships-naval-service"
+      "graphic": "ships-naval-service",
+      "inline_date_links": [
+        {
+          "paragraph": 0,
+          "offset": 335,
+          "label": "25 August 1964",
+          "event_id": "VP-U62-005"
+        },
+        {
+          "paragraph": 0,
+          "offset": 351,
+          "label": "30 August 2003",
+          "event_id": "VP-U62-006"
+        },
+        {
+          "paragraph": 0,
+          "offset": 370,
+          "label": "26 May 2018",
+          "event_id": "VP-U62-007"
+        }
+      ]
     },
     {
       "id": "VP-0526",
@@ -37106,12 +38027,12 @@
         }
       ],
       "review_status": "editorial baseline",
-      "research_notes": "",
+      "research_notes": "v1.5.01: Graphic classification. Individual ship performs a peacetime maritime rescue",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1964-03-01",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "ships-naval-service"
     },
     {
       "id": "VP-0868",
@@ -37164,12 +38085,12 @@
         }
       ],
       "review_status": "editorial baseline",
-      "research_notes": "",
+      "research_notes": "v1.5.01: Graphic classification. Individual ship sailing for service, with deployment history as context",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1964-03-18",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "ships-naval-service"
     },
     {
       "id": "VP-0447",
@@ -37225,12 +38146,26 @@
         }
       ],
       "review_status": "v1.4.62 editorial addition",
-      "research_notes": "",
+      "research_notes": "v1.5.01: Verified inline calendar cross-reference",
       "source_status": "editorial review; see sources",
       "date_precision": "day",
       "end_date": "1964-08-25",
       "display_note": "On This Date",
-      "graphic": "ships-naval-service"
+      "graphic": "ships-naval-service",
+      "inline_date_links": [
+        {
+          "paragraph": 0,
+          "offset": 337,
+          "label": "11 October 1963",
+          "event_id": "VP-0570"
+        },
+        {
+          "paragraph": 0,
+          "offset": 357,
+          "label": "30 August 2003",
+          "event_id": "VP-U62-006"
+        }
+      ]
     },
     {
       "id": "VP-0566",
@@ -37284,12 +38219,12 @@
         }
       ],
       "review_status": "v1.4.73 editorial revision",
-      "research_notes": "Existing date 14 November retained; proposed 16 November and detailed flag ceremony and personnel claims require primary-source confirmation.",
+      "research_notes": "Existing date 14 November retained; proposed 16 November and detailed flag ceremony and personnel claims require primary-source confirmation. | v1.5.01: Graphic classification. Individual ship sailing for service, with deployment history as context",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1964-11-14",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "ships-naval-service"
     },
     {
       "id": "VP-0701",
@@ -38237,12 +39172,26 @@
         }
       ],
       "review_status": "v1.4.63 editorial revision",
-      "research_notes": "Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material.",
+      "research_notes": "Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material. | v1.5.01: Verified inline calendar cross-reference",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1968-07-19",
       "display_note": "On This Date",
-      "graphic": "ships-naval-service"
+      "graphic": "ships-naval-service",
+      "inline_date_links": [
+        {
+          "paragraph": 1,
+          "offset": 113,
+          "label": "17 May 1963",
+          "event_id": "VP-0424"
+        },
+        {
+          "paragraph": 1,
+          "offset": 155,
+          "label": "1 May 1972",
+          "event_id": "VP-0483"
+        }
+      ]
     },
     {
       "id": "VP-0707",
@@ -38350,12 +39299,12 @@
         }
       ],
       "review_status": "editorial baseline",
-      "research_notes": "",
+      "research_notes": "v1.5.01: Graphic classification. Individual vessel accident, loss or disposition is the main event",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1969-10-23",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "ships-naval-service"
     },
     {
       "id": "VP-0709",
@@ -38554,12 +39503,26 @@
         }
       ],
       "review_status": "v1.4.63 editorial revision",
-      "research_notes": "Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material.",
+      "research_notes": "Lifecycle entry standardized 2026-12-13; service context and known lifecycle details retained or drawn from existing calendar/source material. | v1.5.01: Verified inline calendar cross-reference",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1972-05-01",
       "display_note": "On This Date",
-      "graphic": "ships-naval-service"
+      "graphic": "ships-naval-service",
+      "inline_date_links": [
+        {
+          "paragraph": 1,
+          "offset": 170,
+          "label": "17 May 1963",
+          "event_id": "VP-0424"
+        },
+        {
+          "paragraph": 1,
+          "offset": 186,
+          "label": "19 July 1968",
+          "event_id": "VP-0482"
+        }
+      ]
     },
     {
       "id": "VP-0500",
@@ -38675,12 +39638,12 @@
         }
       ],
       "review_status": "editorial baseline",
-      "research_notes": "",
+      "research_notes": "v1.5.01: Graphic classification. Individual ship sailing for service, with deployment history as context",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1973-01-29",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "ships-naval-service"
     },
     {
       "id": "VP-0639",
@@ -38838,12 +39801,12 @@
         }
       ],
       "review_status": "editorial baseline",
-      "research_notes": "",
+      "research_notes": "v1.5.01: Graphic classification. Individual ship sailing for service, with deployment history as context",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1974-03-01",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "ships-naval-service"
     },
     {
       "id": "VP-0392",
@@ -38978,12 +39941,12 @@
         }
       ],
       "review_status": "editorial baseline",
-      "research_notes": "",
+      "research_notes": "v1.5.01: Graphic classification. Individual ship performs a peacetime maritime rescue",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "1975-01-21",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "ships-naval-service"
     },
     {
       "id": "VP-U22-007",
@@ -39322,12 +40285,12 @@
         }
       ],
       "review_status": "v1.4.97 editorial addition",
-      "research_notes": "Protected cornerstone feature and intentional two-card date. Tribunal T.D. 3/89. Exact Naval Reserve trade counts not established. 1955 record consolidated here.",
+      "research_notes": "Protected cornerstone feature and intentional two-card date. Tribunal T.D. 3/89. Exact Naval Reserve trade counts not established. 1955 record consolidated here. | v1.5.01: Graphic classification. Diplomacy, institution, biography, technology, broadcasting or remembrance is the principal subject",
       "source_status": "editorial research from preceding discussion; external links not rechecked in production pass",
       "date_precision": "day",
       "end_date": "1989-02-20",
       "display_note": "On This Date",
-      "graphic": "military-operations",
+      "graphic": "maritime-heritage",
       "related_records": [
         "VP-A97-010",
         "VP-A92-001"
@@ -39419,6 +40382,55 @@
       "end_date": "1989-10-07",
       "display_note": "On This Date",
       "graphic": "naval-service"
+    },
+    {
+      "id": "VP-B501-002",
+      "date": "1989-11-10",
+      "month_day": "11-10",
+      "year": "1989",
+      "title": "A survivor unveils the Kananaskis aircrew memorial",
+      "fact": "On 10 November 1989, Squadron Leader A. M. R. ‘Sandy’ McGruther unveils a memorial to wartime aircrew in Kananaskis Country. As a leading aircraftman, he had survived the crash that the plaque recalls. On 14 August 1941, an Avro Anson from Calgary’s No. 3 Service Flying Training School crashed on Mount McDougall. Flying Officer I. M. Sutherland-Brown and Leading Aircraftman F. W. Greenfield died. McGruther was injured and survived.\n\nTwo other memorials west of Calgary remember the risks of wartime flying training. Near Cochrane, a memorial honours Sergeant Pilot Alfred Emile Regimbal and Leading Aircraftman Quentin Burl Chace, an American serving in the RCAF. They died on 17 February 1941 when another No. 3 School Anson crashed into the Bow River. At Big Hill Springs, a monument recalls the Tiger Moth that crashed in a schoolyard on 10 November 1941. Teacher Frances Walsh helped extinguish the flames on Leading Aircraftman Karl Gravell’s clothing. Both he and Flying Officer James Robinson died. Walsh received the George Medal for her actions.\n\nThe three memorials recall the cost of training aircrew in Canada for service overseas under the British Commonwealth Air Training Plan.",
+      "category": "commemoration",
+      "priority": "3",
+      "collections": [
+        "Canadian military history",
+        "Calgary"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "reference": "Owner-supplied photograph IMG_2691.jpeg. Original plaque inspected for transcription."
+        },
+        {
+          "url": "https://www.veterans.gc.ca/en/remembrance/memorials/canada/kananaskis-british-commonwealth-air-training-plan-memorial"
+        },
+        {
+          "url": "https://bombercommandmuseumarchives.ca/book_bcatpcalgary.pdf#page=92"
+        },
+        {
+          "url": "https://veterans.gc.ca/en/remembrance/memorials/canada/no-3-service-flying-training-school-memorial"
+        },
+        {
+          "url": "https://veterans.gc.ca/en/remembrance/memorials/canadian-virtual-war-memorial/678478"
+        },
+        {
+          "url": "https://www.veterans.gc.ca/en/remembrance/memorials/canadian-virtual-war-memorial/661995"
+        },
+        {
+          "url": "https://www.bombercommandmuseumarchives.ca/s%2Cwalsh.html"
+        },
+        {
+          "url": "https://crfcyyc.ca/2025/03/01/monumental-accidents-some-reflections/"
+        }
+      ],
+      "review_status": "v1.5.01 B501-002 editorial addition",
+      "research_notes": "Anchored to the Kananaskis dedication, not the crash. Inscription was checked against the owner’s original photograph and the inventory. The photograph is research evidence only. Bow River and Big Hill Springs are contextual memorials, with no unsupported details about aircraft operations or rescue timing.",
+      "source_status": "Plaque photograph, memorial inventory, military museum and local article checked.",
+      "date_precision": "day",
+      "end_date": "1989-11-10",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage"
     },
     {
       "id": "VP-U67-003",
@@ -39679,6 +40691,40 @@
       "graphic": "military-operations",
       "related_records": [
         "VP-A92-001"
+      ]
+    },
+    {
+      "id": "VP-A98-002",
+      "date": "1991-03-03",
+      "month_day": "03-03",
+      "year": "1991",
+      "title": "From liberation to reconstruction — Canada’s Gulf War mission continues",
+      "fact": "On 3 March 1991, Coalition and Iraqi military representatives meet at Safwan to establish ceasefire arrangements following the liberation of Kuwait. Canada’s military work in the region continues beyond the end of offensive operations.\n\nOperation NECESSITY begins on this day. Technicians from 1 Canadian Field Hospital help restore the damaged Canadian Embassy and ambassador’s residence in Kuwait, including essential utilities and communications. The mission ends on 7 March.\n\nUnder Operation MAGNOLIA, Canadian military engineers subsequently assist with mines and unexploded munitions in Kuwait from 17 March to 8 April. Canadian naval personnel continue supporting international sanctions enforcement and later Canadian missions contribute to observation and disarmament. These operations illustrate the transition from combat to reconstruction and international security.",
+      "category": "operations",
+      "priority": "3",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/past-operations.html"
+        },
+        {
+          "url": "https://www.veterans.gc.ca/en/remembrance/military-history/gulf-war"
+        }
+      ],
+      "review_status": "v1.4.98 editorial addition",
+      "research_notes": "",
+      "source_status": "editorial research; see cited sources and qualifications",
+      "date_precision": "day",
+      "end_date": "1991-03-03",
+      "display_note": "On This Date",
+      "graphic": "military-operations",
+      "related_records": [
+        "VP-A92-001",
+        "VP-A97-010"
       ]
     },
     {
@@ -40621,12 +41667,20 @@
       "links": [],
       "sources": [],
       "review_status": "v1.4.63 editorial addition",
-      "research_notes": "",
+      "research_notes": "v1.5.01: Verified inline calendar cross-reference",
       "source_status": "source review required",
       "date_precision": "day",
       "end_date": "1997-04-21",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "military-operations",
+      "inline_date_links": [
+        {
+          "paragraph": 0,
+          "offset": 448,
+          "label": "8 January 1998",
+          "event_id": "VP-0869"
+        }
+      ]
     },
     {
       "id": "VP-0411",
@@ -40675,12 +41729,26 @@
       "links": [],
       "sources": [],
       "review_status": "v1.4.63 editorial addition",
-      "research_notes": "",
+      "research_notes": "v1.5.01: Verified inline calendar cross-reference",
       "source_status": "source review required",
       "date_precision": "day",
       "end_date": "1997-05-13",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "military-operations",
+      "inline_date_links": [
+        {
+          "paragraph": 0,
+          "offset": 534,
+          "label": "21 April 1997",
+          "event_id": "VP-U63-004"
+        },
+        {
+          "paragraph": 0,
+          "offset": 552,
+          "label": "8 January 1998",
+          "event_id": "VP-0869"
+        }
+      ]
     },
     {
       "id": "VP-A80-033",
@@ -41111,6 +42179,73 @@
       "graphic": "military-operations"
     },
     {
+      "id": "VP-A98-009",
+      "date": "1999-03-23",
+      "month_day": "03-23",
+      "year": "1999",
+      "title": "From diplomacy to combat — Canada and the Kosovo crisis",
+      "fact": "On 23 March 1999, the North Atlantic Council authorizes Operation ALLIED FORCE following unsuccessful diplomatic efforts to resolve the Kosovo crisis. NATO air operations begin the next day.\n\nCanada’s Operation ECHO initially contributes six CF-18 Hornets based at Aviano, Italy. The contingent later expands to eighteen aircraft and approximately 300 personnel. Canadians also support NATO airborne early warning. The air campaign seeks an end to violence and repression in Kosovo and the safe return of refugees. Bombing is suspended on 10 June following a military agreement.\n\nCanada’s wider involvement includes ceasefire verification under KIMONO, support to an extraction force under JOINT GUARANTOR, assistance to refugees in Canada under PARASOL and contributions to the NATO-led Kosovo Force under KINETIC. The crisis illustrates the range of Canadian military contributions, from combat aviation to humanitarian assistance and peace support.",
+      "category": "operations",
+      "priority": "1",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/past-operations/europe/naewf.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/past-operations/europe/kinetic.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/past-operations.html"
+        }
+      ],
+      "review_status": "v1.4.98 editorial addition",
+      "research_notes": "Protected feature. Authorization and start of air operations distinguished.",
+      "source_status": "editorial research; see cited sources and qualifications",
+      "date_precision": "day",
+      "end_date": "1999-03-23",
+      "display_note": "On This Date",
+      "graphic": "military-operations",
+      "related_records": [
+        "VP-A99-004"
+      ]
+    },
+    {
+      "id": "VP-A99-004",
+      "date": "1999-04-06",
+      "month_day": "04-06",
+      "year": "1999",
+      "title": "Operation PARASOL — Providing refuge from war",
+      "fact": "On 6 April 1999, the Canadian Forces issue a Warning Order to prepare for refugees displaced by the Kosovo conflict. Borden, Trenton, Kingston, Petawawa and Meaford are given three days to prepare for approximately 5,000 people, with Valcartier as backup.\n\nBy 9 April the military is ready and facilities at Greenwood, Aldershot, Gagetown and Halifax have joined the effort. Citizenship and Immigration Canada leads the mission, supported by military accommodation, transport, food and medical services and civilian volunteers. The first flights arrive on 2 May.\n\nBy the end of August more than 5,500 refugees have been processed. About one-third eventually return to Kosovo, while others remain in Canada. The mission illustrates the adaptability of military logistics in humanitarian service, alongside Canada’s NATO air operations overseas.",
+      "category": "operations",
+      "priority": "1",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/past-operations/europe/parasol.html"
+        }
+      ],
+      "review_status": "v1.4.99 editorial addition",
+      "research_notes": "Protected feature. Warning Order on April 6 precedes formal mission start April 9.",
+      "source_status": "date anchor reconfirmed against cited source in final editorial review",
+      "date_precision": "day",
+      "end_date": "1999-04-06",
+      "display_note": "On This Date",
+      "graphic": "military-operations",
+      "related_records": [
+        "VP-A98-009",
+        "VP-A97-003"
+      ]
+    },
+    {
       "id": "VP-1192",
       "date": "1999-07-18",
       "month_day": "07-18",
@@ -41192,12 +42327,20 @@
         }
       ],
       "review_status": "v1.4.63 editorial revision",
-      "research_notes": "confirmed",
+      "research_notes": "confirmed | v1.5.01: Verified inline calendar cross-reference",
       "source_status": "source supplied in research review; final audit",
       "date_precision": "day",
       "end_date": "2000-05-28",
       "display_note": "On This Date",
-      "graphic": "maritime-heritage"
+      "graphic": "maritime-heritage",
+      "inline_date_links": [
+        {
+          "paragraph": 1,
+          "offset": 372,
+          "label": "22 October 2014",
+          "event_id": "VP-U63-005"
+        }
+      ]
     },
     {
       "id": "VP-1183",
@@ -41407,6 +42550,37 @@
       "related_records": []
     },
     {
+      "id": "VP-A99-001",
+      "date": "2003-04-03",
+      "month_day": "04-03",
+      "year": "2003",
+      "title": "Remembering Vimy — Canada establishes a national day of remembrance",
+      "fact": "On 3 April 2003, the Vimy Ridge Day Act receives Royal Assent, establishing 9 April as an annual day of remembrance throughout Canada.\n\nThe legislation commemorates the 1917 battle in which all four divisions of the Canadian Corps fought together. It also requires the Canadian flag on Parliament’s Peace Tower to be flown at half-mast each 9 April. Vimy Ridge Day is not a legal holiday.\n\nThe Act connects the battlefield legacy of Vimy with a continuing national practice of remembrance and education.",
+      "category": "remembrance",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://laws.justice.gc.ca/eng/AnnualStatutes/2003_6/FullText.html"
+        }
+      ],
+      "review_status": "v1.4.99 editorial addition",
+      "research_notes": "",
+      "source_status": "date anchor reconfirmed against cited source in final editorial review",
+      "date_precision": "day",
+      "end_date": "2003-04-03",
+      "display_note": "On This Date",
+      "graphic": "personnel-remembrance",
+      "related_records": [
+        "VP-0844",
+        "VP-A97-006"
+      ]
+    },
+    {
       "id": "VP-U23-021",
       "date": "2003-05-14",
       "month_day": "05-14",
@@ -41558,12 +42732,20 @@
         }
       ],
       "review_status": "v1.4.62 editorial addition",
-      "research_notes": "",
+      "research_notes": "v1.5.01: Verified inline calendar cross-reference",
       "source_status": "editorial review; see sources",
       "date_precision": "day",
       "end_date": "2003-08-30",
       "display_note": "On This Date",
-      "graphic": "ships-naval-service"
+      "graphic": "ships-naval-service",
+      "inline_date_links": [
+        {
+          "paragraph": 0,
+          "offset": 363,
+          "label": "26 May 2018",
+          "event_id": "VP-U62-007"
+        }
+      ]
     },
     {
       "id": "VP-1185",
@@ -41591,6 +42773,39 @@
       "end_date": "2003-10-04",
       "display_note": "On This Date",
       "graphic": "ships-naval-service"
+    },
+    {
+      "id": "VP-A99-012",
+      "date": "2003-12-08",
+      "month_day": "12-08",
+      "year": "2003",
+      "title": "Recognizing exceptional service — The Patricias in Afghanistan",
+      "fact": "On 8 December 2003, Chief of the Defence Staff General Raymond Hénault presents the Commander-in-Chief Unit Commendation to the 3rd Battalion, Princess Patricia’s Canadian Light Infantry Battle Group in Edmonton. Canadian soldiers also receive American Bronze Star awards.\n\nThe Edmonton-based battle group served in Afghanistan during Operation APOLLO in 2002. Its deployment included combat operations alongside American forces and was marked by the Tarnak Farm friendly-fire tragedy, which killed Sergeant Marc Léger, Corporal Ainsworth Dyer, Private Richard Green and Private Nathan Smith.\n\nCreated in 2002, the Commander-in-Chief Unit Commendation recognizes exceptional collective service under dangerous operational conditions. The ceremony honours the battle group’s contribution and illustrates the distinction between individual decorations and recognition of an entire unit.",
+      "category": "military history",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/news/archive/2003/12/chief-defence-staff-present-commander-chief-unit-commendation-meritorious-service-decoration.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/ombudsman-national-defence-forces/reports-news-statistics/investigative-reports/snipers-battle/report.html"
+        }
+      ],
+      "review_status": "v1.4.99 editorial addition",
+      "research_notes": "Corrected ceremony year 2003. Bronze Star total and posthumous award claims omitted. | v1.5.01: Graphic classification. Diplomacy, institution, biography, technology, broadcasting or remembrance is the principal subject",
+      "source_status": "date anchor reconfirmed against cited source in final editorial review",
+      "date_precision": "day",
+      "end_date": "2003-12-08",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage",
+      "related_records": [
+        "VP-U25-001"
+      ]
     },
     {
       "id": "VP-U26-003",
@@ -41668,12 +42883,12 @@
         }
       ],
       "review_status": "editorial baseline",
-      "research_notes": "",
+      "research_notes": "v1.5.01: Graphic classification. Individual vessel accident, loss or disposition is the main event",
       "source_status": "source-derived; review required",
       "date_precision": "day",
       "end_date": "2004-10-05",
       "display_note": "On This Date",
-      "graphic": "military-operations"
+      "graphic": "ships-naval-service"
     },
     {
       "id": "VP-0823",
@@ -41985,12 +43200,20 @@
       "links": [],
       "sources": [],
       "review_status": "v1.4.63 editorial addition",
-      "research_notes": "",
+      "research_notes": "v1.5.01: Verified inline calendar cross-reference",
       "source_status": "source review required",
       "date_precision": "day",
       "end_date": "2014-10-20",
       "display_note": "On This Date",
-      "graphic": "personnel-remembrance"
+      "graphic": "personnel-remembrance",
+      "inline_date_links": [
+        {
+          "paragraph": 0,
+          "offset": 314,
+          "label": "22 October 2014",
+          "event_id": "VP-U63-005"
+        }
+      ]
     },
     {
       "id": "VP-U63-005",
@@ -42012,12 +43235,26 @@
         }
       ],
       "review_status": "v1.4.63 editorial addition",
-      "research_notes": "",
+      "research_notes": "v1.5.01: Verified inline calendar cross-reference",
       "source_status": "editorial review; see sources",
       "date_precision": "day",
       "end_date": "2014-10-22",
       "display_note": "On This Date",
-      "graphic": "personnel-remembrance"
+      "graphic": "personnel-remembrance",
+      "inline_date_links": [
+        {
+          "paragraph": 0,
+          "offset": 666,
+          "label": "28 May 2000",
+          "event_id": "VP-U23-032"
+        },
+        {
+          "paragraph": 0,
+          "offset": 682,
+          "label": "20 October 2014",
+          "event_id": "VP-U63-006"
+        }
+      ]
     },
     {
       "id": "VP-U63-008",
@@ -42110,7 +43347,7 @@
       "month_day": "05-26",
       "year": "2018",
       "title": "HMCS Haida becomes ceremonial flagship of the RCN",
-      "fact": "At Hamilton, Ontario, HMCS Haida is designated the ceremonial flagship of the Royal Canadian Navy, honouring generations of Canadian sailors. Commissioned on 30 August 1943 under Commander Harry DeWolf, the Tribal-class destroyer served in Arctic convoy operations, the English Channel, the Normandy campaign and the Bay of Biscay. Her record of enemy surface tonnage destroyed earned her a distinctive place in Canadian naval history.\n\nHer wartime career included the destruction of T-29 on 26 April 1944, the rescue of survivors from HMCS Athabaskan on 29 April, and the Battle of Ushant on 9 June. After modernization she completed two Korean tours and continued Cold War duties until paying off in 1963.\n\nPrivate citizens saved the ship from disposal, and she eventually became a national historic site in Hamilton. As the sole surviving Tribal-class destroyer, she preserves the experience of naval service for future generations.\n\nThe ceremony also brings representatives of the Haida Nation aboard their namesake ship and sees the presentation of the Nation’s flag. The modern naval ensign is raised, linking the historic vessel with the serving fleet. DeWolf’s legacy continues in the Arctic and Offshore Patrol Vessel (AOPV) class bearing his name.\n\nToday the Haida Sentry Program enables Naval Reservists to share naval history with visitors, linking the wartime ship’s company with the sailors of today. See also 30 August 1943, 27 September 1952, 11 October 1963 and 26 June 2021.\n\nSee 26 June 2021 for the commissioning of HMCS Harry DeWolf.",
+      "fact": "At Hamilton, Ontario, HMCS Haida is designated the ceremonial flagship of the Royal Canadian Navy, honouring generations of Canadian sailors. Commissioned on 30 August 1943 under Commander Harry DeWolf, the Tribal-class destroyer served in Arctic convoy operations, the English Channel, the Normandy campaign and the Bay of Biscay. Her record of enemy surface tonnage destroyed earned her a distinctive place in Canadian naval history.\n\nHer wartime career included the destruction of T-29 on 26 April 1944, the rescue of survivors from HMCS Athabaskan on 29 April, and the Battle of Ushant on 9 June. After modernization she completed two Korean tours and continued Cold War duties until paying off in 1963.\n\nPrivate citizens saved the ship from disposal, and she eventually became a national historic site in Hamilton. As the sole surviving Tribal-class destroyer, she preserves the experience of naval service for future generations.\n\nThe ceremony also brings representatives of the Haida Nation aboard their namesake ship and sees the presentation of the Nation’s flag. The modern naval ensign is raised, linking the historic vessel with the serving fleet. DeWolf’s legacy continues in the Arctic and Offshore Patrol Vessel (AOPV) class bearing his name.\n\nToday the Haida Sentry Program enables Naval Reservists to share naval history with visitors, linking the wartime ship’s company with the sailors of today. See also 30 August 1943, 27 September 1952, 11 October 1963 and 26 June 2021.",
       "category": "naval history",
       "priority": "1",
       "collections": [
@@ -42136,12 +43373,42 @@
         }
       ],
       "review_status": "v1.4.89 editorial revision",
-      "research_notes": "Standardized the full AOPV designation on first reference.",
+      "research_notes": "Standardized the full AOPV designation on first reference. | v1.5.01: Removed the repeated reference to Harry DeWolf and linked preservation milestones through related records; Verified inline calendar cross-reference",
       "source_status": "editorial review; see sources",
       "date_precision": "day",
       "end_date": "2018-05-26",
       "display_note": "On This Date",
-      "graphic": "naval-service"
+      "graphic": "naval-service",
+      "related_records": [
+        "VP-U62-005",
+        "VP-U62-006"
+      ],
+      "inline_date_links": [
+        {
+          "paragraph": 4,
+          "offset": 165,
+          "label": "30 August 1943",
+          "event_id": "VP-0569"
+        },
+        {
+          "paragraph": 4,
+          "offset": 181,
+          "label": "27 September 1952",
+          "event_id": "VP-0141"
+        },
+        {
+          "paragraph": 4,
+          "offset": 200,
+          "label": "11 October 1963",
+          "event_id": "VP-0570"
+        },
+        {
+          "paragraph": 4,
+          "offset": 220,
+          "label": "26 June 2021",
+          "event_id": "VP-1197"
+        }
+      ]
     },
     {
       "id": "VP-A84-014",
@@ -42167,6 +43434,41 @@
       "end_date": "2019-06-06",
       "display_note": "On This Date",
       "graphic": "ships-naval-service"
+    },
+    {
+      "id": "VP-A99-006",
+      "date": "2021-05-20",
+      "month_day": "05-20",
+      "year": "2021",
+      "title": "Operation CARIBBE — Canada’s contribution to maritime law enforcement",
+      "fact": "On 20 May 2021, HMCS Brandon (710) and HMCS Saskatoon (709) conclude a deployment on Operation CARIBBE that began on 18 February. Together with embarked United States Coast Guard law enforcement detachments, the ships contribute to the seizure of 6,436 kilograms of cocaine and the detention of 15 people. Saskatoon also seizes 45 kilograms of marijuana.\n\nCanada has contributed ships and aircraft to multinational counter-narcotics operations since 2006. A 2010 agreement permits American law enforcement detachments to operate aboard Canadian warships, combining naval surveillance and maritime support with law enforcement authority.\n\nThe deployment demonstrates the operational versatility of the Kingston class, originally developed with a substantial Naval Reserve role.",
+      "category": "naval operations",
+      "priority": "2",
+      "collections": [
+        "RCN",
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/navy/corporate/navy-news/your-navy-today/volume-5-issue-1.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/operations/military-operations/current-operations/operation-caribbe.html"
+        }
+      ],
+      "review_status": "v1.4.99 editorial addition",
+      "research_notes": "",
+      "source_status": "date anchor reconfirmed against cited source in final editorial review",
+      "date_precision": "day",
+      "end_date": "2021-05-20",
+      "display_note": "On This Date",
+      "graphic": "military-operations",
+      "related_records": [
+        "VP-A80-037",
+        "VP-A80-040"
+      ]
     },
     {
       "id": "VP-1197",
@@ -42200,7 +43502,7 @@
         }
       ],
       "review_status": "v1.4.89 editorial revision",
-      "research_notes": "Added in the full named HMC ships lifecycle audit. Separate same-name hulls and documented recommissionings are recorded independently; earlier Royal Navy service dates are excluded when they precede RCN service. Existing commissioning date retained; independent confirmation required where not already sourced. | Linked the ship to its principal namesake biography. | Linked the commissioning card to a documented construction or operational milestone. | Standardized the full AOPV designation on first reference.",
+      "research_notes": "Added in the full named HMC ships lifecycle audit. Separate same-name hulls and documented recommissionings are recorded independently; earlier Royal Navy service dates are excluded when they precede RCN service. Existing commissioning date retained; independent confirmation required where not already sourced. | Linked the ship to its principal namesake biography. | Linked the commissioning card to a documented construction or operational milestone. | Standardized the full AOPV designation on first reference. | v1.5.01: Verified inline calendar cross-reference",
       "source_status": "source documented",
       "date_precision": "day",
       "end_date": "2021-06-26",
@@ -42209,6 +43511,32 @@
       "related_records": [
         "VP-U63-007",
         "VP-A89-005"
+      ],
+      "inline_date_links": [
+        {
+          "paragraph": 1,
+          "offset": 97,
+          "label": "30 August 1943",
+          "event_id": "VP-0569"
+        },
+        {
+          "paragraph": 1,
+          "offset": 116,
+          "label": "26 May 2018",
+          "event_id": "VP-U62-007"
+        },
+        {
+          "paragraph": 3,
+          "offset": 429,
+          "label": "24 May 1940",
+          "event_id": "VP-0437"
+        },
+        {
+          "paragraph": 3,
+          "offset": 458,
+          "label": "29 April 1944",
+          "event_id": "VP-0389"
+        }
       ]
     },
     {
@@ -42237,12 +43565,12 @@
         }
       ],
       "review_status": "v1.4.89 editorial addition",
-      "research_notes": "",
+      "research_notes": "v1.5.01: Graphic classification. Single-ship voyage, circumnavigation or return from a deployment",
       "source_status": "source documented",
       "date_precision": "day",
       "end_date": "2021-12-16",
       "display_note": "On This Date",
-      "graphic": "military-operations",
+      "graphic": "ships-naval-service",
       "related_records": [
         "VP-1197",
         "VP-U63-007",
@@ -42365,7 +43693,7 @@
         }
       ],
       "review_status": "v1.4.89 editorial revision",
-      "research_notes": "Added in the full named HMC ships lifecycle audit. Separate same-name hulls and documented recommissionings are recorded independently; earlier Royal Navy service dates are excluded when they precede RCN service. Existing commissioning date retained; independent confirmation required where not already sourced. | Linked the ship to its principal namesake biography. | Linked the commissioning card to a documented construction or operational milestone. | Standardized the full AOPV designation on first reference.",
+      "research_notes": "Added in the full named HMC ships lifecycle audit. Separate same-name hulls and documented recommissionings are recorded independently; earlier Royal Navy service dates are excluded when they precede RCN service. Existing commissioning date retained; independent confirmation required where not already sourced. | Linked the ship to its principal namesake biography. | Linked the commissioning card to a documented construction or operational milestone. | Standardized the full AOPV designation on first reference. | v1.5.01: Verified inline calendar cross-reference",
       "source_status": "source documented",
       "date_precision": "day",
       "end_date": "2022-10-28",
@@ -42374,6 +43702,14 @@
       "related_records": [
         "VP-U63-008",
         "VP-A89-006"
+      ],
+      "inline_date_links": [
+        {
+          "paragraph": 2,
+          "offset": 382,
+          "label": "14 October 1942",
+          "event_id": "VP-U63-009"
+        }
       ]
     },
     {
@@ -42522,7 +43858,7 @@
         }
       ],
       "review_status": "v1.4.89 editorial revision",
-      "research_notes": "Added in the full named HMC ships lifecycle audit. Separate same-name hulls and documented recommissionings are recorded independently; earlier Royal Navy service dates are excluded when they precede RCN service. Existing commissioning date retained; independent confirmation required where not already sourced. | Linked the ship to its principal namesake biography. | Standardized the full AOPV designation on first reference.",
+      "research_notes": "Added in the full named HMC ships lifecycle audit. Separate same-name hulls and documented recommissionings are recorded independently; earlier Royal Navy service dates are excluded when they precede RCN service. Existing commissioning date retained; independent confirmation required where not already sourced. | Linked the ship to its principal namesake biography. | Standardized the full AOPV designation on first reference. | v1.5.01: Verified inline calendar cross-reference",
       "source_status": "source documented",
       "date_precision": "day",
       "end_date": "2024-05-03",
@@ -42530,6 +43866,14 @@
       "graphic": "ships-naval-service",
       "related_records": [
         "VP-U63-010"
+      ],
+      "inline_date_links": [
+        {
+          "paragraph": 2,
+          "offset": 315,
+          "label": "6 August 1942",
+          "event_id": "VP-U63-010"
+        }
       ]
     },
     {
@@ -42561,7 +43905,7 @@
         }
       ],
       "review_status": "v1.4.89 editorial revision",
-      "research_notes": "Added in the full named HMC ships lifecycle audit. Separate same-name hulls and documented recommissionings are recorded independently; earlier Royal Navy service dates are excluded when they precede RCN service. Existing commissioning date retained; independent confirmation required where not already sourced. | Linked the ship to its principal namesake biography. | Standardized the full AOPV designation on first reference.",
+      "research_notes": "Added in the full named HMC ships lifecycle audit. Separate same-name hulls and documented recommissionings are recorded independently; earlier Royal Navy service dates are excluded when they precede RCN service. Existing commissioning date retained; independent confirmation required where not already sourced. | Linked the ship to its principal namesake biography. | Standardized the full AOPV designation on first reference. | v1.5.01: Verified inline calendar cross-reference",
       "source_status": "source documented",
       "date_precision": "day",
       "end_date": "2024-05-16",
@@ -42569,7 +43913,43 @@
       "graphic": "ships-naval-service",
       "related_records": [
         "VP-U63-011"
+      ],
+      "inline_date_links": [
+        {
+          "paragraph": 2,
+          "offset": 476,
+          "label": "16 November 1857",
+          "event_id": "VP-U63-011"
+        }
       ]
+    },
+    {
+      "id": "VP-A99-009",
+      "date": "2024-11-22",
+      "month_day": "11-22",
+      "year": "2024",
+      "title": "Defending the skies — Canada’s contribution to Ukrainian air defence",
+      "fact": "On 22 November 2024, Minister of National Defence Bill Blair announces in Halifax that Canada’s donated National Advanced Surface-to-Air Missile System (NASAMS) has arrived in Ukraine.\n\nThe system strengthens Ukraine’s ability to defend military facilities, civilian infrastructure and population centres against aerial attacks following Russia’s full-scale invasion in 2022.\n\nThe donation complements Canadian training under Operation UNIFIER, equipment and ammunition assistance, and Royal Canadian Air Force transport of military aid from Canada and its partners. It illustrates the multinational nature of contemporary military assistance and defence procurement.",
+      "category": "operations",
+      "priority": "2",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/news/2024/11/canadas-donation-of-new-air-defence-system-arrives-in-ukraine.html"
+        }
+      ],
+      "review_status": "v1.4.99 editorial addition",
+      "research_notes": "Announcement date, not delivery date. Unreconfirmed cost and training totals omitted. | v1.5.01: Graphic classification. Diplomacy, institution, biography, technology, broadcasting or remembrance is the principal subject",
+      "source_status": "date anchor reconfirmed against cited source in final editorial review",
+      "date_precision": "day",
+      "end_date": "2024-11-22",
+      "display_note": "On This Date",
+      "graphic": "maritime-heritage",
+      "related_records": []
     },
     {
       "id": "VP-A80-029",
@@ -42619,16 +43999,47 @@
         }
       ],
       "review_status": "v1.4.89 editorial addition",
-      "research_notes": "",
+      "research_notes": "v1.5.01: Graphic classification. Single-ship voyage, circumnavigation or return from a deployment",
       "source_status": "source documented",
       "date_precision": "day",
       "end_date": "2025-01-10",
       "display_note": "On This Date",
-      "graphic": "military-operations",
+      "graphic": "ships-naval-service",
       "related_records": [
         "VP-1198",
         "VP-U63-008"
       ]
+    },
+    {
+      "id": "VP-A99-005",
+      "date": "2025-05-20",
+      "month_day": "05-20",
+      "year": "2025",
+      "title": "Serving Canada’s North — The Canadian Rangers respond to a water crisis",
+      "fact": "On 20 May 2025, the Canadian Armed Forces respond to a request for federal assistance after a damaged pipe disrupts drinking water supplies in Puvirnituq, an Inuit community in northern Quebec.\n\nSeven Canadian Rangers assist local and provincial authorities with water and supply distribution, temporary pipe installation and community service centres under Operation LENTUS 25-01.\n\nThe Rangers are part of the Canadian Army Reserve, providing a military presence in remote and isolated regions. Their local knowledge and ability to work within their communities are particularly valuable in domestic emergencies. This small deployment demonstrates how specialized local military capability can support civilian authorities.",
+      "category": "operations",
+      "priority": "1",
+      "collections": [
+        "Canadian military history"
+      ],
+      "memorial_ids": [],
+      "links": [],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/operations/military-operations/current-operations/operation-lentus.html"
+        },
+        {
+          "url": "https://www.canada.ca/en/department-national-defence/services/operations/military-operations/current-operations/operation-lentus/operation-lentus-infographic-gallery.html"
+        }
+      ],
+      "review_status": "v1.4.99 editorial addition",
+      "research_notes": "Protected feature. Official narrative ends June 4, infographic June 3. Exact conclusion omitted.",
+      "source_status": "date anchor reconfirmed against cited source in final editorial review",
+      "date_precision": "day",
+      "end_date": "2025-05-20",
+      "display_note": "On This Date",
+      "graphic": "military-operations",
+      "related_records": []
     },
     {
       "id": "VP-1201",
@@ -42659,7 +44070,7 @@
         }
       ],
       "review_status": "v1.4.89 editorial revision",
-      "research_notes": "Added in the full named HMC ships lifecycle audit. Separate same-name hulls and documented recommissionings are recorded independently; earlier Royal Navy service dates are excluded when they precede RCN service. Existing commissioning date retained; independent confirmation required where not already sourced. | Linked the ship to its principal namesake biography. | Standardized the full AOPV designation on first reference.",
+      "research_notes": "Added in the full named HMC ships lifecycle audit. Separate same-name hulls and documented recommissionings are recorded independently; earlier Royal Navy service dates are excluded when they precede RCN service. Existing commissioning date retained; independent confirmation required where not already sourced. | Linked the ship to its principal namesake biography. | Standardized the full AOPV designation on first reference. | v1.5.01: Verified inline calendar cross-reference",
       "source_status": "source documented",
       "date_precision": "day",
       "end_date": "2025-06-13",
@@ -42667,6 +44078,14 @@
       "graphic": "ships-naval-service",
       "related_records": [
         "VP-U63-014"
+      ],
+      "inline_date_links": [
+        {
+          "paragraph": 2,
+          "offset": 419,
+          "label": "16 August 1812",
+          "event_id": "VP-0833"
+        }
       ]
     },
     {
@@ -42807,7 +44226,7 @@
         }
       ],
       "review_status": "v1.4.89 editorial revision",
-      "research_notes": "Added in the full named HMC ships lifecycle audit. Separate same-name hulls and documented recommissionings are recorded independently; earlier Royal Navy service dates are excluded when they precede RCN service. Existing commissioning date retained; independent confirmation required where not already sourced. | Linked the commissioning card to a documented construction or operational milestone. | Standardized the full AOPV designation on first reference.",
+      "research_notes": "Added in the full named HMC ships lifecycle audit. Separate same-name hulls and documented recommissionings are recorded independently; earlier Royal Navy service dates are excluded when they precede RCN service. Existing commissioning date retained; independent confirmation required where not already sourced. | Linked the commissioning card to a documented construction or operational milestone. | Standardized the full AOPV designation on first reference. | v1.5.01: Verified inline calendar cross-reference",
       "source_status": "source documented",
       "date_precision": "day",
       "end_date": "2026-11-16",
@@ -42816,6 +44235,14 @@
       "related_records": [
         "VP-0049",
         "VP-A89-004"
+      ],
+      "inline_date_links": [
+        {
+          "paragraph": 2,
+          "offset": 373,
+          "label": "9 August 1945",
+          "event_id": "VP-0049"
+        }
       ]
     },
     {
@@ -42847,704 +44274,9 @@
       "end_date": "2026-12-11",
       "display_note": "On This Date",
       "graphic": "tecumseh"
-    },
-    {
-      "id": "VP-A98-001",
-      "date": "1709-03-02",
-      "month_day": "03-02",
-      "year": "1709",
-      "title": "Protecting the lifeline — Three centuries of convoy warfare",
-      "fact": "On 2 March 1709, during the War of the Spanish Succession, Royal Navy escorts under Commodore Tollet fight a French squadron commanded by René Duguay-Trouin in defence of a merchant convoy. Joseph Allen’s naval history identifies the escorts as Assurance, Hampshire and Assistance. The escorts survive, but five merchant vessels are captured.\n\nThe engagement illustrates a lasting naval responsibility: protecting the shipping entrusted to an escort, rather than simply seeking battle. During the age of sail, convoy instructions, signals and collective organization developed as means of protecting commerce. Steam, wireless, submarines and aircraft subsequently changed the methods of protection.\n\nIn 1917 escorted ocean convoys helped counter unrestricted submarine warfare. During the Second World War, the RCN became a major Allied escort force, with many Naval Reserve sailors serving in corvettes, frigates and destroyers. Escort groups, training, radar, ASDIC and air support helped sustain the Atlantic lifeline. Canadian warships again protected maritime logistics during the 1991 Gulf War. The underlying mission remains recognizable across three centuries.",
-      "category": "naval history",
-      "priority": "1",
-      "collections": [
-        "RCN",
-        "Canadian military history"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Battles_of_the_British_Navy_%28IA_bub_gb_PVE2AAAAMAAJ%29.pdf#page=154"
-        },
-        {
-          "url": "https://nmmc.co.uk/2023/11/the-history-and-value-of-convoys-at-sea/"
-        }
-      ],
-      "review_status": "v1.4.98 editorial addition",
-      "research_notes": "Protected thematic feature. Earlier research identifies Allen as the event source. Exact location and direct doctrinal influence not established.",
-      "source_status": "editorial research; see cited sources and qualifications",
-      "date_precision": "day",
-      "end_date": "1709-03-02",
-      "display_note": "On This Date",
-      "graphic": "ships-naval-service",
-      "related_records": [
-        "VP-A97-010"
-      ]
-    },
-    {
-      "id": "VP-A98-002",
-      "date": "1991-03-03",
-      "month_day": "03-03",
-      "year": "1991",
-      "title": "From liberation to reconstruction — Canada’s Gulf War mission continues",
-      "fact": "On 3 March 1991, Coalition and Iraqi military representatives meet at Safwan to establish ceasefire arrangements following the liberation of Kuwait. Canada’s military work in the region continues beyond the end of offensive operations.\n\nOperation NECESSITY begins on this day. Technicians from 1 Canadian Field Hospital help restore the damaged Canadian Embassy and ambassador’s residence in Kuwait, including essential utilities and communications. The mission ends on 7 March.\n\nUnder Operation MAGNOLIA, Canadian military engineers subsequently assist with mines and unexploded munitions in Kuwait from 17 March to 8 April. Canadian naval personnel continue supporting international sanctions enforcement and later Canadian missions contribute to observation and disarmament. These operations illustrate the transition from combat to reconstruction and international security.",
-      "category": "operations",
-      "priority": "3",
-      "collections": [
-        "Canadian military history"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/past-operations.html"
-        },
-        {
-          "url": "https://www.veterans.gc.ca/en/remembrance/military-history/gulf-war"
-        }
-      ],
-      "review_status": "v1.4.98 editorial addition",
-      "research_notes": "",
-      "source_status": "editorial research; see cited sources and qualifications",
-      "date_precision": "day",
-      "end_date": "1991-03-03",
-      "display_note": "On This Date",
-      "graphic": "military-operations",
-      "related_records": [
-        "VP-A92-001",
-        "VP-A97-010"
-      ]
-    },
-    {
-      "id": "VP-A98-003",
-      "date": "1915-03-03",
-      "month_day": "03-03",
-      "year": "1915",
-      "title": "Canada takes its place on the Western Front",
-      "fact": "On 3 March 1915, Major-General Edwin Alderson’s 1st Canadian Division assumes responsibility for approximately 5.85 kilometres of front near Fleurbaix, France, after instruction alongside experienced British formations. The division serves with the British First Army.\n\nInfantry, artillery, engineers and medical personnel maintain the Canadian sector. The high water table makes raised defensive breastworks particularly useful. The handover also includes an unusual detail recorded in the Royal Montreal Regiment’s war diary: three cows left by the Grenadier Guards.\n\nWithin weeks the Canadians move into the Ypres Salient, where they face their first major battle in April 1915, including German chlorine gas attacks.",
-      "category": "operations",
-      "priority": "3",
-      "collections": [
-        "Canadian military history"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "url": "https://friends-amis.org/wp-content/uploads/2020/10/04-March-1915.pdf#page=4"
-        }
-      ],
-      "review_status": "v1.4.98 editorial addition",
-      "research_notes": "Cow anecdote from earlier research of 14th Battalion diary, not independently reopened in final pass.",
-      "source_status": "editorial research; see cited sources and qualifications",
-      "date_precision": "day",
-      "end_date": "1915-03-03",
-      "display_note": "On This Date",
-      "graphic": "military-operations"
-    },
-    {
-      "id": "VP-A98-004",
-      "date": "1911-12-16",
-      "month_day": "12-16",
-      "year": "1911",
-      "title": "The Colours We Wear — The evolution of Canadian naval flags",
-      "fact": "On 16 December 1911, Order-in-Council PC 2843 authorizes Canadian warships to wear the Royal Navy White Ensign, the Canadian Blue Ensign as jack and a white commissioning pennant. The order follows the establishment of the Naval Service in 1910 and the adoption of the Royal Canadian Navy name in August 1911.\n\nThe ensign identifies the nationality and status of a warship. The jack is worn at the bow when alongside, moored or at anchor. The commissioning pennant identifies a commissioned ship and symbolizes the authority of its captain, subject to displacement by an appropriate senior distinguishing flag. Together these form the ship’s suit of colours. Colours and Sunset are naval traditions marking the daily raising and lowering of flags when applicable.\n\nThe Blue Jack evolves as Canadian heraldry changes. On 15 February 1965 the Maple Leaf replaces both ensign and jack. A distinctive naval jack appears in 1968, and a Canadian-designed commissioning pennant replaces the British-style pennant in the early 1990s. In 2013 the former naval jack becomes the Canadian Naval Ensign and the national flag becomes the jack, restoring customary Commonwealth practice. These changes reflect the evolution of Canadian naval identity while retaining longstanding maritime traditions.",
-      "category": "naval history",
-      "priority": "1",
-      "collections": [
-        "RCN"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "url": "https://www.canada.ca/en/navy/services/history/naval-flags-uniforms/history-canadian-naval-flags.html"
-        },
-        {
-          "url": "https://www.canada.ca/en/navy/services/history/naval-flags-uniforms/diplay-naval-flags.html"
-        }
-      ],
-      "review_status": "v1.4.98 editorial addition",
-      "research_notes": "Protected feature. Authorization date confirmed in official RCN history.",
-      "source_status": "editorial research; see cited sources and qualifications",
-      "date_precision": "day",
-      "end_date": "1911-12-16",
-      "display_note": "On This Date",
-      "graphic": "ships-naval-service",
-      "related_records": [
-        "VP-0285",
-        "VP-A84-011"
-      ]
-    },
-    {
-      "id": "VP-A98-005",
-      "date": "1960-03-05",
-      "month_day": "03-05",
-      "year": "1960",
-      "title": "Mercy mission to Morocco — The RCAF responds to the Agadir earthquake",
-      "fact": "On 5 March 1960, the RCAF begins an emergency humanitarian airlift following the devastating earthquake at Agadir, Morocco, on 29 February. The disaster destroys much of the city and claims thousands of lives. Moroccan and international personnel undertake rescue and relief work.\n\nCanada dispatches a Canadair North Star transport carrying military medical personnel and emergency medical supplies. The mission runs from 5 to 7 March. The airlift illustrates the growing importance of Canadian military transport aviation in international disaster relief. Later in 1960 Canadian aircraft also support relief following the earthquakes in Chile. These early missions anticipate the humanitarian responsibilities of the modern Canadian Armed Forces.",
-      "category": "operations",
-      "priority": "3",
-      "collections": [
-        "RCAF",
-        "Canadian military history"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/past-operations.html"
-        }
-      ],
-      "review_status": "v1.4.98 editorial addition",
-      "research_notes": "Exact personnel and cargo totals from earlier parliamentary research not repeated because the source was not reopened.",
-      "source_status": "editorial research; see cited sources and qualifications",
-      "date_precision": "day",
-      "end_date": "1960-03-05",
-      "display_note": "On This Date",
-      "graphic": "military-operations"
-    },
-    {
-      "id": "VP-A98-006",
-      "date": "1813-03-05",
-      "month_day": "03-05",
-      "year": "1813",
-      "title": "Sir Casimir Gzowski — Soldier, engineer and builder of Canada",
-      "fact": "On 5 March 1813, Casimir Stanislaus Gzowski is born in St. Petersburg, Russia, into a Polish family with a military tradition. He enters the Imperial Corps of Engineers at seventeen and joins the Polish uprising of 1830–31. After its defeat and imprisonment in Austria, he emigrates to North America.\n\nSettling in Canada in the 1840s, Gzowski builds a distinguished engineering career, including railway construction and the International Railway Bridge across the Niagara River. He maintains an interest in military preparedness and helps establish the Dominion Rifle Association, promoting marksmanship among citizen-soldiers. He serves in the Canadian Militia, becomes an honorary aide-de-camp to Queen Victoria and serves on the Board of Visitors of the Royal Military College. He is knighted in 1890.\n\nThe Gzowski Medal commemorates his engineering legacy. His career illustrates the relationship between civilian expertise, public service and military preparedness that remains central to Canada’s Reserve Force. Sir Casimir Gzowski dies in Toronto on 24 August 1898, aged 85.",
-      "category": "birth",
-      "priority": "1",
-      "collections": [
-        "Canadian military history"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "url": "https://www.biographi.ca/en/bio.php?id_nbr=6135"
-        }
-      ],
-      "review_status": "v1.4.98 editorial addition",
-      "research_notes": "Protected biographical feature.",
-      "source_status": "editorial research; see cited sources and qualifications",
-      "date_precision": "day",
-      "end_date": "1813-03-05",
-      "display_note": "On This Date",
-      "graphic": "military-operations"
-    },
-    {
-      "id": "VP-A98-007",
-      "date": "1862-03-09",
-      "month_day": "03-09",
-      "year": "1862",
-      "title": "The end of the wooden warship — The Battle of Hampton Roads",
-      "fact": "On 9 March 1862, during the American Civil War, USS Monitor and CSS Virginia fight the first engagement between ironclad warships. Neither achieves a decisive victory, but the action demonstrates the value of armour and the declining effectiveness of traditional wooden warships.\n\nThe technological revolution is already underway. France launches Gloire in 1859 and Britain launches the iron-hulled HMS Warrior in 1860. Monitor’s rotating turret illustrates another departure from broadside armament. Over the following decades steam propulsion, steel construction, improved artillery and new ship designs transform naval warfare. HMS Dreadnought introduces a new battleship standard in 1906.\n\nBritish naval forces operating from Halifax and Esquimalt provide maritime defence during this period. When Canada establishes its naval service in 1910, HMCS Niobe and HMCS Rainbow are steel-hulled steam cruisers, products of the same technological transformation. Hampton Roads is a milestone in the emergence of the modern warship.",
-      "category": "naval history",
-      "priority": "1",
-      "collections": [
-        "RCN",
-        "Canadian military history"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "url": "https://www.history.navy.mil/today-in-history/march-9.html"
-        },
-        {
-          "url": "https://monitor.noaa.gov/shipwrecks/uss_monitor.html"
-        }
-      ],
-      "review_status": "v1.4.98 editorial addition",
-      "research_notes": "Protected thematic feature. No direct causal link to Halifax squadron asserted.",
-      "source_status": "editorial research; see cited sources and qualifications",
-      "date_precision": "day",
-      "end_date": "1862-03-09",
-      "display_note": "On This Date",
-      "graphic": "ships-naval-service",
-      "related_records": [
-        "VP-0199"
-      ]
-    },
-    {
-      "id": "VP-A98-008",
-      "date": "1945-03-22",
-      "month_day": "03-22",
-      "year": "1945",
-      "title": "Beyond the Rhine — The final Allied offensive into Germany",
-      "fact": "On 22 March 1945, the United States Third Army begins an assault crossing of the Rhine near Oppenheim, preceding Montgomery’s offensive farther north. First Canadian Army has helped clear the approaches through Operations VERITABLE and BLOCKBUSTER.\n\nOperation PLUNDER begins on 23 March. The 9th Canadian Infantry Brigade participates in the crossing under British command. On 24 March, Operation VARSITY brings Allied airborne formations east of the Rhine, including the 1st Canadian Parachute Battalion with the British 6th Airborne Division. Canadian medical orderly Corporal Frederick George Topham earns the Victoria Cross for his bravery in treating and rescuing wounded soldiers.\n\nNaval landing craft, military engineers and air forces contribute to the Allied crossings and the movement of supplies. The offensive opens the way to the final liberation of the Netherlands and the advance into northern Germany. Victory in Europe follows in May.",
-      "category": "operations",
-      "priority": "3",
-      "collections": [
-        "Canadian military history"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "url": "https://www.veterans.gc.ca/en/remembrance/military-history/second-world-war/liberation-netherlands"
-        }
-      ],
-      "review_status": "v1.4.98 editorial addition",
-      "research_notes": "March 22 anchor is the American crossing, not PLUNDER or VARSITY. Earlier US naval history research not independently reopened.",
-      "source_status": "editorial research; see cited sources and qualifications",
-      "date_precision": "day",
-      "end_date": "1945-03-22",
-      "display_note": "On This Date",
-      "graphic": "military-operations",
-      "related_records": [
-        "VP-U22-004",
-        "VP-1214"
-      ]
-    },
-    {
-      "id": "VP-A98-009",
-      "date": "1999-03-23",
-      "month_day": "03-23",
-      "year": "1999",
-      "title": "From diplomacy to combat — Canada and the Kosovo crisis",
-      "fact": "On 23 March 1999, the North Atlantic Council authorizes Operation ALLIED FORCE following unsuccessful diplomatic efforts to resolve the Kosovo crisis. NATO air operations begin the next day.\n\nCanada’s Operation ECHO initially contributes six CF-18 Hornets based at Aviano, Italy. The contingent later expands to eighteen aircraft and approximately 300 personnel. Canadians also support NATO airborne early warning. The air campaign seeks an end to violence and repression in Kosovo and the safe return of refugees. Bombing is suspended on 10 June following a military agreement.\n\nCanada’s wider involvement includes ceasefire verification under KIMONO, support to an extraction force under JOINT GUARANTOR, assistance to refugees in Canada under PARASOL and contributions to the NATO-led Kosovo Force under KINETIC. The crisis illustrates the range of Canadian military contributions, from combat aviation to humanitarian assistance and peace support.",
-      "category": "operations",
-      "priority": "1",
-      "collections": [
-        "Canadian military history"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/past-operations/europe/naewf.html"
-        },
-        {
-          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/past-operations/europe/kinetic.html"
-        },
-        {
-          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/past-operations.html"
-        }
-      ],
-      "review_status": "v1.4.98 editorial addition",
-      "research_notes": "Protected feature. Authorization and start of air operations distinguished.",
-      "source_status": "editorial research; see cited sources and qualifications",
-      "date_precision": "day",
-      "end_date": "1999-03-23",
-      "display_note": "On This Date",
-      "graphic": "military-operations",
-      "related_records": [
-        "VP-A99-004"
-      ]
-    },
-    {
-      "id": "VP-A98-010",
-      "date": "1944-03-25",
-      "month_day": "03-25",
-      "year": "1944",
-      "title": "From the Aleutians to the Atlantic — HMCS Dawson (K104)",
-      "fact": "On 25 March 1944, HMCS Dawson (K104), a Flower-class corvette, arrives at Halifax and joins Escort Group W-7 of the Western Escort Force.\n\nCommissioned at Victoria on 6 October 1941, she initially served with Esquimalt Force and subsequently operated in Alaskan waters under United States operational control during the Aleutian campaign. Following a major refit at Vancouver, including a forecastle extension, she departed the Pacific coast on 14 February 1944. Her transfer illustrates the RCN’s contribution in both maritime theatres. She was paid off at Sorel on 19 June 1945.\n\nBattle Honours: {Atlantic 1944–45, Gulf of St. Lawrence 1944, Aleutians 1942–43}.",
-      "category": "naval history",
-      "priority": "3",
-      "collections": [
-        "RCN"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "url": "https://www.canada.ca/en/navy/services/history/ships-histories/dawson.html"
-        }
-      ],
-      "review_status": "v1.4.98 editorial addition",
-      "research_notes": "Independent operational milestone, not a duplicate lifecycle card.",
-      "source_status": "editorial research; see cited sources and qualifications",
-      "date_precision": "day",
-      "end_date": "1944-03-25",
-      "display_note": "On This Date",
-      "graphic": "ships-naval-service",
-      "related_records": [
-        "VP-0582"
-      ]
-    },
-    {
-      "id": "VP-A99-001",
-      "date": "2003-04-03",
-      "month_day": "04-03",
-      "year": "2003",
-      "title": "Remembering Vimy — Canada establishes a national day of remembrance",
-      "fact": "On 3 April 2003, the Vimy Ridge Day Act receives Royal Assent, establishing 9 April as an annual day of remembrance throughout Canada.\n\nThe legislation commemorates the 1917 battle in which all four divisions of the Canadian Corps fought together. It also requires the Canadian flag on Parliament’s Peace Tower to be flown at half-mast each 9 April. Vimy Ridge Day is not a legal holiday.\n\nThe Act connects the battlefield legacy of Vimy with a continuing national practice of remembrance and education.",
-      "category": "remembrance",
-      "priority": "2",
-      "collections": [
-        "Canadian military history"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "url": "https://laws.justice.gc.ca/eng/AnnualStatutes/2003_6/FullText.html"
-        }
-      ],
-      "review_status": "v1.4.99 editorial addition",
-      "research_notes": "",
-      "source_status": "date anchor reconfirmed against cited source in final editorial review",
-      "date_precision": "day",
-      "end_date": "2003-04-03",
-      "display_note": "On This Date",
-      "graphic": "personnel-remembrance",
-      "related_records": [
-        "VP-0844",
-        "VP-A97-006"
-      ]
-    },
-    {
-      "id": "VP-A99-002",
-      "date": "1945-04-03",
-      "month_day": "04-03",
-      "year": "1945",
-      "title": "When will the war end? — Ross Munro’s remarkable prediction",
-      "fact": "On 3 April 1945, thirteen Canadian war correspondents at First Canadian Army Headquarters make a friendly wager on the date the European war will end. The prize is an engraved portable typewriter.\n\nCanadian Press correspondent Ross Munro chooses 8 May, his second wedding anniversary. When that date becomes Victory in Europe Day, he wins. Munro attributes his prediction to his experience reporting on Dieppe, Sicily, D-Day and the Rhineland rather than sentiment.\n\nThe episode offers a glimpse of optimism in the final weeks of the European war and recalls the contribution of journalists whose reporting helped Canadians understand the conflict and left a valuable historical record.",
-      "category": "military history",
-      "priority": "3",
-      "collections": [
-        "Canadian military history"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "url": "https://valourcanada.ca/military-history-library/v-e-day-ross-munros-bet/"
-        }
-      ],
-      "review_status": "v1.4.99 editorial addition",
-      "research_notes": "",
-      "source_status": "date anchor reconfirmed against cited source in final editorial review",
-      "date_precision": "day",
-      "end_date": "1945-04-03",
-      "display_note": "On This Date",
-      "graphic": "military-operations",
-      "related_records": [
-        "VP-0407"
-      ]
-    },
-    {
-      "id": "VP-A99-003",
-      "date": "1918-04-06",
-      "month_day": "04-06",
-      "year": "1918",
-      "title": "From the Prairies to the Western Front — The Mounted Police go to war",
-      "fact": "On 6 April 1918, Ottawa authorizes members of the Royal North-West Mounted Police to volunteer for overseas service reinforcing the Canadian Cavalry Brigade. Commissioner Aylesworth Bowen Perry had pressed for permission, threatening resignation according to the RCMP’s official history.\n\nDuring the war the force had been needed at home, especially in Western Canada, to protect infrastructure and support domestic security. Changing conditions, including American entry into the war, allowed the government to reconsider.\n\nThe decision continued a tradition of military service dating back to the South African War and illustrates the competing demands of domestic policing and overseas military commitments.",
-      "category": "military history",
-      "priority": "2",
-      "collections": [
-        "Canadian military history"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "url": "https://rcmp.ca/en/history-rcmp/military-connections?wbdisable=true"
-        }
-      ],
-      "review_status": "v1.4.99 editorial addition",
-      "research_notes": "",
-      "source_status": "date anchor reconfirmed against cited source in final editorial review",
-      "date_precision": "day",
-      "end_date": "1918-04-06",
-      "display_note": "On This Date",
-      "graphic": "military-operations",
-      "related_records": [
-        "VP-U22-008"
-      ]
-    },
-    {
-      "id": "VP-A99-004",
-      "date": "1999-04-06",
-      "month_day": "04-06",
-      "year": "1999",
-      "title": "Operation PARASOL — Providing refuge from war",
-      "fact": "On 6 April 1999, the Canadian Forces issue a Warning Order to prepare for refugees displaced by the Kosovo conflict. Borden, Trenton, Kingston, Petawawa and Meaford are given three days to prepare for approximately 5,000 people, with Valcartier as backup.\n\nBy 9 April the military is ready and facilities at Greenwood, Aldershot, Gagetown and Halifax have joined the effort. Citizenship and Immigration Canada leads the mission, supported by military accommodation, transport, food and medical services and civilian volunteers. The first flights arrive on 2 May.\n\nBy the end of August more than 5,500 refugees have been processed. About one-third eventually return to Kosovo, while others remain in Canada. The mission illustrates the adaptability of military logistics in humanitarian service, alongside Canada’s NATO air operations overseas.",
-      "category": "operations",
-      "priority": "1",
-      "collections": [
-        "Canadian military history"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/past-operations/europe/parasol.html"
-        }
-      ],
-      "review_status": "v1.4.99 editorial addition",
-      "research_notes": "Protected feature. Warning Order on April 6 precedes formal mission start April 9.",
-      "source_status": "date anchor reconfirmed against cited source in final editorial review",
-      "date_precision": "day",
-      "end_date": "1999-04-06",
-      "display_note": "On This Date",
-      "graphic": "military-operations",
-      "related_records": [
-        "VP-A98-009",
-        "VP-A97-003"
-      ]
-    },
-    {
-      "id": "VP-A99-005",
-      "date": "2025-05-20",
-      "month_day": "05-20",
-      "year": "2025",
-      "title": "Serving Canada’s North — The Canadian Rangers respond to a water crisis",
-      "fact": "On 20 May 2025, the Canadian Armed Forces respond to a request for federal assistance after a damaged pipe disrupts drinking water supplies in Puvirnituq, an Inuit community in northern Quebec.\n\nSeven Canadian Rangers assist local and provincial authorities with water and supply distribution, temporary pipe installation and community service centres under Operation LENTUS 25-01.\n\nThe Rangers are part of the Canadian Army Reserve, providing a military presence in remote and isolated regions. Their local knowledge and ability to work within their communities are particularly valuable in domestic emergencies. This small deployment demonstrates how specialized local military capability can support civilian authorities.",
-      "category": "operations",
-      "priority": "1",
-      "collections": [
-        "Canadian military history"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "url": "https://www.canada.ca/en/department-national-defence/services/operations/military-operations/current-operations/operation-lentus.html"
-        },
-        {
-          "url": "https://www.canada.ca/en/department-national-defence/services/operations/military-operations/current-operations/operation-lentus/operation-lentus-infographic-gallery.html"
-        }
-      ],
-      "review_status": "v1.4.99 editorial addition",
-      "research_notes": "Protected feature. Official narrative ends June 4, infographic June 3. Exact conclusion omitted.",
-      "source_status": "date anchor reconfirmed against cited source in final editorial review",
-      "date_precision": "day",
-      "end_date": "2025-05-20",
-      "display_note": "On This Date",
-      "graphic": "military-operations",
-      "related_records": []
-    },
-    {
-      "id": "VP-A99-006",
-      "date": "2021-05-20",
-      "month_day": "05-20",
-      "year": "2021",
-      "title": "Operation CARIBBE — Canada’s contribution to maritime law enforcement",
-      "fact": "On 20 May 2021, HMCS Brandon (710) and HMCS Saskatoon (709) conclude a deployment on Operation CARIBBE that began on 18 February. Together with embarked United States Coast Guard law enforcement detachments, the ships contribute to the seizure of 6,436 kilograms of cocaine and the detention of 15 people. Saskatoon also seizes 45 kilograms of marijuana.\n\nCanada has contributed ships and aircraft to multinational counter-narcotics operations since 2006. A 2010 agreement permits American law enforcement detachments to operate aboard Canadian warships, combining naval surveillance and maritime support with law enforcement authority.\n\nThe deployment demonstrates the operational versatility of the Kingston class, originally developed with a substantial Naval Reserve role.",
-      "category": "naval operations",
-      "priority": "2",
-      "collections": [
-        "RCN",
-        "Canadian military history"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "url": "https://www.canada.ca/en/navy/corporate/navy-news/your-navy-today/volume-5-issue-1.html"
-        },
-        {
-          "url": "https://www.canada.ca/en/department-national-defence/services/operations/military-operations/current-operations/operation-caribbe.html"
-        }
-      ],
-      "review_status": "v1.4.99 editorial addition",
-      "research_notes": "",
-      "source_status": "date anchor reconfirmed against cited source in final editorial review",
-      "date_precision": "day",
-      "end_date": "2021-05-20",
-      "display_note": "On This Date",
-      "graphic": "military-operations",
-      "related_records": [
-        "VP-A80-037",
-        "VP-A80-040"
-      ]
-    },
-    {
-      "id": "VP-A99-007",
-      "date": "1914-10-18",
-      "month_day": "10-18",
-      "year": "1914",
-      "title": "The four-legged soldiers — Canada’s military veterinary service",
-      "fact": "On 18 October 1914, No. 3 Section, Canadian Army Veterinary Corps, mobilizes at Montreal under Captain T. C. Evans. It sails aboard Megantic on 6 November, reaches England on 15 November and is reorganized as No. 1 Section. It arrives in France on 4 April 1915 and becomes No. 1 Veterinary Hospital at Le Havre on 10 April.\n\nHorses and mules remain essential to artillery, cavalry, ambulances and supply transport throughout the First World War. Disease, exhaustion and injury threaten both animal welfare and the army’s ability to move supplies. Veterinary sections and hospitals provide treatment and preventive care.\n\nThe hospital returns to England on 4 April 1919, four years after reaching France. Its history illustrates the often overlooked importance of military veterinary services.",
-      "category": "military history",
-      "priority": "1",
-      "collections": [
-        "Canadian military history"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "url": "https://www.bac-lac.gc.ca/eng/discover/military-heritage/first-world-war/Documents/canadian%20army%20veterinary%20corps.pdf#page=14"
-        }
-      ],
-      "review_status": "v1.4.99 editorial addition",
-      "research_notes": "Protected feature.",
-      "source_status": "date anchor reconfirmed against cited source in final editorial review",
-      "date_precision": "day",
-      "end_date": "1914-10-18",
-      "display_note": "On This Date",
-      "graphic": "military-operations",
-      "related_records": []
-    },
-    {
-      "id": "VP-A99-008",
-      "date": "1899-10-18",
-      "month_day": "10-18",
-      "year": "1899",
-      "title": "Who decides when Canada goes to war? — Henri Bourassa’s resignation",
-      "fact": "On 18 October 1899, Liberal MP Henri Bourassa resigns his seat after Prime Minister Wilfrid Laurier authorizes Canadian volunteers for the South African War without consulting Parliament.\n\nThe decision exposes competing views of Canada’s place in the British Empire. Supporters see military assistance as an expression of imperial solidarity, while opponents question the obligation to participate in overseas imperial conflicts. Bourassa argues that the decision sets a troubling constitutional precedent and calls for parliamentary and public consultation.\n\nHe returns to Parliament by acclamation as an independent in January 1900. Forty years later, Canada issues its own declaration of war against Germany after parliamentary debate. The resignation illustrates the evolving debate over Canadian autonomy and military commitments.",
-      "category": "military history",
-      "priority": "1",
-      "collections": [
-        "Canadian military history"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "url": "https://www.biographi.ca/en/bio/bourassa_henri_18E.html"
-        }
-      ],
-      "review_status": "v1.4.99 editorial addition",
-      "research_notes": "Protected feature.",
-      "source_status": "date anchor reconfirmed against cited source in final editorial review",
-      "date_precision": "day",
-      "end_date": "1899-10-18",
-      "display_note": "On This Date",
-      "graphic": "military-operations",
-      "related_records": [
-        "VP-U24-044",
-        "VP-0106",
-        "VP-A97-004"
-      ]
-    },
-    {
-      "id": "VP-A99-009",
-      "date": "2024-11-22",
-      "month_day": "11-22",
-      "year": "2024",
-      "title": "Defending the skies — Canada’s contribution to Ukrainian air defence",
-      "fact": "On 22 November 2024, Minister of National Defence Bill Blair announces in Halifax that Canada’s donated National Advanced Surface-to-Air Missile System (NASAMS) has arrived in Ukraine.\n\nThe system strengthens Ukraine’s ability to defend military facilities, civilian infrastructure and population centres against aerial attacks following Russia’s full-scale invasion in 2022.\n\nThe donation complements Canadian training under Operation UNIFIER, equipment and ammunition assistance, and Royal Canadian Air Force transport of military aid from Canada and its partners. It illustrates the multinational nature of contemporary military assistance and defence procurement.",
-      "category": "operations",
-      "priority": "2",
-      "collections": [
-        "Canadian military history"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "url": "https://www.canada.ca/en/department-national-defence/news/2024/11/canadas-donation-of-new-air-defence-system-arrives-in-ukraine.html"
-        }
-      ],
-      "review_status": "v1.4.99 editorial addition",
-      "research_notes": "Announcement date, not delivery date. Unreconfirmed cost and training totals omitted.",
-      "source_status": "date anchor reconfirmed against cited source in final editorial review",
-      "date_precision": "day",
-      "end_date": "2024-11-22",
-      "display_note": "On This Date",
-      "graphic": "military-operations",
-      "related_records": []
-    },
-    {
-      "id": "VP-A99-010",
-      "date": "1951-11-22",
-      "month_day": "11-22",
-      "year": "1951",
-      "title": "Little Gibraltar — The battle for Hill 355 begins",
-      "fact": "On 22 November 1951, Canadian troops from the Royal Canadian Regiment, Princess Patricia’s Canadian Light Infantry and Royal 22e Régiment move into a new sector of the Korean front near Hill 355. Chinese artillery begins a sustained bombardment as the Canadians settle into their positions.\n\nKnown as Kowang San and nicknamed Little Gibraltar, the hill dominates the surrounding terrain and supply routes. Its strategic importance makes the area a recurring focus of fighting. The bombardment continues into 23 November, when the Royal 22e Régiment faces a major infantry assault.\n\nThe battle continues until 25 November. Canadian troops return to the area in later rotations, including another major engagement in October 1952. The November 23 entry describes the defence and individual acts of courage in greater detail.",
-      "category": "operations",
-      "priority": "1",
-      "collections": [
-        "Canadian military history"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "url": "https://www.veterans.gc.ca/en/remembrance/military-history/korean-war/battle-hill-355"
-        }
-      ],
-      "review_status": "v1.4.99 editorial addition",
-      "research_notes": "Protected feature. Opening bombardment distinct from November 23 assault. Casualty discrepancy retained in existing record.",
-      "source_status": "date anchor reconfirmed against cited source in final editorial review",
-      "date_precision": "day",
-      "end_date": "1951-11-22",
-      "display_note": "On This Date",
-      "graphic": "military-operations",
-      "related_records": [
-        "VP-U24-057",
-        "VP-0497"
-      ]
-    },
-    {
-      "id": "VP-A99-011",
-      "date": "1941-12-08",
-      "month_day": "12-08",
-      "year": "1941",
-      "title": "Hong Kong — Seventy years from battle to apology",
-      "fact": "On 8 December 1941, Japanese forces invade Hong Kong. Canada’s C Force, principally the Winnipeg Grenadiers and Royal Rifles of Canada under Brigadier John K. Lawson, joins the multinational defence of the colony. Nearly 2,000 Canadians had travelled from Vancouver aboard Awatea and with the armed merchant cruiser HMCS Prince Robert (F56).\n\nThe defenders surrender on Christmas Day after seventeen days of fighting. Hundreds of Canadians die during the battle and subsequent captivity. Survivors endure forced labour, starvation, disease and mistreatment until liberation in 1945.\n\nOn 8 December 2011, seventy years after the invasion, Japanese minister Toshiyuki Kato delivers a formal apology to three Canadian Hong Kong veterans in Tokyo. The apology follows decades of advocacy by veterans and the War Amps. It acknowledges the suffering of Canadian prisoners of war, while individual veterans remain free to decide what the apology means to them.",
-      "category": "operations",
-      "priority": "1",
-      "collections": [
-        "RCN",
-        "Canadian military history"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "url": "https://veterans.gc.ca/en/remembrance/military-history/second-world-war/defence-hong-kong"
-        },
-        {
-          "url": "https://waramps.ca/media/news-releases/2011/2011-12-08/"
-        },
-        {
-          "url": "https://www.hkvca.ca/submissions/apology/index.htm"
-        }
-      ],
-      "review_status": "v1.4.99 editorial addition",
-      "research_notes": "Protected combined 1941/2011 feature. VAC gives November 16 arrival versus inherited November 18 record. Exact arrival date omitted pending reconciliation.",
-      "source_status": "date anchor reconfirmed against cited source in final editorial review",
-      "date_precision": "day",
-      "end_date": "1941-12-08",
-      "display_note": "On This Date",
-      "graphic": "military-operations",
-      "related_records": [
-        "VP-0672",
-        "VP-A96-003",
-        "VP-A96-010",
-        "VP-0503"
-      ]
-    },
-    {
-      "id": "VP-A99-012",
-      "date": "2003-12-08",
-      "month_day": "12-08",
-      "year": "2003",
-      "title": "Recognizing exceptional service — The Patricias in Afghanistan",
-      "fact": "On 8 December 2003, Chief of the Defence Staff General Raymond Hénault presents the Commander-in-Chief Unit Commendation to the 3rd Battalion, Princess Patricia’s Canadian Light Infantry Battle Group in Edmonton. Canadian soldiers also receive American Bronze Star awards.\n\nThe Edmonton-based battle group served in Afghanistan during Operation APOLLO in 2002. Its deployment included combat operations alongside American forces and was marked by the Tarnak Farm friendly-fire tragedy, which killed Sergeant Marc Léger, Corporal Ainsworth Dyer, Private Richard Green and Private Nathan Smith.\n\nCreated in 2002, the Commander-in-Chief Unit Commendation recognizes exceptional collective service under dangerous operational conditions. The ceremony honours the battle group’s contribution and illustrates the distinction between individual decorations and recognition of an entire unit.",
-      "category": "military history",
-      "priority": "2",
-      "collections": [
-        "Canadian military history"
-      ],
-      "memorial_ids": [],
-      "links": [],
-      "sources": [
-        {
-          "url": "https://www.canada.ca/en/news/archive/2003/12/chief-defence-staff-present-commander-chief-unit-commendation-meritorious-service-decoration.html"
-        },
-        {
-          "url": "https://www.canada.ca/en/ombudsman-national-defence-forces/reports-news-statistics/investigative-reports/snipers-battle/report.html"
-        }
-      ],
-      "review_status": "v1.4.99 editorial addition",
-      "research_notes": "Corrected ceremony year 2003. Bronze Star total and posthumous award claims omitted.",
-      "source_status": "date anchor reconfirmed against cited source in final editorial review",
-      "date_precision": "day",
-      "end_date": "2003-12-08",
-      "display_note": "On This Date",
-      "graphic": "military-operations",
-      "related_records": [
-        "VP-U25-001"
-      ]
     }
   ],
-  "editorial_revision": "1.4.991",
-  "editorial_note": "December 27 consolidated Atlantic feature; approved two-card exception. Attribution details pending reconciliation.",
+  "editorial_revision": "1.5.01",
+  "editorial_note": "Editorial stewardship release. Adds the Tecumseh barracks and Kananaskis memorial cards, features Passchendaele, refines graphics and connects verified inline calendar references.",
   "graphic_revision": "Seven-category graphic audit; Naval Service separated from Ships; Tecumseh restricted to unit-specific history. Pickle is a special-purpose graphic, not a browse category. Personnel birth, service and remembrance records restored to personnel-remembrance where previously assigned Tecumseh. MCI-035 verified four ship lifecycle graphics against the existing rendering contract."
 }
