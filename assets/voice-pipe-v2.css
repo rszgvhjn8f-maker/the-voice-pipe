@@ -71,3 +71,6 @@ body .vp-mail .dispatch-form{margin-top:12px}
     box-shadow: 0 0 32px rgba(0, 0, 0, 0.48);
   }
 }
+
+/* Round masthead icons on navy only; retain square content icons. */
+body header .brand img, body .v2-masthead .brand img { border-radius: 8px; }
