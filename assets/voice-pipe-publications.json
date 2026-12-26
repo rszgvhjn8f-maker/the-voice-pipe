@@ -1,0 +1,32 @@
+{
+  "version": "1.0",
+  "regular": [
+    {
+      "month": "NOV", "year": 2026, "date": "2026-11", "title": "November 2026",
+      "volume": "Volume 1 · Issue 2", "description": "Remembrance · Naval traditions",
+      "href": "/issues/2026-11/"
+    },
+    {
+      "month": "OCT", "year": 2026, "date": "2026-10", "title": "October 2026",
+      "volume": "Volume 1 · Issue 1", "description": "RIMPAC 2026 · Get to Know the Cox’n",
+      "href": "/issues/2026-10/"
+    }
+  ],
+  "whatsNew": [
+    {
+      "title": "70th Anniversary Edition", "description": "Special Edition · Forthcoming 1 January 2027",
+      "month": "JAN", "year": 1957, "status": "coming-soon"
+    },
+    {
+      "title": "November Newsletter", "description": "Regular Edition · Volume 1, Issue 2",
+      "month": "NOV", "year": 2026, "href": "/issues/2026-11/", "status": "published"
+    },
+    {
+      "title": "Did You Know…?", "description": "History shorts and naval traditions",
+      "graphic": "did-you-know", "href": "/did-you-know/", "status": "published"
+    }
+  ],
+  "indicators": {
+    "onThisDay": {"label": "NEW", "start": "2026-12-11", "expires": "2027-01-11"}
+  }
+}
