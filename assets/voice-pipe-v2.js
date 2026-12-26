@@ -127,7 +127,26 @@
     if(tierA===1)return String(a.memorial_ids[0]).localeCompare(String(b.memorial_ids[0]),'en-CA');
     return Number(a.priority??99)-Number(b.priority??99)||Number(a.year)-Number(b.year);
   }
-  let calendarDb=null;
+  let calendarDb=null, dailyRecords=[], dailyIndex=0, dailyLabel='', paused=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function renderDaily() {
+    const r=dailyRecords[dailyIndex]; if(!r)return;
+    $('vp-otd-title').textContent=r.title;
+    const fact=typeof r.fact==='string'?r.fact.replaceAll('{{record_count}}',new Intl.NumberFormat('en-CA').format(calendarDb.records.length)).trim():'';
+    const first=fact.split(/\n\s*\n/)[0];
+    $('vp-otd-summary').textContent=first.length<=185?first:first.slice(0,182).replace(/\s+\S*$/,'')+'…';
+    $('vp-otd-date').textContent=dailyLabel+(r.year?' · '+r.year:'');
+    if($('vp-otd-position'))$('vp-otd-position').textContent=(dailyIndex+1)+' / '+dailyRecords.length;
+  }
+  function stepDaily(delta){if(dailyRecords.length>1){dailyIndex=(dailyIndex+delta+dailyRecords.length)%dailyRecords.length;renderDaily();}}
+  const controls=$('vp-otd-controls'), card=document.querySelector('.vp-otd');
+  if(controls){
+    const pause=$('vp-otd-pause');
+    const sync=()=>{pause.textContent=paused?'Play':'Pause';pause.setAttribute('aria-label',paused?'Resume automatic rotation':'Pause automatic rotation');};
+    sync();pause.addEventListener('click',()=>{paused=!paused;sync();});
+    $('vp-otd-prev').addEventListener('click',()=>stepDaily(-1));
+    $('vp-otd-next').addEventListener('click',()=>stepDaily(1));
+    setInterval(()=>{if(!paused&&!document.hidden&&!card.matches(':hover')&&!card.contains(document.activeElement))stepDaily(1);},12000);
+  }
   async function teaser() {
     if(!$('vp-otd-title'))return;
     try {
@@ -142,16 +161,14 @@
       const today=(calendarDb.days?.[now.md]||[]).map(id=>byId.get(id)).filter(Boolean).sort(compareDaily);
       $('vp-otd-date').textContent=dateLabel;
       if(!today.length) {
+        dailyRecords=[];if(controls)controls.hidden=true;
         $('vp-otd-title').textContent='Explore the historical calendar';
         $('vp-otd-summary').textContent='Browse other dates and discover stories from our naval and military heritage.';
         return;
       }
-      const r=today[0];
-      $('vp-otd-title').textContent=r.title;
-      const fact=typeof r.fact==='string'?r.fact.replaceAll('{{record_count}}',new Intl.NumberFormat('en-CA').format(all.length)).trim():'';
-      const first=fact.split(/\n\s*\n/)[0];
-      $('vp-otd-summary').textContent=first.length<=185?first:first.slice(0,182).replace(/\s+\S*$/,'')+'…';
-      $('vp-otd-date').textContent=dateLabel+(r.year?' · '+r.year:'');
+      dailyRecords=today;dailyIndex=0;dailyLabel=dateLabel;
+      if(controls)controls.hidden=today.length<2;
+      renderDaily();
     } catch (_) { /* The calendar link and generic description stay available. */ }
   }
   publications();
