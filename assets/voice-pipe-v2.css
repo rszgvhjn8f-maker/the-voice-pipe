@@ -59,3 +59,15 @@ body .vp-indicator[hidden]{display:none}
 body .vp-mail details{margin-top:12px}
 body .vp-mail summary{cursor:pointer;color:#172e43;font-weight:600;text-decoration:underline;text-underline-offset:2px}
 body .vp-mail .dispatch-form{margin-top:12px}
+
+/* V2.0 RC2 - desktop page framing only. */
+@media (min-width: 981px) {
+  html { background: #0b1726; }
+  html > body {
+    width: 100%;
+    max-width: 980px;
+    margin: 0 auto;
+    background: #f5efe3;
+    box-shadow: 0 0 32px rgba(0, 0, 0, 0.48);
+  }
+}
