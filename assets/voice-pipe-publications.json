@@ -1,5 +1,5 @@
 {
-  "version": "1.0",
+  "version": "1.1",
   "regular": [
     {
       "month": "NOV", "year": 2026, "date": "2026-11", "title": "November 2026",
@@ -12,10 +12,21 @@
       "href": "/issues/2026-10/"
     }
   ],
+  "special": [
+    {
+      "month": "JAN", "year": 1957, "date": "2027-01", "title": "January 1957 — 70th Anniversary Special Edition",
+      "volume": "January 2027 · Originally published 27 January 1957",
+      "description": "HMCS Tecumseh’s January 1957 recruiting issue, republished for its 70th anniversary with restored photographs and illustrations.",
+      "href": "/special-editions/1957-01/", "status": "published",
+      "originalIssueDate": "1957-01-27", "anniversaryEditionDate": "2027-01", "publishedDate": "2026-12-31",
+      "indicator": {"label": "NEW", "start": "2026-12-31", "expires": "2027-01-30"}
+    }
+  ],
   "whatsNew": [
     {
-      "title": "70th Anniversary Edition", "description": "Special Edition · Forthcoming 1 January 2027",
-      "month": "JAN", "year": 1957, "status": "coming-soon"
+      "title": "70th Anniversary Special Edition", "description": "January 2027 · Originally published 27 January 1957. HMCS Tecumseh’s January 1957 recruiting issue, republished for its 70th anniversary with restored photographs and illustrations.",
+      "month": "JAN", "year": 1957, "href": "/special-editions/1957-01/", "status": "published",
+      "indicator": {"label": "NEW", "start": "2026-12-31", "expires": "2027-01-30"}
     },
     {
       "title": "November Newsletter", "description": "Regular Edition · Volume 1, Issue 2",

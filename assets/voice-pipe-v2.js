@@ -32,6 +32,10 @@
   function internalLink(href) {
     return typeof href === 'string' && /^\/(?!\/)[^\s]*$/.test(href);
   }
+  function hasActiveIndicator(p) {
+    const t=dateParts().ymd;
+    return p.status==='published' && p.indicator && ['NEW','UPDATED'].includes(p.indicator.label) && t>=p.indicator.start && t<p.indicator.expires;
+  }
   function publicationCard(p, latest, template) {
     const a = template.cloneNode(true);
     a.href = p.href;
@@ -39,7 +43,9 @@
     tile.setAttribute('aria-label',p.title);
     tile.querySelector('small').textContent=p.month;
     tile.querySelector('strong').textContent=p.year;
-    a.querySelector('h2').textContent=p.title+(latest?' — Latest Edition':'');
+    const heading=a.querySelector('h2');
+    heading.textContent=p.title+(latest?' — Latest Edition':'');
+    if(hasActiveIndicator(p))heading.append(create('span','vp-indicator',p.indicator.label));
     a.querySelector('p').textContent=[p.volume,p.description].filter(Boolean).join(' — ');
     return a;
   }
@@ -53,13 +59,14 @@
     {title:'November 2026',href:'/issues/2026-11/'},
     {title:'October 2026',href:'/issues/2026-10/'}
   ];
+  let special=[];
   const search = $('search');
   if(search && $('results')) search.addEventListener('submit', e => {
     e.preventDefault();
     const q = $('q').value.trim().toLowerCase(), r=$('results');
     r.replaceChildren();
     if(!q)return;
-    const matches=[...sectionSearch,...regular.map(p=>[p.title+' Newsletter',p.href])].filter(x=>x[0].toLowerCase().includes(q));
+    const matches=[...sectionSearch,...regular.map(p=>[p.title+' Newsletter',p.href]),...special.map(p=>[p.title,p.href])].filter(x=>x[0].toLowerCase().includes(q));
     if(!matches.length)r.append(create('p',null,'No matching sections or publications.'));
     matches.forEach(([n,u])=>{const a=create('a',null,n);a.href=u;r.append(a);});
   });
@@ -73,10 +80,7 @@
     }
     const copy=create('div','news-copy'), heading=create('strong',null,p.title);
     copy.append(heading,create('p','muted',p.description));
-    if (p.status==='published' && p.indicator && ['NEW','UPDATED'].includes(p.indicator.label)) {
-      const t=dateParts().ymd;
-      if(t>=p.indicator.start && t<p.indicator.expires)heading.append(create('span','vp-indicator',p.indicator.label));
-    }
+    if(hasActiveIndicator(p))heading.append(create('span','vp-indicator',p.indicator.label));
     row.append(copy);
     if(linked) {const arrow=create('span','arrow','›');arrow.setAttribute('aria-hidden','true');row.append(arrow);}
     return row;
@@ -97,6 +101,11 @@
           list.replaceChildren(...(present?items.slice(0,4):items).map((p,i)=>publicationCard(p,present&&i===0,template)));
         });
       }
+      special=(db.special||[]).filter(p=>p.status==='published'&&internalLink(p.href)&&p.date&&p.month&&p.year&&p.title).sort((a,b)=>b.date.localeCompare(a.date));
+      if(special.length) document.querySelectorAll('[data-special-list]').forEach(list=>{
+        const template=list.querySelector('a.portal');
+        if(template)list.replaceChildren(...special.map(p=>publicationCard(p,false,template)));
+      });
       const news=$('vp-news-items');
       if(news && Array.isArray(db.whatsNew) && db.whatsNew.length) {
         const graphic=news.querySelector('img');
