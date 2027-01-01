@@ -1,5 +1,5 @@
 {
-  "version": "1.1",
+  "version": "1.2",
   "regular": [
     {
       "month": "NOV", "year": 2026, "date": "2026-11", "title": "November 2026",
@@ -22,7 +22,21 @@
       "indicator": {"label": "NEW", "start": "2026-12-31", "expires": "2027-01-30"}
     }
   ],
+  "historical": [
+    {
+      "title": "The Road to 1923", "volume": "History of HMCS Tecumseh · Volume I, Part 1",
+      "description": "Calgary’s maritime roots and the road to the establishment of its naval reserve in 1923.",
+      "month": "JAN", "year": 2027, "date": "2027-01-01", "publishedDate": "2027-01-01",
+      "href": "/history/tecumseh/volume-1/part-1/", "collectionHref": "/history/tecumseh/", "status": "published",
+      "indicator": {"label": "NEW", "start": "2027-01-01", "expires": "2027-01-31"}
+    }
+  ],
   "whatsNew": [
+    {
+      "title": "The Road to 1923", "description": "History of HMCS Tecumseh · Volume I, Part 1 — Explore Calgary’s maritime roots and the road to the establishment of its naval reserve in 1923.",
+      "tile": {"label": "VOL I", "value": "1"}, "href": "/history/tecumseh/volume-1/part-1/", "status": "published",
+      "indicator": {"label": "NEW", "start": "2027-01-01", "expires": "2027-01-31"}
+    },
     {
       "title": "70th Anniversary Special Edition", "description": "January 2027 · Originally published 27 January 1957. HMCS Tecumseh’s January 1957 recruiting issue, republished for its 70th anniversary with restored photographs and illustrations.",
       "month": "JAN", "year": 1957, "href": "/special-editions/1957-01/", "status": "published",
@@ -38,6 +52,7 @@
     }
   ],
   "indicators": {
-    "onThisDay": {"label": "NEW", "start": "2026-12-11", "expires": "2027-01-11"}
+    "onThisDay": {"label": "NEW", "start": "2026-12-11", "expires": "2027-01-11"},
+    "tecumsehHistory": {"label": "NEW", "start": "2027-01-01", "expires": "2027-01-31"}
   }
 }

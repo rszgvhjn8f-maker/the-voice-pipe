@@ -2,6 +2,15 @@
 (() => {
   const nav = document.querySelector('.section-nav');
   if (nav) {
+    // Activate the published collection in older V2 readers without replacing their publication files.
+    nav.querySelectorAll('.pending-link').forEach(pending=>{
+      if(pending.textContent.trim()==='History of HMCS Tecumseh - Coming Soon'){
+        const a=document.createElement('a');
+        a.href=nav.querySelector('a[href^="https://voicepipe.ca/"]')?'https://voicepipe.ca/history/tecumseh/':'/history/tecumseh/';
+        a.textContent='History of HMCS Tecumseh';
+        pending.replaceWith(a);
+      }
+    });
     const menus = [...nav.querySelectorAll('details')];
     menus.forEach(d => d.addEventListener('toggle', () => {
       if (d.open) menus.forEach(other => { if (other !== d) other.open = false; });
@@ -32,9 +41,17 @@
   function internalLink(href) {
     return typeof href === 'string' && /^\/(?!\/)[^\s]*$/.test(href);
   }
+  function indicatorActive(indicator,t=dateParts().ymd) {
+    return Boolean(indicator && ['NEW','UPDATED'].includes(indicator.label) && t>=indicator.start && t<indicator.expires);
+  }
   function hasActiveIndicator(p) {
-    const t=dateParts().ymd;
-    return p.status==='published' && p.indicator && ['NEW','UPDATED'].includes(p.indicator.label) && t>=p.indicator.start && t<p.indicator.expires;
+    return p.status==='published' && indicatorActive(p.indicator);
+  }
+  function syncIndicator(tag,indicator,today) {
+    if(!tag)return;
+    const active=indicatorActive(indicator,today);
+    tag.textContent=active?indicator.label:'';
+    tag.hidden=!active;
   }
   function publicationCard(p, latest, template) {
     const a = template.cloneNode(true);
@@ -52,6 +69,7 @@
   const sectionSearch = [
     ['Remembering People','/people/'],['Roll of Honour','/book-of-remembrance/roll-of-honour/'],
     ['In Memoriam','/book-of-remembrance/in-memoriam/'],['Remembering History','/history/'],
+    ['History of HMCS Tecumseh','/history/tecumseh/'],
     ['On This Day','/on-this-day/'],['Did You Know…?','/did-you-know/'],
     ['Preserving the Present','/present/'],['Archives','/archive/']
   ];
@@ -59,14 +77,14 @@
     {title:'November 2026',href:'/issues/2026-11/'},
     {title:'October 2026',href:'/issues/2026-10/'}
   ];
-  let special=[];
+  let special=[], historical=[];
   const search = $('search');
   if(search && $('results')) search.addEventListener('submit', e => {
     e.preventDefault();
     const q = $('q').value.trim().toLowerCase(), r=$('results');
     r.replaceChildren();
     if(!q)return;
-    const matches=[...sectionSearch,...regular.map(p=>[p.title+' Newsletter',p.href]),...special.map(p=>[p.title,p.href])].filter(x=>x[0].toLowerCase().includes(q));
+    const matches=[...sectionSearch,...regular.map(p=>[p.title+' Newsletter',p.href]),...special.map(p=>[p.title,p.href]),...historical.map(p=>[[p.title,p.volume].filter(Boolean).join(' — '),p.href])].filter(x=>x[0].toLowerCase().includes(q));
     if(!matches.length)r.append(create('p',null,'No matching sections or publications.'));
     matches.forEach(([n,u])=>{const a=create('a',null,n);a.href=u;r.append(a);});
   });
@@ -75,6 +93,9 @@
     const row=create(linked?'a':'div','item');
     if(linked)row.href=p.href;
     if(p.graphic==='did-you-know' && graphic)row.append(graphic.cloneNode(true));
+    else if(p.tile && p.tile.label && p.tile.value) {
+      const tile=create('div','tile');tile.append(create('small',null,p.tile.label),create('strong',null,p.tile.value));row.append(tile);
+    }
     else if(p.month && p.year) {
       const tile=create('div','tile');tile.append(create('small',null,p.month),create('strong',null,p.year));row.append(tile);
     }
@@ -106,15 +127,19 @@
         const template=list.querySelector('a.portal');
         if(template)list.replaceChildren(...special.map(p=>publicationCard(p,false,template)));
       });
+      historical=(db.historical||[]).filter(p=>p.status==='published'&&internalLink(p.href)&&p.date&&p.month&&p.year&&p.title).sort((a,b)=>b.date.localeCompare(a.date));
+      if(historical.length) document.querySelectorAll('[data-historical-list]').forEach(list=>{
+        const template=list.querySelector('a.portal');
+        if(template)list.replaceChildren(...historical.map(p=>publicationCard(p,false,template)));
+      });
       const news=$('vp-news-items');
       if(news && Array.isArray(db.whatsNew) && db.whatsNew.length) {
-        const graphic=news.querySelector('img');
+        const graphic=news.querySelector('a[href="/did-you-know/"] img');
         news.replaceChildren(...db.whatsNew.map(p=>newsCard(p,graphic)));
       }
-      const tag=$('vp-otd-tag'), indicator=db.indicators?.onThisDay, today=dateParts().ymd;
-      if(tag && indicator && ['NEW','UPDATED'].includes(indicator.label) && today>=indicator.start && today<indicator.expires) {
-        tag.textContent=indicator.label;tag.hidden=false;
-      }
+      const today=dateParts().ymd;
+      syncIndicator($('vp-otd-tag'),db.indicators?.onThisDay,today);
+      document.querySelectorAll('[data-vp-indicator]').forEach(tag=>syncIndicator(tag,db.indicators?.[tag.dataset.vpIndicator],today));
     } catch (_) { /* Keep verified static links and fallback content. */ }
   }
   // The calendar and this teaser share the same Calgary date and editorial priority.
