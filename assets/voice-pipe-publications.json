@@ -34,7 +34,7 @@
   "whatsNew": [
     {
       "title": "The Road to 1923", "description": "History of HMCS Tecumseh · Volume I, Part 1 — Explore Calgary’s maritime roots and the road to the establishment of its naval reserve in 1923.",
-      "tile": {"label": "VOL I", "value": "1"}, "href": "/history/tecumseh/volume-1/part-1/", "status": "published",
+      "tile": {"label": "VOL I", "value": "PT 1"}, "href": "/history/tecumseh/volume-1/part-1/", "status": "published",
       "indicator": {"label": "NEW", "start": "2027-01-01", "expires": "2027-01-31"}
     },
     {
